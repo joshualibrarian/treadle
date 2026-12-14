@@ -1,0 +1,29 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "#branch"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#mixed[…]"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "#tree"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#tree": {
+        "kind": "unknown"
+      },
+      "#branch": {
+        "kind": "unknown"
+      },
+      "#mixed": {
+        "kind": "unknown"
+      }
+    }
+  }
+}

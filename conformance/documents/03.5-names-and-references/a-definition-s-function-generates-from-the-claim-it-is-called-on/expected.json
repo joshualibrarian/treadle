@@ -1,0 +1,16 @@
+{
+  "value": {
+    "cake": {
+      "ingredients": {
+        "eggs": 2,
+        "sugar": 3
+      },
+      "serves": 2
+    },
+    "party": {
+      "eggs": 4,
+      "sugar": 6
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+// A cycle a run closes is named by what reads the formula that closes it: here the default `a`
+// takes, which reads `b`, which reads `a` (`reference-cycle`, at the run) (SPEC §3.4, §10.4).
+$site: { n: #int }
+b:     a + 0
+a:     *($site.n > 0 ? b : 1) | 2

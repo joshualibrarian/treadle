@@ -1,0 +1,4 @@
+// What decides a container's fields sees only those written under a literal name: a computed key
+// reading a name only an entry being decided gives is told so (SPEC §3.5, §7.2).
+x: { for i in [1] { g: "a" }, (g): 1 }
+y: { if true { k: 1 }, (k): 2 }

@@ -1,0 +1,12 @@
+{
+  "value": {
+    "pancakes": {
+      "batter": {
+        "mix": "eggs",
+        "tool": "whisk",
+        "minutes": 5
+      }
+    }
+  },
+  "errors": []
+}

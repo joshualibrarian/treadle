@@ -1,0 +1,2 @@
+// A schema's version is an integer: 1.0 is a float, so it is not the host's version 1 (SPEC §12.4).
+@schema: { id: "example.recipe", version: 1.0 }

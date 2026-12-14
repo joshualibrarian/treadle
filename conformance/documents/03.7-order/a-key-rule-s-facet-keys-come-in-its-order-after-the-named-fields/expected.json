@@ -1,0 +1,11 @@
+{
+  "value": {
+    "x": {
+      "name": "lives",
+      "easy": 7,
+      "hard": 3,
+      "extra": 9
+    }
+  },
+  "errors": []
+}

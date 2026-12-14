@@ -1,0 +1,8 @@
+pancakes: { tools = [{ name: "pan" }] }
+crepes:   { kit: { pans = [{ pan: steel }] } }
+jar:      { seal = 4 }
+pot:      { marks = { mark: 13 } }
+two = [1]
+tray = _
+shelf = { label: "oak" }
+limit = 10

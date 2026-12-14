@@ -1,0 +1,22 @@
+{
+  "value": {
+    "pantry": {
+      "flour": 1
+    },
+    "stocked": true
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

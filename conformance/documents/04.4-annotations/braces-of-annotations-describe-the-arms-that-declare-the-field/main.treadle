@@ -1,0 +1,9 @@
+// Braces holding only annotations constrain nothing: they describe the field in the arms that
+// declare it, drop no arm and extend none, written with `?` or without; `#oven`'s `heat` is
+// described in its second arm, and a claim of either arm is kept (SPEC §3.4, §4.4).
+#oven: { mode: "fan", speed: #int } | { mode: "bake", heat?: #int }
+#tray: { mode: "fan", speed: #int } | { mode: "bake", heat?: #int }
+fan:   #oven & { mode: "fan", speed: 3 }
+bake:  #oven & { mode: "bake", heat: 180 }
+cool:  #tray & { mode: "fan", speed: 1 }
+roast: #tray & { mode: "bake", heat: 200 }

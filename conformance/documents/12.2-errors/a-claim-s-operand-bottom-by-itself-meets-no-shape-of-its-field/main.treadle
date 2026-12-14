@@ -1,0 +1,5 @@
+// A claim's operand ⊥ by itself says its own fault, at the claim's field, and meets none of the
+// field's other operands: `#i & 5` is a struct against 5 (`conflict`), and nothing meets it with
+// `#o`'s #int (SPEC §4.1, §12.2).
+#o: { #i: { k: #int }, a?: #int }
+x:  #o & { a: #i & 5 }

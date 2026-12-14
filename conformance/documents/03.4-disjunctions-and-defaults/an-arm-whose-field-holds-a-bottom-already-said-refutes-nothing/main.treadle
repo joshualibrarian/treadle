@@ -1,0 +1,5 @@
+// An arm whose field holds a ⊥ already said refutes nothing: the arm's disjunction is ⊥ wherever a
+// claim meets it, and nothing is said beyond the field's own error (SPEC §3.4, §12.2).
+#side: { size: 1 & 2 } | { size: 1 & 3 }
+cup:   #side & 5
+bowl:  #side & { size: 1 }

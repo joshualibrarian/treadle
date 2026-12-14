@@ -1,0 +1,4 @@
+rows: { for i in 0..1 { ("d${i}"): i + 1 } }
+#tag: { n: 2 }
+flag: { if true { k: 2 } }
+mark: { m: 2 }

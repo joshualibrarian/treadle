@@ -1,0 +1,7 @@
+// A number followed by `e` or `E`, an optional sign and a digit is an error (`syntax`), a unit glued
+// after it included: treadle has no exponent notation (SPEC §2.5).
+a: 1e6
+b: 1.5e3
+c: 1e-6
+d: 1.5E+3
+e: 1e6m

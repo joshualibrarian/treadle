@@ -1,0 +1,2 @@
+// `math.ln` takes a number: a string is ⊥ (`type-mismatch`) there (SPEC §5.4).
+a: math.ln("x")

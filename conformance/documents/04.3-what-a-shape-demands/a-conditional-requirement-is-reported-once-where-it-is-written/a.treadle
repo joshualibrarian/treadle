@@ -1,0 +1,10 @@
+// A conditional requirement that names no field of its shape, or requires a field its shape does
+// not declare, is ⊥ (`unknown-name`) where it is written, in whichever fragment composes the shape:
+// it reports its first fault and nothing further inside it, once however many shapes and claims
+// hold it, and admits nothing, so a field only the rule names is ⊥ in a claim (`field-not-allowed`)
+// (SPEC §4.3, §12.2).
+#note:  { text?: #string }
+#order: { gift?: #bool, ?gift: { tag: #string, label: #string } }
+#large: #order
+card:   { order: #order, note: #note & { text: "hi" } }
+gift:   #order & { gift: true, tag: "a" }

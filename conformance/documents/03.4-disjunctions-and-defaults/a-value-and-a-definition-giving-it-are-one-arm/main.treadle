@@ -1,0 +1,11 @@
+// A scalar or a quantity is data whoever wrote it, so an arm a definition gives is one with a
+// claim's equal arm, spelt as the first: `serves` is 4, and `rest` keeps `#pause`'s unit. In a
+// definition both arms are vocabulary, and are one as well: `more` reads `#portions` as 4, and
+// `fixed` meets the 4 `serves` holds (SPEC §3.2, §3.4, §12.1).
+#four:     4
+#pause:    90_000ms
+serves:    4 | #four
+rest:      #pause | 90s
+#portions: 4 | #four
+more:      #portions + 1
+fixed:     serves & 4

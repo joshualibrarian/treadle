@@ -1,0 +1,7 @@
+// A count `{n,m}` runs from its low bound to its high one, and one that counts down is ⊥
+// (`pattern-refused`), its bounds compared by their digits, however many they have, past any number
+// a host reads exactly too (SPEC §8.2).
+x:    pattern`a{5,3}`
+wide: pattern`a{3000000000,1}`
+down: pattern`a{9007199254740993,9007199254740992}`
+kept: "aaa" & pattern`a{2,3}`

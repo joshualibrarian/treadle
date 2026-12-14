@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "menu[0].diet.name"
+    }
+  ]
+}

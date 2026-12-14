@@ -1,0 +1,7 @@
+// A facet whose key list is refused is declared, with the keys that are valid: a fragment selecting
+// one of them is read, one selecting no key of it is an error (`unknown-axis`), and its key rule
+// passes those keys, so `a` is a key of ~mood, and 1 is none (SPEC §6.3).
+~tone:    ["x", "x"]
+~mood:    ["a", 1]
+#weights: { (~mood): #int }
+w:        #weights & { a: 1 }

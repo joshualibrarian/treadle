@@ -1,0 +1,13 @@
+{
+  "value": {
+    "door": {
+      "colour": "red"
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

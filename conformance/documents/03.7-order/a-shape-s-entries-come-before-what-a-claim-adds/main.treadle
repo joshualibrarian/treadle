@@ -1,0 +1,15 @@
+// An entry a shape gives, defaults or computes is in the order the shape declares it, and the
+// keys a claim adds that the shape does not declare follow, in the claim's order, whichever side of
+// the meet the shape is on; a key a claim writes keeps its own order against the shape's other
+// keys (SPEC §3.7).
+#steps:  [ mix: 1, _: #int ]
+#server: [ host?: *"localhost" | #string, _: #string ]
+#timed:  [ mix: #int, rest: mix * 2, _: #int ]
+#rested: [ rest: 3, _: #int ]
+#fried:  [ fry: 2, _: #int ]
+t:       #steps & [ fry: 3 ]
+u:       #server & [ theme: "dark" ]
+v:       #timed & [ mix: 5, fry: 3, serve: 1 ]
+w:       [ fry: 3 ] & #steps
+x:       #rested & #fried & [ mix: 1, fry: 2 ]
+y:       [ mix: 1, fry: 2 ] & #fried & #rested

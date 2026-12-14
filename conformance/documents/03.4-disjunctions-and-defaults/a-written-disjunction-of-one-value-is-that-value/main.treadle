@@ -1,0 +1,2 @@
+// A disjunction of one value is that value, as written as when a meet leaves it so (SPEC §3.4).
+x: 1 | 1

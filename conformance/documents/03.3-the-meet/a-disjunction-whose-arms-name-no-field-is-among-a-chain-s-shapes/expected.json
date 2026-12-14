@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "s"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "w"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "x"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "y"
+    },
+    {
+      "code": "undecided",
+      "path": "z"
+    }
+  ]
+}

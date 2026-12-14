@@ -1,0 +1,6 @@
+// A recursive shape meets itself, as a refinement that restates a field's shape asks: the meet
+// terminates and the value is checked (SPEC §3.3, §4.1).
+#tree: { leaf: #string } | { kid: #tree, size: #int }
+#p:    { t?: #tree, _: _ }
+#n:    #p & { t: #tree, _: _ }
+x:     #n & { t: { kid: { leaf: "y" }, size: 1 } }

@@ -1,0 +1,18 @@
+items: {
+  sword:  { name: "Sword" }
+  spear:  { name: "Spear" }
+  bow:    { name: "Bow" }
+  potion: { name: "Healing potion" }
+}
+
+units: {
+  soldier: { name: "Soldier" }
+  archer:  { name: "Archer" }
+  knight:  { name: "Knight" }
+}
+
+enemies: {
+  goblin: { name: "Goblin" }
+  orc:    { name: "Orc" }
+  troll:  { name: "Troll" }
+}

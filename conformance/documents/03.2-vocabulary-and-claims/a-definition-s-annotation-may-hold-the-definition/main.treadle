@@ -1,0 +1,6 @@
+// A reference to a definition brings its shape without its annotations, so a definition's
+// annotation may hold the definition: neither is a cycle (SPEC §3.2, §4.4).
+#node:  { @kind: #node, next?: #int }
+#mark:  { @kind: #mark }
+first:  #node & { next: 1 }
+second: #mark & { size: 2 }

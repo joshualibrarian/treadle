@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#host.port"
+    },
+    {
+      "code": "conflict",
+      "path": "#host.port.n"
+    },
+    {
+      "code": "conflict",
+      "path": "#site"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#site.port"
+    }
+  ]
+}

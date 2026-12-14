@@ -1,0 +1,5 @@
+// A list whose items read an oracle is a list at load: an index that is no whole number, or is
+// text, is ⊥ (`type-mismatch`) at load, before any run (SPEC §7.4, §10.4).
+$site: { n: #int }
+a:     [$site.n, 2]["a"]
+b:     [$site.n, 2][0.5]

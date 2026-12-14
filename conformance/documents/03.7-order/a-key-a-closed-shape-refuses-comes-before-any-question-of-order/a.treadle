@@ -1,0 +1,13 @@
+// A key a closed shape refuses is refused first, before any question of order, and is no entry to
+// order: the rest still meet the shape's order, in one chain, wherever its claim is in it, and
+// between fragments, and where they leave two entries nothing orders, that order is said too (SPEC
+// §3.7, §12.2).
+#steps:  [mix: #int, bake: #int]
+#one:    [mix: #int]
+#rested: [rest: 3]
+#fried:  [fry: 2]
+batch:   #steps & [bake: 2, fry: 1, mix: 1]
+loaf:    #one & [fry: 1, mix: 1] & [mix: 1, fry: 1]
+roll:    #one & [fry: 1, mix: 1]
+stack:   [mix: 1, fry: 2] & #fried & #rested
+pile:    #fried & #rested & [mix: 1, fry: 2]

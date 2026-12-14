@@ -1,0 +1,8 @@
+// An interpolation holds one expression, and is empty, an error (`syntax`), only where its text is
+// blank. One that holds a refused character says that character's error, and one that holds only a
+// comment lacks its value (SPEC §2.5, §12.2).
+a: "${ ​ }"
+c: "${ // note }"
+d: "${   }"
+e: "x${}"
+f: 1

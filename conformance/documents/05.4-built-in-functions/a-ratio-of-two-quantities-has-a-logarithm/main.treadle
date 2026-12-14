@@ -1,0 +1,3 @@
+// A quantity divided by a quantity of its measure is a plain number, which has a logarithm
+// (SPEC §5.4).
+a: math.log10(1W / 1mW)

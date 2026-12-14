@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "bake.pan.rows"
+    },
+    {
+      "code": "conflict",
+      "path": "bake.plate.rows"
+    }
+  ]
+}

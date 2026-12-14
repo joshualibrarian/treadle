@@ -1,0 +1,8 @@
+// An edit replaces every datum its field held, at any depth, through a shape that holds itself, and
+// editing a field replaces no less than editing a field inside it: the replacement meets what the
+// shape constrains at each depth, so `weight` is missing wherever the replacement leaves it
+// (`missing-required`), and "end" meets a shape, which no edit replaces (`conflict`) (SPEC §9).
+#link:  { next?: #link & { weight: 12 } }
+first:  #link & { next: { next: {} } }
+second: #link & { next: {} }
+third:  #link & { next: {} }

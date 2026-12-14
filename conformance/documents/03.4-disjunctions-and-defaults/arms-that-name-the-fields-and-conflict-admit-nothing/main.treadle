@@ -1,0 +1,5 @@
+// An arm whose composition with a shape conflicts drops: `#circle`'s `radius` and `#square`'s
+// `side` each refuse a string, so no arm survives, and `#s` is ⊥ (`no-disjunct`) (SPEC §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#s:      (#circle | #square) & { radius: "x", side: "y" }

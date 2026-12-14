@@ -1,0 +1,4 @@
+// The structs a contract writes do not close, in a ternary's arm too: the host may answer more
+// fields than the contract names (SPEC §10.3).
+$site: true ? { port: #int } : { port: #string }
+here:  $site

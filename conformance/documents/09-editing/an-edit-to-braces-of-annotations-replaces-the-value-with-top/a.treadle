@@ -1,0 +1,3 @@
+// Braces that hold only annotations constrain nothing: an edit to them replaces the field's value
+// with `_`, which crosses as nothing (SPEC §4.4, §9).
+size: 1

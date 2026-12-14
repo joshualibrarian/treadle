@@ -1,0 +1,4 @@
+// A shape that holds itself through a meet, in a field or a list's items, reflects as any shape
+// does (SPEC §12.3).
+#note:   { text?: #string, reply?: #note & {} }
+#thread: { title?: #string, notes?: [#thread & {}] }

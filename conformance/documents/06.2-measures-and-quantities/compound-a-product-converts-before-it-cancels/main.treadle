@@ -1,0 +1,5 @@
+// In a product, a unit of a measure already there is converted to the one there, and then units
+// cancel: `2km * 500m` is `1km²`, and half an hour at 1 km/h is half a kilometre (SPEC §6.2).
+a: 1h * 30min
+b: 1km/h * 30min
+c: 2km * 500m

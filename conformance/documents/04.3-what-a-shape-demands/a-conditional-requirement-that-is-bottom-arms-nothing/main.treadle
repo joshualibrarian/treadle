@@ -1,0 +1,5 @@
+// A conditional requirement for a field its shape does not declare is ⊥ (`unknown-name`), and arms
+// nothing, though a claim writes the field, which its shape refuses (`field-not-allowed`): `count`
+// keeps the 1 the shape gives, and `size` is given nothing (SPEC §4.2, §4.3).
+#order: { count: 1, size?: #int, ?gift: { count: 2, size: 3 } }
+first:  #order & { gift: true }

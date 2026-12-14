@@ -1,0 +1,9 @@
+// A host's function called in a shape on what the shape leaves open has no value there and no error,
+// and the host is not asked: each claim's call is, at load where a constant answers it, and at a run
+// where none does (SPEC §3.5, §10.2).
+$shop:  { price(qty): #int }
+$till:  { price(qty): #int }
+#order: { qty: #int, total: $shop.price(qty) }
+#bill:  { qty: #int, total: $till.price(qty) }
+small:  #order & { qty: 3 }
+large:  #bill & { qty: 3 }

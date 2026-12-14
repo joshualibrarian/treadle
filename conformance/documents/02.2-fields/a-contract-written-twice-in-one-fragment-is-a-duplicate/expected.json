@@ -1,0 +1,15 @@
+{
+  "value": {
+    "url": 443
+  },
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "$fx"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "$site"
+    }
+  ]
+}

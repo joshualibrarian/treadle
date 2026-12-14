@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "d"
+    },
+    {
+      "code": "unknown-name",
+      "path": "d"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    }
+  ]
+}

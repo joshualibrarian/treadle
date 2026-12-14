@@ -1,0 +1,4 @@
+// A fragment that selects a key its directory disagrees with is an error (`conflicting-stamp`)
+// (SPEC §6.3).
+~locale: "fr"
+g:       "hola"

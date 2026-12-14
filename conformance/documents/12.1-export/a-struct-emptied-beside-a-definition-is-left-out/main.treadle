@@ -1,0 +1,4 @@
+// A struct the export empties is left out even when it holds a definition: it was not written
+// empty (SPEC §12.1).
+tools: { scale: { weigh(x): x }, #unit: "g" }
+port:  8080

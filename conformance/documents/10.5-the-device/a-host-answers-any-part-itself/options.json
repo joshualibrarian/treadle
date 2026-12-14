@@ -1,0 +1,10 @@
+{
+  "constants": {
+    "device": {
+      "locale": "en-US",
+      "region": {
+        "firstDay": 1
+      }
+    }
+  }
+}

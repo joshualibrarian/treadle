@@ -1,0 +1,2 @@
+$site: { mode: #string }
+mode:  $site.mode

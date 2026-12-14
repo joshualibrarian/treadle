@@ -1,0 +1,4 @@
+// What a string interpolates in a shape is read as any operand is: an operator on a constraint has
+// no value there, and is read anew where the shape meets a claim (SPEC §3.5).
+#tag:  { n: #int, label: "item-${n + 1}" }
+first: #tag & { n: 0 }

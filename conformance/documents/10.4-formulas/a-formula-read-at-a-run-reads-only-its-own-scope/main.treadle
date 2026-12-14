@@ -1,0 +1,4 @@
+// A formula read at a run resolves its names in its own scope and the run's answers, never in the
+// scope of the formula that reads it (SPEC §3.5, §10.4).
+inner: { t: $device.now > instant`2000-01-01T00:00:00Z` ? y : 0 }
+outer: { y: 7, r: inner.t }

@@ -1,0 +1,4 @@
+// Two fragments that name one thing differently conflict (`conflict`) at the later one, whether the
+// literals differ in their other fields or not (SPEC §4.4, §12.2).
+#r: { @name: { full: "Recipe" }, a: #int }
+x:  { @name: { full: "A" } }

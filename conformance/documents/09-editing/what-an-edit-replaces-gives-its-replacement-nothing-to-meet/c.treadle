@@ -1,0 +1,3 @@
+limit  = 10
+second = #order & { from: "Bea" }
+third  = { k: 1 } & { @name: "last" }

@@ -1,0 +1,6 @@
+// A meet narrows a disjunction of functions to the arm it leaves, which a call then reads: a
+// function meets only itself (SPEC §3.4, §7.1).
+half(x):   x / 2
+double(x): x * 2
+chosen: (half | double) & half
+result: chosen(8)

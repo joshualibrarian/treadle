@@ -1,0 +1,2 @@
+#recipe: { batter: { flour: "plain" } }
+#bread:  { dough: { water: serves * 100 } }

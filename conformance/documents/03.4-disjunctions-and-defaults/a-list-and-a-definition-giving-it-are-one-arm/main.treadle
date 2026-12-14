@@ -1,0 +1,8 @@
+// A list a claim writes and a list a definition it names gives are one arm, as two equal claims
+// are: `steps` is ["mix", "fry"]. In a definition both arms are vocabulary, and are one as well:
+// `first` reads `#steps`. A claim met with that arm leaves one claim (SPEC §3.2, §3.4).
+#method: ["mix", "fry"]
+steps:   ["mix", "fry"] | #method
+#steps:  ["mix", "fry"] | #method
+first:   #steps[0]
+fixed:   steps & ["mix", "fry"]

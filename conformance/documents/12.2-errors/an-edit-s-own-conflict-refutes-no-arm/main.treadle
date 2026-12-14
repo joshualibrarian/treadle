@@ -1,0 +1,5 @@
+// An edit whose replacement is ⊥ by its own conflict refutes no arm of the disjunction it meets:
+// the conflict is said alone (SPEC §3.4, §12.2).
+#small: { size?: _ }
+#large: { size?: _, depth?: _ }
+box:    (#small | #large) & { size = 1 & "s" }

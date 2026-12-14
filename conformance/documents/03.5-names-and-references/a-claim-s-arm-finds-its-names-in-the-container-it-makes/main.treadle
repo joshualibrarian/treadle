@@ -1,0 +1,12 @@
+// A claim's literal written as an arm is at its field's place: its names are found in the container
+// the arm makes where it is met, by what decides its fields as by its fields, and it is judged
+// there, not by itself as well. b reads the c the third operand gives, and the shape, which admits
+// no z, selects that arm; each condition and sum reads the a another operand or another fragment
+// gives, and where two arms land, each reads it so, and `w`, left with both, is ⊥ (`undecided`)
+// (SPEC §3.4, §3.5).
+#s: { a: #int, b?: #int, c?: #int }
+x:  ({ a: 1, b: c } | { z: 1 }) & #s & { c: 5 }
+y:  ({ if a > 1 { b: 1 } } | *5) & { a: 3 }
+v:  { if a > 1 { b: 1 } } | *5
+w:  ({ if a > 1 { b: 1 } } | { c: 1 }) & { a: 3 }
+u:  ({ b: a + 1 } | { b: 2 }) & { a: 1 }

@@ -1,0 +1,4 @@
+// A call the fragment ends inside, after a `,` or its `(`, misses an argument first, before its
+// `)` (SPEC §2.6, §12.2).
+f(n): n
+x: f(1,

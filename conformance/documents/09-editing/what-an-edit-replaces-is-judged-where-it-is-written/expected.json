@@ -1,0 +1,32 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "c.s"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "jar.seal"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "jar.seal"
+    },
+    {
+      "code": "conflict",
+      "path": "rack"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "rack.v"
+    },
+    {
+      "code": "conflict",
+      "path": "tray"
+    },
+    {
+      "code": "unknown-name",
+      "path": "tray.v"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// A contract written against a definition reflects as that definition's name only where it asks
+// nothing more of it; one that narrows a field reflects as its own struct (SPEC §10.3, §12.3).
+#port:  { number: #int }
+$plain: #port & {}
+$site:  #port & { number: 1..65535 }

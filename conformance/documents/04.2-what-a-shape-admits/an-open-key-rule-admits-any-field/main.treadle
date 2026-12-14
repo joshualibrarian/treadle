@@ -1,0 +1,4 @@
+// The key rule `_: _` admits any field the shape does not name, with any value: the struct is
+// open (SPEC §4.2).
+#p: { a: #int, _: _ }
+x:  #p & { a: 1, extra: "welcome" }

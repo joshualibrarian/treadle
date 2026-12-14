@@ -1,0 +1,4 @@
+// Quantities meet only when their numbers are both exact or both floats: `2.5W & 2500mW` is ⊥
+// (`conflict`) (SPEC §6.2).
+a: 2.5W & 2500mW
+b: 2500mW & 2.5W

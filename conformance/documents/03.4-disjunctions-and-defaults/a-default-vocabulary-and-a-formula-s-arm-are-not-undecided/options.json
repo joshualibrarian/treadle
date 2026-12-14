@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 12
+        }
+      },
+      "value": {
+        "mode": "light",
+        "shirt": {
+          "size": "m"
+        },
+        "next": 1
+      },
+      "errors": []
+    }
+  ]
+}

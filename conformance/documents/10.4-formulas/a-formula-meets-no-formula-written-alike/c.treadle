@@ -1,0 +1,11 @@
+// Within one fragment.
+z: { a: $site.mode } & { a: $site.mode }
+w: { a: "s" } & { a: $site.mode }
+f: $site.mode
+v: { a: f } & { a: "s" }
+u: { a: "s" } & { a: f }
+t: { a: f } & { a: f }
+g: { k: $site.mode }
+h: { a: g.k } & { a: g.k }
+i: { a: g["k"] } & { a: g.k }
+r: { a: "s" } & { a: g.k }

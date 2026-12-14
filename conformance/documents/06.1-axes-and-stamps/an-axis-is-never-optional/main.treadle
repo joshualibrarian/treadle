@@ -1,0 +1,2 @@
+// An axis is declared with `:`, never marked optional (SPEC §6.1).
+~tone?: ["warm"]

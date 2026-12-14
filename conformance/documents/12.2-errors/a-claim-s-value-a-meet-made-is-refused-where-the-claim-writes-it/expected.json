@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "pan.n"
+    },
+    {
+      "code": "conflict",
+      "path": "tray.cover"
+    }
+  ]
+}

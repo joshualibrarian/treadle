@@ -1,0 +1,29 @@
+{
+  "value": {
+    "boil": {},
+    "stew": {},
+    "rack": {}
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "bake.cups"
+    },
+    {
+      "code": "missing-required",
+      "path": "boil.cups"
+    },
+    {
+      "code": "missing-required",
+      "path": "fry.cups"
+    },
+    {
+      "code": "missing-required",
+      "path": "rack.cups"
+    },
+    {
+      "code": "missing-required",
+      "path": "stew.cups"
+    }
+  ]
+}

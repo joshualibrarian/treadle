@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "host"
+    },
+    {
+      "code": "missing-required",
+      "path": "host.port"
+    },
+    {
+      "code": "conflict",
+      "path": "port"
+    },
+    {
+      "code": "unknown-name",
+      "path": "port"
+    },
+    {
+      "code": "unknown-name",
+      "path": "site"
+    },
+    {
+      "code": "unknown-name",
+      "path": "site.port"
+    }
+  ]
+}

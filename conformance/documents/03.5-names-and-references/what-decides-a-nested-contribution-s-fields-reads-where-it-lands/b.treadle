@@ -1,0 +1,1 @@
+x: { s: { if a > 0 { c: 1 }, for k in [1] { d: a + k } }, if s.c == 1 { e: 1 } }

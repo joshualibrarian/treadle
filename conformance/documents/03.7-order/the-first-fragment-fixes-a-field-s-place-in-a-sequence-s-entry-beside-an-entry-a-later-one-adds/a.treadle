@@ -1,0 +1,6 @@
+// The first fragment to name a field fixes its place in a struct a sequence's entry holds, beside
+// an entry a later sequence adds, as in `s`, and where a shape gives the entry, as in `t` (SPEC
+// §2.7, §3.7).
+#p: { _: _ }
+s: [ b: { m: 1 } ]
+t: [ b: #p & { m: 1 } ]

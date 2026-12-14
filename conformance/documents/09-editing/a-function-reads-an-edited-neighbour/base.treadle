@@ -1,0 +1,3 @@
+// A function closes over its container as the bundle has it, edits applied (SPEC §9).
+m: { k: 2, f(x): x * k }
+r: m.f(2)

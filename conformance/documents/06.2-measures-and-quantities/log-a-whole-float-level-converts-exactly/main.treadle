@@ -1,0 +1,5 @@
+// A float level that is a whole number of decades converts exactly, as a float: 30.0 dBm is 1.0 W,
+// and the two meet (SPEC §6.2).
+a: 30.0dBm & 1.0W
+b: 1.0W & 30.0dBm
+c: 1000.0mW & 0.0dBW

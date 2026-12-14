@@ -1,0 +1,11 @@
+{
+  "value": {
+    "small": {}
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#large.message"
+    }
+  ]
+}

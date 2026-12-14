@@ -1,0 +1,6 @@
+// A facet reflects the keys it lists, or the pattern its keys match, whichever it declares (SPEC
+// §6.3, §12.3).
+~mood:  ["calm", "loud"]
+~badge: pattern`[a-z]{3}`
+
+x: 1

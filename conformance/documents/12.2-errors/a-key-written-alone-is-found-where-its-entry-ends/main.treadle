@@ -1,0 +1,3 @@
+// A key with no `:` is found standing alone where its entry ends, so a character refused before
+// that, here U+000C, a form feed, before the `}`, is the entry's one error (SPEC §12.2).
+#a: { x? }

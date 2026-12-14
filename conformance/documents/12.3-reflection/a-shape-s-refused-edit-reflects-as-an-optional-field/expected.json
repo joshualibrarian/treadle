@@ -1,0 +1,32 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#t": {
+        "kind": "struct",
+        "fields": {
+          "a": "optional",
+          "b": "required"
+        },
+        "closed": true
+      },
+      "#d": {
+        "kind": "struct",
+        "fields": {
+          "f": "optional",
+          "g": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

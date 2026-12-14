@@ -1,0 +1,2 @@
+c: (1 2 (     // syntax: two values with no operator
+d: { e f }    // the entry above's: nothing reported

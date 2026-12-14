@@ -1,0 +1,3 @@
+// What a comprehension gives a field other fragments write is named in its own fragment's place, at
+// any depth (SPEC §2.7, §3.7).
+kitchen: { pancakes: { serves: 4, batter: { flour: 2 } } }

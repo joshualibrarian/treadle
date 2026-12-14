@@ -1,0 +1,7 @@
+// A unit whose size is in error (`bad-axis`), not positive or of another dimension than its base
+// measure's, is still declared: a quantity written in it is ⊥ with no error of its own
+// (SPEC §6.2, §12.2).
+~x:    { a: 0, b: 1 }
+~span: { sp: 1, bad: 2yd }
+z:     1a
+w:     3bad

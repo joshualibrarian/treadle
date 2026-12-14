@@ -1,0 +1,6 @@
+// Two fragments' claims that narrow one disjunction to different values are one chain, whose claims
+// conflict (`conflict`) whether they name the arm or not, `tile` and `badge`, each reported at the
+// later fragment's value, which introduced it (SPEC §2.7, §3.4, §12.2).
+#shape: { kind: "circle", size?: #int } | { kind: "square", size?: #int }
+badge:  #shape & { size: 1 }
+tile:   #shape & { kind: "circle", size: 1 }

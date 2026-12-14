@@ -1,0 +1,3 @@
+// A name resolves in its container as the bundle has it: `a` comes from another fragment
+// (SPEC §3.5).
+p: { b: a + 1 }

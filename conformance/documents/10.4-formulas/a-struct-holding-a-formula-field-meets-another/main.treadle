@@ -1,0 +1,5 @@
+// A struct with a formula field is a struct: it meets another, and only the field waits for the run
+// (SPEC §10.4).
+$meter: { now: #int }
+node:   { live: $meter.now, tag: "x" }
+both:   node & { extra: 1 }

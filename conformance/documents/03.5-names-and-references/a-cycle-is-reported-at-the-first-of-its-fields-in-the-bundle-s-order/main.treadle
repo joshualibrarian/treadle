@@ -1,0 +1,8 @@
+// A cycle is said at its first field in the bundle's order, whatever field reads into it first: `x`
+// reads `b` before `a.c` is reached, and `y` reads `q.r` before `p` (SPEC §3.5, §12.2).
+x: b + 0
+a: { c: b }
+b: a.c
+y: q.r + 0
+p: q.r
+q: { r: p }

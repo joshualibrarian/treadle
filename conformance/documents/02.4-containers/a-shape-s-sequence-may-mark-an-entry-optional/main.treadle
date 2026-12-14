@@ -1,0 +1,3 @@
+// A sequence written in a shape may mark an entry optional, as a struct may a field (SPEC §2.4,
+// §4.3).
+#s: { m: [ a?: #int ] }

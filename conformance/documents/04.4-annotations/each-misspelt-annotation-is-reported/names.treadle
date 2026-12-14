@@ -1,0 +1,2 @@
+#recipe:  { @name: { fulll: "Recipe" } }             // field-not-allowed
+#dessert: #recipe & { @name: { fulll: "Dessert" } }  // field-not-allowed

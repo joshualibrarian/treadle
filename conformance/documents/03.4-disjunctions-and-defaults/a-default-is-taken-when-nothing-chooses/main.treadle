@@ -1,0 +1,2 @@
+// A disjunction's default is taken when it is exported and nothing has chosen (SPEC §3.4, §12.1).
+mode: *"light" | "dark" | "auto"

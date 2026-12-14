@@ -1,0 +1,2 @@
+// A unit's power is held to `numberBits`, 4,096 by default: m⁵⁰⁰⁰ is past it (SPEC §11).
+a: (1m)^5000

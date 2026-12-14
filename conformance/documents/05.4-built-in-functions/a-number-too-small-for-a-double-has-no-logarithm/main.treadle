@@ -1,0 +1,3 @@
+// A logarithm's argument is converted first: 1/10^400 is positive, but converts to 0.0, so
+// `math.ln` of it is ⊥ (`out-of-range`), as of zero (SPEC §5.4).
+a: math.ln(1/10^400)

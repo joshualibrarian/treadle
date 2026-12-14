@@ -1,0 +1,4 @@
+// A constant whose contract describes a list of two items, answered with three, fails its contract,
+// and is ⊥ (`conflict`) (SPEC §10.3).
+$xs: [#int, #int]
+a:   $xs

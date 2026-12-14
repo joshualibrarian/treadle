@@ -1,0 +1,12 @@
+// A demand unanswered when the load is whole is ⊥, and an arm that is ⊥ drops: of the arms the meet
+// left, the circle never gets its radius, so the tag is the value — inside a closed shape as at the
+// root, and whatever another fragment adds; and an arm whose field reads the one it leaves missing
+// drops alike, with nothing said of the read (SPEC §3.4, §3.5, §4.3).
+#circle: { radius: #int, label?: #string }
+#tag:    { label?: #string, colour?: #string }
+#badge:  { face?: #circle | [...#circle] | #tag }
+#timer:  { k: #int & 1..12, c?: k }
+x:       (#circle | #tag) & { label: "a" }
+y:       #badge & { face: { label: "b" } }
+z:       (#circle | #tag) & { label: "c" }
+w:       90s | {} & #timer

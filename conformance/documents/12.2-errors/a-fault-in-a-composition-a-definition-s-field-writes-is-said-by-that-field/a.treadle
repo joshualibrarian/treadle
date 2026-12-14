@@ -1,0 +1,4 @@
+// A fault in a composition a definition's field writes is the definition's own, said by that field's
+// path wherever the definitions it composes are written (SPEC §12.2).
+#size: { width: "small" | "large", lid: #lid }
+#lid:  #size

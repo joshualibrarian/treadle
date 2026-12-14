@@ -1,0 +1,5 @@
+// A range with a formula for a bound refuses a container at load where the two meet in one
+// expression, in either order, as where they meet across fragments (SPEC §3.3, §10.4).
+$fx: { low: #int, high: #int }
+x:   { k: 1 } & $fx.low..$fx.high
+y:   0..$fx.high & [1]

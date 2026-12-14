@@ -1,0 +1,5 @@
+// Every binary operator but `^` groups to the left (SPEC §2.6).
+a: 10 - 3 - 2  // 5
+b: 12 / 2 / 3  // 2
+c: 7 % 4 % 2   // 1
+d: 2 / 3 * 3   // 2

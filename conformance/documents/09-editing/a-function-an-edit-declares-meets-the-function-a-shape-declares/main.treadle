@@ -1,0 +1,4 @@
+// A function a shape declares is not data, so a function an edit declares meets it, and a function
+// meets only itself (SPEC §9, §7.1).
+#d: { f(x): x }
+v:  #d & { f(x) = x + 1 }

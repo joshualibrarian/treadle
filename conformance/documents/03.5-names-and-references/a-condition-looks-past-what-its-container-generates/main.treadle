@@ -1,0 +1,7 @@
+// A condition does not read what its own container generates; the lookup goes outward, to the
+// root's written `g` (SPEC §3.5, §7.3).
+g: false
+x: {
+  if true { g: true }
+  if g { h: 1 }
+}

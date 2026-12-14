@@ -1,0 +1,4 @@
+// A pattern ending in a lone `\` escapes nothing, and is ⊥ (`pattern-syntax`); a payload written in
+// source cannot end so, but an interpolated one can (SPEC §8.1, §8.2).
+p: "a\\"
+x: pattern`${p}`

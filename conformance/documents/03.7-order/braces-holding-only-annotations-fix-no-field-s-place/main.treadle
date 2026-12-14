@@ -1,0 +1,5 @@
+// Braces holding only annotations describe a field and fix no place: `locale/en`, loaded first,
+// names only `prep`'s description, so `prep` is where this fragment names it, after `name`
+// (SPEC §3.7, §4.4).
+#recipe:  { name: #string, prep?: ~duration }
+pancakes: #recipe & { name: "Pancakes", prep: 5min }

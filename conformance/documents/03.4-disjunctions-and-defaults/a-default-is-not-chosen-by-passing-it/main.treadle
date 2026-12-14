@@ -1,0 +1,6 @@
+// Passing a disjunction to a function, or naming it in another field, does not choose its default
+// (SPEC §3.4).
+pick(v): v
+size: *"m" | "s"
+a:    pick(size) & "s"
+b:    size & "s"

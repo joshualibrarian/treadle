@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "unterminated-string",
+      "fragment": "a"
+    },
+    {
+      "code": "unterminated-string",
+      "fragment": "b"
+    },
+    {
+      "code": "unterminated-string",
+      "fragment": "c"
+    },
+    {
+      "code": "bad-escape",
+      "fragment": "d"
+    },
+    {
+      "code": "unterminated-string",
+      "fragment": "e"
+    }
+  ]
+}

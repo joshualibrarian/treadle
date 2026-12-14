@@ -1,0 +1,12 @@
+// A key a comprehension or a conditional entry generates that its literal also writes, by name or
+// computed, before or after it, is an error (`duplicate-name`) at the generated key, reported once
+// however many rounds generate it, and the written value is kept — in a struct, a sequence and a
+// definition alike, whose written field is required (SPEC §2.2, §4.3, §7.2, §12.3).
+k:  "a"
+x:  { a: 1, for v in [1] { a: 2 } }
+y:  { a: 1, for n in 1..2 { a: n } }
+p:  { for v in ["a"] { (v): 1 }, (k): 2 }
+q:  { if true { a: 1 }, (k): 2 }
+r:  [ for v in ["a"] { (v): 1 }, (k): 2 ]
+#d: { for v in ["a"] { (v): #int }, (k): 2 }
+s:  #d & {}

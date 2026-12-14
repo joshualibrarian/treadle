@@ -1,0 +1,4 @@
+// A value whose evaluation needs its own value is a cycle: `a` reads `b`, which reads `a`
+// (SPEC §3.5).
+a: b
+b: a

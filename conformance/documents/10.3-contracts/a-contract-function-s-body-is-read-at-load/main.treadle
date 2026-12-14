@@ -1,0 +1,6 @@
+// A call of a contract's function waits for a run, but its body, the shape each answer is held to,
+// is read at load: what is wrong in it is the contract's own fault, said there, where it is
+// written, once (SPEC §10.3, §10.4, §12.2).
+$fx: { pick(amount): amount..nope, wrap(x): { a: #in } }
+y:   $fx.pick(3)
+z:   $fx.wrap(1)

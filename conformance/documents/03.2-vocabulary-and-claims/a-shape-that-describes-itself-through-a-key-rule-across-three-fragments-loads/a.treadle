@@ -1,0 +1,8 @@
+// A shape that describes itself through a key rule written in another fragment, and a selecting
+// fragment that writes its definitions and a claim of it, load within the default budgets: each
+// recurrence is held where the rule meets the same written data again, its demand missing there, a
+// container whose required field is ⊥ is left out, each fault is said once, one between the rule
+// and the data `#R` gives at `#R`'s own path, and the load has a value (SPEC §3.2, §4.2, §11,
+// §12.2).
+#R: { f(p): p + 1, a: #S & { b: null, k: null, n?: 12 }, @note: "N" }
+#S: {  }

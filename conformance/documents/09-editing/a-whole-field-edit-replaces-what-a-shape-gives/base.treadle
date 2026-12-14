@@ -1,0 +1,3 @@
+// A whole-field edit replaces what the shapes gave, and meets what they constrain (SPEC §9).
+#mug: { colour: "white", holds: #int & 100..500 }
+mine: #mug & { holds: 300 }

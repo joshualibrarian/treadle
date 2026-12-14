@@ -1,0 +1,9 @@
+{
+  "value": {
+    "lt": false,
+    "eq": true,
+    "le": true,
+    "gt": false
+  },
+  "errors": []
+}

@@ -1,0 +1,2 @@
+// `\uXXXX` writes a UTF-16 code unit, so two of them write a surrogate pair (SPEC §2.5).
+a: "\uD83D\uDE00" == "\u{1F600}"

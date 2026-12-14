@@ -1,0 +1,12 @@
+{
+  "value": {
+    "mine": {
+      "colour": "blue",
+      "holds": 300
+    },
+    "yours": {
+      "colour": "white"
+    }
+  },
+  "errors": []
+}

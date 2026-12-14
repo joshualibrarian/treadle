@@ -1,0 +1,4 @@
+// Axes are read before the claims, so a key rule tests the keys of a facet a later fragment
+// declares (SPEC §3.6, §6.3).
+#greeting: { (~tone): #string }
+hello:     #greeting & { formal: "Good day", casual: "Hi" }

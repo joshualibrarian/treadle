@@ -1,0 +1,13 @@
+{
+  "value": {
+    "x": {
+      "heat": {
+        "choices": {
+          "mild": {},
+          "spicy": {}
+        }
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,3 @@
+// What decides a container's fields reads where the container lands, at any depth: b's condition
+// and comprehension in `s` read the `a` that a writes there, and so does `s` read from x (SPEC §3.5).
+x: { s: { a: 1 } }

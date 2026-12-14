@@ -1,0 +1,8 @@
+// A computed key that yields a pattern is a key rule, in a sequence as in a struct, and judges the
+// entries a claim writes as a written rule would, so `step1` is admitted, `step2` is no `#int`, and
+// `other` is refused (SPEC §2.3, §4.2).
+step:    pattern`step[0-9]`
+#method: [ (step): #int ]
+a:       #method & [ step1: 5 ]
+b:       #method & [ step2: "fry" ]
+c:       #method & [ other: 1 ]

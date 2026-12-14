@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "device": {
+          "now": "soon"
+        }
+      },
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "$device.now"
+        }
+      ]
+    }
+  ]
+}

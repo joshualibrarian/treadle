@@ -1,0 +1,6 @@
+// A claim that leaves `serves` unanswered reports `serves` missing, and nothing of the field that
+// reads it in the struct beside it, whether the shape alone writes that struct or the claim writes
+// it as well (SPEC §3.5).
+#batch:   { serves: #int, pan: { eggs: serves + 1 } }
+pancakes: #batch & {}
+waffles:  #batch & { pan: {} }

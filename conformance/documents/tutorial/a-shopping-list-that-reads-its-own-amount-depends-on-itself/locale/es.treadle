@@ -1,0 +1,21 @@
+// kitchen/locale/es.treadle
+#recipe: {
+  name:        { @name: { full: "Receta" } }
+  serves:      { @name: { full: "Raciones" } }
+  diet:        { @name: { full: "Apta para" } }
+  ingredients: { @name: { full: "Ingredientes" } }
+  steps:       { @name: { full: "Elaboración" } }
+  prep:        { @name: { full: "Preparación" } }
+  cook:        { @name: { full: "Cocción" } }
+  total:       { @name: { full: "Tiempo total" } }
+}
+
+pantry: {
+  flour: "harina", milk: "leche", eggs: "huevos", sugar: "azúcar", butter: "mantequilla"
+  bakingPowder: "levadura química", oil: "aceite de girasol", blueberries: "arándanos"
+  tofu: "tofu firme", turmeric: "cúrcuma molida", spinach: "espinacas"
+}
+
+pancakes: { name: "Tortitas" }
+scramble: { name: "Revuelto de tofu" }
+muffins:  { name: "Magdalenas de arándanos" }

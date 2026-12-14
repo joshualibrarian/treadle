@@ -1,0 +1,5 @@
+// An entry a claim takes from a shape and no value fills is a slot, however many shapes declare it:
+// it neither adds a key nor disagrees about order in a later meet (SPEC §3.7).
+#served: [ serve?: #int, rest?: #int, _: #int ]
+#steps:  [ mix?: #int, rest?: #int, _: #int ]
+s:       [ mix: 1 ] & #served & #steps & [ mix: 1 ]  // [ mix: 1 ]

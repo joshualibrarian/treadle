@@ -1,0 +1,4 @@
+// Two literals' conditional requirements for one field compose: both apply (SPEC §4.3).
+#gift:  { gift?: #bool, message?: #string, wrapping?: #string, ?gift: { message: _ } }
+#order: #gift & { ?gift: { wrapping: _ } }
+x:      #order & { gift: true, message: "hi" }  // missing-required: wrapping

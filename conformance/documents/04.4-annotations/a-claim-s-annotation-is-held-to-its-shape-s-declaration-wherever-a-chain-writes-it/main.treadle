@@ -1,0 +1,10 @@
+// A claim's annotation is held to what each shape it meets declares, wherever one chain of `&` writes
+// it: before the shape, after it, or after a claim that met it (SPEC §3.3, §4.4).
+#badge: { @title?: #string, size?: _ }
+#plain: { @title?: #string }
+a: #badge & { size: 1 } & { @title: 1 }
+b: { size: 1 } & #badge & { @title: 2 }
+c: { @title: 3 } & #badge & { size: 1 }
+d: { size: 1 } & { @title: 4 } & #badge
+e: { badge: #badge & { size: 1 } & { @title: 5 } }
+f: #plain & { size: 1 } & { @title: 6 }

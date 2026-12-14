@@ -1,0 +1,2 @@
+// A constant is read like any other value: a field it lacks is ⊥ (`unknown-name`) (SPEC §10.2).
+p: $site.server.prot

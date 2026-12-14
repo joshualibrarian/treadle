@@ -1,0 +1,4 @@
+// A number with an exponent or in another base is refused, not read as a quantity, so what is
+// glued to it is no unit, and the entry reports its notation alone (SPEC §2.1, §2.5, §12.2).
+a: 0x⋅y
+b: 1e6m⋅s

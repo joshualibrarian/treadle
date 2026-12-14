@@ -1,0 +1,6 @@
+// A required field the host did not answer is ⊥ (`missing-required`), reported once for its field
+// however many values read the oracle (SPEC §10.3, §12.2).
+$site: { n: #int, m: #int }
+a:     $site.n
+b:     $site.m
+c:     $site.m + 1

@@ -1,0 +1,4 @@
+// A computed key names a field, so it cannot wait for a run: one that reads an oracle answered at a
+// run is ⊥ (`type-mismatch`) (SPEC §10.4).
+$site: { key: #string }
+x:     { ($site.key): 1 }

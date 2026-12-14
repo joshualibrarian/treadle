@@ -1,0 +1,7 @@
+// A shape met through a key rule or a list's tail is read in the container it is met into, as a
+// shape met any other way is: a field it computes from the claim's own is supplied, and one it
+// requires is answered (SPEC §3.5, §12.1).
+#step:    { minutes?: #int, seconds?: minutes * 60 }
+#timed:   { minutes?: #int, seconds: minutes * 60 }
+#recipe:  { pattern`prep.*`: #step, steps?: [...#step], rests?: [...#timed] }
+pancakes: #recipe & { prep1: { minutes: 2 }, steps: [{ minutes: 1 }, { minutes: 3 }], rests: [{ minutes: 5 }] }

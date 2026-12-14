@@ -1,0 +1,8 @@
+// A value a reference brings is a shape's: where a shape it brings refuses an earlier fragment's
+// claim (`type-mismatch`), or its value disagrees with the claim's (`conflict`), the error is said
+// where the claim wrote its value, not where the definition is written; a third fragment that
+// agrees with the first adds nothing (SPEC §3.3, §12.2).
+#sized: { size: #int }
+#pair:  [1, 2]
+mat:    { size: "large" }
+row:    [1]

@@ -1,0 +1,8 @@
+// Braces or brackets whose every entry is malformed are ⊥, as such an entry's field is: each entry
+// reports its one error, and nothing that meets them or reads them reports more (SPEC §12.2).
+#s: { x?: #int, y?: #string }
+t: #s & { x: { @#a: 1 } }    // syntax: an annotation is no definition
+u: #s & { y: [ a: 1 2 ] }    // syntax: two values in one entry
+v: { a b } & 5               // syntax: the key needs its colon
+w: { b: 1 + "x" 5 }          // syntax: two values in one entry
+r: w.c                       // and nothing more

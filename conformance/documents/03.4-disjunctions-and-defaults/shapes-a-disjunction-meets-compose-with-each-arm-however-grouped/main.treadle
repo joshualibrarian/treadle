@@ -1,0 +1,10 @@
+// The shapes a disjunction meets compose with each arm, however the chain is grouped: `radius` and
+// `side`, met in two groups, give each arm both, as one shape naming both does, so `#a` and `#b` are
+// one shape, and `a` and `b` each select the square by `kind` (SPEC §3.3, §3.4).
+#circle: { kind: "circle", radius: #int }
+#square: { kind: "square", side: #int }
+#shape:  #circle | #square
+#a:      (#shape & { radius: 1..9 }) & { side: 1..9 }
+#b:      #shape & { radius: 1..9, side: 1..9 }
+a:       #a & { kind: "square", side: 2, radius: 3 }
+b:       #b & { kind: "square", side: 2, radius: 3 }

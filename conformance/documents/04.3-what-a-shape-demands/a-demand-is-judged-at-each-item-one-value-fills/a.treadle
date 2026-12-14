@@ -1,0 +1,8 @@
+// A shape met with each item of a list demands its fields of each, and each item that leaves one
+// unanswered is reported (`missing-required`), whether the items are one value written twice or two
+// literals, in one chain of `&` or across fragments (SPEC §4.3, §12.2).
+#c: { gift: #bool, message: #string }
+s: { gift: true }
+x: [s, s] & [#c, #c]
+y: [{ gift: true }, { gift: true }] & [#c, #c]
+z: [s, s]

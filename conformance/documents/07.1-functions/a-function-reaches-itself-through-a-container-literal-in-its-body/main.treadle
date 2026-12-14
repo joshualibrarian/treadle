@@ -1,0 +1,3 @@
+// A call written in a container literal in a function's body is the function's call: one that
+// reaches the function is an error (`recursion`), whether or not anything calls it (SPEC §7.1).
+mix(n): { batter: mix(n) }

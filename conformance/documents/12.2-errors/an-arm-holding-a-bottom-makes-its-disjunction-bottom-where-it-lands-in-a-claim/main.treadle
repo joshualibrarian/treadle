@@ -1,0 +1,8 @@
+// An arm that holds a ⊥ reported elsewhere makes its disjunction ⊥ where it lands in a claim it
+// meets, on either side of `&`, whether the ⊥ is written in the arm or in a definition it names, as
+// it does where it lands nowhere; the arm's own error is said once, and nothing more (SPEC §3.4, §12.2).
+x: ({ p: 1 & "s" } | *2) & { q: 1 }
+y: { z: 1 } & ("x" | { j: "a" & #int })
+#bad: { p: 1 & "s" }
+w: (#bad | *2) & { q: 1 }
+kept: 1

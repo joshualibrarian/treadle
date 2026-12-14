@@ -1,0 +1,2 @@
+sauce = (*#hot | #plain) & {}
+dip =   (*#mild | #plain) & {}

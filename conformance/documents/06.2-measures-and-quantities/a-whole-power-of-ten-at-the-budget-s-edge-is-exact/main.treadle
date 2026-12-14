@@ -1,0 +1,5 @@
+// A level converts by an exact power of ten where its tenfolds are whole, sized by its true bits:
+// 10^1233 has 4,096, the budget's last (SPEC §6.2, §11).
+~gn:   { db: 1 }
+~pw:   { wt: 1, dbw: { ref: 1wt, decade: 10db } }
+above: 12330dbw > 1wt

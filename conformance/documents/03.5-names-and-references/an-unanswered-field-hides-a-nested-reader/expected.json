@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "pancakes.serves"
+    },
+    {
+      "code": "missing-required",
+      "path": "waffles.serves"
+    }
+  ]
+}

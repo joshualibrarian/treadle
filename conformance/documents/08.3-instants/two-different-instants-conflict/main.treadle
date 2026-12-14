@@ -1,0 +1,2 @@
+// Two different instants are two values, and their meet is ⊥ (`conflict`) (SPEC §3.3, §8.3).
+a: instant`2026-01-01T00:00:00Z` & instant`2026-01-02T00:00:00Z`

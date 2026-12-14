@@ -1,0 +1,4 @@
+// Two braces whose annotation holds the definition they describe meet: an annotation holding its
+// own definition is read as far as the definition is built, and no cycle (SPEC §3.2, §4.4).
+#mark: ({ @kind: #mark }) & ({ @kind: #mark })
+m:     #mark & { level: 1 }

@@ -1,0 +1,6 @@
+// An annotation given per locale is a claim of text, so it meets a declaration of `#text` or
+// `#label`, in a definition as in a claim: the locales' stamps give `full` the text
+// `{ es: "Receta", fr: "Recette" }`, and the definition's own `{ en: "Dish" }` is one text by its
+// locale tags (SPEC §4.4, §6.3, §6.4).
+#recipe: { @name?: #label, serves?: #int }
+#dish:   { @title?: #text } & { @title: { en: "Dish" } }

@@ -1,0 +1,7 @@
+// A string takes every escape a JSON string does, `\b` and `\f` among them, so a JSON string's
+// escapes are treadle's (SPEC §2.5).
+feed:   "page\fbreak"
+back:   "typo\b"
+same:   "x\by\fz" == "x\u0008y\u000Cz"
+all:    "\"\\\/\b\f\n\r\té"
+"a\fb": 1

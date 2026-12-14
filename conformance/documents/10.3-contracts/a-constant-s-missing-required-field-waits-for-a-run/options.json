@@ -1,0 +1,29 @@
+{
+  "constants": {
+    "site": {
+      "name": "example.org"
+    }
+  },
+  "runs": [
+    {
+      "answers": {},
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.port"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "port": 8080
+        }
+      },
+      "value": {
+        "url": "example.org",
+        "port": 8080
+      }
+    }
+  ]
+}

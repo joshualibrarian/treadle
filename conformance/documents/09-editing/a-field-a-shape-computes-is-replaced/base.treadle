@@ -1,0 +1,13 @@
+// What a shape computes is data it gives, and an edit replaces it, a formula that is ⊥ too, as
+// `"a" * 2` is: what reads another field is data. An edit of the container it is in replaces it
+// with the rest, so a replacement that leaves it out leaves it missing (`missing-required`), said
+// at the edit. A field that reads none, as an unknown name, is the shape's own ⊥, which an edit
+// leaves ⊥, saying nothing more (SPEC §9, §12.2).
+#d:    { a: k * 10, k: 2 }
+#s:    { k: "a", v: k * 2 }
+#box:  { seal: nope }
+#room: { width: #int, plan: { area: width * 2 } }
+x:     #d & {}
+y:     #s & {}
+bin:   #box & {}
+den:   #room & { width: 3 }

@@ -1,0 +1,3 @@
+// The host's `port` is not an `#int`, but nothing here reads it: an oracle's answer is checked
+// where it is read, so a field nothing reads is never checked (SPEC §10.3).
+url: $site.name

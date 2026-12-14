@@ -1,0 +1,5 @@
+// Two disjunctions met keep the arms both admit: `a` is 3, and `c` is `"y" | "z"`, neither of them
+// the default, so it is ⊥ (`undecided`) (SPEC §3.4).
+a: (1 | 2 | 3) & (3 | 4 | 5)
+b: *"x" | "y" | "z"
+c: b & ("y" | "z")

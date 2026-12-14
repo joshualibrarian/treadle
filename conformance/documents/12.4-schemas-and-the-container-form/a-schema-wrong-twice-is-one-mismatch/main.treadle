@@ -1,0 +1,3 @@
+// A schema wrong in its id and its version is one mismatch: the check reports the first it
+// finds (SPEC §12.4).
+@schema: { id: "example.menu", version: 1.0 }

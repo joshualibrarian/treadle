@@ -1,0 +1,2 @@
+// A shape is changed by composing it, never replaced: `#r = …` is refused (SPEC §9).
+#r: { a: #int }

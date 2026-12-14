@@ -1,0 +1,67 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "mode": "s"
+        }
+      },
+      "value": {
+        "x": "s",
+        "z": {
+          "a": "s"
+        },
+        "w": {
+          "a": "s"
+        },
+        "f": "s",
+        "v": {
+          "a": "s"
+        },
+        "u": {
+          "a": "s"
+        },
+        "t": {
+          "a": "s"
+        },
+        "g": {
+          "k": "s"
+        },
+        "h": {
+          "a": "s"
+        },
+        "i": {
+          "a": "s"
+        },
+        "r": {
+          "a": "s"
+        }
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "mode": "q"
+        }
+      },
+      "errors": [
+        {
+          "code": "conflict",
+          "path": "r.a"
+        },
+        {
+          "code": "conflict",
+          "path": "u.a"
+        },
+        {
+          "code": "conflict",
+          "path": "v.a"
+        },
+        {
+          "code": "conflict",
+          "path": "w.a"
+        }
+      ]
+    }
+  ]
+}

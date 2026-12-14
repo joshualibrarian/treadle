@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#steps.rest"
+    }
+  ]
+}

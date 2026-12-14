@@ -1,0 +1,4 @@
+// A field that waits for a run, which the run does not answer, is ⊥ there (`missing-required`),
+// whether the run answers its oracle or not (SPEC §10.2).
+$site: { name: #string, port: #int }
+port:  $site.port

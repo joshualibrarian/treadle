@@ -1,0 +1,7 @@
+// What a comprehension's body or a conditional entry gives reads its container as the bundle
+// has it, every fragment's fields and every edit applied (SPEC §3.5).
+pancakes: {
+  doubled: true
+  for k, v in { eggs: 1, milk: 2 } { (k): v * serves }
+  if doubled { portions: serves }
+}

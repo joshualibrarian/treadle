@@ -1,0 +1,7 @@
+// A composed shape demands every field either shape demands, and a field one allows and the
+// other demands is demanded (SPEC §4.3).
+#step:   { start: #string, note?: #string, _: _ }
+#recipe: #step & { id: #string, note: #string, _: _ }
+a:       #recipe & { id: "x", note: "n" }
+b:       #recipe & { start: "s", note: "n" }
+c:       #recipe & { id: "x", start: "s" }

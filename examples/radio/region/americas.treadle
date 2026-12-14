@@ -1,0 +1,4 @@
+receiver: {
+  band:  { low: 88MHz, high: 108MHz, step: 200kHz }
+  demod: { deemphasis: 75μs }
+}

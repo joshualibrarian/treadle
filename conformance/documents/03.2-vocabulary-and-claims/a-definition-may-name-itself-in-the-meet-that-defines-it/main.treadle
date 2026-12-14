@@ -1,0 +1,6 @@
+// A definition may name itself in a field of the meet that defines it; the field is read only
+// where a claim fills it, as deep as it is written (SPEC §3.2).
+#base: { name?: #string }
+#node: #base & { kid?: #node }
+a:     #node & { name: "root", kid: { name: "leaf", kid: { name: "deep" } } }
+b:     #node & { name: "only" }

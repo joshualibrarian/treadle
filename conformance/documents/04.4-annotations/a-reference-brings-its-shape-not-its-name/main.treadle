@@ -1,0 +1,4 @@
+// A derived definition names itself; the base keeps its own name (SPEC §4.4).
+#recipe:  { serves: #int, @name: { full: "Recipe" } }
+#dessert: #recipe & { @name: { full: "Dessert" } }
+cake:     #dessert & { serves: 8 }

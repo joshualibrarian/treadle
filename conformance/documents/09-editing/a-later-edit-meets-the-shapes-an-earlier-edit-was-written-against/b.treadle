@@ -1,0 +1,5 @@
+#lid: { c?: { c: 1 } }
+#pan: { b: 1.5 }
+y= {} & #tin
+z= #lid & { b: #lid }
+w= #pan

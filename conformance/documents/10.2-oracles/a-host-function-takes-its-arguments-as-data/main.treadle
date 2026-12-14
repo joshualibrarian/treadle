@@ -1,0 +1,4 @@
+// A host's function takes its arguments as data, so a function passed to one is ⊥ at load, whatever
+// the host answers (`type-mismatch`) (SPEC §10.2, §10.3, §12.1).
+$fx:   { rate(from, to): #number }
+total: $fx.rate(math.max, "USD")

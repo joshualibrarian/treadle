@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~loudness.phon"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~warmth.mark"
+    }
+  ]
+}

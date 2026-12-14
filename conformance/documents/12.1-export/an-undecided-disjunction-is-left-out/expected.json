@@ -1,0 +1,15 @@
+{
+  "value": {
+    "port": 8080
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "editor.wrap"
+    },
+    {
+      "code": "undecided",
+      "path": "theme"
+    }
+  ]
+}

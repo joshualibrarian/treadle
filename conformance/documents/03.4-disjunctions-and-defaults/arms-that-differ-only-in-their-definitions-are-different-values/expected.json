@@ -1,0 +1,17 @@
+{
+  "value": {
+    "same": {
+      "cups": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "scaled"
+    },
+    {
+      "code": "undecided",
+      "path": "size"
+    }
+  ]
+}

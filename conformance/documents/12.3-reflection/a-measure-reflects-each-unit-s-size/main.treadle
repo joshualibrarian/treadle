@@ -1,0 +1,8 @@
+// A measure reflects its dimension, its base unit, and each unit's size in that base (SPEC §6.2,
+// §12.3).
+~stack: {
+  box:   1
+  crate: 10box
+}
+
+shelf: 8box

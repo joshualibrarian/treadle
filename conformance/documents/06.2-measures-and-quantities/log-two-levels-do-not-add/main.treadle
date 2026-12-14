@@ -1,0 +1,2 @@
+// Two levels do not add: `30dBm + 30dBm` is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 30dBm + 30dBm

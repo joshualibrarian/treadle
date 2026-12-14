@@ -1,0 +1,7 @@
+// An edit replaces a formula as it replaces any value: at the root, nested, and at a locale
+// (SPEC §9).
+$run: { n: #int }
+#c:   { h?: #text }
+h:    "${$run.n} a"
+c:    { h: "${$run.n} a" }
+t:    #c & {}

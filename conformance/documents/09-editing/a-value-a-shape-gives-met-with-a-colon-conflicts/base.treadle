@@ -1,0 +1,3 @@
+// Only `=` replaces what a shape gives: a later `:` meets it (SPEC §9).
+#mug: { colour: "white" }
+mine: #mug & {}

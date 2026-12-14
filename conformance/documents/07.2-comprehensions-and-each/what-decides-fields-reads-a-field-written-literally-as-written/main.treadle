@@ -1,0 +1,6 @@
+// What decides a container's fields sees those written under a literal name, and what they read
+// as written: `xs` reads `items`, at the root and in a nested container alike (SPEC §3.5, §7.2).
+items: [1, 2]
+xs:    items
+for i in xs { ("k${i}"): i }
+c:     { items: [3], xs: items, for i in xs { ("k${i}"): i } }

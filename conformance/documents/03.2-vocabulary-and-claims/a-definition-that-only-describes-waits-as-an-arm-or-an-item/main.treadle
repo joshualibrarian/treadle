@@ -1,0 +1,12 @@
+// A definition that only describes waits as a type does in an arm of a claim's disjunction and in an item of a claim's list,
+// written there or given by a definition the claim names: `e` and `d`, as `i`, are undecided, and `m`, as `w`, waits for
+// its answer (SPEC §3.2, §3.4).
+#a: { x: #int }
+#either: #a | { x: 1 }
+#time: { hour: #int & 0..23, minute: #int & 0..59 }
+#menu: [#time, "soup"]
+i: #int | 2
+e: #a | { x: 2 }
+d: #either
+m: #menu
+w: [#time, "soup"]

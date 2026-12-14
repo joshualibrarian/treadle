@@ -1,0 +1,4 @@
+// A run answers only what waits: the time, and not the zone the load already knows (SPEC §10.2,
+// §10.5).
+zone: $device.zone
+t:    $device.now

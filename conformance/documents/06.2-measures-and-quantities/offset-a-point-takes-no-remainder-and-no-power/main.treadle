@@ -1,0 +1,8 @@
+// A point is on neither side of `%`, and is raised to no power, as a value or in a unit: each is ⊥
+// (`unit-mismatch`) (SPEC §6.2).
+a: 20°C % 3K
+b: 30K % 20°C
+c: 20°C % 2
+d: 2 % 20°C
+e: (20°C)²
+f: 5°C²

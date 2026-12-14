@@ -1,0 +1,7 @@
+rules: { startingGold: 150, lives: 5, waveInterval: 20s }
+
+enemies: {
+  goblin: { health: 60, bounty: 4 }
+  orc:    { health: 180, bounty: 10 }
+  troll:  { health: 720, bounty: 30 }
+}

@@ -1,0 +1,3 @@
+// A `_` between two digits separates them, and changes nothing (SPEC §2.5).
+a: 250_000
+b: 1_000_000

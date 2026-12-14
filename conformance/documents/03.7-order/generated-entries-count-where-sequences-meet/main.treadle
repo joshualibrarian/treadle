@@ -1,0 +1,7 @@
+// A generated sequence meets one that holds more of its keys, in the same order, and takes that
+// one's order; and what a literal generates beside what it writes is one sequence (SPEC §3.7,
+// §7.2).
+s: [ for k in ["mix", "fry"] { (k): 1 } ]
+t: [ mix: 1, rest: 1, fry: 1 ] & s                        // [ mix: 1, rest: 1, fry: 1 ]
+u: s & [ mix: 1, fry: 1, serve: 1 ]                       // [ mix: 1, fry: 1, serve: 1 ]
+v: [ prep: 0, for k in ["mix"] { (k): 1 } ] & [ mix: 1 ]  // [ prep: 0, mix: 1 ]

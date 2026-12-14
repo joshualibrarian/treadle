@@ -1,0 +1,6 @@
+// An exact number compares with a float as doubles do, and IEEE orders -0.0 and 0.0 as equal: a
+// negative number too small for a double is not below zero (SPEC §5.3).
+lt: -1/2^1080 < 0.0
+eq: -1/2^1080 == 0.0
+le: -1/2^1080 <= 0.0
+gt: 0.0 > -1/2^1080

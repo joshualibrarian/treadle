@@ -1,0 +1,13 @@
+{
+  "value": {
+    "labels": {
+      "true": "Yes",
+      "false": "No",
+      "null": "Unset"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "unset": "Unset"
+  },
+  "errors": []
+}

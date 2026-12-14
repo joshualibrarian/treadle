@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "site": {
+      "server": {
+        "port": 8080
+      }
+    }
+  }
+}

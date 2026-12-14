@@ -1,0 +1,5 @@
+// Annotations never constrain: braces holding only annotations meet a number, a string, a list
+// (SPEC §4.4).
+x: 5 & { @name: { full: "Five" } }
+y: "five" & { @name: { full: "The word" } }
+z: [1, 2] & { @name: { full: "Two" } }

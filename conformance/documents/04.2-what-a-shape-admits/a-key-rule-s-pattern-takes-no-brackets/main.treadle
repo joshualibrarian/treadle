@@ -1,0 +1,3 @@
+// A key rule's pattern is its key, as in pattern`a`: #int, so in brackets it is an error (`syntax`)
+// (SPEC §4.2, Appendix A.2).
+#a: { [pattern`a`]: #int }

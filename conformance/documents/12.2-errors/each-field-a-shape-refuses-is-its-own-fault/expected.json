@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "named.caption"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "named.title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "read.caption"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "read.title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "written.caption"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "written.title"
+    }
+  ]
+}

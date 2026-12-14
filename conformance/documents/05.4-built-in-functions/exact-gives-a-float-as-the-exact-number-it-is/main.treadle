@@ -1,0 +1,7 @@
+// `math.exact` gives a float as the exact number it is: every finite double is a ratio whose
+// denominator is a power of two, so nothing is lost, and 0.1 is the double nearest it, not 1/10
+// (SPEC §5.4).
+half:     math.exact(0.5)
+tenth:    math.exact(0.1)
+whole:    math.exact(250.0)
+negative: math.exact(-2.75)

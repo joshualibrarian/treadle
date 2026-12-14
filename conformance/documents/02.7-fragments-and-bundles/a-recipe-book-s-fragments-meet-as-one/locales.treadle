@@ -1,0 +1,15 @@
+// The names, mirror-shaped: they meet the recipe by the same rule any two fragments do.
+batter: { label: { full: { en: "Batter", es: "Masa" }, abbrev: { en: "B", es: "M" } } }
+toppings: {
+  label: { full: { en: "Toppings", es: "Coberturas" } }
+  items: [
+    berries: { label: { full: { en: "Berries", es: "Bayas" }, abbrev: { en: "Ber", es: "Ba" } } }
+    syrup:   { label: { full: { en: "Syrup" }, abbrev: { en: "Syr", es: "Ja" } } }
+    lemon:   { label: { full: { en: "Lemon", es: "Limón" }, abbrev: { en: "Lem" } } }
+  ]
+}
+method: [
+  mix:  { label: { full: { en: "Mix", es: "Mezclar" } } }
+  rest: { label: { full: { en: "Rest", es: "Reposar" } } }
+  fry:  { label: { full: { en: "Fry", es: "Freír" } } }
+]

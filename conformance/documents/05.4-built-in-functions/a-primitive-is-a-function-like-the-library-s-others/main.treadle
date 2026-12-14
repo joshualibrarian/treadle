@@ -1,0 +1,6 @@
+// A primitive is a function of `math` like the library's others: it reads its argument as an
+// operator does, the argument's default included, and is a value that meets `_` (SPEC §5.4).
+n: *1000 | 10
+a: math.log10(n)
+f: math.ln & _
+b: f(1)

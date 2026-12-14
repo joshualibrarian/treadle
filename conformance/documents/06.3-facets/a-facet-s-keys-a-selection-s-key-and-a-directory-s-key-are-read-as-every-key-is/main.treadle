@@ -1,0 +1,6 @@
+// A facet's listed keys, a selection's key and a directory's key are read as every key is: in NFC,
+// with `µ` read as `μ`, so each names the key a field of that name has (SPEC §2.1, §6.3).
+~t: ["µx", "é"]
+~u: ["é", "é"]
+#m: { (~t): 1 }
+a:  #m & { μx: 1, é: 1 }

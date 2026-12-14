@@ -1,0 +1,13 @@
+{
+  "value": {
+    "y": {
+      "size": "l"
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "x.size"
+    }
+  ]
+}

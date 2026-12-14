@@ -1,0 +1,14 @@
+{
+  "value": {
+    "three": {
+      "n": 3,
+      "parts": [
+        4,
+        5
+      ],
+      "upTo": 6,
+      "both": 9
+    }
+  },
+  "errors": []
+}

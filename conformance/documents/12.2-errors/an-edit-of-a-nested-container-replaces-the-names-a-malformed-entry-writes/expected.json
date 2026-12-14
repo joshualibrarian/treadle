@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "base"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x.s.w"
+    }
+  ]
+}

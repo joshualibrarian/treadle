@@ -1,0 +1,3 @@
+// A constant that satisfies its contract is read at load like any other value (SPEC §10.2, §10.3).
+$site: { name: #string, port: #int }
+url:   "${$site.name}:${$site.port}"

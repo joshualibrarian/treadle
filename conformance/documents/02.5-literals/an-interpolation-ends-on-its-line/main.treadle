@@ -1,0 +1,6 @@
+// An interpolation ends on its line, in a string or a payload, leaving the literal unterminated, an
+// error (`unterminated-string`) (SPEC §2.5).
+s: "a${1 +
+2}"
+p: pattern`a${1 +
+2}`

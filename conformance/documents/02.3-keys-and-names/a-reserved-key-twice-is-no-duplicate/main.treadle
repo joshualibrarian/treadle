@@ -1,0 +1,5 @@
+// A reserved key's entry binds nothing, so each entry of that name is an error (`reserved-name`) of
+// its own, and none is a duplicate (SPEC §2.3).
+true: 1
+true: 2
+x: { _ = 1, _ = 2 }

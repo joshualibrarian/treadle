@@ -1,0 +1,23 @@
+{
+  "value": {
+    "y": {},
+    "z": {
+      "a": 1
+    },
+    "cake": {
+      "batter": {
+        "sugar": 1
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "bake.cups"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.a"
+    }
+  ]
+}

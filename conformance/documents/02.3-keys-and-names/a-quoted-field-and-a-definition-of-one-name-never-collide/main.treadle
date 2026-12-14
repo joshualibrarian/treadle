@@ -1,0 +1,6 @@
+// A field written `"#a"` and the definition `#a` never share a key: each is kept, `#a` reads only the
+// definition, and `."#a"` only the field (SPEC §2.3).
+"#a": 1
+#a:   { b: #int }
+x:    #a & { b: 2 }
+y:    { "#a": 3, a: 4 }."#a"

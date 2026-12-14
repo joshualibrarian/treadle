@@ -1,0 +1,5 @@
+// The innermost container that has a name wins, whichever fragment wrote it there: pancakes'
+// own `serves` hides the root's, and waffles, which has none, reads the root's (SPEC §3.5).
+serves:   4
+pancakes: { portions: serves }
+waffles:  { portions: serves }

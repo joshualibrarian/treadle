@@ -1,0 +1,2 @@
+// A facet names each of its keys once: a key listed twice is an error (`bad-axis`) (SPEC §6.3).
+~mood: ["calm", "calm"]

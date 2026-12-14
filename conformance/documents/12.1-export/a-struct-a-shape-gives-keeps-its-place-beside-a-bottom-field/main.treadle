@@ -1,0 +1,10 @@
+// A struct a shape gives a claim is data beside an optional field that is ⊥: the ⊥ field is left
+// out, not the struct, which appears as `{}`, as it does where its field has a value (SPEC §12.1).
+#tray:  { b: { b?: #absent } }
+z:      #tray & {}
+#rack:  { b?: c + 1 }
+#shelf: { next?: #rack }
+x:      #shelf & {}
+#pan:   { b?: 1 }
+#hob:   { next?: #pan }
+y:      #hob & {}

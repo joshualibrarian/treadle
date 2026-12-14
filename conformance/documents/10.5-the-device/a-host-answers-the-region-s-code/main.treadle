@@ -1,0 +1,5 @@
+// A host that answers the region's code has its conventions, whatever the locale: Israel's week
+// begins on Sunday and its weekend is Friday and Saturday (SPEC §10.5).
+first:   $device.region.firstDay
+weekend: $device.region.weekend
+hours:   $device.region.hours

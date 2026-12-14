@@ -1,0 +1,5 @@
+// A computed instant is an instant: it meets #instant, and equals the instant written for it
+// (SPEC §8.3).
+#post: { at: #instant }
+p:     #post & { at: instant`1999-12-31T00:00:00Z` + 24h }
+same:  instant`1999-12-31T00:00:00Z` + 24h == instant`2000-01-01T00:00:00Z`

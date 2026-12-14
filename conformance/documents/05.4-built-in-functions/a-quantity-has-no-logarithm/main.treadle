@@ -1,0 +1,4 @@
+// A quantity is not a number: its logarithm is ⊥ (`type-mismatch`), and its ratio to a unit, a
+// number, has one (SPEC §5.4).
+a: math.ln(5s)
+b: math.ln(5s / 1s)

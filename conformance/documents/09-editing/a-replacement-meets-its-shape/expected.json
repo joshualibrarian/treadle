@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "eggs"
+    },
+    {
+      "code": "out-of-range",
+      "path": "menu.crepes.serves"
+    },
+    {
+      "code": "out-of-range",
+      "path": "pancakes.serves"
+    },
+    {
+      "code": "out-of-range",
+      "path": "waffles.serves"
+    }
+  ]
+}

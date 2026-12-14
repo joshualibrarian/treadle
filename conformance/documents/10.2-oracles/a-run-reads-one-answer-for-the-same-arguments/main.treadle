@@ -1,0 +1,6 @@
+// A run reads one answer for the same arguments: a call with the arguments of an earlier one reads
+// the answer that one was given, and another run asks anew (SPEC §10.2).
+$dice: { roll(sides): #int }
+first: $dice.roll(6)
+again: $dice.roll(6) == $dice.roll(6)
+other: $dice.roll(20)

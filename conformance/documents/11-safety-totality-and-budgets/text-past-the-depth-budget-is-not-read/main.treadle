@@ -1,0 +1,3 @@
+// Text past the point an entry nests deeper than `depth` is not read, so a character it would
+// refuse says nothing (SPEC §11, §12.2).
+rows: [[[[[[[[1, ` ]]]]]]]]

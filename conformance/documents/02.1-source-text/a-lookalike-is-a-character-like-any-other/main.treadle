@@ -1,0 +1,6 @@
+// A character that resembles treadle's punctuation is a character like any other, part of a name
+// or a unit (SPEC §2.1).
+“quoted”: 1
+a−b: 2
+＄site: 3
+x：y: 4

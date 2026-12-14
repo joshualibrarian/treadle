@@ -1,0 +1,5 @@
+// A meet that no arm of a disjunction survives is ⊥: `(1 | 2) & 3` has no value, each arm refusing
+// 3 as another value (`conflict`), nor has `(1 | 5..9) & 3`, its arms refusing 3 for different
+// reasons (`no-disjunct`) (SPEC §3.4).
+a: (1 | 2) & 3
+b: (1 | 5..9) & 3

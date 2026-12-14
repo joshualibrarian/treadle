@@ -1,0 +1,3 @@
+#recipe: { serves: #int }
+#batch:  { serves: 1.5 }
+finish:  #gloss

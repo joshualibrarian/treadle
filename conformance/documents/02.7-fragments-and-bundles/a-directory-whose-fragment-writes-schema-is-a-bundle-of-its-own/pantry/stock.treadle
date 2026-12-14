@@ -1,0 +1,4 @@
+// This fragment writes `@schema`, so its directory is a bundle's own: `stock` is that bundle's
+// fragment, and the kitchen around it reads none of it (SPEC §2.7).
+@schema: { id: "example.pantry", version: 1 }
+flour: 2

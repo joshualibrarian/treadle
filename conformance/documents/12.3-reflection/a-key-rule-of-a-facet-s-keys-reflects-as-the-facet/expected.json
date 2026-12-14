@@ -1,0 +1,25 @@
+{
+  "value": {
+    "hello": {
+      "default": "Hello",
+      "formal": "Good day",
+      "count": 2
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#greeting": {
+        "kind": "struct",
+        "fields": {
+          "default": "required"
+        },
+        "closed": true,
+        "keyRules": [
+          "(~tone)",
+          "_"
+        ]
+      }
+    }
+  }
+}

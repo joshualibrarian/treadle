@@ -1,0 +1,2 @@
+stamped: x.r + 1
+counted: [each key, value in x: key]

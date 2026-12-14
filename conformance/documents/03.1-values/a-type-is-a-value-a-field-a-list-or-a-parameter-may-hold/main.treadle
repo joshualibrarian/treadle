@@ -1,0 +1,8 @@
+// Types are values: a field, a list's item or a function's parameter may hold one, and it meets as
+// it would written in place (SPEC §3.1).
+port:  #int & 1..65535
+kinds: [#int, #string]
+within(t, v): t & v
+a:     port & 8080        // 8080
+b:     kinds[1] & "x"     // "x"
+c:     within(0..59, 31)  // 31

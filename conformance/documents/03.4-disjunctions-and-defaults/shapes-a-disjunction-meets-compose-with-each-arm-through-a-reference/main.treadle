@@ -1,0 +1,13 @@
+// The shapes a disjunction meets compose with each arm wherever they are written: through a
+// reference, `#round`'s `radius` and the `side` met with it give each arm both, so `#b` is a shape;
+// and a claim read by name brings the shapes it was written against, `held` the optional `radius`
+// of `#span`, which composes with each arm, so `named` is the square, as `flat` is (SPEC §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#shape:  #circle | #square
+#round:  #shape & { radius: 1..9 }
+#b:      #round & { side: 1..9 }
+#span:   { radius?: 1..9 }
+held:    #span & {}
+flat:    (#circle | #square) & #span & { side: 3 }
+named:   (#circle | #square) & held & { side: 3 }

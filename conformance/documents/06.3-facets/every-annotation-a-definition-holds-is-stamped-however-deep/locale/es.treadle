@@ -1,0 +1,4 @@
+#menu: {
+  soups: [{ @label: "sopa", kind: "soup" }]
+  side:  true ? { @label: "pan", kind: "bread" } : { @label: "nada", kind: "none" }
+}

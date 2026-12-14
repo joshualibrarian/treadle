@@ -1,0 +1,4 @@
+// A contract is for what the host answers: a document's field of the oracle's name is its own, and is
+// not held to it (SPEC §10.2, §10.3).
+site: { port: "eighty" }
+p:    site.port

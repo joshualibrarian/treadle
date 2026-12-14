@@ -1,0 +1,3 @@
+// A negated key rule is written as a pattern is, with no brackets: in brackets it is an error
+// (`syntax`) that names the form to write (SPEC §4.2).
+#s: { [!pattern`[a-z]`]: #string }

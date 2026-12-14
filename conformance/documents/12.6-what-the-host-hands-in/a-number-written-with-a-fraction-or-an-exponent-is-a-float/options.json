@@ -1,0 +1,33 @@
+{
+  "constants": {
+    "s": {
+      "whole": 2,
+      "fraction": 2.0,
+      "exponent": 2e0,
+      "wait": {
+        "value": 2.0,
+        "unit": "s"
+      }
+    }
+  },
+  "runs": [
+    {
+      "call": [
+        "half"
+      ],
+      "with": [
+        3
+      ],
+      "value": "3/2"
+    },
+    {
+      "call": [
+        "half"
+      ],
+      "with": [
+        3.0
+      ],
+      "value": 1.5
+    }
+  ]
+}

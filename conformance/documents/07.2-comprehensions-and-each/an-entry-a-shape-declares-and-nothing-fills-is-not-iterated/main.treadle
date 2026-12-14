@@ -1,0 +1,8 @@
+// An entry a shape declares and nothing fills is no entry of the value, so iteration skips it,
+// whether the claim iterated names a definition written whole or a composition, and a guard reads
+// only what is iterated: `#t`'s `a` and every entry of `#s & #k` are skipped (SPEC §7.2).
+#t:    { a?: #int, b: 2 }
+#s:    [ a?: #int ]
+#k:    [ k?: #int, v?: k * 2, _: #int ]
+whole: [each k, v in #t: k]
+both:  [for k, v in #s & #k if v > 1 { (k): v }]

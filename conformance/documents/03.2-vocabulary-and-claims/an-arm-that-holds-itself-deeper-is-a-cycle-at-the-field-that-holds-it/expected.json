@@ -1,0 +1,11 @@
+{
+  "value": {
+    "kept": "yes"
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "y.gift.inner"
+    }
+  ]
+}

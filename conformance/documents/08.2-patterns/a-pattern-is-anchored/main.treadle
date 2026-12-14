@@ -1,0 +1,2 @@
+// A pattern is anchored: it matches a whole string or nothing (SPEC §8.2).
+a: "a123" & pattern`[0-9]+`

@@ -1,0 +1,3 @@
+// A unit may carry a power in superscript (SPEC §2.5).
+a: 12m²
+b: 2m³

@@ -1,0 +1,5 @@
+// A run answers only what waits: its `name` is not read, and what the load knows of `$site` is the
+// same at every run (SPEC §10.2).
+$site:  { name: #string, port: #int }
+banner: "Welcome to ${$site.name}"
+port:   $site.port

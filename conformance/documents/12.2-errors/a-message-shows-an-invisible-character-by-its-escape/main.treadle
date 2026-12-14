@@ -1,0 +1,3 @@
+// A message that quotes what a fragment wrote shows a character with no visible form, here U+200B,
+// a zero width space, by its escape (SPEC §12.2).
+a: 1 "x​yz"

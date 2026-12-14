@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "$site.port"
+    },
+    {
+      "code": "conflict",
+      "path": "tags.\"$cost\""
+    },
+    {
+      "code": "conflict",
+      "path": "tags.\"~size\""
+    }
+  ]
+}

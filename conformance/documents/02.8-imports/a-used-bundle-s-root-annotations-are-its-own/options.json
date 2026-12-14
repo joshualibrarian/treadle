@@ -1,0 +1,9 @@
+{
+  "schema": {
+    "id": "a.b",
+    "version": 1
+  },
+  "imports": {
+    "b": "b"
+  }
+}

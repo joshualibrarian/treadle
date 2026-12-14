@@ -1,0 +1,2 @@
+// 2^4096 has 4,097 bits, one past `numberBits`, which it exhausts (SPEC §5.3, §11).
+a: 2^4096

@@ -1,0 +1,7 @@
+// An edit of a field that is ⊥ still meets each shape the value it replaces is written against,
+// whatever made the field ⊥, and replaces a disjunction a claim wrote (SPEC §9, §12.2).
+#times: { _: ~duration }
+#count: { a?: #int }
+x: k * 2
+y: { a: 1 } & #count
+z: "t" | 90s

@@ -1,0 +1,4 @@
+// Sequence definitions in two fragments that each add an entry nothing orders are ⊥
+// (`sequence-order`) at the later fragment, whatever the entries hold: each reads the other's, and
+// no cycle and no unknown name is said (SPEC §3.5, §3.7, §12.2).
+#steps: [ fry?: mix + 1 ]

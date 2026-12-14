@@ -1,0 +1,23 @@
+{
+  "value": {
+    "eb": {
+      "m": "y"
+    },
+    "c": {
+      "g": true
+    },
+    "e": {
+      "colour": "red"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "c.m"
+    },
+    {
+      "code": "conflict",
+      "path": "z.colour"
+    }
+  ]
+}

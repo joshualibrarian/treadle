@@ -1,0 +1,3 @@
+// A computed key is evaluated as the shape is built, so one that reads its own shape is a cycle
+// (SPEC §3.5, §4.2).
+#tree: { (#tree): #tree }

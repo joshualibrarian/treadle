@@ -1,0 +1,2 @@
+// `+` joins two strings (SPEC §7.4).
+a: "ab" + "cd"

@@ -1,0 +1,13 @@
+{
+  "value": {
+    "y": {
+      "colour": "red"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x.colour"
+    }
+  ]
+}

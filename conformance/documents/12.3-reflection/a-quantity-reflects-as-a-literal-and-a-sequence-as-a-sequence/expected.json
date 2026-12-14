@@ -1,0 +1,20 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#timeout": {
+        "kind": "literal"
+      },
+      "#steps": {
+        "kind": "sequence",
+        "fields": {
+          "mix": "required",
+          "rest": "optional",
+          "fry": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

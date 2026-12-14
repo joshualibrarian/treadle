@@ -1,0 +1,4 @@
+// A comprehension over `lo..hi` iterates each integer from `lo` to `hi`, both included, and `5..3`
+// is empty (SPEC §7.2).
+r:     { for i in 0..3 { ("d${i}"): i } }
+empty: { for i in 5..3 { ("x${i}"): i } }

@@ -1,0 +1,21 @@
+{
+  "value": {
+    "held": {
+      "prep": {}
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "flat.prep"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "open.prep"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "read.prep.minutes"
+    }
+  ]
+}

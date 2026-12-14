@@ -1,0 +1,6 @@
+// A call whose argument holds a formula reads it, so it waits for the run, which evaluates it before
+// the host is asked (SPEC §10.2, §10.4).
+$site: { home: #string }
+$fx:   { rate(pair): #float }
+pair:  { from: $site.home, to: "USD" }
+rate:  $fx.rate(pair)

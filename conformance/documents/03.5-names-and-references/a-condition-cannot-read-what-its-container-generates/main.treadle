@@ -1,0 +1,15 @@
+// An `if`'s condition does not see a field that only a generated entry of its container provides,
+// whether that entry comes before it or after, in its own literal, in another literal met into the
+// container, or in a definition the container is written against: the lookup goes on outward, and
+// nothing there has the name (SPEC §3.5).
+x: {
+  if g { h: 1 }
+  if true { g: true }
+}
+y: {
+  if true { g: true }
+  if g { h: 1 }
+}
+#tagged: { if true { k: true } }
+z: #tagged & { if k { n: 1 } }
+w: { for key in ["k"] { (key): true } } & { if k { n: 1 } }

@@ -1,0 +1,10 @@
+{
+  "reflect": {
+    "axes": [
+      "size",
+      "locale",
+      "mood",
+      "badge"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+// The payload is exactly what the grammar produces: the date and the time are joined by an
+// uppercase `T`, and a lowercase one is ⊥ (`instant-syntax`) (SPEC §8.3).
+a: instant`2000-01-01t00:00:00Z`

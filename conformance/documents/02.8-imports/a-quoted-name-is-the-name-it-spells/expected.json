@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "self-import",
+      "fragment": "main"
+    }
+  ]
+}

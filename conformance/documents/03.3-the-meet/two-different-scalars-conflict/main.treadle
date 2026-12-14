@@ -1,0 +1,2 @@
+// Two different scalars do not meet: they are ⊥ (`conflict`) (SPEC §3.3).
+a: 1 & 2

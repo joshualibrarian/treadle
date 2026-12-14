@@ -1,0 +1,3 @@
+// A field named `_` is written quoted, and a bare `_` is top, never that field: `y` is left out
+// (SPEC §2.3, §12.1).
+a: { "_": 1, y: _ }

@@ -1,0 +1,15 @@
+{
+  "value": {
+    "shapeFirst": {
+      "a": 1,
+      "b": 2,
+      "z": 3
+    },
+    "claimFirst": {
+      "a": 1,
+      "b": 2,
+      "z": 3
+    }
+  },
+  "errors": []
+}

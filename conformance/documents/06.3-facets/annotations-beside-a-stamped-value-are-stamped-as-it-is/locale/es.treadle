@@ -1,0 +1,4 @@
+mark:   2 & { @name: "y" }
+pin:    2 & { @name: "y" }
+#clash: { @title: "a" & "b" }
+shelf:  { badge = #label & { @name: "second" } }

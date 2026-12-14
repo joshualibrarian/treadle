@@ -1,0 +1,5 @@
+// An item after a list's tail is a syntax error, and the list is ⊥ as a malformed item makes it:
+// what reads it is ⊥ with no error of its own, and a claim's tail is not judged (SPEC §2.4, §12.2).
+#counts: [...#int, "s"]
+tally: #counts & [1, "two"]
+scores: [...#int, 1]

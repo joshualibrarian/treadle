@@ -1,0 +1,2 @@
+// A conditional entry is keyed, so a `[` it opens is a sequence (SPEC §2.4, §7.3).
+x: [ if true { a: 1 } ]

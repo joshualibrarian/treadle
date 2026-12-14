@@ -1,0 +1,2 @@
+// An escape refused before the `${`.
+"a\v${": 8

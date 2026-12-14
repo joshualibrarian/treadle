@@ -1,0 +1,4 @@
+// A malformed entry in a conditional requirement excuses its own demand and no other: the demand
+// the shape makes besides is reported, once (SPEC §12.2).
+#o: { gift: #bool, w: #string, ?gift: { w } }
+x: #o & { gift: true }

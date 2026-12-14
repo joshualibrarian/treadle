@@ -1,0 +1,2 @@
+~locale: "en"
+heading(n) = "Step ${n} of 3"

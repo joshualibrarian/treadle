@@ -1,0 +1,12 @@
+// An edit replaces a field whose shape reads the field itself, alone or through a field beside it,
+// the field's own edit or the claim's whole: the definition's own cycle is said once, as the
+// definition alone says it, and the replacement is kept, read by `r` and by the field beside it
+// (SPEC §3.5, §9, §12.2).
+#count: { n: n + 1 }
+#pair:  { b: c, c: b }
+#step:  { b: c + 1, c: b + 1 }
+y:      #count & { n = 2 }
+r:      y.n
+p:      #pair & { b = 2 }
+s:      #step & { b = 2 }
+q:      #count

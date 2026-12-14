@@ -1,0 +1,5 @@
+// A number the host hands in that is not finite has no treadle meaning, plain or a quantity's, and
+// is ⊥ (`type-mismatch`) (SPEC §12.1, §12.6).
+$s: { t: #float, q: ~duration }
+a:  $s.t
+b:  $s.q

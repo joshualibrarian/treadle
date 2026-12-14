@@ -1,0 +1,4 @@
+pancakes: { serves = 13 }
+waffles = { serves: 13 }
+menu:     { crepes = { serves: 13 } }
+eggs =    20

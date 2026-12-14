@@ -1,0 +1,4 @@
+// Over a list, a comprehension's two variables are each item's position, from 0, and the item
+// (SPEC §7.2).
+xs: ["a", "b"]
+m:  { for k, v in xs { (v): k } }

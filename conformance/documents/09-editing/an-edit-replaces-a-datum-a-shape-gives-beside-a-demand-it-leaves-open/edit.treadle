@@ -1,0 +1,2 @@
+mine:  { lid = { colour: "red" } }
+yours = { lid: { colour: "red" } }

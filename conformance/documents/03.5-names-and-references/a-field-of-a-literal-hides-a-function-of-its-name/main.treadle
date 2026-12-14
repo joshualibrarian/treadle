@@ -1,0 +1,4 @@
+// In a container literal, a name the literal binds is that binding: batch calls the literal's own
+// scale, so the scale outside does not call itself (SPEC §3.5, §7.1).
+scale(n): { scale(m): m * 2, batch: scale(n) }
+pancakes: scale(3)

@@ -1,0 +1,13 @@
+{
+  "value": {
+    "limit": 10,
+    "level": 10,
+    "second": {
+      "from": "Bea"
+    },
+    "third": {
+      "k": 1
+    }
+  },
+  "errors": []
+}

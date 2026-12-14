@@ -1,0 +1,17 @@
+{
+  "value": {
+    "x": {
+      "a": 1
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "annotations": {
+      "#r": {
+        "name": {
+          "full": "Dish"
+        }
+      }
+    }
+  }
+}

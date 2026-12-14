@@ -1,0 +1,4 @@
+// An open range's one bound decides what it ranges over: a bare number against a range of
+// durations, or a duration against a range of numbers, is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 5 & 0s..
+b: 5s & ..10

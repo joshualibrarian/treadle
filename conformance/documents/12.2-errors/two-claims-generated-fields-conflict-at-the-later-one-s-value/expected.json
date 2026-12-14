@@ -1,0 +1,40 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#tag.n"
+    },
+    {
+      "code": "conflict",
+      "path": "chain.d0"
+    },
+    {
+      "code": "conflict",
+      "path": "chain.d1"
+    },
+    {
+      "code": "conflict",
+      "path": "flag.k"
+    },
+    {
+      "code": "conflict",
+      "path": "mark.k"
+    },
+    {
+      "code": "conflict",
+      "path": "rows.d0"
+    },
+    {
+      "code": "conflict",
+      "path": "rows.d1"
+    },
+    {
+      "code": "conflict",
+      "path": "steps.d0"
+    },
+    {
+      "code": "conflict",
+      "path": "steps.d1"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+// A measure used as a type against anything but its quantities is ⊥ (`unit-mismatch`), with no
+// value to meet it: a type, a string, a boolean or a pattern (SPEC §6.2).
+typed:   #int & ~duration
+text:    "x" & ~duration
+flag:    true & ~duration
+matched: pattern`x` & ~duration

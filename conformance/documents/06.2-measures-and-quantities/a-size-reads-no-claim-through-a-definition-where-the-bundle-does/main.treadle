@@ -1,0 +1,7 @@
+// A unit's size cannot read `limit` through `#limit`, and is ⊥ (`unknown-name`), while the bundle
+// reads `#limit` with the claims, as 1000, so `check` meets 999 with it and is ⊥ (`conflict`)
+// (SPEC §3.5, §6.2).
+limit:  1000
+#limit: limit
+~count: { one: 1, k: #limit }
+check:  #limit & 999

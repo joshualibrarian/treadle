@@ -1,0 +1,4 @@
+// Sequence definitions in two fragments that each add an entry, one reading the other's, have no
+// single order: the definition is ⊥ (`sequence-order`) at the later fragment, and the name read
+// there is ⊥ with no error of its own (SPEC §3.5, §3.7, §12.2).
+#steps: [ mix: 1 ]

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~chill.low"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~share.odd"
+    }
+  ]
+}

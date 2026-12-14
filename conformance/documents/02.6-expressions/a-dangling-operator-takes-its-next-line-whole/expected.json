@@ -1,0 +1,19 @@
+{
+  "value": {
+    "c": 3
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "syntax",
+      "fragment": "c"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

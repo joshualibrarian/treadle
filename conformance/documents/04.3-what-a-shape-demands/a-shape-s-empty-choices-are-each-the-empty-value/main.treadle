@@ -1,0 +1,5 @@
+// A shape may give choices that say nothing of their own: each is the empty value (SPEC §4.3).
+#choice: { name?: #string }
+#input:  { choices?: [ _: #choice ] }
+#order:  { heat: #input & { choices: [ mild: {}, spicy: {} ] } }
+x:       #order & {}  // { heat: { choices: { mild: {}, spicy: {} } } }

@@ -1,0 +1,3 @@
+// The `if` reads its own container whole, and is ⊥ (`reference-cycle`); but it writes no `y`, so
+// looking up `y` does not decide it, and `y` is ⊥ (`unknown-name`) (SPEC §3.5).
+x: { p: y, if x {} }

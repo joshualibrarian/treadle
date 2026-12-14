@@ -1,0 +1,7 @@
+// A claim selects the arm it satisfies with what the arm's conditional requirement supplies there:
+// `#gift` wraps a gift in paper, which a box does not meet, so the plain order is the arm that
+// survives — and a gift wrapped in paper keeps `#gift`, which alone admits it (SPEC §3.4, §4.3).
+#gift:   { gift?: #bool, wrapping?: #string, ?gift: { wrapping: "paper" } }
+#plain:  { gift?: #bool, wrapping?: "box" | "bag", fragile?: #bool }
+boxed:   (#gift | #plain) & { gift: true, wrapping: "box" }
+wrapped: (#gift | #plain) & { gift: true, wrapping: "paper" }

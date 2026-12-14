@@ -1,0 +1,9 @@
+// A claim that holds itself is said where the first claim to write the field on the ring writes it,
+// in load order and in the order a meet is written, whatever shape the field meets, and once,
+// however many fragments write the ring, a facet's among them, with nothing inside the ring said
+// (SPEC §3.2, §6.3, §12.2).
+#r: { q?: _ }
+x:  { q: x }
+w:  (#r & { q: w }) & ({ q: w })
+v:  { q: v }
+u:  { q: { r: u } }

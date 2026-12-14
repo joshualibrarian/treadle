@@ -1,0 +1,7 @@
+// A fragment selects a facet once: a second selection is an error (`conflicting-stamp`), of another
+// key or of the same one (SPEC §6.3).
+~size:   "full"
+~size:   "full"
+~locale: "es"
+~locale: "en"
+title:   "Pancakes"

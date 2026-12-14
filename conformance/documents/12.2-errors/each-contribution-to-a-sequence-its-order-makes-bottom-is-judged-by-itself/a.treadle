@@ -1,0 +1,4 @@
+// A sequence its order makes ⊥ is said once, and each operand of it is judged by itself: what is
+// wrong inside one is said, in its own terms, and a name another operand generates is ⊥ there,
+// silently (SPEC §3.3, §12.2).
+steps: [ mix: fry, rest: nope ]

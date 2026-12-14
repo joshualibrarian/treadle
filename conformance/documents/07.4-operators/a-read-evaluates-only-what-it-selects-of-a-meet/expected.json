@@ -1,0 +1,12 @@
+{
+  "value": {
+    "first": 1,
+    "second": 1,
+    "width": 1,
+    "limit": 2,
+    "depth": 2,
+    "deep": 2,
+    "wide": 2
+  },
+  "errors": []
+}

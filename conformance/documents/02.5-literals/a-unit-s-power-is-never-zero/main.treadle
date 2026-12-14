@@ -1,0 +1,4 @@
+// A unit's power is never zero: `m⁰` makes its entry malformed (`syntax`), and what reads it says
+// nothing more (SPEC §2.5, §12.2).
+a: 1m⁰
+b: a

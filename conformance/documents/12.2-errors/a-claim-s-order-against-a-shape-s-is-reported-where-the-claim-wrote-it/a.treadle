@@ -1,0 +1,11 @@
+// Where a claim's sequence and a shape's order their entries differently, or each adds an entry
+// nothing orders, the field is ⊥ (`sequence-order`), said at the claim's sequence, whichever
+// fragment brings the shapes, earlier or later (SPEC §3.7, §12.2).
+#tray:  { steps: [ mix?: #int, bake?: #int ] }
+#plan:  { steps?: [ fry?: #int, serve?: #int, _: #int ] }
+#cook:  { steps?: [ mix?: #int, serve?: #int, _: #int ] }
+#fried: { steps?: [ fry: 2, _: #int ] }
+cake:   { steps: [ bake: 2, mix: 1 ] }
+pie:    #tray
+stew:   { steps: [ mix: 1 ] }
+soup:   #plan & #cook & #fried

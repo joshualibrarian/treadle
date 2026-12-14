@@ -1,0 +1,8 @@
+// A shape composed into every arm of a disjunction leaves each arm closed: a misspelt field, fields
+// of two arms, or one no arm names, admit no arm (SPEC §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#shape:  (#circle | #square) & { label?: #string }
+a:       #shape & { radius: 1, lable: "x" }
+b:       #shape & { radius: 1, side: 2 }
+c:       #shape & { colour: 1 }

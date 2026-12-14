@@ -1,0 +1,22 @@
+{
+  "value": {
+    "settings": {
+      "pressure": "kPa",
+      "temperature": "°F",
+      "tone": "casual"
+    },
+    "asked": {
+      "unit": "mmHg",
+      "speed": "km/h",
+      "also": "mph"
+    },
+    "same": "kPa",
+    "equal": true,
+    "unequal": true,
+    "said": "in mmHg",
+    "given": {
+      "unit": "mmHg"
+    }
+  },
+  "errors": []
+}

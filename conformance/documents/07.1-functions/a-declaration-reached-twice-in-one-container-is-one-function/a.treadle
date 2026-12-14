@@ -1,0 +1,8 @@
+// One declaration is one function in one container, however often that container reaches it: met
+// twice in a chain, at the top or nested, or restated by an edit (SPEC §7.1, §9).
+#recipe: { serves: #int, scaled(n): n * serves }
+batch:   #recipe & { serves: 2 } & #recipe
+twice:   batch.scaled(3)
+cake:    #recipe & { serves: 4 }
+#S:      { a: { f(p): p + 1 } }
+x:       #S & {} & #S

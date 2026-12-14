@@ -1,0 +1,5 @@
+// A shape's own fault is said at the shape, and a claim's own fault in the same field at the claim,
+// each an operand at fault by itself: `#o.a` and `x.a` each conflict (`conflict`), and in `#p.a` and
+// `y.a` no arm of `#i` survives (`no-disjunct`) (SPEC §3.4, §4.1, §12.2).
+#o: { a?: 1 & 5 }
+#p: { #i: *1 | 2..4, a?: #i & 5 }

@@ -1,0 +1,4 @@
+// A shape's refused edit declares its name as a malformed entry's field does, and reflects as an
+// optional field (SPEC §9, §12.2, §12.3).
+#t: { a = 2, b: #int }
+#d: { f(x) = x, g: 1 }

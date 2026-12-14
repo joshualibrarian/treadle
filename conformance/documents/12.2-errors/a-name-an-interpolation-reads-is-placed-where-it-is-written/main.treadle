@@ -1,0 +1,6 @@
+// What an interpolation reads is placed where it is written inside the string: a misspelt member
+// of an oracle and an unknown name are each an error (`unknown-name`) at their own column
+// (SPEC §2.5, §12.2).
+$site:    { name: #string }
+banner:   "Welcome to ${$site.nmae}"
+greeting: "Hi ${nme}"

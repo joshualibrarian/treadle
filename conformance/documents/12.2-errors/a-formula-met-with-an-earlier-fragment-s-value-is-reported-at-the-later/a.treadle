@@ -1,0 +1,3 @@
+// A formula written in a claim is the claim's: met with an earlier fragment's value, the two are
+// one formula, and what a run makes ⊥ of it is said in the later fragment (SPEC §10.4, §12.2).
+mode: "fast"

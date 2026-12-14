@@ -1,0 +1,8 @@
+// A field a closed shape refuses is said at its own path, once, though a field that reads it comes
+// first: `x.c` reads `y.b`, and `v.c` reads `w["b"]`, each a field `#T` refuses, and each reader is
+// ⊥, saying nothing of its own (SPEC §4.2, §12.2).
+#T: { a?: #int }
+x:  { c: y.b }
+y:  #T & { b: "t" }
+v:  { c: w["b"] }
+w:  #T & { b: 1 }

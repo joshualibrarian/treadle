@@ -1,0 +1,9 @@
+// A range whose bound waits for a run refuses at load a value its written bound excludes, or the
+// kind its contract gives the bound that waits, and holds the rest for the run (SPEC §5.3, §10.4).
+$site: { n: #int }
+a: "s" & 0..$site.n
+b: true & 0..$site.n
+c: 5s & 0..$site.n
+d: -1 & 0..$site.n
+e: 3 & 0..$site.n
+f: 5s & ..$site.n

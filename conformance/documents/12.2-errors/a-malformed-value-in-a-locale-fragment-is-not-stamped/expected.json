@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "locale/en"
+    },
+    {
+      "code": "syntax",
+      "fragment": "locale/en"
+    }
+  ]
+}

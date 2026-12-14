@@ -1,0 +1,10 @@
+// An arm is judged by the key rules the claim meets, what its own shape gives included: `#four`
+// gives `serves` 4, which `#labels`' rule refuses, so that arm is dropped and each claim is
+// `#named`'s — in whichever order the rule and the arms are met (SPEC §3.4, §4.2).
+#labels:  { _: #string }
+#recipe:  { serves?: _ }
+#four:    { serves: 4 }
+#named:   { serves: "four" }
+pancakes: #labels & (#four | #named) & {}
+crepes:   (#recipe & {}) & #labels & (#four | #named)
+waffles:  {} & #labels & (#four | #named)

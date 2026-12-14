@@ -1,0 +1,4 @@
+// An `if` decides which fields exist, so its condition cannot wait for a run: one that reads an
+// oracle answered at a run is ⊥ (`type-mismatch`) (SPEC §7.3, §10.4).
+$site: { n: #int }
+x:     { if $site.n > 1 { a: 1 } }

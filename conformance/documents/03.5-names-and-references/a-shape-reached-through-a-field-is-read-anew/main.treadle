@@ -1,0 +1,5 @@
+// A shape is read in each container it is met into, even when a field holds a claim of it: `s`
+// names `#d`, and `x`, which meets `s`, computes `v` from its own `k` (SPEC §3.5).
+#d: { k?: #int, v?: k * 2 }
+s:  #d & {}
+x:  s & { k: 5 }

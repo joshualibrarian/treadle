@@ -1,0 +1,3 @@
+// Each operand reports what is wrong in it: a list holding an item that is ⊥ reports that item, and
+// conflicts with another fragment's list of another length too (SPEC §2.4, §12.2).
+s: []

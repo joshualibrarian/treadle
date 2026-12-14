@@ -1,0 +1,3 @@
+// A definition is not a field, so a struct holding only one has no fields, and nothing is left out
+// of it: it appears (SPEC §12.1).
+s: { #d: #int }

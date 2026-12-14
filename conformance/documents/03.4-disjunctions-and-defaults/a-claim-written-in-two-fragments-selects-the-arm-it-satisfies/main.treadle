@@ -1,0 +1,4 @@
+#shape: { radius: #int } | { side: #int }
+logo:   { radius: 2 }
+badge:  { side: 3 }
+icon:   (#shape & {}) & { side: 4 }

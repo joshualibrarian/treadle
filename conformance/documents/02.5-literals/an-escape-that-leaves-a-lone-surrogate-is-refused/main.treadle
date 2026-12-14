@@ -1,0 +1,3 @@
+// An escape that leaves a lone surrogate is an error (`bad-escape`) (SPEC §2.5).
+a: "\uD800"
+b: "\u{DC00}"

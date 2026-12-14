@@ -1,0 +1,5 @@
+// A quantity a shape demands is one value, so it reflects as a literal, as a number does, not as
+// the measure it is a quantity of; a sequence states its entries in order, as a struct does its
+// fields, and that it is a sequence, whose order is its meaning (SPEC §2.4, §12.3).
+#timeout: 30s
+#steps:   [ mix: #string, rest?: ~duration, fry: #string ]

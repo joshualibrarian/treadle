@@ -1,0 +1,6 @@
+// A formula meets a type at load and passes through it, and what it comes to is checked at the run:
+// `y.time` is a duration at the first run, and a bare number at the second (SPEC §6.2, §10.4).
+$order: { guests: #int, wait: #number | ~duration }
+#batch: { count: #int, time: ~duration }
+x:      #batch & { count: $order.guests + 1, time: $order.guests * 5min }
+y:      #batch & { count: 1, time: $order.wait }

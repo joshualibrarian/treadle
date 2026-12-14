@@ -1,0 +1,2 @@
+// A meet with a value — a reference to a claim — is a leaf, and is stamped whole (SPEC §6.3).
+x: base & { a: 1 }

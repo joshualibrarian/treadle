@@ -1,0 +1,4 @@
+// A sequence a claim writes empty is data, and appears, though its shape declares an entry (SPEC
+// §12.1).
+#d: [ a?: #int ]
+x:  #d & []

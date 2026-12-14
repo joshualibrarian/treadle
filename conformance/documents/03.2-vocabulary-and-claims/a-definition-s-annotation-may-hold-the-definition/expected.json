@@ -1,0 +1,11 @@
+{
+  "value": {
+    "first": {
+      "next": 1
+    },
+    "second": {
+      "size": 2
+    }
+  },
+  "errors": []
+}

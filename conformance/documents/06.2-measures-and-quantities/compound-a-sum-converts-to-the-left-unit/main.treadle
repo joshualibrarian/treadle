@@ -1,0 +1,4 @@
+// `+` converts the right operand into the left one's unit, a compound unit or a power as any
+// other (SPEC §6.2).
+a: 1km/h + 1m/s
+b: 1m² + 1cm²

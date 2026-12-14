@@ -1,0 +1,5 @@
+// `math.ln`, `math.log10` and `math.exp` each return a float, even where the answer is whole
+// (SPEC §5.4).
+thousand: math.log10(1000) & #float
+one:      math.exp(0) & #float
+zero:     math.ln(1) & #float

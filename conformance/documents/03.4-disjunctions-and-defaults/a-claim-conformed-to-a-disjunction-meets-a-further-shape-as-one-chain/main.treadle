@@ -1,0 +1,8 @@
+// A claim conformed to a disjunction of shapes, read by name, meets a further shape as the chain
+// written flat would: `#rule & kept` is `#rule & (#rule | #badge) & {}`, each arm composed with
+// `#rule`, so `ruler` is `{ length: 2m }` or `{ length: 2m, text: "x" }`, and ⊥ (`undecided`), as
+// `kept` is (SPEC §3.3, §3.4).
+#rule:  { length: 2m }
+#badge: { text: "x" }
+kept:   (#rule | #badge) & {}
+ruler:  #rule & kept

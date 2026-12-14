@@ -1,0 +1,10 @@
+// A field that is ⊥ is reported where it failed, and is no hole: the struct, sequence or list a
+// shape writes around it answers, and is not reported missing (SPEC §4.3, §12.2).
+#pan:  { size: #int, lid: { weight: size * 2 & 1..5 } }
+#pot:  { size: #int, lid: { weight: size * 2 & 1..5, knob: true } }
+#tray: { size: #int, slots: [ wide: size * 2 & 1..5, narrow: 1 ] }
+#rack: { size: #int, rows: [size * 2 & 1..5, 1] }
+pan:   #pan & { size: 4 }  // lid.weight is 8: out-of-range, and lid is not missing
+pot:   #pot & { size: 4 }
+tray:  #tray & { size: 4 }
+rack:  #rack & { size: 4 }

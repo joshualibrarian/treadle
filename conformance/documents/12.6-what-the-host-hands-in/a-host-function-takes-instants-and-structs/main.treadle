@@ -1,0 +1,5 @@
+// A host's function takes a struct as export carries it and an instant as the implementation's
+// instant, and its answer is read as any answer is (SPEC §12.6).
+$oven: { ready(order, after): #instant | null }
+bread: $oven.ready({ dish: "bread", trays: 2 }, instant`2026-01-01T00:00:00Z`)
+stew:  $oven.ready({ dish: "stew", trays: 1 }, instant`2026-01-01T00:00:00Z`)

@@ -1,0 +1,7 @@
+// `math.fold` carries a value through the elements, each step given what the step before gave, and
+// a fold of nothing gives its start (SPEC §7.5).
+then(text, n):  "${text}${n}"
+counted: math.fold(1..5, ">", then)
+step(sofar, x): { count: sofar.count + 1, total: sofar.total + x }
+tally:   math.fold([3, 4, 5], { count: 0, total: 0 }, step)
+none:    math.fold([], "start", then)

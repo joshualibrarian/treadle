@@ -1,0 +1,12 @@
+{
+  "value": {
+    "size": "m",
+    "interpolated": "size m",
+    "iterated": {
+      "k1": 1,
+      "k2": 2
+    },
+    "called": 1
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+// A definition that is neither a struct nor a sequence states its kind alone: a measure used as a
+// type is a measure, a range a range, and a disjunction a union (SPEC §12.3).
+#reach:  ~length
+#serves: 1..12
+#size:   *"m" | "l"

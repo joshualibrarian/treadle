@@ -1,0 +1,17 @@
+{
+  "value": {
+    "kitchen": {
+      "pancakes": {
+        "serves": 4,
+        "batter": {
+          "flour": 2,
+          "milk": 1,
+          "salt": 1
+        },
+        "eggs": 2,
+        "syrup": true
+      }
+    }
+  },
+  "errors": []
+}

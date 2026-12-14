@@ -1,0 +1,4 @@
+// The first fragment to name a field fixes its place, generated fields included, and in one chain
+// one literal's generated fields come before the next's (SPEC §2.7, §3.7).
+x: { for n in 1..2 { ("x${n}"): n } }
+y: { for v in [1] { ("f${v}"): 1 } } & { if true { z: true } }

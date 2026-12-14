@@ -1,0 +1,18 @@
+/// A broadcast FM receiver. A block's `in` names the output that feeds it, and the two must meet.
+receiver: {
+  // Rates are written exactly: 2.4MHz is a float, and a decimation of 10.0 is not an #int.
+  tuner:     #rtlsdr & { centre: 100.1MHz, gain: 30dB, out: { rate: 2400kHz } }
+  channel:   #lowpass & { in: tuner.out, out: { rate: 240kHz }, cutoff: 100kHz, transition: 20kHz }
+  demod:     #fmDemod & { in: channel.out, out: { rate: 48kHz } }
+  speaker:   #speaker & { in: demod.out }
+  resampler: #resampler & { in: demod.out, out: { rate: 44_100Hz } }
+  recorder:  #wavFile & { in: resampler.out, path: "station.wav" }
+  band:      #band & {}
+}
+
+/// The FM broadcast band, as each region's dial shows it.
+#band: {
+  low:  { (~region): ~frequency }
+  high: { (~region): ~frequency }
+  step: { (~region): ~frequency }
+}

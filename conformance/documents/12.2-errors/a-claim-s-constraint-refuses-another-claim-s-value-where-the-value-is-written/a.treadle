@@ -1,0 +1,7 @@
+// A pattern, a measure or a disjunction of scalars a claim writes refuses another claim's value as
+// a shape does, a value a meet made too: the error is said where the value is written, in either
+// order of the fragments (SPEC §12.2).
+code:  "x7"
+width: 3
+#rack: { n: #int }
+rack:  #rack & { n: 2 }

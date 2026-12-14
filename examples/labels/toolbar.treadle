@@ -1,0 +1,8 @@
+/// A toolbar button. `#label` is the standard library's: a full name, an abbreviation and an icon.
+#button: { label: #label, shortcut?: #string }
+
+toolbar: [
+  save:    #button & { shortcut: "Ctrl+S" }
+  share:   #button & {}
+  discard: #button & {}
+]

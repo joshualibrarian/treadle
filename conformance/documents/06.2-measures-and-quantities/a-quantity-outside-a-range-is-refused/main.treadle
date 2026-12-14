@@ -1,0 +1,2 @@
+// A quantity outside a range of quantities is ⊥ (`out-of-range`) (SPEC §6.2).
+a: 2h & 0s..1h

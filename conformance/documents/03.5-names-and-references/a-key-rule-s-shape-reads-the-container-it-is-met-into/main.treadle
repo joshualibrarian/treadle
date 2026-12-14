@@ -1,0 +1,10 @@
+// A key rule's shape is read in each container its literal is met into: a name in it is found in
+// the rule's own literal, then in that container, as the bundle has it, then outside — so `serves`
+// is the recipe's, not the root's, and `minutes` is the step's own (SPEC §3.5, §4.2).
+serves: 2
+#recipe: {
+  serves?:         #int
+  pattern`step.*`: { portions?: serves, note?: #string, minutes?: #int, total?: minutes * serves }
+}
+pancakes: #recipe & { serves: 4, step1: { note: "mix", minutes: 5 }, step2: { minutes: 2 } }
+crepes:   #recipe & { step1: { minutes: 1 } }

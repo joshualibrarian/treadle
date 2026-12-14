@@ -1,0 +1,2 @@
+// An edit replaces what a claim held, a disjunction of claims too: only a shape is met (SPEC §9).
+t: "a" | "b"

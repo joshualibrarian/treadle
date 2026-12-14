@@ -1,0 +1,5 @@
+// With two facets selected, an edit replaces only the innermost cell it speaks for: the other
+// sizes and locales are kept (SPEC §6.4, §9).
+~size:   "full"
+~locale: "en"
+title:   "Pancakes"

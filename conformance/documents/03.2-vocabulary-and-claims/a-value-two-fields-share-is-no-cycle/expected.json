@@ -1,0 +1,19 @@
+{
+  "value": {
+    "base": {
+      "serves": 4
+    },
+    "copy": {
+      "serves": 4
+    },
+    "menu": {
+      "first": {
+        "serves": 4
+      },
+      "second": {
+        "serves": 4
+      }
+    }
+  },
+  "errors": []
+}

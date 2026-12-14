@@ -1,0 +1,5 @@
+// A field several fragments write, which a shape refuses, is reported at the last of them in load
+// order to write it, whichever of them meets the shape: `b` introduced each refusal (SPEC §4.2,
+// §12.2).
+gift: { count: 1, colour: "red" }
+box:  #order & { count: 2, colour: "red" }

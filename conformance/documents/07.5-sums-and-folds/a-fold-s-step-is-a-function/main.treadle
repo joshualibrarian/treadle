@@ -1,0 +1,3 @@
+// `math.fold` applies its step to what it carries and each element: a step that is no function is
+// an error (`type-mismatch`) (SPEC §7.5).
+p: math.fold(1..3, 0, 4)

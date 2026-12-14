@@ -1,0 +1,3 @@
+// An infinity is only ever an operand: a float result it makes infinite is ⊥ (`out-of-range`)
+// (SPEC §5.3).
+a: 10^400 + 1.0

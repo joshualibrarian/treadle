@@ -1,0 +1,4 @@
+// A bracket left open on the line a ternary's `:` takes takes the rest of the fragment (SPEC §12.2).
+g: true ? h :
+  [
+h: 1

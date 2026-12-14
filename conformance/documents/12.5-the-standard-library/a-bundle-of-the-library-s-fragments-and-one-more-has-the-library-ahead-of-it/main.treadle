@@ -1,0 +1,3 @@
+// A bundle that holds the standard library's fragment names and one more is a document as any other,
+// with the library ahead of it, which its own `math`, `measures` and `types` read (SPEC §12.5).
+half: math.floor(5 / 2)

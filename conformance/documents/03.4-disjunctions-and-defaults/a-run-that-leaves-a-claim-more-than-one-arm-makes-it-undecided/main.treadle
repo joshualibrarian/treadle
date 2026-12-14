@@ -1,0 +1,6 @@
+// A run decides a disjunction with a formula's arm, and one it leaves more than one arm and no default
+// is ⊥ (`undecided`) at that run, at its field: answered 12, `next` keeps 1 and `pick.k` keeps 2;
+// answered 3, each keeps both its arms (SPEC §3.4, §10.4).
+$site: { n: #int }
+next:  ($site.n | 1) & 1..9
+pick:  { k: ($site.n | 2) & 1..9 }

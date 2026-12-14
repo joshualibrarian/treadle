@@ -1,0 +1,5 @@
+// A list's written items are met position by position, and its tail types every item after them
+// (SPEC §2.4).
+#h: [1, ...#int]
+x:  #h & [1, 2, 3]
+y:  #h & [1]

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "first.size"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "second.size"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+// An arm keeps the shapes written in it, and the shapes after its disjunction meet it as one chain:
+// by distribution, `bake` is the arm `{ minutes: 20 } & #oven & { temp: 180 } & #oven & #timer`,
+// which conforms, while every other arm writes a field neither shape names (SPEC §3.3, §3.4).
+#oven:  { temp: #int }
+#timer: { minutes: #int }
+bake:   ({ minutes: 20 } | { stir: 1 }) & ((#oven & { temp: 180 }) | { cover: 1 }) & #oven & #timer

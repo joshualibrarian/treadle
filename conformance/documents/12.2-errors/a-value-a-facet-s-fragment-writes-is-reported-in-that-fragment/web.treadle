@@ -1,0 +1,3 @@
+~env:     ["dev", "prod"]
+#service: { replicas: #int & 1..20 | { (~env): #int & 1..20 } }
+web:      #service & {}

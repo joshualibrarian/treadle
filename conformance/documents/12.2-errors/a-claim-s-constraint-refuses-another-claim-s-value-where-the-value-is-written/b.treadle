@@ -1,0 +1,4 @@
+code:  pattern`[0-9]+`
+width: ~length
+rack:  2 | true
+tray:  2 | true

@@ -1,0 +1,21 @@
+// An edit replaces every datum its field held, whichever shape gave it — a key rule, a list's
+// tail, or a list's item, at any depth — as through a field, whether the edit is of that field or
+// of a container above it: what the replacement leaves without the datum is missing
+// (`missing-required`), and a value in its place is kept (SPEC §9).
+#item:  { weight: 12 }
+#shelf: { _: #item }
+#keyed: { _: { _: #item } }
+#rack:  { items: [...#item] }
+#tray:  { items: [#item] }
+#deep:  { rows: [...[...#item]] }
+a:      #shelf & { k: {} }
+b:      #shelf & { k: {} }
+c:      #rack & { items: [{}] }
+d:      #rack & { items: [{}] }
+e:      #tray & { items: [{}] }
+f:      #tray & { items: [{}] }
+g:      #shelf & { k: {} }
+h:      #keyed & { x: { y: {} } }
+i:      { inner: #shelf & { k: {} } }
+j:      #deep & { rows: [[{}]] }
+l:      #deep & { rows: [[{}]] }

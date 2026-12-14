@@ -1,0 +1,5 @@
+// What a call returns, and what a ternary chooses, is a value, never an edit: each meets
+// `{ a: 1 }` as `{ a: 2 }` does (`conflict`) (SPEC §9).
+f(k): { a = k }
+x:    { a: 1 } & f(2)
+y:    { a: 1 } & (true ? { a = 2 } : {})

@@ -1,0 +1,3 @@
+// After a number, a word the grammar reads there is no unit: `if` after a source begins its guard
+// (SPEC §2.5, §7.2).
+odd: [each j in 1..6 if j % 2 == 1: j]

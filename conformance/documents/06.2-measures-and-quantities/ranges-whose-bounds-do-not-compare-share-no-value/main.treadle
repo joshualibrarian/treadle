@@ -1,0 +1,6 @@
+// Two ranges whose bounds have no order between them have no meet, whichever is on the left: a
+// comparison that has no answer is ⊥ (`out-of-range`) (SPEC §3.3, §6.2).
+~gn: { db: 1 }
+~pw: { wt: 1, dbw: { ref: 1wt, decade: 10db } }
+r1:  (0wt..1wt) & (-10dbw..3090.5dbw)
+r2:  (-10dbw..3090.5dbw) & (0wt..1wt)

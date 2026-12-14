@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.b"
+    }
+  ]
+}

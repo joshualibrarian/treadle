@@ -1,0 +1,13 @@
+{
+  "value": {
+    "a": {
+      "value": 12,
+      "unit": "m²"
+    },
+    "b": {
+      "value": 2,
+      "unit": "m³"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+// Only a claim that contains itself is a cycle: one value reached by two fields, or twice within
+// one, is not (SPEC §3.2).
+base: { serves: 4 }
+copy: base
+menu: { first: base, second: copy }

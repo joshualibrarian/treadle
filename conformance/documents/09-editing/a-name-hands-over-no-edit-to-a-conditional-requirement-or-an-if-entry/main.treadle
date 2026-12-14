@@ -1,0 +1,8 @@
+// A value read by a name is never an edit, whatever entries it was built from: `eb`'s "y" meets
+// the "x" a conditional requirement supplies, and `e`'s "red" meets the "blue" an `if` entry's
+// edit writes before it, each as `:` would (`conflict`) (SPEC §4.3, §7.3, §9).
+#o: { g?: #bool, m?: #string, ?g: { m: "x" } }
+eb: { m = "y" }
+c:  #o & { g: true } & eb
+e:  { colour = "red" }
+z:  { if true { colour = "blue" } } & e

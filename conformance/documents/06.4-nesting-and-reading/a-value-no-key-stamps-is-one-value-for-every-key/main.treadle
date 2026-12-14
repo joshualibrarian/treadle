@@ -1,0 +1,3 @@
+// A value no key of a facet stamps is one value for every key: `label.icon`, written in no
+// language, is beside the cells the locale fragments give `label.full` (SPEC §6.4).
+label: { icon: "★" }

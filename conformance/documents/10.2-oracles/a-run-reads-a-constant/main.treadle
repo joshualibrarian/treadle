@@ -1,0 +1,3 @@
+// A run reads the constants the load was given, beside its own answers (SPEC §10.2, §10.4).
+$request: { id: #int }
+next:     $request.id + $origin.offset

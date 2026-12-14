@@ -1,0 +1,4 @@
+// Two facets may have a key in common: a fragment's directory says which one it selects
+// (SPEC §2.7, §6.3).
+~env:  ["dev", "prod"]
+~tier: ["dev", "paid"]

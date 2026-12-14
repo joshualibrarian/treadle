@@ -1,0 +1,6 @@
+// A `//` comment belongs to no entry, so a character it refuses, here U+2068, a bidirectional
+// control, malforms none: `serves` after it is read, and the sum that reads it is ⊥
+// (`type-mismatch`) (SPEC §2.1, §12.2).
+// a⁨b
+serves: 2
+label: serves + " servings"

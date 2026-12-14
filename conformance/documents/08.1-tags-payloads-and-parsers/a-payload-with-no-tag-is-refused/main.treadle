@@ -1,0 +1,2 @@
+// A payload with no tag before it is an error (`unexpected-character`) (SPEC §8.1).
+a: `x`

@@ -1,0 +1,5 @@
+toolbar: [
+  save:    { label: { full: "Guardar cambios", abbrev: "Guardar" } }
+  share:   { label: { full: "Compartir con otros", abbrev: "Compartir" } }
+  discard: { label: { full: "Descartar cambios", abbrev: "Descartar" } }
+]

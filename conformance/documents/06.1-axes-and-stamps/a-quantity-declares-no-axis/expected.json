@@ -1,0 +1,13 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~c"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~d"
+    }
+  ]
+}

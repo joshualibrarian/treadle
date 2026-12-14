@@ -1,0 +1,32 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#pan.rows"
+    },
+    {
+      "code": "conflict",
+      "path": "#rack"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#rack"
+    },
+    {
+      "code": "conflict",
+      "path": "loaf.steps"
+    },
+    {
+      "code": "conflict",
+      "path": "oven.lid"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "oven.lid.colour"
+    },
+    {
+      "code": "unknown-name",
+      "path": "oven.lid.colour"
+    }
+  ]
+}

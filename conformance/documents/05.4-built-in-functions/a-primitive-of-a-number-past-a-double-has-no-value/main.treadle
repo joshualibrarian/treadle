@@ -1,0 +1,5 @@
+// A primitive reads an exact number too large for a double as an infinity, so its result is ⊥
+// (`out-of-range`), as any infinite result is (SPEC §5.3, §5.4).
+a: math.ln(10^400)
+b: math.log10(10^400)
+c: math.exp(10^400)

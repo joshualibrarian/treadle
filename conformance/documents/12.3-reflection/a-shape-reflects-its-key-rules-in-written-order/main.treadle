@@ -1,0 +1,9 @@
+// A shape reflects its key rules in the order they were written, since the first a name passes
+// decides (SPEC §4.2, §12.3).
+#counts: {
+  total:           #int
+  pattern`n.*`:    #int
+  !pattern`tmp.*`: #string
+}
+
+seen: #counts & { total: 3, n1: 1, label: "x" }

@@ -1,0 +1,9 @@
+// A sign begins no operand right after `..` or an arithmetic operator, so a negative there is
+// bracketed: after a name it is an error (`syntax`), and after a number the operator is a unit's
+// (SPEC §2.5, §2.6).
+x: 3
+a: x + -3
+b: x ^ -2
+c: 0..-1
+d: ..-1
+e: 40 + -3

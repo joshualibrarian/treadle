@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "a.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e.badge.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "f.@title"
+    }
+  ]
+}

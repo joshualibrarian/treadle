@@ -1,0 +1,36 @@
+{
+  "errors": [
+    {
+      "code": "pattern-mismatch",
+      "path": "bake.code"
+    },
+    {
+      "code": "out-of-range",
+      "path": "bake.cups"
+    },
+    {
+      "code": "conflict",
+      "path": "bake.kind"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "bake.rest"
+    },
+    {
+      "code": "pattern-mismatch",
+      "path": "fry.code"
+    },
+    {
+      "code": "out-of-range",
+      "path": "fry.cups"
+    },
+    {
+      "code": "conflict",
+      "path": "fry.kind"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "fry.rest"
+    }
+  ]
+}

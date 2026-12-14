@@ -1,0 +1,5 @@
+// A value that is a definition but for what annotations say reflects as that definition, with what
+// they say beside it: a struct, open, of the fields they describe, each optional; one that asks
+// more than the definition is a struct of its own (SPEC §4.4, §12.3).
+#tag:  { full?: #string, abbrev?: #string }
+#name: (#tag & { @prominence: "simple", abbrev?: { @prominence: "advanced" } } | #tag & { full: #string } | #int)

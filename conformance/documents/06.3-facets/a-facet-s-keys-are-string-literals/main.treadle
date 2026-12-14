@@ -1,0 +1,8 @@
+// A facet's keys are string literals, uninterpolated, as a selection is: a reference, an
+// interpolation or an expression that yields a string is no key, and a list with a tail names none;
+// each is an error (`bad-axis`) (SPEC §6.3).
+k:      "a"
+~f:     [k]
+~g:     ["${k}"]
+~shade: ["dark" + "er"]
+~tone:  ["warm", ...#string]

@@ -1,0 +1,16 @@
+// The fields a chain's shapes name come in the order their composition gives them, the earlier
+// shape's first and an arm's before the other shapes' it is composed with, whether the chain is
+// written flat, met through a reference or written by two fragments (SPEC §3.3, §3.4, §3.7).
+#wrap:   { size?: #int, sealed?: #bool }
+#box:    { sealed?: #bool, size?: #int }
+#tray:   { rack?: { level?: 1 }, heat: #number & 1..5 }
+#tin:    { rack: _, heat: #string, lid: null }
+#oven:   { heat: 2 }
+wrapped: #wrap & { sealed: true, size: 3 }
+held:    #oven & { heat: 2 }
+flat:    #box & #wrap & { sealed: true, size: 3 }
+named:   #box & wrapped
+split:   #box
+baked:   (#tin | #tray) & #oven & { heat: 2 }
+heated:  (#tin | #tray) & held
+oven:    #tin | #tray

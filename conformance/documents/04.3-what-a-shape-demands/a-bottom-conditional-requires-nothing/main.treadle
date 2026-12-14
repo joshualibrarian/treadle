@@ -1,0 +1,4 @@
+// A conditional requirement that requires a field its shape does not declare is ⊥ (`unknown-name`)
+// where it is written, and a ⊥ rule demands nothing of a claim that arms it (SPEC §4.3).
+#o: { g?: #bool, ?g: { m: #string } }
+x:  #o & { g: true }

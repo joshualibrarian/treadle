@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.inner.q"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "x.inner.z"
+    }
+  ]
+}

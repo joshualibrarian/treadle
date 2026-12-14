@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "x.a"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "x.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "y.b"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "y.b"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "z.@label"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "z.@label"
+    }
+  ]
+}

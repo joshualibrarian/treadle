@@ -1,0 +1,6 @@
+// Keys one operand of a sequence leaves unordered are its field's to order, not that operand's
+// fault: another operand orders `x`'s, which is ⊥ for its 5 alone (`conflict`), and where none orders
+// `y`'s, the field says so once (`sequence-order`) (SPEC §3.7, §12.2).
+#k: [k: #int, v: k * 2, _: #int]
+x:  [a: 1, c: 1, b: 1]
+y:  #k

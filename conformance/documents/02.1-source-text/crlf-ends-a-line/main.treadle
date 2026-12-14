@@ -1,0 +1,3 @@
+// A `\r` directly before a `\n` belongs to the line end (SPEC §2.1).
+a: 1
+b: 2

@@ -1,0 +1,3 @@
+// A call with more arguments than its function takes is ⊥ (`arity`) (SPEC §7.1).
+f(x): x
+a: f(1, 2)

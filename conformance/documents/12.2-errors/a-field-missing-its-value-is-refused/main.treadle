@@ -1,0 +1,3 @@
+// Text the grammar does not produce, here a `)` where a value must begin, is an error
+// (SPEC §12.2, Appendix A).
+a: )

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "box.colour"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "gift.colour"
+    }
+  ]
+}

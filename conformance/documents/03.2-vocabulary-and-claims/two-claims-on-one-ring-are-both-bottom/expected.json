@@ -1,0 +1,23 @@
+{
+  "value": {
+    "z": 3
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "t.@n"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "u.q"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "w.r"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "y.r"
+    }
+  ]
+}

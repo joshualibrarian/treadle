@@ -1,0 +1,3 @@
+// A decade is a gain, a positive quantity of another measure: a bare number is an error
+// (`bad-axis`) (SPEC §6.2).
+~proportion: { part: 1, bad: { ref: 1part, decade: 10 } }

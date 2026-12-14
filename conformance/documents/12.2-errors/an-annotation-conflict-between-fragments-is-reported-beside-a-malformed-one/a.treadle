@@ -1,0 +1,3 @@
+// The operands beside a malformed entry still meet: two fragments' annotations that disagree are a
+// conflict, though a third fragment's malformed entry makes the field ⊥ (SPEC §4.4, §12.2).
+p: { @name: { full: "A" }, serves: 4 }

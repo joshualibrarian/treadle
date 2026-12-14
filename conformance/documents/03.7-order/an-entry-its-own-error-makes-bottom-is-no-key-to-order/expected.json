@@ -1,0 +1,28 @@
+{
+  "value": {
+    "t": {
+      "steps": {
+        "mix": 1
+      }
+    },
+    "u": {
+      "steps": {
+        "mix": 1
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "#loop.b"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "t.steps.fry"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "u.steps.fry"
+    }
+  ]
+}

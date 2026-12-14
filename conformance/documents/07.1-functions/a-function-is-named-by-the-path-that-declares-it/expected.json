@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "arity",
+      "path": "#d.v"
+    },
+    {
+      "code": "arity",
+      "path": "a"
+    },
+    {
+      "code": "arity",
+      "path": "b"
+    },
+    {
+      "code": "arity",
+      "path": "c"
+    }
+  ]
+}

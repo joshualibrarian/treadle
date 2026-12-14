@@ -1,0 +1,4 @@
+// A unit sized by a float makes a quantity converted by it a float, though the size is exactly one:
+// the product meets a float, not an exact number (SPEC §6.2).
+~u: { a: 1, b: 1.0 }
+x:  2a * 3b & 6.0a²

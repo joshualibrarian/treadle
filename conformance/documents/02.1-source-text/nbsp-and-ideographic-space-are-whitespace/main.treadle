@@ -1,0 +1,3 @@
+// NBSP and the ideographic space are whitespace (SPEC §2.1).
+a: 1
+b:　2

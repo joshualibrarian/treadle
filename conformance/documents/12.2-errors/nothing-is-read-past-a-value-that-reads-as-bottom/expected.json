@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "steps"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "x"
+    }
+  ]
+}

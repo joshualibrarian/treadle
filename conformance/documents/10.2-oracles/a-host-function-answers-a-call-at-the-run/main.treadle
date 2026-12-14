@@ -1,0 +1,4 @@
+// An oracle may answer a function, and a call of it is a formula, which the host answers at a run
+// from its arguments (SPEC §10.2).
+$fx:   { rate(from, to): #number }
+total: 40 * $fx.rate("EUR", "USD")

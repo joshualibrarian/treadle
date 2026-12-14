@@ -1,0 +1,14 @@
+// An operand of no numeric kind is an error of its kind (`type-mismatch`) before a point or a level
+// is judged an amount, for `*` and `/` as for `^`, whatever the base is; a point raised to a number
+// is refused as a point (`unit-mismatch`) (SPEC §6.2, §7.4).
+x: 3°C / false
+y: 3°C * "a"
+z: 3dBm / true
+a: 20°C ^ "two"
+b: 20°C ^ true
+c: 20°C ^ [1]
+d: 30dBm ^ "two"
+e: 20°C ^ 2
+f: 2m ^ instant`2026-01-01T00:00:00Z`
+g: "a" ^ 3m
+h: null ^ 2

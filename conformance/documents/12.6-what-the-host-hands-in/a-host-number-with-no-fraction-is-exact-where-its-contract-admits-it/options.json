@@ -1,0 +1,11 @@
+{
+  "constants": {
+    "site": {
+      "port": 81,
+      "ratio": 0.5
+    },
+    "raw": {
+      "n": 81
+    }
+  }
+}

@@ -1,0 +1,11 @@
+// Fields two operands' generators give conflict as written ones do, said at the later one's value,
+// the earlier's beside it: two fragments, a stamped one too, two literals of one chain, two
+// conditional entries, and a definition's two fragments; each of `d0` and `d1` once, and the
+// conflict a fragment's own meet writes in that fragment, whatever a later one adds (SPEC §6.3,
+// §7.2, §12.2).
+steps: { for i in 0..1 { ("d${i}"): i } }
+rows:  { for i in 0..1 { ("d${i}"): i } }
+chain: { for i in 0..1 { ("d${i}"): i } } & { for i in 0..1 { ("d${i}"): i + 1 } }
+flag:  { if true { k: 1 } } & { if true { k: 2 } }
+#tag:  { if true { n: 1 } }
+mark:  { if true { k: 1 } } & { k: 2 }

@@ -1,0 +1,2 @@
+badge: #shape & { size: 2 }
+tile:  #shape & { kind: "circle", size: 2 }

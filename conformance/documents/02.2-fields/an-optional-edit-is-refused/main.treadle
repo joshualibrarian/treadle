@@ -1,0 +1,3 @@
+// `?` marks a shape's field optional and `=` replaces a value: written together they are an error
+// (`syntax`) (SPEC §2.2).
+#d: { x?= 1 }

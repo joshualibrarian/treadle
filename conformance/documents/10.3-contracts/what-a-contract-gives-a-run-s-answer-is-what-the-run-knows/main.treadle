@@ -1,0 +1,7 @@
+// A contract gives a run's answer what the run knows: a part that reads another answer is read
+// there, so a range gives `max` nothing and it is missing, and a default gives `start` its value
+// (SPEC §10.3).
+$fx:   { n: #int }
+$site: { max: 1..$fx.n, start: *$fx.n | #int }
+m:     $site.max
+s:     $site.start

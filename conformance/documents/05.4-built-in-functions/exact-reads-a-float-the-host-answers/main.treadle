@@ -1,0 +1,3 @@
+// A float a host answers, made exact: what is computed from it can be an `#int` (SPEC §5.4, §12.6).
+$scale:   { grams: #float }
+quarters: math.floor(math.exact($scale.grams * 4)) & #int

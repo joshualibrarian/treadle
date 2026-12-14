@@ -1,0 +1,21 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 2,
+      "steps": [
+        {
+          "eggs": 3
+        }
+      ]
+    },
+    "waffles": {
+      "serves": 4,
+      "steps": [
+        {
+          "eggs": 5
+        }
+      ]
+    }
+  },
+  "errors": []
+}

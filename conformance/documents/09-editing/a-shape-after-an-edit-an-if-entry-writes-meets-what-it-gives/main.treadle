@@ -1,0 +1,6 @@
+// An edit an `if` entry writes is a step of its field's chain where its literal is: a shape met
+// after it meets the replacement with the data it gives, so `#mug`'s "white" conflicts with "blue"
+// (`conflict`), and an edit after it replaces it (SPEC §7.3, §9).
+#mug: { colour: "white" }
+x:    { if true { colour = "blue" } } & #mug
+y:    { if true { colour = "blue" } } & { colour = "red" }

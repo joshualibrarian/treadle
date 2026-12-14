@@ -1,0 +1,3 @@
+// A range whose low bound lies above its high one admits nothing, and is ⊥ (`out-of-range`) where
+// nothing meets it (SPEC §5.3).
+a: 5..3

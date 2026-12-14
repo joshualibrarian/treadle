@@ -1,0 +1,4 @@
+// A shape's key rule goes on checking its claim in every fragment: the field b adds is typed by it
+// (SPEC §3.3, §4.2).
+#t: { a: #int, _: #string }
+x:  #t & { a: 1 }

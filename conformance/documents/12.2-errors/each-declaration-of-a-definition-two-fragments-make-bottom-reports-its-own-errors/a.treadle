@@ -1,0 +1,4 @@
+// Two fragments' declarations of a definition conflict, and each is still its own place: what is
+// wrong inside one is said there, beside the conflict between them (SPEC §12.2).
+#site: { port: nope }
+#host: { port: { n: 1 & 2 } }

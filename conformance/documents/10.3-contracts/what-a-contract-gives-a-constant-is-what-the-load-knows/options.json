@@ -1,0 +1,40 @@
+{
+  "constants": {
+    "site": {}
+  },
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "n": 5
+        }
+      },
+      "value": {
+        "s": 5,
+        "n": "site"
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.max"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "fx": {
+          "n": 5
+        },
+        "site": {
+          "max": 3,
+          "start": 1
+        }
+      },
+      "value": {
+        "m": 3,
+        "s": 1,
+        "n": "site"
+      }
+    }
+  ]
+}

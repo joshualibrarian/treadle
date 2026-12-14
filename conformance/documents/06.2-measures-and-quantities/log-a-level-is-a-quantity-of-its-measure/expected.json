@@ -1,0 +1,19 @@
+{
+  "value": {
+    "link": {
+      "tx": {
+        "value": 30,
+        "unit": "dBm"
+      },
+      "loss": {
+        "value": 3,
+        "unit": "dB"
+      }
+    },
+    "rx": {
+      "value": 27,
+      "unit": "dBm"
+    }
+  },
+  "errors": []
+}

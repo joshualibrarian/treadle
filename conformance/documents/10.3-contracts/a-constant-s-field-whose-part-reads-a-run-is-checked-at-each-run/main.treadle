@@ -1,0 +1,5 @@
+// A constant's field whose part of the contract reads a run is checked at each run, so what reads
+// it is a formula: `3` is outside `1..2`, and inside `1..5` (SPEC §10.3).
+$fx:   { n: #int }
+$site: { max: 1..$fx.n }
+m:     $site.max

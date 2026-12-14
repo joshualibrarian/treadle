@@ -1,0 +1,2 @@
+list = #cell & { v: 3, next: { v: 4, next: { v: 5 } } }
+tree = #node & { name: "only" }

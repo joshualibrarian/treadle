@@ -1,0 +1,5 @@
+// After a dot, a name that is no identifier is quoted, as a key is, and reads the field it names as
+// a bare name does (SPEC §2.3, §7.4).
+m: { "b-c": { d: 1 }, plain: 2 }
+a: m."b-c".d
+b: m."plain"

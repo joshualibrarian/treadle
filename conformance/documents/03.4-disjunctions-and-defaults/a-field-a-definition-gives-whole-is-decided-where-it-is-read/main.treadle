@@ -1,0 +1,17 @@
+// A claim's field written as a definition reference takes the data the definition gives, and each
+// disjunction of shapes in it is decided as the claim's, at any depth: `y.cook`'s base arm leaves
+// `base` unanswered and drops, so `y.cook` and a read of it are the heat, and `loaf`, a field that
+// is a definition reference whole, and a read through it give the file (SPEC §3.2, §3.4, §3.5).
+#key:    pattern`-?[0-9]+(-[a-z0-9]+)*`
+#heat:   { tool?: #string, setting?: #string, temps?: (#string | [...#string]), side?: ("top" | "bottom") }
+#cook:   (#key | #heat & { turns?: #int } | { base: (#key | #heat), minutes?: #int })
+#recipe: { cook?: #cook, steps?: { photos?: [...(#stored | #file)] } }
+#stored: { hash: #string }
+#file:   { file: #string }
+at(t):   { tool: "oven", setting: "grill", temps: t, side: "top" }
+#twice:  at(["180°C", "220°C"])
+y:       #recipe & { cook: #twice }
+#bread:  #recipe & { steps: { photos: [ { file: "f" } ] } }
+loaf:    #bread
+setting: y.cook.setting
+file:    loaf.steps.photos[0].file

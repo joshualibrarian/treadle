@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 4
+        }
+      },
+      "value": {
+        "total": 10
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 0
+        }
+      },
+      "value": {
+        "total": 0
+      }
+    }
+  ]
+}

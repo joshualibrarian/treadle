@@ -1,0 +1,5 @@
+// A cycle that runs across fragments is said once, at its member first in the bundle's field order,
+// whichever fragment reads it first: `#C` before `#A`, and `y` before `x`, though another fragment
+// writes `y` malformed (SPEC §3.5, §12.2).
+#C: #A
+y:  x.a

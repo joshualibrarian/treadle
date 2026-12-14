@@ -1,0 +1,14 @@
+{
+  "constants": {
+    "s": {
+      "d": {
+        "value": 90,
+        "unit": "s"
+      },
+      "raw": {
+        "value": 90,
+        "unit": "s"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "value": {
+    "later": {
+      "j": 13
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "copied.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "later.c"
+    },
+    {
+      "code": "missing-required",
+      "path": "tray.b"
+    },
+    {
+      "code": "missing-required",
+      "path": "x.k"
+    }
+  ]
+}

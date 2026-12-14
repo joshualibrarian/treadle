@@ -1,0 +1,8 @@
+worker: #worker & {
+  name:   "worker"
+  image:  "registry.example.org/worker:1.4"
+  port:   9090
+  memory: 1GiB
+  cpu:    1core
+  queue:  "uploads"
+}

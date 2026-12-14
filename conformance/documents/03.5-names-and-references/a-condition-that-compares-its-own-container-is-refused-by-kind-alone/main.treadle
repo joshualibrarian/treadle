@@ -1,0 +1,4 @@
+// An `if` whose condition compares its own container refuses it by its kind (`type-mismatch`), and
+// reads none of its fields; the `if` decides nothing, so a lookup of a name it could give is ⊥ with
+// no error of its own (SPEC §3.5, §7.4, §12.2).
+x: { p: y, if x == 1 { y: 1 } }

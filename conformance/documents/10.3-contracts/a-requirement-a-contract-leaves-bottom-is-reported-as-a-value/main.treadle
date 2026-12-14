@@ -1,0 +1,4 @@
+// A field the host's answer lacks is said with what the contract requires, and a requirement ⊥ by
+// its own fault, said where it is written, as `a value` (SPEC §10.3, §12.2).
+$site: { a: #nope }
+y:     $site.a

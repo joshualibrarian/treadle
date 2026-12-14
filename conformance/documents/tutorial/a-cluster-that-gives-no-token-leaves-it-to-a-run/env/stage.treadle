@@ -1,0 +1,2 @@
+// service/env/stage.treadle
+web: { replicas: 2 }

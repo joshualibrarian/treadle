@@ -1,0 +1,5 @@
+// What a shape requires and a claim lacks is missing beside a field the shape refuses, in the claim
+// and inside it (SPEC §12.2).
+#r: { name: #string, home: { city: #string } }
+x:  #r & { nme: "Ada", home: {} }   // nme is refused, and name and home.city are missing
+y:  #r & { home: { cty: "Oslo" } }  // cty is refused, and home.city and name are missing

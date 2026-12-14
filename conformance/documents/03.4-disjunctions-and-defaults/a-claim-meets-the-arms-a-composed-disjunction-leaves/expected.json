@@ -1,0 +1,22 @@
+{
+  "value": {
+    "dish": {
+      "kind": "cook",
+      "how": {
+        "kind": "fry",
+        "note": "hot"
+      }
+    },
+    "plan": {
+      "kind": "rest",
+      "then": {
+        "kind": "rest",
+        "then": {
+          "kind": "mix",
+          "note": "fold"
+        }
+      }
+    }
+  },
+  "errors": []
+}

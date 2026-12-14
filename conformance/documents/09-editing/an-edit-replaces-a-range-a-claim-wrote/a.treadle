@@ -1,0 +1,6 @@
+// A range written in a claim is the claim's, not a shape, so an edit replaces it, at the root as
+// inside a container, and meets only the shapes the value was written against, here #int (SPEC
+// §3.2, §9).
+g: 1..10
+h: #int & 1..10
+s: { g: 1..10 }

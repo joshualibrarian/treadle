@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "v.xk"
+    },
+    {
+      "code": "missing-required",
+      "path": "v.y"
+    },
+    {
+      "code": "missing-required",
+      "path": "x.age"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x.name"
+    }
+  ]
+}

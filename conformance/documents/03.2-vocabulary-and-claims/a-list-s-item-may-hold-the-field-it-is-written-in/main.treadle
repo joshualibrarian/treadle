@@ -1,0 +1,6 @@
+// A shape may describe itself through a list's items or tail, however they are written, its own
+// field included, as through a field: what it holds is read where it is wanted, and is no cycle
+// (SPEC §3.2).
+#a:    { l?: [...l], m?: [m], n?: { k?: n } }
+#tree: { kids?: [...#tree & {}] }
+x:     #tree & { kids: [{}, { kids: [] }] }

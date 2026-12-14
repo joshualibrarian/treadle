@@ -1,0 +1,5 @@
+// No arm admits the claim: one refuses a field below its top, the other has no such field, and each
+// is told by the field (SPEC §3.4).
+#a: { w: { p: 1 } }
+#b: { v: 1 }
+x:  (#a | #b) & { w: { p: 2 } }

@@ -1,0 +1,3 @@
+// `each` iterates a struct, a sequence, a list or a range: a number is an error (`type-mismatch`)
+// (SPEC §7.2).
+p: [each k in 7: k]

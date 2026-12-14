@@ -1,0 +1,2 @@
+// A facet stamps any value, not only text: a number varies by locale too (SPEC §6.3).
+fontSize: 16

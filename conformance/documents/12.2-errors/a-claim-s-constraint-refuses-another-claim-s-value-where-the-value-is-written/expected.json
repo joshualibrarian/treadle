@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "pattern-mismatch",
+      "path": "code"
+    },
+    {
+      "code": "conflict",
+      "path": "rack"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "size"
+    },
+    {
+      "code": "pattern-mismatch",
+      "path": "tag"
+    },
+    {
+      "code": "conflict",
+      "path": "tray"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "width"
+    }
+  ]
+}

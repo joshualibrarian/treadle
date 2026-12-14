@@ -1,0 +1,3 @@
+// A pattern past `patternProgram` is refused where it is written, and the load goes on (SPEC §11).
+p: pattern`a{1,50000}`
+c: "x" & 1

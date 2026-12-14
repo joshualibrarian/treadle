@@ -1,0 +1,3 @@
+// Interpolation writes a whole float without its point, and in full: never in exponent form
+// (SPEC §2.5).
+a: "${100000000000000000000.0}"

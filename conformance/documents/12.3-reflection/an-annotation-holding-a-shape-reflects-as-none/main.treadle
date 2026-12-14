@@ -1,0 +1,4 @@
+// An annotation whose value is a shape has no value to give, and reflects as none, a declaration
+// among them, whatever default it holds (SPEC §4.4, §12.3).
+#d1:   { t: #int, @n: #label }
+#card: { @label?: { full: #string, size: *2 | 3 } }

@@ -1,0 +1,42 @@
+{
+  "value": {
+    "wrapped": {
+      "size": 3,
+      "sealed": true
+    },
+    "held": {
+      "heat": 2
+    },
+    "flat": {
+      "sealed": true,
+      "size": 3
+    },
+    "named": {
+      "sealed": true,
+      "size": 3
+    },
+    "split": {
+      "sealed": true,
+      "size": 3
+    },
+    "baked": {
+      "rack": {
+        "level": 1
+      },
+      "heat": 2
+    },
+    "heated": {
+      "rack": {
+        "level": 1
+      },
+      "heat": 2
+    },
+    "oven": {
+      "rack": {
+        "level": 1
+      },
+      "heat": 2
+    }
+  },
+  "errors": []
+}

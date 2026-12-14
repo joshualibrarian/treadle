@@ -1,0 +1,71 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "unknown-unit",
+      "path": "w"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "x"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "y"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "z"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~heat.blaze"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~pace"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "~pace"
+    },
+    {
+      "code": "unknown-name",
+      "path": "~stack.crate"
+    }
+  ],
+  "reflect": {
+    "axes": [
+      {
+        "axis": "heat",
+        "kind": "measure",
+        "dimension": {
+          "heat": 1
+        },
+        "derived": false,
+        "base": null,
+        "units": []
+      },
+      {
+        "axis": "stack",
+        "kind": "measure",
+        "dimension": {
+          "stack": 1
+        },
+        "derived": false,
+        "base": null,
+        "units": []
+      },
+      {
+        "axis": "pace",
+        "kind": "measure",
+        "dimension": {
+          "pace": 1
+        },
+        "derived": false,
+        "base": null,
+        "units": []
+      }
+    ]
+  }
+}

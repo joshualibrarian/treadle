@@ -1,0 +1,13 @@
+# Text is checked out as it is committed, with LF line ends: a runner that reads patterns.tsv line
+# by line must not find a carriage return on the end of every subject.
+* text=auto eol=lf
+
+# Conformance cases whose bytes are the point: a byte-order mark, a lone carriage return, CRLF line
+# ends. A checkout must not rewrite them.
+conformance/documents/02.1-source-text/a-byte-order-mark-at-an-interpolation-s-start-is-unexpected/** -text
+conformance/documents/02.1-source-text/a-byte-order-mark-at-the-start-is-ignored/** -text
+conformance/documents/02.1-source-text/a-byte-order-mark-past-the-start-is-refused/** -text
+conformance/documents/02.1-source-text/a-lone-carriage-return-ends-no-line/** -text
+conformance/documents/02.1-source-text/crlf-ends-a-line/** -text
+conformance/documents/02.5-literals/a-lone-carriage-return-in-a-multiline-string-is-its-text/** -text
+conformance/documents/02.5-literals/a-multiline-string-reads-crlf-as-a-line-end/** -text

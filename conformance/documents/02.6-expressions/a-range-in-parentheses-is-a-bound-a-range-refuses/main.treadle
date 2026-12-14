@@ -1,0 +1,4 @@
+// A range in parentheses is one operand, so `..` after it chains nothing: it makes a range whose
+// low bound is a range, which a range refuses, as it refuses any bound but a number, a quantity or
+// an instant (SPEC §2.6, §5.3, Appendix A).
+x: (1..2)..3

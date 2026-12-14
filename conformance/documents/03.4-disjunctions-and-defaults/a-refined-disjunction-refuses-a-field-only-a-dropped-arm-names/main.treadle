@@ -1,0 +1,4 @@
+// A disjunction refined to one arm refuses a field only a dropped arm names (SPEC §3.4, §4.2).
+#a:  { k: "x", v?: #int } | { k: "y", w?: #int }
+#ax: #a & { k: "x" }
+w:   #ax & { w: 1 }

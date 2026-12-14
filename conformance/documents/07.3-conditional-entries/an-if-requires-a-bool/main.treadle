@@ -1,0 +1,2 @@
+// Treadle has no truthiness: a number as an `if`'s condition is ⊥ (`type-mismatch`) (SPEC §7.3).
+if 3 { a: 1 }

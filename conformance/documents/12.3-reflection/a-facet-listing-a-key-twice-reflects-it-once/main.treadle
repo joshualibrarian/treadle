@@ -1,0 +1,3 @@
+// A facet listing a key twice is an error (`bad-axis`), declared with the keys that are valid, each
+// once (SPEC §6.3, §12.3).
+~mood: ["calm", "calm", "glad"]

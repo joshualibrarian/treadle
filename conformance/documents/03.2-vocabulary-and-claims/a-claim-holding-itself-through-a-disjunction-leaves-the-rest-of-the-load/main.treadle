@@ -1,0 +1,6 @@
+// A claim whose arm holds the claim itself is ⊥ (`reference-cycle`), and one met with an arm that
+// holds a ⊥ is ⊥ by that arm, whatever its other arm holds; nothing else is: the rest of the load
+// keeps its values, and a budget stops nothing (SPEC §3.2, §11, §12.2).
+kept: "yes"
+y: { v: 1, gift: y & {} } | { w: 1 }
+z: ({ v: 1 } | { gift: 1 & "a" }) & { gift: z & {} }

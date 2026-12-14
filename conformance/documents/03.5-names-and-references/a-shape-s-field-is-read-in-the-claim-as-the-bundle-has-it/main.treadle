@@ -1,0 +1,11 @@
+// A shape's fields are read in each claim it is met into, however it is reached, in the claim as
+// the bundle has it: every operand, each fragment's and each value met in, one container — whether
+// the shape was met with a value, through a function, or in an arm (SPEC §3.5).
+#rect:   { width: #int, height?: #int, area?: width * height }
+#square: { side: #int }
+f(a): #rect & a
+c:       { width: 3 }
+door:    #rect & c
+tile:    c & #rect & { height: 2 }
+pane:    f({ width: 3 }) & { height: 2 }
+gate:    (#rect | #square) & { width: 4 }

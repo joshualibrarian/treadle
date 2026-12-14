@@ -1,0 +1,4 @@
+#nest:  #int | [...#nest]
+n:      #nest & [[], [[]]]
+#chain: { next?: #chain } | { next?: #chain | null }
+c:      #chain & { next: { next: null } }

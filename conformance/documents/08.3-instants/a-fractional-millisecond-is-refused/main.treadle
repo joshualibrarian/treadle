@@ -1,0 +1,4 @@
+// An instant counts whole milliseconds: a duration that is not a whole number of them moves none,
+// and is ⊥ (`type-mismatch`), not rounded (SPEC §8.3).
+start: instant`2026-01-01T00:00:00Z`
+later: start + 1ms / 3

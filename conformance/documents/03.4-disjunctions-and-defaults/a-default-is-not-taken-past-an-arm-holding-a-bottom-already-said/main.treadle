@@ -1,0 +1,7 @@
+// An arm that holds a ⊥ already said refutes nothing, so its disjunction is ⊥ where a claim reads
+// it, default or not, through the shape that gives it and every arm of the claim's other shape:
+// `z` is left out, and the conflict is said once, in `#C` (SPEC §3.4, §12.1, §12.2).
+#C: { b: "s" & {} } | *{}
+#B: { a: #int } | { a?: *"s" | true }
+#A: { c: #C }
+z:  #A & #B & {}

@@ -1,0 +1,22 @@
+// A doc comment may come before an entry of any kind (SPEC §2.1).
+/// a definition
+#order: {
+  gift?: #bool
+  note?: #string
+  /// a key rule
+  pattern`x-.*`: #string
+  /// a conditional requirement
+  ?gift: { note: #string }
+}
+/// a function
+double(x): x * 2
+/// a comprehension
+for v in [1] { ("g${v}"): v }
+/// a conditional entry
+if true { h: 1 }
+/// an axis
+~proportion: { part: 1 }
+/// a contract
+$site: { port?: #int }
+/// a field
+z: double(2)

@@ -1,0 +1,28 @@
+{
+  "value": {
+    "plan": {
+      "kind": "rest",
+      "then": {
+        "kind": "mix",
+        "note": "fold",
+        "time": 2
+      },
+      "note": "cover"
+    },
+    "prep": {
+      "kind": "rest",
+      "then": {
+        "kind": "rest",
+        "then": {
+          "kind": "mix",
+          "note": "stir"
+        }
+      }
+    },
+    "menu": {
+      "name": "pancakes",
+      "note": "sweet"
+    }
+  },
+  "errors": []
+}

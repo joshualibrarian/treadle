@@ -1,0 +1,4 @@
+// A bracket opens a sequence when its first entry is keyed, and a key's colon is on its own line:
+// after a line break it keys nothing, so the bracket opens a list (SPEC §2.4).
+x: [ a
+  : 1 ]

@@ -1,0 +1,12 @@
+{
+  "value": {
+    "pancakes": {
+      "name": "Pancakes",
+      "prep": {
+        "value": 5,
+        "unit": "min"
+      }
+    }
+  },
+  "errors": []
+}

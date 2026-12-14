@@ -1,0 +1,4 @@
+// A field named as an oracle is the document's own: it neither meets the host's answer nor hides it,
+// and `$version` reads the host's (SPEC §2.3, §10.2).
+version: 3
+host:    $version

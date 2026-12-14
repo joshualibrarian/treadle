@@ -1,0 +1,28 @@
+{
+  "value": {
+    "door": {
+      "width": 3,
+      "height": 2,
+      "area": 6
+    },
+    "gate": {
+      "width": 4,
+      "height": 2,
+      "area": 8
+    },
+    "c": {
+      "width": 3
+    },
+    "tile": {
+      "width": 3,
+      "height": 2,
+      "area": 6
+    },
+    "pane": {
+      "width": 3,
+      "height": 2,
+      "area": 6
+    }
+  },
+  "errors": []
+}

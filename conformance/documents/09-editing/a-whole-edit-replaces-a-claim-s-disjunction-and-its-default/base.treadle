@@ -1,0 +1,9 @@
+// A whole edit replaces every claim before it, a claim's disjunction whole, its default with it,
+// so the edit's own default decides, and what reads the field reads the replacement (SPEC §3.4,
+// §9).
+#mild:  { heat: { level: 1 }, spoons: 0 }
+#hot:   { heat: { note: "hot" }, spoons: 1 }
+#plain: { heat: { level: 0 }, spoons: 0 }
+sauce:  (*#mild | #hot | #plain) & {}
+taste:  sauce.heat & { k: 5 }
+dip:    (*#mild | #hot | #plain) & {}

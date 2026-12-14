@@ -1,0 +1,10 @@
+// A definition's field two fragments write is read anew in each container the definition is met
+// into whole: every fragment's operand of it, not only the first's, where any of them reads a
+// name — in `pancakes`, which writes nothing of `batter`, in `waffles`, which writes it too, and in
+// `loaf`, whose later fragment is the one that reads (SPEC §3.5).
+serves:   4
+#recipe:  { batter: { eggs: serves, flour?: _, milk?: _ } }
+pancakes: #recipe & {}
+waffles:  #recipe & { batter: { milk: "whole" } }
+#bread:   { dough: { flour: "rye", water?: _ } }
+loaf:     #bread & {}

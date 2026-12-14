@@ -1,0 +1,3 @@
+// `..hi` is a range, and a range is no operand of an operator that binds tighter than `..`, as
+// `*` does: `n * ..5` is an error (`syntax`) (SPEC §2.6, Appendix A).
+a: n * ..5

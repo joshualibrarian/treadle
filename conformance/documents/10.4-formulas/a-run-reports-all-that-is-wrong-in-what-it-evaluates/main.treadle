@@ -1,0 +1,5 @@
+// A run evaluates the whole chain a formula depends on, and reports all that is wrong in what it
+// evaluates: a conflict, and a field a closed shape refuses (SPEC §10.4, §12.2).
+#s: { b: #int }
+r:  $device.now > instant`2000-01-01T00:00:00Z` ? { a: 1 & 2, b: 3 } : { b: 0 }
+q:  $device.now > instant`2000-01-01T00:00:00Z` ? #s & { b: 1, c: 2 } : #s & { b: 0 }

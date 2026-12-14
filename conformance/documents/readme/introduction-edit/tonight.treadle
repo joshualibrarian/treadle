@@ -1,0 +1,4 @@
+// The README's "Introduction", with party.treadle, whose edit replaces `cook`, and so `total`,
+// which reads it (SPEC §9).
+// tonight.treadle — three at the table
+tonight: pancakes.scaled(3)

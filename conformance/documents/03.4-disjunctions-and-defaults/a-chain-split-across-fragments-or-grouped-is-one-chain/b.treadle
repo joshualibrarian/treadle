@@ -1,0 +1,6 @@
+#shelf: { a?: 2 }
+tag:    #lab
+badge:  { colour: "red" }
+logo:   (#circle | #square) & { side: 4 }
+shelf:  #shelf
+post:   #lab & { side: 1, label: "a" }

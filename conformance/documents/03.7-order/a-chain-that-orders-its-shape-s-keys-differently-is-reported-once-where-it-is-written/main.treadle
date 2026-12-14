@@ -1,0 +1,2 @@
+#steps: [ mix?: #int, fry?: #int, _: #int ]
+steps:  #steps & [ fry: 1, mix: 2 ]

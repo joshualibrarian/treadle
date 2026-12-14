@@ -1,0 +1,36 @@
+// A kind of unit the base does not have: a paladin is checked against the closed `#unit` and `#healer` together, so it may say `heals` and `every`.
+#healer: #unit & { heals: #int & 1..99, every: ~duration & 1s..30s }
+
+items: {
+  hammer: #weapon & {
+    name:     { en: "War hammer", es: "Martillo de guerra" }
+    cost:     80
+    damage:   30
+    cooldown: 2s
+    range:    2m
+  }
+}
+
+units: {
+  paladin: #healer & {
+    name:     { en: "Paladin", es: "Paladín" }
+    cost:     150
+    health:   200
+    armour:   4
+    training: 15s
+    weapon:   items.hammer
+    heals:    12
+    every:    3s
+  }
+}
+
+// A mod is one file, so it gives each difficulty's value by its key.
+enemies: {
+  skeleton: {
+    name:   { en: "Skeleton", es: "Esqueleto" }
+    armour: 1
+    speed:  2m/s
+    health: { easy: 25, normal: 35, hard: 50 }
+    bounty: { easy: 5, normal: 4, hard: 3 }
+  }
+}

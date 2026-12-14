@@ -1,0 +1,4 @@
+// A sum in a definition over a field the definition leaves open gives each claim the sum its own
+// fields come to (SPEC §7.5, §3.5).
+#totalled: { n: #int, parts: [#int, #int], upTo: math.sum(1..n), both: math.sum(parts) }
+three:     #totalled & { n: 3, parts: [4, 5] }

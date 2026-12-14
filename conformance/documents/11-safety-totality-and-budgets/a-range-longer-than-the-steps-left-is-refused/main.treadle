@@ -1,0 +1,3 @@
+// A comprehension over a range longer than the steps that remain is refused before it starts,
+// naming no fragment (SPEC §11).
+a: { for i in 0..10000000 {} }

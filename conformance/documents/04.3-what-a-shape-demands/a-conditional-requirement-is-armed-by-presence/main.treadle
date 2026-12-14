@@ -1,0 +1,4 @@
+// A conditional requirement is armed by presence, not truth: `gift: false` is present, so a message
+// is required (SPEC §4.3).
+#order: { gift?: _, message?: #string, ?gift: { message: #string } }
+x:      #order & { gift: false }

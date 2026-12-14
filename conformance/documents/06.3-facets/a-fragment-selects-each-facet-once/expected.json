@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflicting-stamp",
+      "path": "~locale"
+    },
+    {
+      "code": "conflicting-stamp",
+      "path": "~size"
+    }
+  ]
+}

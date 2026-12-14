@@ -1,0 +1,3 @@
+// The standard library's fragments are not the document's, so the document's own may be named
+// `types` and `math` as well, each a fragment of its own (SPEC §12.5).
+serves: 4

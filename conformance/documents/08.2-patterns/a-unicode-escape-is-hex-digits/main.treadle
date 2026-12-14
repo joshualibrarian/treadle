@@ -1,0 +1,6 @@
+// A pattern's `\u{…}` holds hex digits and its closing brace, and anything else there is
+// ⊥ (`pattern-syntax`) (SPEC §8.2).
+a: pattern`\u{-1}`
+b: pattern`\u{+41}`
+c: pattern`\u{41`
+d: pattern`\u{41 a}`

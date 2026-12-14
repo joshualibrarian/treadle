@@ -1,0 +1,14 @@
+// A definition's literals composed into one field are one container, read anew as one in each
+// container the definition is met into, though the claim writes nothing of the field: `milk` finds
+// the `eggs` its sibling literal writes — composed with `&` in one fragment (`#r`), or written by
+// another fragment (`#s`) — and two literals met with a shape find what the shape gives (`#t`),
+// in a claim too, whatever another fragment makes of it (`pan`) (SPEC §3.5).
+#r:     { serves: #int, batter: { eggs: serves, milk?: _ } & { milk: eggs * 100 } }
+p:      #r & { serves: 3 }
+#s:     { serves: #int, batter: { eggs: serves, milk?: _ } }
+q:      #s & { serves: 2 }
+#badge: { wrap?: #string, tag?: #string }
+#t:     #badge & { tag?: "in ${wrap}" } & { tag?: "in ${wrap}" }
+t:      #t & { wrap: "gold" }
+#tray:  { cups: 6, rows: #int }
+pan:    ({ rows: cups }) & (#tray & { rows: cups })

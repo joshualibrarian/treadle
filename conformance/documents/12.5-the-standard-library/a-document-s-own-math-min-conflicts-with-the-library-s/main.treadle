@@ -1,0 +1,3 @@
+// A function meets only itself, so a document's own `math.min` beside the library's is ⊥
+// (`conflict`) (SPEC §7.1, §12.5).
+math: { min(a, b): a }

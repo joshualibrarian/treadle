@@ -1,0 +1,17 @@
+{
+  "value": {
+    "d": {
+      "radius": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "b"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "c"
+    }
+  ]
+}

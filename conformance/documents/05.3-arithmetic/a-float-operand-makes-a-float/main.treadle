@@ -1,0 +1,3 @@
+// Arithmetic on exact numbers is exact, and with a float operand is a float (SPEC §5.3).
+exact:   2 + 1/3
+inexact: 2.0 + 1/3

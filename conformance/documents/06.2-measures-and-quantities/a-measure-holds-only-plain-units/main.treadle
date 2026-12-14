@@ -1,0 +1,6 @@
+// A measure's struct holds only units, each a plain field: an optional field, an edit, a key rule
+// or a definition there is an error (`bad-axis`) (SPEC §6.2).
+~a: { u?: 1 }
+~b: { u = 1 }
+~c: { w: 1, _: #int }
+~d: { z: 1, #x: 1 }

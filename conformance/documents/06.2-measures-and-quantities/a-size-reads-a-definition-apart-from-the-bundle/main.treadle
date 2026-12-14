@@ -1,0 +1,6 @@
+// A unit's size reads `#thousand` before anything is stamped, for its value alone; the bundle
+// reads it with its annotations stamped, so the two translations of its name do not conflict
+// (SPEC §4.4, §6.2, §6.3).
+#thousand: 1000
+~count:    { one: 1, k: #thousand }
+n:         2k

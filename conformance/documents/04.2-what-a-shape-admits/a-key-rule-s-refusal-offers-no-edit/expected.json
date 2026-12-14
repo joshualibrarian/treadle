@@ -1,0 +1,17 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "box.colour"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "rack.a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "rack.c"
+    }
+  ]
+}

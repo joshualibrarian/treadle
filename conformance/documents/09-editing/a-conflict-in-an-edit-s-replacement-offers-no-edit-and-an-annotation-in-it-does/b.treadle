@@ -1,0 +1,5 @@
+first  = #order & { gift: true, label: "Grace" }
+second = #tin & { size: 2 }
+third  = { inner: #tin & { size: 2 } }
+mark   = 2 & { @name: "y" }
+box:     { mark = 2 & { @name: "y" } }

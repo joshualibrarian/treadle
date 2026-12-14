@@ -1,0 +1,5 @@
+pantry: { flour: "all-purpose flour", sugar: "granulated sugar", oil: "vegetable oil" }
+
+muffins: {
+  steps: [ bake: { text: "Bake at ${0°F + (oven - 0°F)} until golden." } ]
+}

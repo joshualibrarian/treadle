@@ -1,0 +1,4 @@
+// A field that holds a definition with a default exports the default, at any depth (SPEC §12.1).
+#heat: "mild" | *"medium" | "hot"
+curry: #heat
+dish:  { sauce: #heat }

@@ -1,0 +1,5 @@
+// An arm that holds the claim it is an arm of, deeper than its own field, is a cycle at the field
+// that holds it, and the disjunction holding it is ⊥; the rest of the bundle loads (SPEC §3.2,
+// §3.4, §12.2).
+kept: "yes"
+y:    { v: 1, gift: { inner: y & { q: v } } } | { w: 1 }

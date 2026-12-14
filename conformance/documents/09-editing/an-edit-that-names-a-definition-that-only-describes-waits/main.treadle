@@ -1,0 +1,6 @@
+// An edit whose replacement names a definition that only describes replaces the field with it,
+// which waits as a type does: neither `a` nor `b` is missing `c`, whether or not the literal it
+// replaced reads `c`, and neither is exported (SPEC §3.2, §9).
+#pair: { c: _ }
+a:     { d: c }
+b:     { e: 1 }

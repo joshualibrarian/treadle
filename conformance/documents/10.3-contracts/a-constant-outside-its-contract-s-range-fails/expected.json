@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "$rack.max"
+    },
+    {
+      "code": "out-of-range",
+      "path": "$site.port"
+    }
+  ]
+}

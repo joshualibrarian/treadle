@@ -1,0 +1,3 @@
+// A malformed entry reports its first error alone: a lone `"` is an unterminated string, and its
+// entry reports nothing more (SPEC §12.2).
+"

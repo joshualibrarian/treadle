@@ -1,0 +1,5 @@
+// A field that reads another reported missing is ⊥ and reports nothing of its own: `k?` is optional
+// and left unfilled, so `v` is reported missing, and `w`, which reads `v`, reports nothing
+// (SPEC §3.5).
+#d: { k?: #int, v: k * 2, w: v + 1 }
+x:  #d & {}

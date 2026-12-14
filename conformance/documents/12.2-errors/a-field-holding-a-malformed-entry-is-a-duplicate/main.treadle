@@ -1,0 +1,4 @@
+// A field whose value holds a malformed entry is not itself malformed, and is a duplicate as any
+// field is (SPEC §2.2, §12.2).
+pan: { mix: 1 2 }
+pan: { stir: 2 }

@@ -1,0 +1,27 @@
+{
+  "value": {
+    "pancakes": {
+      "steps": [
+        {
+          "minutes": 1,
+          "seconds": 60
+        },
+        {
+          "minutes": 3,
+          "seconds": 180
+        }
+      ],
+      "rests": [
+        {
+          "minutes": 5,
+          "seconds": 300
+        }
+      ],
+      "prep1": {
+        "minutes": 2,
+        "seconds": 120
+      }
+    }
+  },
+  "errors": []
+}

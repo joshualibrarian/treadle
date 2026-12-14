@@ -1,0 +1,500 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "run": {
+          "guests": 8
+        }
+      },
+      "value": {
+        "id": "pancakes",
+        "cue": "pan-hot",
+        "crowd": true,
+        "batter": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "cups": 2
+          },
+          "label": {
+            "full": {
+              "en": "Batter",
+              "es": "Masa"
+            },
+            "abbrev": {
+              "en": "B",
+              "es": "M"
+            },
+            "icon": "🥣"
+          }
+        },
+        "toppings": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "bowls": 3
+          },
+          "label": {
+            "full": {
+              "en": "Toppings",
+              "es": "Coberturas"
+            }
+          },
+          "items": {
+            "berries": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "en": "Berries",
+                  "es": "Bayas"
+                },
+                "abbrev": {
+                  "en": "Ber",
+                  "es": "Ba"
+                }
+              }
+            },
+            "syrup": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "es": "Jarabe",
+                  "en": "Syrup"
+                },
+                "abbrev": {
+                  "en": "Syr",
+                  "es": "Ja"
+                }
+              }
+            },
+            "lemon": {
+              "tag": "topping",
+              "label": {
+                "abbrev": {
+                  "es": "Li",
+                  "en": "Lem"
+                },
+                "full": {
+                  "en": "Lemon",
+                  "es": "Limón"
+                }
+              }
+            }
+          }
+        },
+        "stack": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "count": 24
+          }
+        },
+        "method": {
+          "mix": {
+            "tag": "method",
+            "minutes": 5,
+            "label": {
+              "full": {
+                "en": "Mix",
+                "es": "Mezclar"
+              }
+            }
+          },
+          "rest": {
+            "tag": "method",
+            "minutes": 20,
+            "label": {
+              "full": {
+                "en": "Rest",
+                "es": "Reposar"
+              }
+            }
+          },
+          "fry": {
+            "tag": "method",
+            "minutes": 15,
+            "label": {
+              "full": {
+                "en": "Fry",
+                "es": "Freír"
+              }
+            }
+          }
+        },
+        "heading": "pancakes for 8"
+      }
+    },
+    {
+      "answers": {
+        "run": {
+          "guests": 3
+        }
+      },
+      "value": {
+        "id": "pancakes",
+        "cue": "pan-hot",
+        "crowd": false,
+        "batter": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "cups": 2
+          },
+          "label": {
+            "full": {
+              "en": "Batter",
+              "es": "Masa"
+            },
+            "abbrev": {
+              "en": "B",
+              "es": "M"
+            },
+            "icon": "🥣"
+          }
+        },
+        "toppings": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "bowls": 3
+          },
+          "label": {
+            "full": {
+              "en": "Toppings",
+              "es": "Coberturas"
+            }
+          },
+          "items": {
+            "berries": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "en": "Berries",
+                  "es": "Bayas"
+                },
+                "abbrev": {
+                  "en": "Ber",
+                  "es": "Ba"
+                }
+              }
+            },
+            "syrup": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "es": "Jarabe",
+                  "en": "Syrup"
+                },
+                "abbrev": {
+                  "en": "Syr",
+                  "es": "Ja"
+                }
+              }
+            },
+            "lemon": {
+              "tag": "topping",
+              "label": {
+                "abbrev": {
+                  "es": "Li",
+                  "en": "Lem"
+                },
+                "full": {
+                  "en": "Lemon",
+                  "es": "Limón"
+                }
+              }
+            }
+          }
+        },
+        "stack": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "count": 12
+          }
+        },
+        "method": {
+          "mix": {
+            "tag": "method",
+            "minutes": 5,
+            "label": {
+              "full": {
+                "en": "Mix",
+                "es": "Mezclar"
+              }
+            }
+          },
+          "rest": {
+            "tag": "method",
+            "minutes": 10,
+            "label": {
+              "full": {
+                "en": "Rest",
+                "es": "Reposar"
+              }
+            }
+          },
+          "fry": {
+            "tag": "method",
+            "minutes": 15,
+            "label": {
+              "full": {
+                "en": "Fry",
+                "es": "Freír"
+              }
+            }
+          }
+        },
+        "heading": "pancakes for 3"
+      }
+    },
+    {
+      "answers": {
+        "run": {
+          "guests": 22
+        }
+      },
+      "value": {
+        "id": "pancakes",
+        "cue": "pan-hot",
+        "crowd": true,
+        "batter": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "cups": 2
+          },
+          "label": {
+            "full": {
+              "en": "Batter",
+              "es": "Masa"
+            },
+            "abbrev": {
+              "en": "B",
+              "es": "M"
+            },
+            "icon": "🥣"
+          }
+        },
+        "toppings": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "bowls": 3
+          },
+          "label": {
+            "full": {
+              "en": "Toppings",
+              "es": "Coberturas"
+            }
+          },
+          "items": {
+            "berries": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "en": "Berries",
+                  "es": "Bayas"
+                },
+                "abbrev": {
+                  "en": "Ber",
+                  "es": "Ba"
+                }
+              }
+            },
+            "syrup": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "es": "Jarabe",
+                  "en": "Syrup"
+                },
+                "abbrev": {
+                  "en": "Syr",
+                  "es": "Ja"
+                }
+              }
+            },
+            "lemon": {
+              "tag": "topping",
+              "label": {
+                "abbrev": {
+                  "es": "Li",
+                  "en": "Lem"
+                },
+                "full": {
+                  "en": "Lemon",
+                  "es": "Limón"
+                }
+              }
+            }
+          }
+        },
+        "stack": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "count": 24
+          }
+        },
+        "method": {
+          "mix": {
+            "tag": "method",
+            "minutes": 5,
+            "label": {
+              "full": {
+                "en": "Mix",
+                "es": "Mezclar"
+              }
+            }
+          },
+          "rest": {
+            "tag": "method",
+            "minutes": 20,
+            "label": {
+              "full": {
+                "en": "Rest",
+                "es": "Reposar"
+              }
+            }
+          },
+          "fry": {
+            "tag": "method",
+            "minutes": 15,
+            "label": {
+              "full": {
+                "en": "Fry",
+                "es": "Freír"
+              }
+            }
+          }
+        },
+        "heading": "pancakes for 22"
+      }
+    },
+    {
+      "answers": {
+        "run": {
+          "guests": 4
+        }
+      },
+      "value": {
+        "id": "pancakes",
+        "cue": "pan-hot",
+        "crowd": false,
+        "batter": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "cups": 2
+          },
+          "label": {
+            "full": {
+              "en": "Batter",
+              "es": "Masa"
+            },
+            "abbrev": {
+              "en": "B",
+              "es": "M"
+            },
+            "icon": "🥣"
+          }
+        },
+        "toppings": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "bowls": 3
+          },
+          "label": {
+            "full": {
+              "en": "Toppings",
+              "es": "Coberturas"
+            }
+          },
+          "items": {
+            "berries": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "en": "Berries",
+                  "es": "Bayas"
+                },
+                "abbrev": {
+                  "en": "Ber",
+                  "es": "Ba"
+                }
+              }
+            },
+            "syrup": {
+              "tag": "topping",
+              "label": {
+                "full": {
+                  "es": "Jarabe",
+                  "en": "Syrup"
+                },
+                "abbrev": {
+                  "en": "Syr",
+                  "es": "Ja"
+                }
+              }
+            },
+            "lemon": {
+              "tag": "topping",
+              "label": {
+                "abbrev": {
+                  "es": "Li",
+                  "en": "Lem"
+                },
+                "full": {
+                  "en": "Lemon",
+                  "es": "Limón"
+                }
+              }
+            }
+          }
+        },
+        "stack": {
+          "tag": true,
+          "start": "pan-hot",
+          "makes": {
+            "count": 12
+          }
+        },
+        "method": {
+          "mix": {
+            "tag": "method",
+            "minutes": 5,
+            "label": {
+              "full": {
+                "en": "Mix",
+                "es": "Mezclar"
+              }
+            }
+          },
+          "rest": {
+            "tag": "method",
+            "minutes": 10,
+            "label": {
+              "full": {
+                "en": "Rest",
+                "es": "Reposar"
+              }
+            }
+          },
+          "fry": {
+            "tag": "method",
+            "minutes": 15,
+            "label": {
+              "full": {
+                "en": "Fry",
+                "es": "Freír"
+              }
+            }
+          }
+        },
+        "heading": "pancakes for 4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// Declarations of one sequence definition in three fragments compose however they are written: `a`
+// and `b` each add an entry the other lacks, and `c` orders the two, so `#steps` is ordered and
+// `y` holds its entries in that order (SPEC §2.7, §3.7).
+#steps: [mix: "s"]
+y:      #steps & [bake: 10, mix: "s"]

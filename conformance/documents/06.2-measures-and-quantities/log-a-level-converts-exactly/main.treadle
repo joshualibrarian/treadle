@@ -1,0 +1,7 @@
+// A level is a reference raised by tenfolds: 30 dB above 1 mW, at 10 dB a tenfold, is 1 W exactly
+// (SPEC §6.2).
+a: 30dBm & 1W
+b: 1W & 30dBm
+c: 0dBW & 30dBm
+d: -10dBm == 1mW / 10
+e: 20dBV & 10V

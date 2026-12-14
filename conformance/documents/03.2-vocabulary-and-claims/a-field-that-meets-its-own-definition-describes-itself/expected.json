@@ -1,0 +1,59 @@
+{
+  "value": {
+    "plan": {
+      "note": "mix",
+      "then": {
+        "note": "fry",
+        "done": true,
+        "time": 5
+      },
+      "done": true
+    },
+    "cake": {
+      "inner": {
+        "size": 2
+      },
+      "size": 1
+    },
+    "tree": {
+      "left": {
+        "leaf": 1
+      },
+      "right": {
+        "left": {
+          "leaf": 2
+        },
+        "note": "deep"
+      }
+    },
+    "menu": {
+      "course": "soup",
+      "more": [
+        {
+          "course": "bread",
+          "note": "warm"
+        },
+        {
+          "more": []
+        }
+      ]
+    },
+    "plate": {
+      "name": "main",
+      "sides": [
+        {
+          "name": "rice"
+        },
+        {
+          "sides": [
+            {},
+            {
+              "name": "peas"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "errors": []
+}

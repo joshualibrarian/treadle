@@ -1,0 +1,13 @@
+#menu: [1]
+size:  4
+size:  3
+count: count.a
+tray:  { v: v }
+#keys: { pattern`(`: #int }
+bake:  { rows: cups }
+bake:  { cups: 6 }
+p:     [mix: 1]
+q:     { a: { a: { b = a } } }
+#B:    { c: v }
+z=     { k: c }
+#R:    [a: {}]

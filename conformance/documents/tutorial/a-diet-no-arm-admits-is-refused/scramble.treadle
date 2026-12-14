@@ -1,0 +1,13 @@
+// kitchen/scramble.treadle
+scramble: #recipe & #vegan & {
+  name:        "Tofu scramble"
+  serves:      2
+  ingredients: [ tofu: 300, oil: 1, turmeric: 1, spinach: 100 ]
+  steps: [
+    crumble: { text: "Crumble the tofu with your fingers." }
+    fry:     { text: "Fry it in the oil with the turmeric.", time: 8 }
+    wilt:    { text: "Stir in the spinach until it wilts.", time: 2 }
+  ]
+  prep: 5
+  cook: 10
+}

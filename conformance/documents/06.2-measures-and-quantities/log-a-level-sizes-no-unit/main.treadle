@@ -1,0 +1,3 @@
+// A unit is sized by an amount, and a level is a point: a level sizes no unit, and is an error
+// (`bad-axis`) (SPEC §6.2).
+~proportion: { part: 1, dBpart: { ref: 1part, decade: 10dB }, bad: 30dBpart }

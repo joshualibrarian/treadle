@@ -1,0 +1,3 @@
+// Each operand reports what is wrong in it: a list ⊥ inside reports its item, and its meet with a
+// struct another fragment writes is a conflict too (SPEC §12.2).
+ratio: [math.ln(-1)]

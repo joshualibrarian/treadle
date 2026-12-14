@@ -1,0 +1,3 @@
+// A disjunction whose arms are claims' structs is a claim, wherever it is written: met with another
+// fragment's claim, the conflict is said in the later fragment, as for any two claims (SPEC §3.3, §12.2).
+y: 12

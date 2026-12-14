@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "a"
+    }
+  ]
+}

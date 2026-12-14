@@ -1,0 +1,6 @@
+// `°` is a character like any other: a unit's name, alone or first, and part of a name
+// (SPEC §2.1, §2.5).
+a: 90°
+b: 1turn == 360°
+c: 100°C
+x°: 1

@@ -1,0 +1,6 @@
+// An instant plus a duration is an instant, the difference of two is a duration in `ms`, and
+// instants compare by time (SPEC §8.3).
+t:      instant`2000-01-01T00:00:00Z`
+later:  t + 1h
+gap:    later - t
+before: t < later

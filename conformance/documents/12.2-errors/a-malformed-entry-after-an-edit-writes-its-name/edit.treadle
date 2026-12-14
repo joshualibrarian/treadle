@@ -1,0 +1,3 @@
+// `y` is written by a malformed entry in a fragment after this edit, which the edit does not
+// replace: it is that entry's ⊥, reported only where it is written (SPEC §12.2).
+x = { w: y }

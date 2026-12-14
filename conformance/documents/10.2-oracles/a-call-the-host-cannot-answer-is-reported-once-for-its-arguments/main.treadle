@@ -1,0 +1,5 @@
+// A run reads one answer for the same arguments, a failure included: the host's failure to answer
+// `rate("EUR", "USD")` is said once, however many fields read the call (SPEC §10.2).
+$fx:    { rate(from, to): #number }
+price:  $fx.rate("EUR", "USD")
+double: $fx.rate("EUR", "USD") * 2

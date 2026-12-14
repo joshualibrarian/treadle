@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "x.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.a"
+    }
+  ]
+}

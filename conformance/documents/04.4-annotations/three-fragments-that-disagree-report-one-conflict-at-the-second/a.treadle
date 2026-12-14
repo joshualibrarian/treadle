@@ -1,0 +1,5 @@
+// Fragments co-author a name in load order: where the second disagrees with the first, the conflict
+// is reported there, once, and a third that disagrees too, or agrees with the second, adds nothing
+// (SPEC §4.4, §12.2).
+pancakes: { @name: { full: "Pancakes" }, serves: 4 }
+tea:      { @name: { full: "Tea" }, cups: 2 }

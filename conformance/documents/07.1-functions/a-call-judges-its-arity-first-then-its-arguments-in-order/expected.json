@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "arity",
+      "path": "a"
+    },
+    {
+      "code": "arity",
+      "path": "b"
+    },
+    {
+      "code": "arity",
+      "path": "c"
+    },
+    {
+      "code": "arity",
+      "path": "d"
+    },
+    {
+      "code": "unknown-name",
+      "path": "e"
+    },
+    {
+      "code": "unknown-name",
+      "path": "g"
+    }
+  ]
+}

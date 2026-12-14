@@ -1,0 +1,2 @@
+lunch =  { main: {}, side: {} }
+supper = { main: { serves: 6 }, side: { serves: 20 } }

@@ -1,0 +1,4 @@
+// A list, a struct and `null` have no text: interpolating one is ⊥ (`type-mismatch`) (SPEC §2.5).
+a: "${[1, 2]}"
+b: "${{p: 1}}"
+c: "${null}"

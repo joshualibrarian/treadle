@@ -1,0 +1,6 @@
+// A field's first conflict is the first of its meets to come to ⊥, its claims co-authored in written
+// order and load order and a disjunction met where it is reached: `x`'s struct against 2
+// (`conflict`), and `y`'s two values of `a` (`conflict`), and nothing of the disjunctions after them
+// (SPEC §3.3, §3.4, §12.2).
+x: { a: 1 } & 2 & (*{ a: 1 } | { a: 2 })
+y: { a: 1 }

@@ -1,0 +1,4 @@
+// An `=` that an `if` or a `for` entry of a literal in the chain writes is an edit, as one the
+// literal writes directly is (SPEC §7.2, §7.3, §9).
+x: { a: 1 } & { if true { a = 2 } }
+y: { a: 1 } & { for k in ["a"] { (k) = 2 } }

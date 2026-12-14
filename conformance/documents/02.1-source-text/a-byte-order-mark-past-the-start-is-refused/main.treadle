@@ -1,0 +1,4 @@
+// A byte-order mark anywhere but the very start of a source text is an error
+// (`unexpected-character`) (SPEC §2.1).
+a: 1
+﻿b: 2

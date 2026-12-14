@@ -1,0 +1,53 @@
+@schema: { id: "example.game", version: 1 }
+
+/// How hard the game is. Each file in `difficulty/` writes its own values, and the host reads the player's.
+~difficulty: ["easy", "normal", "hard"]
+
+#item: {
+  name: #text
+  cost: #int & 0..999
+}
+
+#weapon: #item & {
+  damage:          #int & 1..999
+  cooldown:        ~duration & 100ms..10s
+  range:           ~length & 1m..50m
+  damagePerSecond: damage / (cooldown / 1s)
+}
+
+#potion: #item & {
+  heals:    #int & 1..999
+  cooldown: ~duration & 1s..60s
+}
+
+#unit: {
+  name:     #text
+  cost:     #int & 0..999
+  health:   #int & 1..9999
+  armour:   *0 | #int & 0..20
+  training: ~duration & 1s..60s
+  weapon:   #weapon
+}
+
+#enemy: {
+  name:   #text
+  armour: *0 | #int & 0..20
+  speed:  ~speed & 1m/s..10m/s
+  health: { (~difficulty): #int & 1..9999 }
+  bounty: { (~difficulty): #int & 0..999 }
+}
+
+#rules: {
+  startingGold: { (~difficulty): #int & 0..9999 }
+  lives:        { (~difficulty): #int & 1..99 }
+  waveInterval: { (~difficulty): ~duration & 5s..5min }
+}
+
+#items:   { _: #item }
+#units:   { _: #unit }
+#enemies: { _: #enemy }
+
+rules:   #rules & {}
+items:   #items & {}
+units:   #units & {}
+enemies: #enemies & {}

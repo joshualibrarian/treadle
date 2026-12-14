@@ -1,0 +1,16 @@
+// A chain is one however it is split across fragments or grouped: its claims conform to all its
+// shapes together, so a shape another fragment meets admits what no arm admits alone, and a claim
+// one adds is refused as the flat chain refuses it, said once the field is whole (SPEC §2.7, §3.3,
+// §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#lab:    { label?: #string }
+#rack:   { b: [2] }
+tag:     (#circle | #square) & { side: 1, label: "a" }
+badge:   (#circle | #square) & { side: 4 }
+logo:    { colour: "red" }
+shelf:   (#rack | "t") & { a: 2 }
+flat:    (#circle | #square) & { side: 4 } & { colour: "red" }
+grouped: ((#circle | #square) & { side: 1, label: "a" }) & #lab
+turned:  #lab & ((#circle | #square) & { side: 1, label: "a" })
+post:    #circle | #square

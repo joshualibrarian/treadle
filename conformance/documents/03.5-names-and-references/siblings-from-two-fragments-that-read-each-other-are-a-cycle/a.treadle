@@ -1,0 +1,3 @@
+// Searching a container as the bundle has it does not hide a cycle: `cook` and `total` each
+// read the other, from two fragments (SPEC §3.5).
+pancakes: { cook: total }

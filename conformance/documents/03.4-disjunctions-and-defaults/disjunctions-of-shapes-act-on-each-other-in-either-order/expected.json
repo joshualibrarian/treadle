@@ -1,0 +1,19 @@
+{
+  "value": {
+    "a": {
+      "side": 1
+    },
+    "b": {
+      "side": 1
+    },
+    "c": {
+      "radius": 1,
+      "label": "x"
+    },
+    "d": {
+      "label": "x",
+      "radius": 1
+    }
+  },
+  "errors": []
+}

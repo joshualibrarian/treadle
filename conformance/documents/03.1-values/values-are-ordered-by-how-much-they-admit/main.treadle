@@ -1,0 +1,6 @@
+// Values are ordered by how much they admit: `_` admits everything, `#int` every integer,
+// `#int & 0..59` some of them, and `31` only itself, so each meets the next as that next value
+// (SPEC §3.1).
+a: _ & #int & (#int & 0..59) & 31  // 31
+b: 31 & (#int & 0..59) & #int & _  // 31
+c: _ & 31                          // 31

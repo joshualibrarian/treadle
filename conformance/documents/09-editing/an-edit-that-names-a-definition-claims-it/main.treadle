@@ -1,0 +1,7 @@
+// An edit whose replacement names a definition holding data claims it, as any claim does: each
+// of `a`, `b` and `f` leaves the `c` the shape requires missing (`missing-required`), at the edit,
+// by its path, whether or not the literal it replaced reads `c` (SPEC §3.2, §9).
+#pair: { c: _, n: 1 }
+a:     { d: c }
+b:     { e: 1 }
+f:     { g: c }

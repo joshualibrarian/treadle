@@ -1,0 +1,21 @@
+{
+  "value": {
+    "n": {
+      "value": 2,
+      "unit": "k"
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "annotations": {
+      "#thousand": {
+        "name": {
+          "full": {
+            "en": "thousand",
+            "es": "mil"
+          }
+        }
+      }
+    }
+  }
+}

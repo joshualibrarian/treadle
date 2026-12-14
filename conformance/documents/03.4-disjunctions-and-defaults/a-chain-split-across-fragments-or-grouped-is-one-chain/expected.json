@@ -1,0 +1,40 @@
+{
+  "value": {
+    "tag": {
+      "side": 1,
+      "label": "a"
+    },
+    "shelf": {
+      "b": [
+        2
+      ],
+      "a": 2
+    },
+    "grouped": {
+      "side": 1,
+      "label": "a"
+    },
+    "turned": {
+      "label": "a",
+      "side": 1
+    },
+    "post": {
+      "side": 1,
+      "label": "a"
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "badge"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "flat"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "logo"
+    }
+  ]
+}

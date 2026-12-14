@@ -1,0 +1,4 @@
+// A point and a quantity of another dimension differ in dimension (`unit-mismatch`) before `%` is
+// asked of the point; of one dimension, the point is what `%` refuses (SPEC §6.2).
+a: 20°C % 2m
+b: 20°C % 3K

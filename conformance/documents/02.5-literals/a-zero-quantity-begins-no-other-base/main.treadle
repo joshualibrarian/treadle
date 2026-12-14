@@ -1,0 +1,4 @@
+// `0bit` and `0oz` are zero bits and zero ounces: `b` and `o` begin another base only before
+// a digit (SPEC §2.5).
+a: 0bit
+b: 0oz

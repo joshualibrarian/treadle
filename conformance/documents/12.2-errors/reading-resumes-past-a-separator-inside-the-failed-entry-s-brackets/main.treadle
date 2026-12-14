@@ -1,0 +1,4 @@
+// Reading resumes after the failed entry, its brackets counted, so a comma inside them separates
+// nothing (SPEC §12.2).
+x: f(1 2, { a: 1 2 })
+y: 1

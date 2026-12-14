@@ -1,0 +1,40 @@
+{
+  "value": {
+    "lunch": {
+      "main": {
+        "label": "Soup"
+      }
+    },
+    "z": {}
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#menu.main.serves"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#rack.b"
+    },
+    {
+      "code": "conflict",
+      "path": "#tray.lid"
+    },
+    {
+      "code": "conflict",
+      "path": "oven"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "oven.shelf"
+    },
+    {
+      "code": "conflict",
+      "path": "y.b"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.b"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+// Arms that differ in a conditional requirement are two arms, whichever is written first: a claim
+// keeps both until the load is whole, and then the arm whose requirement leaves `message`
+// unanswered drops, and the claim is the other (SPEC §3.4, §4.3).
+#order: { gift?: #bool, message?: #string, ?gift: { message: #string } } | { gift?: #bool, message?: #string }
+#plain: { gift?: #bool, message?: #string } | { gift?: #bool, message?: #string, ?gift: { message: #string } }
+mine:   #order & { gift: true }
+yours:  #plain & { gift: true }

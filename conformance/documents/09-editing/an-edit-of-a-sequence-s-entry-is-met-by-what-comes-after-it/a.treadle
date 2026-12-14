@@ -1,0 +1,2 @@
+// What comes after an edit meets the replacement, in a sequence as in a struct (SPEC §3.7, §9).
+steps: [ mix = 7 ]

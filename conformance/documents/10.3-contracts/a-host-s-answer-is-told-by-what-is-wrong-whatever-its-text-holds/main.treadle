@@ -1,0 +1,4 @@
+// A host's answer its contract refuses is told by what is wrong, however the values it names are
+// written: the dash inside `"a — b"` is part of the value (SPEC §10.3).
+$x: "a — b"
+y:  $x

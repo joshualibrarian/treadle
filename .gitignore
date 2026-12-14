@@ -1,0 +1,7 @@
+# JetBrains IDE config (machine-local)
+.idea/
+# macOS checks out this NFD name a second time, as NFC: never commit the copy.
+conformance/documents/02.7-fragments-and-bundles/a-directory-name-is-normalized-to-nfc/f/café.treadle
+
+# macOS Finder metadata
+.DS_Store

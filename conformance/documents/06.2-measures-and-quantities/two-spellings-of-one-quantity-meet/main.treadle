@@ -1,0 +1,2 @@
+// Two exact quantities with one value in the base meet, in the left one's unit (SPEC §3.3, §6.2).
+a: 90s & 90_000ms

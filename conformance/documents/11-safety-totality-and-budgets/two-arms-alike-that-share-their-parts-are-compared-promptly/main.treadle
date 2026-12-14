@@ -1,0 +1,8 @@
+// Two arms alike that share their parts are compared a pair of parts at a time, each pair once, so
+// arms of thirty levels, each holding the level below twice, merge within the default budgets
+// (SPEC §3.4, §11).
+two(x):  [x, x]
+pair(x): { l: x, r: x }
+one(z):  1
+w: one(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two([1])))))))))))))))))))))))))))))) | two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two(two([1])))))))))))))))))))))))))))))))
+v: one(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair({ k: 1 })))))))))))))))))))))))))))))) | pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair(pair({ k: 1 })))))))))))))))))))))))))))))))

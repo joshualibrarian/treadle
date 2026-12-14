@@ -1,0 +1,4 @@
+// A `_` key rule admits every name, and leaves its shape closed: a shape that writes one reflects
+// as closed, the rule listed, `_: _` included (SPEC §4.2, §12.3).
+#d1: { k: #int, _: #string }
+#d2: { _: _ }

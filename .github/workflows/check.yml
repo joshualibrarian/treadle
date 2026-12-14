@@ -1,0 +1,24 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  language:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: patterns.tsv is three fields a line, a refusal with its phrase
+        run: python3 .github/scripts/check_patterns.py
+      - name: documents/ is laid out as conformance/README.md says
+        run: python3 .github/scripts/check_documents.py
+      - name: README.md's examples, and the errors README.md and TUTORIAL.md show, are cases in documents/readme/ and tutorial/
+        run: python3 .github/scripts/check_doc_examples.py
+      - name: SPEC Appendix B prints core/
+        run: python3 .github/scripts/check_appendix_b.py
+      - name: every path .gitattributes and .gitignore name is in the tree
+        run: python3 .github/scripts/check_paths.py

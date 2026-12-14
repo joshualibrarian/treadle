@@ -1,0 +1,6 @@
+// Two floats whose exact values are equal meet, in either order, and keep the left one's unit
+// (SPEC §6.2).
+a: 2.5W & 2500.0mW
+b: 2500.0mW & 2.5W
+c: 1.5min & 90.0s
+d: 90.0s & 1.5min

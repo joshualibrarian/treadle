@@ -1,0 +1,2 @@
+// An integer has no fixed size: a sum past 2^63 is exact, never wrapped (SPEC §5.1).
+a: 9223372036854775807 + 1

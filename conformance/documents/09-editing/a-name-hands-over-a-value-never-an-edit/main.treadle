@@ -1,0 +1,5 @@
+// A value read by a name is a value, never an edit, whatever entries it was built from: `e` meets
+// `{ a: 1 }` as `{ a: 2 }` does (`conflict`), and so does an arm `e` is (SPEC §3.4, §9).
+e: { a = 2 }
+x: { a: 1 } & e
+y: { a: 1 } & (e | { a: 2 })

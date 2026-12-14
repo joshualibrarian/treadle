@@ -1,0 +1,4 @@
+// A contract is a shape, and its malformed entry demands nothing: the host's site, which has no
+// port, satisfies it (SPEC §10.3, §12.2).
+$site: { name: #string, port }
+url:   $site.name

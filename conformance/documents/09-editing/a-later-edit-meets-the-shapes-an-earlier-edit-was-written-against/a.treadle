@@ -1,0 +1,6 @@
+// An edit that replaces an earlier edit's replacement meets the shapes that one was written
+// against, as it meets those of any value it replaces, a ⊥ replacement's included (SPEC §9).
+#tin: { c?: #int }
+y: true
+z: null
+w: 1

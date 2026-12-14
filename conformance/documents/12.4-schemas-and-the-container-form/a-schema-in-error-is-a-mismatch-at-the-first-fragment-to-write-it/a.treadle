@@ -1,0 +1,3 @@
+// A `@schema` whose version two fragments write apart is ⊥ (`conflict`), and the check says it is
+// in error at the first fragment that writes the annotation (SPEC §12.2, §12.4).
+@schema: { id: "example.recipe", version: 1 }

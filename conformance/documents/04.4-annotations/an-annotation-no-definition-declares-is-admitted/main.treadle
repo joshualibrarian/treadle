@@ -1,0 +1,3 @@
+// Annotation names are open: an annotation no definition declares is not refused (SPEC §4.4).
+#r: { @colour: "red", a: #int }
+x:  #r & { a: 1 }

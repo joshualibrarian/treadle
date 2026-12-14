@@ -1,0 +1,13 @@
+{
+  "value": {
+    "boxed": {
+      "gift": true,
+      "wrapping": "box"
+    },
+    "wrapped": {
+      "gift": true,
+      "wrapping": "paper"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,6 @@
+// A definition that refines part of a field another demands composes with it, and what it leaves
+// open is demanded of the claim: `n.b` is missing (SPEC §4.3).
+#pair: { a: #int, b: #int }
+#p:    { n?: #pair }
+#m:    #p & { n: { a: 1 } }
+x:     #m & { n: {} }

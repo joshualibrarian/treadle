@@ -1,0 +1,4 @@
+// The README's "Introduction", with `srves` written for `serves`: the shape refuses the typo where
+// it is written, and demands `serves` (SPEC §4.2, §4.3).
+// tonight.treadle — three at the table
+tonight: pancakes.scaled(3)

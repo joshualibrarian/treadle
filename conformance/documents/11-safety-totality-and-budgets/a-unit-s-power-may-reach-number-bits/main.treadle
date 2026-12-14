@@ -1,0 +1,2 @@
+// A unit's power may reach `numberBits`, 4,096 by default, but not pass it (SPEC §11).
+a: (1m)^4096

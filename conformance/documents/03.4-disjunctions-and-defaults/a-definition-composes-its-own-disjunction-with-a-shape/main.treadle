@@ -1,0 +1,12 @@
+// A definition may compose a disjunction whose arms describe it with another shape, in one fragment
+// or across two: the shape extends every arm, at every depth, and the arm that describes the
+// definition is read only where a claim fills it — whether the arms are written in it, named, or
+// describe it through a key rule (SPEC §3.2, §3.4).
+#step: ({ kind: "mix" } | { kind: "rest", then?: #step }) & { note?: #string }
+#mix:  { kind: "mix" }
+#rest: { kind: "rest", then?: #task }
+#task: (#mix | #rest) & { note?: #string }
+#tags: ({ _: #tags } | { name: #string }) & { note?: #string }
+plan:  #step & { kind: "rest", note: "cover", then: { kind: "mix", note: "fold", time: 2 } }
+prep:  #task & { kind: "rest", then: { kind: "rest", then: { kind: "mix", note: "stir" } } }
+menu:  #tags & { name: "pancakes", note: "sweet" }

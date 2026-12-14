@@ -1,0 +1,24 @@
+{
+  "value": {
+    "y": {
+      "h": 1
+    },
+    "z": {
+      "v": "t"
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.g"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.g"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.w"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// A field of the template hides the comprehension's variable, so `v: v` reads itself, and is
+// ⊥ (`reference-cycle`) (SPEC §7.2).
+a: { for v in [7] { v: v } }

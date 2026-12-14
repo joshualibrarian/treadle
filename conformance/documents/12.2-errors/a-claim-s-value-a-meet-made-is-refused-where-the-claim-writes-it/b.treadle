@@ -1,0 +1,4 @@
+#cover: { cover: "glass" | "steel" }
+#rack:  { rows: [13] }
+tray:   #cover
+pan:    #count

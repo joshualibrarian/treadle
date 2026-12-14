@@ -1,0 +1,5 @@
+// A facet written as a key rule's test passes exactly the facet's keys, so a map is checked against
+// the facet itself: casul is no key of ~tone, and the shape admits nothing else (SPEC §4.2, §6.3).
+~tone:     ["formal", "casual"]
+#greeting: { (~tone): #string }
+hello:     #greeting & { formal: "Good day", casul: "Hi" }

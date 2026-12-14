@@ -1,0 +1,4 @@
+// A shape's annotation describes the shape: it is dropped where the shape meets a claim, and never
+// exported (SPEC §4.4, §12.1).
+#recipe:  { @name: { full: "Recipe" }, serves: #int }
+pancakes: #recipe & { serves: 4, @name: { full: "Pancakes" } }

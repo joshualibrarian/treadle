@@ -1,0 +1,11 @@
+// A contract reads definitions, axes and oracles, never a claim of the document: `limit` is not in
+// its scope (`unknown-name`), in a field or in the body of a function a call reads, though a
+// definition reads it, and neither is the standard library's `math`, which is a claim (SPEC §10.3,
+// §12.5).
+$fx:    { n: 1..limit }
+$calc:  { n: 1..math.max(2, 3) }
+$shop:  { pick(amount): amount..limit }
+#d:     { n: 1..limit }
+limit:  10
+x:      #d & { n: 3 }
+picked: $shop.pick(3)

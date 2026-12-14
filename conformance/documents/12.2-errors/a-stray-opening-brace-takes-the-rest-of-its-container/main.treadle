@@ -1,0 +1,4 @@
+// A bracket the skipped text opens counts, so a stray `{` takes the rest of its container with it:
+// nothing after it is read (SPEC §12.2).
+{
+x: d

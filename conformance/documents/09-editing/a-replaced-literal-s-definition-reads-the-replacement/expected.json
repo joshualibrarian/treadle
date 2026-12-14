@@ -1,0 +1,15 @@
+{
+  "value": {
+    "menu": {}
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "menu.#pair.first"
+    },
+    {
+      "code": "unknown-name",
+      "path": "menu.#pair.first"
+    }
+  ]
+}

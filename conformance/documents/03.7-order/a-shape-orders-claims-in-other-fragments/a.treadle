@@ -1,0 +1,5 @@
+// Fragments that write one field meet as one: a shape one of them writes orders the claims the
+// others write, whichever fragment the shape is in (SPEC §2.7, §3.7).
+#steps: [ mix?: #int, fry?: #int, _: #int ]
+s:      [ fry: 2 ]
+t:      [ fry: 2 ]

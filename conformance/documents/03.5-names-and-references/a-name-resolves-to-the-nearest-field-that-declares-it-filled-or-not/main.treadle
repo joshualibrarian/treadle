@@ -1,0 +1,9 @@
+// A name resolves to the nearest field that declares it, filled or not: `serves` in `pancakes` and
+// in `#batch` is `#recipe`'s, which nothing fills, not the root's. Read in a claim's literal it is a
+// constraint, so `pancakes.flour` is ⊥ (`type-mismatch`); read in a shape's, it leaves
+// `crepes.flour` with no value, ⊥ (`missing-required`) (SPEC §3.5, §4.3).
+serves:   4
+#recipe:  { name: #string, serves?: #int, flour?: #int }
+pancakes: #recipe & { name: "Pancakes", flour: serves * 100 }
+#batch:   #recipe & { flour: serves * 50 }
+crepes:   #batch & { name: "Crêpes" }

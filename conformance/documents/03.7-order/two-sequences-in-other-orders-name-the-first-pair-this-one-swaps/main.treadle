@@ -1,0 +1,4 @@
+// Two sequences that order their keys apart are ⊥ (`sequence-order`), said with the first two keys,
+// in this sequence's order, that the other orders the other way round (SPEC §3.7).
+x: [ c: 1, b: 1, a: 1 ] & [ a: 1, b: 1, c: 1 ]
+y: [ p: 1, s: 1, q: 1, r: 1 ] & [ p: 1, q: 1, r: 1, s: 1 ]

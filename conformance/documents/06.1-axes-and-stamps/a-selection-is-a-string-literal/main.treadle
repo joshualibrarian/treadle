@@ -1,0 +1,13 @@
+// A selection is only ever a string literal, uninterpolated: a bare name, a reference to a string,
+// or any other expression that yields one is an error (`bad-axis`), whether or not its axis is
+// declared, and declares nothing (SPEC §6.1).
+k:       "es"
+~locale: es
+~locale: k
+~locale: *"es" | "en"
+~locale: "${k}"
+~locale: ("es")
+~mood:   *"a" | "b"
+~tone:   warm
+~tone:   hot
+~tone:   ["warm", "cool"]

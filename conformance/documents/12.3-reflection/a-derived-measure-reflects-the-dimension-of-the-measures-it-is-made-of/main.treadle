@@ -1,0 +1,3 @@
+// A derived measure reflects as the dimension of the measures it is made of, with no base unit of
+// its own (SPEC §6.2, §12.3).
+pace: 90km/h

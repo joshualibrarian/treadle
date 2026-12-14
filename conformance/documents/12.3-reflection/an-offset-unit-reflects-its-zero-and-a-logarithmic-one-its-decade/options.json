@@ -1,0 +1,8 @@
+{
+  "reflect": {
+    "axes": [
+      "temperature",
+      "power"
+    ]
+  }
+}

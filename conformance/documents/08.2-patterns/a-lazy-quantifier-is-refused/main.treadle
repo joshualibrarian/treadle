@@ -1,0 +1,3 @@
+// A pattern matches the whole string, so a lazy quantifier changes nothing, and is
+// ⊥ (`pattern-refused`) (SPEC §8.2).
+x: pattern`a*?`

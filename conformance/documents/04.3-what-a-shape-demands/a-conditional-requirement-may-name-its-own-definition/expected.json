@@ -1,0 +1,60 @@
+{
+  "value": {
+    "plan": {
+      "note": "mix"
+    },
+    "prep": {
+      "note": "mix",
+      "then": {
+        "note": "fry"
+      }
+    },
+    "work": {
+      "note": "mix",
+      "then": {
+        "then": {}
+      }
+    },
+    "pair": {
+      "note": "mix"
+    },
+    "half": {
+      "note": "e",
+      "then": {
+        "note": "f",
+        "then": {
+          "note": "g",
+          "then": {
+            "note": "h",
+            "then": {}
+          }
+        }
+      }
+    },
+    "deep": {
+      "note": "a",
+      "then": {
+        "note": "b",
+        "then": {
+          "note": "c",
+          "then": {
+            "then": {
+              "note": "e",
+              "then": {
+                "note": "f",
+                "then": {
+                  "note": "g",
+                  "then": {
+                    "note": "h",
+                    "then": {}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "errors": []
+}

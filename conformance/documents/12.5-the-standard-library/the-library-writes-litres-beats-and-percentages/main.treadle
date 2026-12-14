@@ -1,0 +1,7 @@
+// The library writes the litre `L` as well as `l`, a hectolitre `hL`, beats a minute `bpm`, and a
+// hundredth `pct` of `~ratio`, which keeps a ratio apart from bare numbers (SPEC Appendix B).
+a: 1L & 1000ml
+b: 2hL + 0l
+c: 120bpm == 2Hz
+d: 50pct + 25pct
+e: 50pct & 0.5

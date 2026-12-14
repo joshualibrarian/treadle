@@ -1,0 +1,4 @@
+// A field the host's answer lacks takes what its contract gives, a default or a value the contract
+// fixes, as a claim's field takes what its shape gives (SPEC §3.4, §10.3).
+$site: { scheme: "https", host: #string, port: *80 | #int }
+url:   "${$site.scheme}://${$site.host}:${$site.port}"

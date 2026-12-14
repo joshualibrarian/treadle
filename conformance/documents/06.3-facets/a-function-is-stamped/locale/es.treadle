@@ -1,0 +1,1 @@
+basket: { eggs(n): "${n} de ${count} huevos" }

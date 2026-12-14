@@ -1,0 +1,2 @@
+first: x.r + 1
+tally: math.sum([each key, value in x: 1])

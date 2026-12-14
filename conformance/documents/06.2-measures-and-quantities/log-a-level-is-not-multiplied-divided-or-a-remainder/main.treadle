@@ -1,0 +1,6 @@
+// A level is not multiplied or divided, and is on neither side of `%`: a gain is how a level grows,
+// and each of these is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 30dBm * 2
+b: 30dBm / 2
+c: 30dBm % 3dB
+d: 30dBm % 3

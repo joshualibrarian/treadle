@@ -1,0 +1,5 @@
+// A function a shape declares is not data, so an edit of the container it is in replaces the data
+// beside it, at any depth, and keeps the function, which reads the replacement (SPEC §9).
+#part: { size?: #int, scaled(n): size * n }
+#kit:  { main: #part & { size: 8 } }
+mine:  #kit

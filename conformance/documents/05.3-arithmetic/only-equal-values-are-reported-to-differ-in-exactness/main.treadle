@@ -1,0 +1,5 @@
+// An exact number and a float never meet (`conflict`): the message says they differ in exactness
+// only where they are equal, as `==` compares them, quantities included (SPEC §5.3, §6.2).
+a: 1 & 2.0
+b: 1m & 2.0m
+c: 100cm & 1.0m

@@ -1,0 +1,9 @@
+{
+  "value": {
+    "bake": {
+      "temp": 180,
+      "minutes": 20
+    }
+  },
+  "errors": []
+}

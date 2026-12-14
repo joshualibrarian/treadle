@@ -1,0 +1,5 @@
+// A parameter list and a call's arguments take no trailing comma: each is an error (`syntax`)
+// (SPEC §7.1).
+f(x,): x
+g(x): x
+y: g(1,)

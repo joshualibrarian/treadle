@@ -1,0 +1,4 @@
+// An oracle a run does not answer is ⊥ (`unknown-name`) where a formula reads it at that run
+// (SPEC §10.2).
+$site: { n: #int }
+x:     $site.n

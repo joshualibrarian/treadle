@@ -1,0 +1,2 @@
+// An exponent is a number: a quantity there is ⊥ (`type-mismatch`) (SPEC §6.2).
+a: 2^(3s)

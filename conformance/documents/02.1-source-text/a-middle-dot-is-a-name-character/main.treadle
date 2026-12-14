@@ -1,0 +1,4 @@
+// `·` is not treadle's own: in a unit it joins two names, and elsewhere it is a name's, so
+// `x·y` is one name, and so is `·` (SPEC §2.1).
+x·y: 1
+·:   2

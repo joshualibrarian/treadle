@@ -1,0 +1,4 @@
+// A name is declared once in each struct a fragment writes, a definition's as any other
+// (SPEC §2.2).
+#a: 1
+#a: 1

@@ -1,0 +1,44 @@
+// kitchen/locale/en.treadle
+#recipe: {
+  name:        { @name: { full: "Recipe" } }
+  serves:      { @name: { full: "Serves" } }
+  diet:        { @name: { full: "Suitable for" } }
+  ingredients: { @name: { full: "Ingredients" } }
+  steps:       { @name: { full: "Method" } }
+  prep:        { @name: { full: "Preparation" } }
+  cook:        { @name: { full: "Cooking" } }
+  total:       { @name: { full: "Total time" } }
+}
+
+pantry: {
+  flour: "plain flour", milk: "milk", eggs: "eggs", sugar: "caster sugar", butter: "butter"
+  bakingPowder: "baking powder", oil: "sunflower oil", blueberries: "blueberries"
+  tofu: "firm tofu", turmeric: "ground turmeric", spinach: "spinach"
+}
+
+pancakes: {
+  name: "Pancakes"
+  steps: [
+    mix:  { text: "Whisk the flour, milk, eggs and sugar into a smooth batter." }
+    rest: { text: "Leave the batter to rest." }
+    fry:  { text: "Fry a ladleful at a time in a little butter." }
+  ]
+}
+
+scramble: {
+  name: "Tofu scramble"
+  steps: [
+    crumble: { text: "Crumble the tofu with your fingers." }
+    fry:     { text: "Fry it in the oil with the turmeric." }
+    wilt:    { text: "Stir in the spinach until it wilts." }
+  ]
+}
+
+muffins: {
+  name: "Blueberry muffins"
+  steps: [
+    mix:  { text: "Stir the wet ingredients into the dry, then fold in the blueberries." }
+    fill: { text: "Spoon the batter into a lined twelve-hole tin." }
+    bake: { text: "Bake at ${oven} until golden." }
+  ]
+}

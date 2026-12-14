@@ -1,0 +1,2 @@
+// `?` belongs to shapes: an optional field in a claim is an error (SPEC §4.3).
+a: { b?: 1 }

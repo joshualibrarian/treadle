@@ -1,0 +1,15 @@
+{
+  "value": {
+    "d": 2
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "b.@n"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "e.@n"
+    }
+  ]
+}

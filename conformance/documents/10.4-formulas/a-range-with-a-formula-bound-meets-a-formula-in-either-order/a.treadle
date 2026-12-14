@@ -1,0 +1,5 @@
+// A range whose bound waits for a run meets another formula as any range does, whichever fragment
+// writes which: each run checks the value against the range (SPEC §10.4).
+$site:  { low: #int, high: #int, n: #int }
+first:  0..$site.high
+second: $site.n

@@ -1,0 +1,8 @@
+// A definition holding only an annotation's declaration judges the annotation of every claim met
+// with it, in a chain of any order, beside a shape and beside a value (SPEC §4.4).
+#named:  { @label?: #string }
+#sized:  { k: #int }
+plain:   #named & { @label: 5 }
+fielded: #named & { @label: 5, k: 1 }
+chained: #sized & #named & { @label: 5, k: 1 }
+valued:  5 & #named & { @label: 6 }

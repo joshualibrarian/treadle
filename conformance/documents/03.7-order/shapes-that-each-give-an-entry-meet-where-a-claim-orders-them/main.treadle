@@ -1,0 +1,10 @@
+// Two shapes that each give an entry nothing else orders meet in a chain whose claim writes both
+// entries, in the claim's order, wherever the claim is, a sequence one field down included
+// (SPEC §3.7).
+#mixed: [ mix: 1, _: #int ]
+#fried: [ fry: 2, _: #int ]
+#plan:  { steps?: [ mix: 1, _: #int ] }
+#cook:  { steps?: [ fry: 2, _: #int ] }
+a:      #mixed & #fried & [ mix: 1, fry: 2 ]           // [ mix: 1, fry: 2 ]
+b:      #fried & [ fry: 2, mix: 1 ] & #mixed           // [ fry: 2, mix: 1 ]
+c:      #plan & #cook & { steps: [ mix: 1, fry: 2 ] }  // { steps: [ mix: 1, fry: 2 ] }

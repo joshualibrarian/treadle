@@ -1,0 +1,6 @@
+// Two arms are one only with the same definitions, holding equal shapes: arms that differ in a
+// definition alone leave a claim undecided, and so what it is met into, so `size` and `scaled` are
+// each ⊥ (`undecided`) (SPEC §3.4).
+size:  { #unit: 1, cups: 2 } | { #unit: 2, cups: 2 }
+scaled: size & { amount: #unit }
+same:  { #unit: 1, cups: 2 } | { #unit: 1, cups: 2 }

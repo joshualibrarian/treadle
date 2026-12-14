@@ -1,0 +1,4 @@
+// A key rule belongs to a shape, a facet's as any other: written in a claim it is an error
+// (`vocabulary-in-claim`), and admits nothing (SPEC §4.2).
+~tone: ["formal", "casual"]
+hello: { (~tone): "Hi" }

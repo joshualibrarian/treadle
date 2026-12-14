@@ -1,0 +1,4 @@
+// An instant the host hands over is held to the range treadle holds, as a written one is: past it,
+// it is ⊥ (`out-of-range`) (SPEC §8.3, §10.3).
+$s: { t: #instant }
+a:  $s.t

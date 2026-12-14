@@ -1,0 +1,9 @@
+// A function meets only itself: one declaration closing over one container. Read from two
+// containers, one declaration is two functions, which conflict in either order (SPEC §7.1).
+#recipe: { serves: #int, batches(guests): guests / serves }
+a:       #recipe & { serves: 4 }
+b:       #recipe & { serves: 2 }
+same:    a.batches & a.batches
+m:       a.batches & b.batches
+n:       b.batches & a.batches
+x:       same(8)

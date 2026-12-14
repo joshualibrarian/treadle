@@ -1,0 +1,2 @@
+logo: { colour: "red" }
+mark: (#circle | #square) & { side: 4 }

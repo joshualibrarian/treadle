@@ -1,0 +1,26 @@
+// kitchen/recipe.treadle
+/// A cook's spoons and cups, sized in millilitres, so they convert with every other volume.
+~kitchen: { tsp: 5ml, tbsp: 15ml, cup: 250ml }
+
+/// How much of an ingredient: a weight, a volume, or a count of whole things.
+#amount: ~mass | ~volume | #number
+
+/// What every recipe in the book says. Its fields are required unless marked `?`.
+#recipe: {
+  name:        #string
+  serves:      #int & 1..12
+  diet:        *"any" | "vegetarian" | "vegan"
+  ingredients: [ _: #amount ]
+  steps:       [ _: #step ]
+  prep:        ~duration
+  cook:        ~duration
+  total:       prep + cook
+}
+
+#step: { text: #string, time?: ~duration }
+
+/// Meet a recipe with it, and its diet is vegan.
+#vegan: { diet: "vegan" }
+
+/// Meet a recipe with it, and it says how hot the oven is.
+#baked: { oven: ~temperature & 140°C..240°C }

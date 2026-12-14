@@ -1,0 +1,3 @@
+// What an edit replaces reads the replacement, as everything does, what decides its fields
+// included: this condition reads the edit's `a`, which is a string (SPEC §9, §12.2).
+x: { a: 1, if a > 0 { c: 1 } }

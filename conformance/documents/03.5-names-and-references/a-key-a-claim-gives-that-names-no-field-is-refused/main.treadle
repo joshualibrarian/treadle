@@ -1,0 +1,5 @@
+// A key a shape reads has no value in the shape, but the key a claim gives is read in the claim,
+// and one that names no field is ⊥ (`unknown-name`) there (SPEC §3.5).
+items:  { sword: { damage: 7 } }
+#unit:  { weapon: #string, damage: items[weapon].damage }
+knight: #unit & { weapon: "axe" }

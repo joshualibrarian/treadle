@@ -1,0 +1,14 @@
+// A run has one budget for everything it evaluates: each formula fits it, and together they do not,
+// since no two calls take the same argument and no formula computes what another does (SPEC §11).
+$site: { n: #int }
+f1(x):  x + 1
+f2(x):  f1(2 * x) + f1(2 * x + 1)
+f3(x):  f2(2 * x) + f2(2 * x + 1)
+f4(x):  f3(2 * x) + f3(2 * x + 1)
+f5(x):  f4(2 * x) + f4(2 * x + 1)
+f6(x):  f5(2 * x) + f5(2 * x + 1)
+f7(x):  f6(2 * x) + f6(2 * x + 1)
+f8(x):  f7(2 * x) + f7(2 * x + 1)
+f9(x):  f8(2 * x) + f8(2 * x + 1)
+f10(x): f9(2 * x) + f9(2 * x + 1)
+a:     { for i in 1..40 { ("x${i}"): f10($site.n + i) } }

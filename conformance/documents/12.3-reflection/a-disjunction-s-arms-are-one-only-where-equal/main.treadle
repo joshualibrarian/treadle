@@ -1,0 +1,8 @@
+// Equal arms are one arm, spelt as the first, and annotations do not count, while an exact number
+// and a float, or an optional field and a required one, are different arms: #same reflects as #int,
+// #described as the struct with the first arm's annotation, and #numbers and #optional as unions
+// (SPEC §3.4, §12.3).
+#same:      #int | #int
+#described: { @label: "first", n: #int } | { n: #int }
+#numbers:   1 | 1.0
+#optional:  { a?: 1 } | { a: 1 }

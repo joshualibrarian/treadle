@@ -1,0 +1,6 @@
+// A value that reads a formula is a formula too, and the load's export leaves it out as well
+// (SPEC §10.4).
+$cart:    { items: #int }
+free:     $cart.items > 3
+shipping: free ? 0 : 5
+k:        1

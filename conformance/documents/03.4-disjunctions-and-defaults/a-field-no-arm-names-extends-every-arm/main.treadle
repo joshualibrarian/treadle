@@ -1,0 +1,4 @@
+// A shape extends the arms of a disjunction by a field none of them names (SPEC §3.4).
+#shape: ({ kind: "circle", r: #number } | { kind: "square", side: #number }) & { label?: #string }
+c:      #shape & { kind: "circle", r: 2, label: "round" }
+s:      #shape & { kind: "square", side: 3 }

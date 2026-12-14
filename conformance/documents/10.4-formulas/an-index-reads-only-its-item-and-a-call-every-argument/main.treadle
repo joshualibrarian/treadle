@@ -1,0 +1,7 @@
+// An index reads only the item it selects, so an oracle in another item is never read and the
+// value is known at load; a call reads every argument, so one that reads an oracle makes the call
+// a formula, whatever the function does with it (SPEC §7.1, §10.4).
+$site: { n: #int }
+c:     [$site.n, 2][1]
+one(x): 1
+d:     one($site.n)

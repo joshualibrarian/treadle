@@ -1,0 +1,12 @@
+{
+  "value": {
+    "schema": {
+      "table": "recipes",
+      "columns": [
+        "title",
+        "serves"
+      ]
+    }
+  },
+  "errors": []
+}

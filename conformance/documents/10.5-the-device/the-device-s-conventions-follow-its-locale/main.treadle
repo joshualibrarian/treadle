@@ -1,0 +1,6 @@
+// The device's week and hours are its locale's region's, as CLDR records them, the locale a host
+// answers included (SPEC §10.5).
+first:   $device.region.firstDay
+weekend: $device.region.weekend
+hours:   $device.region.hours
+code:    $device.region.code

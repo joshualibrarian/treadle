@@ -1,0 +1,7 @@
+// Definitions that describe their field by all of them, each in another order, are finite shapes:
+// a meet of the same shapes inside their composition, however ordered or grouped, is that
+// composition (SPEC §3.2, §3.3).
+#root: { sub?: #stem & #leaf & #root, label?: #string }
+#leaf: { sub?: #root & #stem & #leaf }
+#stem: { sub?: #leaf & #root & #stem }
+tree:  #root & { label: "a", sub: { label: "b", sub: {} } }

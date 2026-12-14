@@ -1,0 +1,4 @@
+// `~locale: "es"` at a fragment's root selects a key, and everything the fragment says is stamped
+// with it (SPEC §6.1, §6.3).
+~locale: "es"
+title:   "Título"

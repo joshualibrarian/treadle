@@ -1,0 +1,3 @@
+// A definition met with another shape reads its own field from a comprehension inside it: the
+// shape being built is read as far as it is built, and no cycle (SPEC §3.2, §3.5).
+#d: { k: #int, m: [ for i in [k + 1] { x: i } ] } & {}

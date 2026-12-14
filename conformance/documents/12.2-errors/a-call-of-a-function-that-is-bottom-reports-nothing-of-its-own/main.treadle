@@ -1,0 +1,6 @@
+// A call of a function that is ⊥, refused as recursive or malformed, is ⊥ with no error of the
+// call's own, of its arguments' count included (SPEC §7.1, §12.2).
+f(): f()
+x: f(3)
+g(a): a 1
+y: g(1, 2)

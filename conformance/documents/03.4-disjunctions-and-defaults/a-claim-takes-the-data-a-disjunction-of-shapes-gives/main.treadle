@@ -1,0 +1,17 @@
+// A claim takes as its data what its shapes give, a disjunction of shapes each arm's, and judges
+// those arms as its own, at any depth, a list's items too: `#stored`'s arm leaves `hash` unanswered
+// and drops, so `x.m` is the file; `#ref`'s arm extended by the tint and `#lighter`'s decide as the
+// same value written in `t` would (SPEC §3.3, §3.4, §4.3).
+#media:   (#stored | #file)
+#stored:  { hash: #string }
+#file:    { file: #string }
+#kind:    { m: #media } & { m: { file: "f" } }
+#step:    { photos?: [...#media] }
+#guide:   { step: #step } & { step: { photos: [ { file: "g" } ] } }
+#operand: ("red" | #lighter | #ref)
+#lighter: { lighten: #operand, by?: #number }
+#ref:     { name?: #string }
+#tint:    { color?: #operand } & { color: { lighten: { name: "h" }, by: 0.4 } }
+x:        #kind & {}
+d:        #guide & { step: {} }
+t:        #tint & {}

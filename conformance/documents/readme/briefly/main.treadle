@@ -1,0 +1,13 @@
+// The README's "The rest, briefly": exact numbers, powers, a function, a pattern and a comprehension
+// (SPEC §5.3, §7.1, §7.2, §8.2).
+sum:   2 + 1/3  // 7/3 — exact stays exact; 0.1 + 0.2 is a float
+area:  (3m)²    // 9m² — powers, and their units, as mathematics writes them
+
+rect(w, h): w * h           // a function: it computes, and never calls itself
+room:  rect(3m, 4m)         // 12m²
+wider: math.max(3m, 250cm)  // 3m — the library's functions live in `math`
+
+#slug: pattern`[a-z][a-z0-9-]*`  // a pattern, matched the same way everywhere
+id:    #slug & "pancakes"
+
+batches: { for n in 1..3 { ("x${n}"): n * 4 } }  // { x1: 4, x2: 8, x3: 12 } — generated, and finite

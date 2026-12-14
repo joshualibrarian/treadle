@@ -1,0 +1,9 @@
+// Constraints on different kinds of value share no value (`type-mismatch`): a range of quantities
+// against a type or a range of text, instants or patterns; against numbers they differ by a unit
+// (`unit-mismatch`) (SPEC §3.3).
+a: #string & 1m..2m
+b: #instant & 1s..2s
+c: #pattern & 0°C..10°C
+d: 1m..2m & instant`2000-01-01T00:00:00Z`..instant`2001-01-01T00:00:00Z`
+e: #int & 1m..2m
+f: 1..2 & 1m..2m

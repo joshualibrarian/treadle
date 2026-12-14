@@ -1,0 +1,28 @@
+{
+  "value": {
+    "steps": [
+      "mix",
+      "fry"
+    ],
+    "meal": {
+      "steps": [
+        "mix",
+        "fry"
+      ]
+    },
+    "plan": [
+      [
+        "mix",
+        "fry"
+      ]
+    ],
+    "mine": {
+      "steps": [
+        "mix",
+        "fry"
+      ]
+    },
+    "first": "mix"
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+// A string does not cross a line, so a backslash at a line's end escapes nothing and the string
+// ends there unclosed: the next line is read afresh, and `b` is a field (SPEC §2.5, §12.2).
+a: "C:\
+b: 2
+c: b + 1

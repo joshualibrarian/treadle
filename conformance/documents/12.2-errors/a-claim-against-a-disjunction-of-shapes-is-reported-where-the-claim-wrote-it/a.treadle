@@ -1,0 +1,6 @@
+// A claim no arm of a disjunction of shapes admits is ⊥ (`no-disjunct`), said where the claim wrote
+// its value, whichever fragment writes the disjunction, earlier or later (SPEC §3.4, §12.2).
+#circle: { radius: #int }
+#square: { side: #int }
+logo:    { lable: 1 }
+badge:   #circle | #square

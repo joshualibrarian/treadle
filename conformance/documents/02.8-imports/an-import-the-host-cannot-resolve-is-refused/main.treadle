@@ -1,0 +1,3 @@
+// A `use` the host cannot resolve is an error (`unresolved-import`) (SPEC §2.8).
+use nowhere
+x: 1

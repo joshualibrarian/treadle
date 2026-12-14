@@ -1,0 +1,13 @@
+{
+  "value": {
+    "a": {
+      "value": 0,
+      "unit": "bit"
+    },
+    "b": {
+      "value": 0,
+      "unit": "oz"
+    }
+  },
+  "errors": []
+}

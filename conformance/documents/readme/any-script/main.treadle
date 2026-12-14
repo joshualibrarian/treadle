@@ -1,0 +1,6 @@
+// The README's "Written in any script": a measure, its units and fields, all named in Chinese, and
+// a sum that converts between the units (SPEC §2.1, §6.2).
+~重量: { 斤: 500g, 两: 50g }
+面粉:  2斤
+糖:    3两
+共:    面粉 + 糖  // 23/10斤, exactly

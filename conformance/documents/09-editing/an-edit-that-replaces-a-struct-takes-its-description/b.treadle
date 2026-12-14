@@ -1,0 +1,4 @@
+g =     #label & { @name: "y" }
+s:      { g = #label & { @name: "y" } }
+badge = #label & { @name: "second" }
+shelf:  { badge = #label & { @name: "second" } }

@@ -1,0 +1,4 @@
+// A claim's arms are each conformed to a shape: `#rect`'s `area`, read in the second arm, refuses
+// its 1, and the first arm is kept (SPEC §3.4).
+#rect: { width: #int, area: width * 2 }
+x:     ({ width: 5 } | { width: 6, area: 1 }) & #rect

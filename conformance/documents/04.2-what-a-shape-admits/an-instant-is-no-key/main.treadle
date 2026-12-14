@@ -1,0 +1,4 @@
+// A key rule's test is `_` or a pattern literal, complemented or not, so an instant in key position
+// is an error (`syntax`), with or without `!` (SPEC §4.2, Appendix A.2).
+#d: { instant`2026-01-01T00:00:00Z`: #int }
+#e: { !instant`2026-01-01T00:00:00Z`: #int }

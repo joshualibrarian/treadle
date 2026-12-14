@@ -1,0 +1,4 @@
+// An `if`'s condition sees every enclosing container whole, its generated fields included
+// (SPEC §3.5).
+if true { g: true }
+x: { if g { h: 1 } }

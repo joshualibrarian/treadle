@@ -1,0 +1,51 @@
+{
+  "value": {
+    "c": {
+      "x": 5
+    },
+    "d": {
+      "x": 5
+    },
+    "a": {
+      "x": 5
+    },
+    "b": {
+      "x": 5
+    },
+    "t": {
+      "x": 5
+    },
+    "e": {
+      "x": 5
+    },
+    "r": {
+      "x": 5
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "b.x.@unit"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c.x.@unit"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d.x.@unit"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e.x.@unit"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "r.x.@unit"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "t.x.@unit"
+    }
+  ]
+}

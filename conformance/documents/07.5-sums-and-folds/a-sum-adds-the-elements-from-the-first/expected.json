@@ -1,0 +1,13 @@
+{
+  "value": {
+    "range": 10,
+    "items": 385,
+    "values": 6,
+    "time": {
+      "value": "11/2",
+      "unit": "min"
+    },
+    "text": "ab"
+  },
+  "errors": []
+}

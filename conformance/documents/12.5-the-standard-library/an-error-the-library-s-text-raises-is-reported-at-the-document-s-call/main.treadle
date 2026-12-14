@@ -1,0 +1,5 @@
+// What the standard library's text says of what a document hands it is said where the document calls
+// the function, never in `math`: neither `min` nor `clamp` can compare a length with a duration
+// (`unit-mismatch`) (SPEC §12.2, §12.5).
+shortest: math.min(3m, 2s)
+held:     math.clamp(5kg, 1kg, 2s)

@@ -1,0 +1,28 @@
+{
+  "value": {
+    "a": {
+      "boxes": 1,
+      "bags": 1
+    },
+    "b": {
+      "boxes": 1,
+      "bags": 1
+    },
+    "c": {
+      "boxes": 1
+    },
+    "d": {
+      "boxes": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "c.bags"
+    },
+    {
+      "code": "conflict",
+      "path": "d.bags"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// An edit's replacement meets what the shapes constrain as read where the field lands: `high` must
+// be at least the claim's `low`, so 3 is outside 5..100 (`out-of-range`), said at the edit
+// (SPEC §3.5, §9).
+#span: { low: #int, high: #int & low..100 }
+gap:   #span & { low: 5, high: 7 }

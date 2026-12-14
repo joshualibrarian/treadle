@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#tones"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#voice"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b"
+    }
+  ]
+}

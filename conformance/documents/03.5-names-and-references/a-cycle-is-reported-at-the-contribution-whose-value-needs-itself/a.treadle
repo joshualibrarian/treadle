@@ -1,0 +1,4 @@
+// `limit` needs its own value only through b's operand: a's `10` has no part in the cycle, so the
+// cycle is reported at b (SPEC §3.5, §12.2).
+limit: 10
+level: limit

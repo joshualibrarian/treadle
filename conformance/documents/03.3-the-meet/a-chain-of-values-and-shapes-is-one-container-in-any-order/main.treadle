@@ -1,0 +1,6 @@
+// A chain of `&` is one meet, however it is ordered: a shape's field reads the value met in beside
+// it, and the claim's literal finds the value's field, in either order (SPEC §3.3).
+#rect: { width: #int, height?: #int, area?: width * height, note?: _ }
+c:     { width: 3 }
+x:     #rect & c & { height: 2, note: width }
+y:     c & #rect & { height: 2, note: width }

@@ -1,0 +1,37 @@
+{
+  "value": {
+    "shop": {
+      "order": {
+        "gift": true,
+        "rush": true,
+        "wrapping": "paper",
+        "courier": "bike"
+      }
+    },
+    "orders": [
+      {
+        "gift": false,
+        "rush": true,
+        "wrapping": "paper",
+        "courier": "bike"
+      }
+    ],
+    "copy": {
+      "gift": true,
+      "rush": true,
+      "wrapping": "paper",
+      "courier": "bike"
+    },
+    "split": {
+      "gift": true,
+      "rush": true,
+      "wrapping": "paper",
+      "courier": "bike",
+      "note": "by bike"
+    },
+    "nested": "bike",
+    "item": "paper",
+    "copied": "paper"
+  },
+  "errors": []
+}

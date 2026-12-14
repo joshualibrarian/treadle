@@ -1,0 +1,4 @@
+// A unit no measure declares is ⊥ (`unknown-unit`), in a host's quantity as in a document's
+// (SPEC §6.2).
+$s: { d: ~duration }
+a:  $s.d

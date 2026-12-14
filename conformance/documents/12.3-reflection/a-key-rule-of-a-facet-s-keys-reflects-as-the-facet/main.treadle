@@ -1,0 +1,10 @@
+// A key rule whose test is a facet's keys reflects as `(~f)`, in written order among the shape's
+// other key rules (SPEC §4.2, §6.3, §12.3).
+~tone: ["formal", "casual"]
+#greeting: {
+  default: #string
+  (~tone): #string
+  _:       #int
+}
+
+hello: #greeting & { default: "Hello", formal: "Good day", count: 2 }

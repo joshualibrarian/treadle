@@ -1,0 +1,3 @@
+// A key rule's brackets are found at its `[`, so they are the entry's one error, and the literal
+// its value leaves unclosed is not read; the struct's `}` it swallows is the definition's (SPEC §12.2).
+#s: { [!pattern`[a-z]`]: #s`tring }

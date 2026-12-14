@@ -1,0 +1,3 @@
+// Names are normalized to NFC: `café` precomposed in one fragment and decomposed in another is one
+// key (SPEC §2.1).
+café: 1

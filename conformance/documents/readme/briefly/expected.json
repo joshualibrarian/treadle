@@ -1,0 +1,24 @@
+{
+  "value": {
+    "sum": "7/3",
+    "area": {
+      "value": 9,
+      "unit": "m²"
+    },
+    "room": {
+      "value": 12,
+      "unit": "m²"
+    },
+    "wider": {
+      "value": 3,
+      "unit": "m"
+    },
+    "id": "pancakes",
+    "batches": {
+      "x1": 4,
+      "x2": 8,
+      "x3": 12
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "budget-depth",
+      "fragment": "main"
+    }
+  ]
+}

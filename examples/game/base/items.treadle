@@ -1,0 +1,6 @@
+items: {
+  sword:  #weapon & { cost: 40, damage: 12, cooldown: 1200ms, range: 2m }
+  spear:  #weapon & { cost: 60, damage: 21, cooldown: 1500ms, range: 3m }
+  bow:    #weapon & { cost: 70, damage: 10, cooldown: 1s, range: 25m }
+  potion: #potion & { cost: 25, heals: 50, cooldown: 10s }
+}

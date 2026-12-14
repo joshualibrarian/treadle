@@ -1,0 +1,74 @@
+// The standard library: measures (SPEC Appendix B). Every size is exact but the radian's.
+
+/// A span of time; an instant is a point in it (SPEC §8.3).
+~duration: { ns: 1/1_000_000, μs: 1/1000, ms: 1, s: 1000, min: 60s, h: 60min, d: 24h, wk: 7d }
+
+/// Length; the international inch is exactly 2.54 cm.
+~length: {
+  nm: 1/1_000_000_000, μm: 1/1_000_000, mm: 1/1000, cm: 1/100, m: 1, km: 1000
+  in: 127/5000, ft: 12in, yd: 3ft, mi: 5280ft, nmi: 1852
+}
+
+/// Mass; the international pound is exactly 453.59237 g.
+~mass: { mg: 1/1000, g: 1, kg: 1000, t: 1_000_000, lb: 45359237/100000, oz: 1lb / 16 }
+
+/// Temperature; `°C` and `°F` are points on scales with zeros of their own (SPEC §6.2).
+~temperature: { K: 1, °C: { step: 1, zero: 27315/100 }, °F: { step: 5/9, zero: 45967/180 } }
+
+/// Angle, in degrees.
+~angle: { °: 1, turn: 360°, rad: 57.29577951308232 }
+
+/// Digital information, in decimal and binary multiples of the byte.
+~data: {
+  bit: 1/8, B: 1, kB: 1000B, MB: 1000kB, GB: 1000MB, TB: 1000GB
+  KiB: 1024B, MiB: 1024KiB, GiB: 1024MiB, TiB: 1024GiB
+}
+
+/// Electric current.
+~current: { A: 1, mA: 1/1000 }
+
+/// A ratio, kept apart from bare numbers; `%` and `pct` are each a hundredth.
+~ratio: { "%": 1/100, pct: 1/100 }
+
+// Derived: each names a dimension of the measures above, and gives it units (SPEC §6.2).
+
+/// Length squared.
+~area: { ha: 10_000m², ac: 4840yd² }
+
+/// Length cubed; `L` is the litre's other symbol.
+~volume: { ml: 1cm³, cl: 10ml, l: 1000ml, L: 1l, hL: 100l }
+
+/// Length per duration.
+~speed: { mph: 1mi/h, kn: 1nmi/h }
+
+/// Per duration; `bpm` counts beats a minute.
+~frequency: { Hz: 1s⁻¹, kHz: 1000Hz, MHz: 1000kHz, GHz: 1000MHz, bpm: 1min⁻¹ }
+
+/// Mass times length per duration squared; the pound-force is a pound under standard gravity.
+~force: { N: 1kg·m/s², kN: 1000N, lbf: 1lb * 980665m/s² / 100000 }
+
+/// Force times length.
+~energy: {
+  J: 1N·m, kJ: 1000J, MJ: 1000kJ, Wh: 3600J, kWh: 1000Wh
+  cal: 4184J / 1000, kcal: 1000cal
+}
+
+/// Force per area; the conventional millimetre of mercury is exactly 133.322387415 Pa.
+~pressure: { Pa: 1N/m², kPa: 1000Pa, bar: 100_000Pa, atm: 101_325Pa, psi: 1lbf/in², mmHg: 133_322_387_415Pa / 1_000_000_000 }
+
+// Gain, and the derived electrical measures; dBm, dBW and dBV are levels (SPEC §6.2).
+
+/// Gain, in decibels: the difference of two levels, and what moves one.
+~gain: { dB: 1 }
+
+/// Energy per duration; `dBm` and `dBW` are levels above 1 mW and 1 W.
+~power: {
+  W: 1J/s, mW: 1W / 1000, kW: 1000W, MW: 1000kW
+  dBm: { ref: 1mW, decade: 10dB }, dBW: { ref: 1W, decade: 10dB }
+}
+
+/// Power per current; `dBV` is a level above 1 V, at 20 dB a decade, since voltage is an amplitude.
+~voltage: { V: 1W/A, mV: 1V / 1000, kV: 1000V, dBV: { ref: 1V, decade: 20dB } }
+
+/// Voltage per current.
+~resistance: { Ω: 1V/A, kΩ: 1000Ω, MΩ: 1000kΩ }

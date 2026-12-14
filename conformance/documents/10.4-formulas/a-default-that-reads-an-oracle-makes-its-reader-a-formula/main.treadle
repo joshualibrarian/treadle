@@ -1,0 +1,14 @@
+// A default is taken where an operator reads its disjunction, and a default that reads an oracle is
+// a formula there: whatever reads it is a formula too, valued at the run (SPEC §3.4, §10.4).
+$site: { b: #bool, n: #int }
+w:     (*$site.b | false) && true
+p:     (*$site.n | 1) + 1
+d:     *$site.n | 1
+q:     d + 1
+r:     !(*$site.b | false)
+e:     (*$site.n | 1) == 4
+t:     (*$site.b | false) ? 1 : 2
+s:     "${*$site.n | 1}"
+l:     [10, 20, 30, 40, 50][*$site.n | 1]
+f(x): x * 2
+g:     f(*$site.n | 1)

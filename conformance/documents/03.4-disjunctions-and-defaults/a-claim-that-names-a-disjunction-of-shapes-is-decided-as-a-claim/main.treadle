@@ -1,0 +1,9 @@
+// A claim that names a disjunction of shapes, by a definition's name, written there or as a field
+// of a claim's struct, is a claim's disjunction, decided as any is: the arms give different data,
+// so `b1`, `b2` and `m.s` are each ⊥ (`undecided`) (SPEC §3.2, §3.4).
+#a: { k: 0 } | { k: 1 }
+#r: { k: 0 }
+#q: { k: 1 }
+b1: #a
+b2: #r | #q
+m:  { s: #a, t: 1 }

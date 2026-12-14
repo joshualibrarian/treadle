@@ -1,0 +1,4 @@
+// A measure is declared by a struct of its units' sizes, and its quantities convert (SPEC §6.2).
+~stride: { pace: 1, lap: 400 }
+a:       3pace + 2lap
+b:       2lap == 800pace

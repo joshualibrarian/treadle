@@ -1,0 +1,4 @@
+// A claim's annotation another fragment writes is held to the declaration of the shape it meets,
+// said where the claim writes it (SPEC §4.4, §12.2).
+#badge:  { @title?: #string, size: 1 }
+caption: #badge

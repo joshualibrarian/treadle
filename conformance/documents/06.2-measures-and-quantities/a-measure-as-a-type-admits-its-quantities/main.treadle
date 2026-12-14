@@ -1,0 +1,4 @@
+// In a value position, `~duration` is the measure as a type: it admits any duration, in its own
+// spelling (SPEC §6.2).
+#step: { time: ~duration }
+fry:   #step & { time: 90s }

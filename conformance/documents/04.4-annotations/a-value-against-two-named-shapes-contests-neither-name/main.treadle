@@ -1,0 +1,5 @@
+// A value written against two named shapes contests neither name: each is the definition's own
+// (SPEC §4.4).
+#recipe: { serves?: #int, @name: { full: "Recipe" } }
+#vegan:  { @name: { full: "Vegan" } }
+tofu:    #recipe & #vegan & { serves: 2 }

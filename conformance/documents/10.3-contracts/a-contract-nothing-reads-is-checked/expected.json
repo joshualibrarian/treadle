@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "$site.port"
+    },
+    {
+      "code": "conflict",
+      "path": "$site.theme.name"
+    }
+  ]
+}

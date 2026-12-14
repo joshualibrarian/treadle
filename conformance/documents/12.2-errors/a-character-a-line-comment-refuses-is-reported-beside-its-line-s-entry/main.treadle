@@ -1,0 +1,3 @@
+// A `//` comment after an entry is no part of it: the entry's own error and the character the
+// comment refuses, here U+2068, a bidirectional control, are both said (SPEC §2.1, §2.3, §12.2).
+#int: #string // a⁨b

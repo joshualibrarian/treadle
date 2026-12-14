@@ -1,0 +1,2 @@
+// Two points on a scale do not add: `20°C + 20°C` is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 20°C + 20°C

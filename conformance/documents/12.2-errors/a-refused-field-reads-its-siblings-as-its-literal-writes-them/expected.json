@@ -1,0 +1,21 @@
+{
+  "value": {
+    "z": {
+      "b": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "z.a"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "z.c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "z.c"
+    }
+  ]
+}

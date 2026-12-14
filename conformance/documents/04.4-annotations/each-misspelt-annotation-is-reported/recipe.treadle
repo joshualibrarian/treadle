@@ -1,0 +1,4 @@
+// A definition declares what an annotation holds, and the declaration checks every fragment's
+// annotation of it and of each definition that composes it: each misspelling is ⊥
+// (`field-not-allowed`) (SPEC §4.4).
+#recipe: { @name?: #label, name: #text }

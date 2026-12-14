@@ -1,0 +1,4 @@
+// A struct met at depth takes its order as the root does: the shape's fields first, then the
+// claim's (SPEC §3.7).
+#p: { kid?: { a?: #int, _: _ }, _: _ }
+x:  #p & { kid: { q: 9, a: 1 } }

@@ -1,0 +1,14 @@
+// A key rule a function's result gives reads its names in each container it lands in: met with
+// `#piece`'s arms, `kind` is `#part`'s own field in that arm, which refuses `top` and drops the arm,
+// and the parameter in the `#assembly` arm, which holds no field of that name; `drawers`, read by
+// name, is the claim it is where it is written, so `checked` is the `#assembly` arm (SPEC §3.4,
+// §3.5, §7.1).
+#part:              { kind: "panel" | "screw", finish?: _, pattern`[a-zA-Z][a-zA-Z0-9_-]*`: #detail }
+#detail:            { name?: #string, _: _ }
+#assembly:          { count?: _, fitted?: #bool, name?: _, pattern`[a-zA-Z][a-zA-Z0-9_-]*`: #piece }
+#piece:             (#part | #assembly)
+collectionOf(kind): { name?: #string, fitted?: #bool, _: kind }
+#drawer:            #assembly & { count: 1 }
+#drawers:           collectionOf(#drawer)
+drawers:            #drawers & { top: #drawer & { fitted: false } }
+checked:            #piece & drawers

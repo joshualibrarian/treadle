@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "f"
+    },
+    {
+      "code": "out-of-range",
+      "path": "t"
+    },
+    {
+      "code": "unknown-name",
+      "path": "v"
+    },
+    {
+      "code": "unknown-name",
+      "path": "w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    }
+  ]
+}

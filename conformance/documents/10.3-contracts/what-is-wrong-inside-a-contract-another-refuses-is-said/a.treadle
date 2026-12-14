@@ -1,0 +1,3 @@
+// Two fragments' contracts for one name compose as shapes do, and what is wrong inside the one
+// the other refuses is still said (SPEC §10.3, §12.2).
+$site: { port: #int }

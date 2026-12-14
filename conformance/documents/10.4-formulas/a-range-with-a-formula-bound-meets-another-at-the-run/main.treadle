@@ -1,0 +1,5 @@
+// A range with a formula for a bound meets as any range does, at the run: two such ranges, even
+// written alike, are kept for the run, which holds what meets them to each (SPEC §10.4).
+$site: { n: #int }
+t:     { a: 0..$site.n } & { a: 0..$site.n }
+u:     { a: 3 } & t

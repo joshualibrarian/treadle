@@ -1,0 +1,4 @@
+// A quotient of quantities is computed exactly, then rounded once: 1mu over 1e308kmu is 1e-311,
+// though 1e308kmu in mu is past what a double holds (SPEC §6.2).
+~len: { mu: 1, kmu: 1000 }
+y:    1mu / (10.0 ^ 308 * 1kmu)

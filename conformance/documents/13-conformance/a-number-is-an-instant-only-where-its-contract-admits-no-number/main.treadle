@@ -1,0 +1,5 @@
+// A number is an instant's POSIX milliseconds only where its contract admits an instant and no
+// number: under `#instant | #int` it is the number it writes (SPEC §13).
+$s: { t: #instant, n: #instant | #int }
+a:  $s.t
+b:  $s.n + 1

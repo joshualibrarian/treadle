@@ -1,0 +1,25 @@
+{
+  "value": {
+    "seen": {
+      "total": 3,
+      "n1": 1,
+      "label": "x"
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#counts": {
+        "kind": "struct",
+        "fields": {
+          "total": "required"
+        },
+        "closed": true,
+        "keyRules": [
+          "pattern`n.*`",
+          "!pattern`tmp.*`"
+        ]
+      }
+    }
+  }
+}

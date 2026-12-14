@@ -1,0 +1,4 @@
+// A constant whose contract describes a struct, answered with a number, fails its contract, and is
+// ⊥ (`type-mismatch`) (SPEC §10.3).
+$site: { port: #int }
+a:     $site

@@ -1,0 +1,5 @@
+// A quoted key that interpolates leaves the grammar where it is, so it is its entry's one
+// error, not the character refused after it; a closed `${}` interpolates too, so its key leaves
+// the grammar before its interpolation does (SPEC §12.2).
+"${k}";: 1
+"${}": 2

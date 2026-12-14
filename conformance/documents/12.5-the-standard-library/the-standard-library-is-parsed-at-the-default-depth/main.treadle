@@ -1,0 +1,4 @@
+// The standard library is the language's text, not the document's: it is parsed at the default
+// `depth` whatever budgets a host sets, so `math`, which nests deeper than this case's `depth`, is
+// whole (SPEC §11, §12.5).
+x: math.clamp(12, 0, 10)

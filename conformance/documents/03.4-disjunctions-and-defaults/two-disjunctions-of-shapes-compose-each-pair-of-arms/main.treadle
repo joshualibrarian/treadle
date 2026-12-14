@@ -1,0 +1,10 @@
+// Two disjunctions of shapes compose each pair of arms: `#shape` is the circle, the circle with a
+// width, the square with a radius and the square with a width. `a` is the circle, and `b`'s `side`
+// leaves the square's two arms, each lacking a field it requires once the load is whole, so no arm
+// survives (`no-disjunct`) (SPEC §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#rect:   { width: #int }
+#shape:  (#circle | #square) & (#circle | #rect)
+a:       #shape & { radius: 1 }
+b:       #shape & { side: 2 }

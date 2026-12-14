@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "pattern-refused",
+      "fragment": "main"
+    },
+    {
+      "code": "pattern-syntax",
+      "fragment": "main"
+    }
+  ]
+}

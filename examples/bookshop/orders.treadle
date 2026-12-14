@@ -1,0 +1,10 @@
+mine: #order & {
+  items: [ "9780000000017": 1 ]
+}
+
+present: #order & {
+  items:    [ "9790000000025": 1, "9780000000017": 2 ]
+  gift:     true
+  message:  "Happy reading!"
+  wrapping: "paper"
+}

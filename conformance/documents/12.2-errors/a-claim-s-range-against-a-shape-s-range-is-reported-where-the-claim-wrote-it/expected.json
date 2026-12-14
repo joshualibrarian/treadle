@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "bake.cups"
+    },
+    {
+      "code": "out-of-range",
+      "path": "fry.cups"
+    }
+  ]
+}

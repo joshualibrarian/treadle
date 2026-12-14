@@ -1,0 +1,3 @@
+// A fragment in a facet's directory selects the key its stem names, and everything it says is
+// stamped with it (SPEC §2.7, §6.3).
+greeting: "hello"

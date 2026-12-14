@@ -1,0 +1,3 @@
+// A group captures nothing, so a backreference has nothing to refer to, and is
+// ⊥ (`pattern-refused`) (SPEC §8.2).
+x: pattern`(a)\1`

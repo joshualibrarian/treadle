@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "title": "Pancakes",
+      "author": "Ada"
+    },
+    "b": {
+      "title": "Pancakes",
+      "author": "Ada"
+    },
+    "c": {
+      "title": "Pancakes",
+      "author": "Ada"
+    }
+  },
+  "errors": []
+}

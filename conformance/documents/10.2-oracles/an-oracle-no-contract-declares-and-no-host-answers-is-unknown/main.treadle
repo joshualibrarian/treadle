@@ -1,0 +1,3 @@
+// A `$name` that no contract declares and the host does not hand over is ⊥ at load (`unknown-name`),
+// not a formula waiting for a run (SPEC §10.2).
+p: $site.port

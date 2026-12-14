@@ -1,0 +1,4 @@
+// Contracts for one name compose, so an answer is held to both ranges, and one either refuses is
+// said at the first fragment whose own range refuses it (SPEC §10.3, §12.2).
+$site: { n: 1..10 }
+x:     $site.n

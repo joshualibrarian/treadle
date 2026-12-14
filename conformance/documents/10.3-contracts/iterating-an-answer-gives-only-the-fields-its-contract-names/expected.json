@@ -1,0 +1,19 @@
+{
+  "value": {
+    "keys": [
+      "name",
+      "theme"
+    ],
+    "values": [
+      "kitchen",
+      "dark"
+    ],
+    "copy": {
+      "name": "kitchen",
+      "theme": "dark"
+    },
+    "count": 2,
+    "joined": "kitchen;dark;"
+  },
+  "errors": []
+}

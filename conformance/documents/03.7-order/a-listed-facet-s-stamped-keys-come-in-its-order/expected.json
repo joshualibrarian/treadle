@@ -1,0 +1,9 @@
+{
+  "value": {
+    "lives": {
+      "normal": 5,
+      "hard": 3
+    }
+  },
+  "errors": []
+}

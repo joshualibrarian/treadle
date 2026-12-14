@@ -1,0 +1,21 @@
+{
+  "value": {
+    "w": {
+      "b": "s"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "y"
+    },
+    {
+      "code": "conflict",
+      "path": "z"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "z.b"
+    }
+  ]
+}

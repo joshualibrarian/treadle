@@ -1,0 +1,3 @@
+// A repetition count past 32 bits is sized as written: `a{99999999999}` compiles past
+// `patternProgram`, and is ⊥ (`budget-pattern-program`) where it is written (SPEC §8.2, §11).
+#s: pattern`a{99999999999}`

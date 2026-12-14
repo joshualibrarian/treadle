@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "cake.steps"
+    },
+    {
+      "code": "sequence-order",
+      "path": "pie.steps"
+    },
+    {
+      "code": "sequence-order",
+      "path": "soup.steps"
+    },
+    {
+      "code": "sequence-order",
+      "path": "stew.steps"
+    }
+  ]
+}

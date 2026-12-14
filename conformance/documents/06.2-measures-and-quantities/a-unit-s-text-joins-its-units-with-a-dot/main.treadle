@@ -1,0 +1,4 @@
+// A unit's text joins its positive powers with `·`, then `/` and the negative ones; with no
+// positive power, the units are joined by `·` with their negative superscripts (SPEC §6.2).
+a: "${2kg * 3m / 1s / 1s}"
+b: "${1 / (1s * 1m)}"

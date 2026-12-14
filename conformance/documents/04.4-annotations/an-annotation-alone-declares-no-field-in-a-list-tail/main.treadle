@@ -1,0 +1,3 @@
+// An item a list tail describes is a shape like any other: `tool` holds only an annotation and no
+// fragment declares it, so it is ⊥ (`unknown-name`) there, as in a field's struct (SPEC §4.4).
+#recipe: { steps?: [...{ minutes: #int, tool: { @name: { full: "Tool" } } }] }

@@ -1,0 +1,14 @@
+// kitchen/pancakes.treadle — the tutorial's step 3, with the diet misspelt: no arm of the shape's diet admits it (SPEC §3.4)
+pancakes: #recipe & {
+  name:        "Pancakes"
+  serves:      4
+  diet:        "vegatarian"
+  ingredients: [ flour: 200, milk: 300, eggs: 2, sugar: 1, butter: 20 ]
+  steps: [
+    mix:  { text: "Whisk the flour, milk, eggs and sugar into a smooth batter." }
+    rest: { text: "Leave the batter to rest.", time: 30 }
+    fry:  { text: "Fry a ladleful at a time in a little butter.", time: 3 }
+  ]
+  prep: 10
+  cook: 15
+}

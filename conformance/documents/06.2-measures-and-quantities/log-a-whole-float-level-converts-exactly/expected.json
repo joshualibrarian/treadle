@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "value": 30,
+      "unit": "dBm"
+    },
+    "b": {
+      "value": 1,
+      "unit": "W"
+    },
+    "c": {
+      "value": 1000,
+      "unit": "mW"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,10 @@
+// An entry a shape declares and nothing has filled — a slot — adds no key and has no place to
+// disagree about, however many meets it passes through, and the claim that fills it places it: a
+// claim that met `#steps` meets a later one that fills `mix`, before `rest` or after it
+// (SPEC §3.7).
+#steps: [ mix?: #int, _: #int ]
+u:      #steps & [ rest: 1 ]                        // [ rest: 1 ]
+a:      u & [ mix: 2, rest: 1 ]                     // [ mix: 2, rest: 1 ]
+b:      u & [ rest: 1, mix: 2 ]                     // [ rest: 1, mix: 2 ]
+c:      #steps & [ rest: 1 ] & [ mix: 2, rest: 1 ]  // [ mix: 2, rest: 1 ]
+d:      #steps & [ rest: 1 ]                        // and `more` fills `mix`

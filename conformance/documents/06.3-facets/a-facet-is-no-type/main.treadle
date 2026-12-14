@@ -1,0 +1,7 @@
+// A facet is a key rule's test and nothing else: in a value position, as a key rule's shape or as a
+// definition's value, it is no type and no value, and is ⊥ (`type-mismatch`) (SPEC §6.3).
+~tone:  ["formal", "casual"]
+a:      ~locale
+b:      "en" & ~locale
+#tones: { (~tone): ~tone }
+#voice: ~tone

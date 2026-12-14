@@ -1,0 +1,3 @@
+// A negative base to a fractional exponent has no real value, and is ⊥ (`out-of-range`)
+// (SPEC §5.3).
+a: (-8)^(1/3)

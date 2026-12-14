@@ -1,0 +1,3 @@
+// A function an edit declares in a selecting fragment is stamped at its own key, so it replaces
+// that language's function, and every other language's survives (SPEC §6.3, §9).
+heading(n): "Step ${n}"

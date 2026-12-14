@@ -1,0 +1,14 @@
+// A form found at its first token is refused there, before what it holds is read, so a character
+// refused after that token is not its entry's error: a definition, a function or an annotation a
+// container cannot hold, a requirement's body that is no struct, an item or a tail after a list's
+// tail. An operator left hanging is found at the end of its line, after a character refused before
+// it (SPEC §12.2).
+s: [a: 1, #​b: 2]
+t: [a: 1, f(x y): x]
+u: { if true { @name(p, q): 1 } }
+v: { if true { #d(p): 1 } }
+#w: { ?a: q​ }
+x: [...#int, a​]
+y: [...#int, ...a​]
+z: q != ​
+r: 1

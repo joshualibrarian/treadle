@@ -1,0 +1,7 @@
+// A slot's shape declares where it is among the shape's other entries, and the claim that fills
+// it later must agree: `#steps` puts `mix` before `rest`, so each claim here is ⊥
+// (`sequence-order`), and across fragments the error is the claim's, in `more` (SPEC §3.7, §12.2).
+#steps: [ mix?: #int, rest?: #int ]
+u:      #steps & [ rest: 1 ]
+t:      u & [ rest: 1, mix: 1 ]
+s:      #steps & [ rest: 1 ]

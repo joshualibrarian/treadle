@@ -1,0 +1,6 @@
+// A run has budgets of its own, one for everything it evaluates, and a formula's steps are counted
+// at the run, not the load: the load's sum and the run's each spend most of the steps budget, and
+// neither spends the other's (SPEC §11).
+$site: { n: #int }
+big:   math.sum([each i in 1..2000: i])
+a:     math.sum([each i in 1..$site.n: i])

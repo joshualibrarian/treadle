@@ -1,0 +1,5 @@
+// A bundle's name may be quoted, for a name no identifier admits: it parses, and the host resolves
+// it as any other, so here it is an error (`unresolved-import`), since no case has a collection to
+// import from (SPEC §2.8).
+use "house-style"
+x: 1

@@ -1,0 +1,4 @@
+// A definition's default reaches a claim that leaves the field out, and the export takes it
+// (SPEC §3.4).
+#shirt: { size: *"m" | "s" | "l" }
+mine:   #shirt & {}

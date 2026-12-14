@@ -1,0 +1,4 @@
+// A leaf stamped on two facets nests outermost first, in the order they are declared: `~size`
+// before `~locale` (SPEC §6.4).
+~size: "abbrev"
+g:     "hola"

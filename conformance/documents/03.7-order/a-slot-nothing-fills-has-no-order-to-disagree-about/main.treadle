@@ -1,0 +1,6 @@
+// A slot a shape leaves in a claim is no entry of it, so a shape that orders the slot differently
+// meets the claim: `mix`, which nothing fills, has no place to disagree about (SPEC §3.7).
+#prep: [ mix?: #int, rest?: #int ]
+#cook: [ rest?: #int, mix?: #int ]
+p:     #prep & [ rest: 1 ]
+q:     #cook & p

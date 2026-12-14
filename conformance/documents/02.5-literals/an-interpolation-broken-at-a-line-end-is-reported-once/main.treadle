@@ -1,0 +1,4 @@
+// A string whose interpolation meets the line end is an error (`unterminated-string`), and the next
+// line is read afresh, a malformed entry with one error of its own (SPEC §2.5, §12.2).
+s: "a ${
+1} b"

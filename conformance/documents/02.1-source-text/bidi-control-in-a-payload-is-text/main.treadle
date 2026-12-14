@@ -1,0 +1,2 @@
+// Inside a tagged literal's payload, a bidirectional control is the author's text (SPEC §2.1).
+p: pattern`x‮y` & #pattern

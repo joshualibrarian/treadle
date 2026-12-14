@@ -1,0 +1,9 @@
+// Whatever the field's type — a named shape, a measure, an enumeration — annotations meet it
+// (SPEC §4.4).
+#author: { name: #string, @name: { full: "Author" } }
+#recipe: {
+  source?: #author & { @name: { full: "From" } }
+  prep?:   ~duration & { @name: { full: "Preparation" } }
+  diet?:   ("vegan" | "vegetarian") & { @name: { full: "Suitable for" } }
+}
+salad: #recipe & { source: { name: "Ana" }, prep: 10min, diet: "vegan" }

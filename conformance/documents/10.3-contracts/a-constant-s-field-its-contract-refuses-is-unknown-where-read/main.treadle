@@ -1,0 +1,5 @@
+// A constant's field its closed contract refuses is the host's fault, said at the contract, and a
+// read of it is a read of what the contract does not name (`unknown-name`) (SPEC §10.3).
+#port: { n: #int }
+$site: #port
+b:     $site.m

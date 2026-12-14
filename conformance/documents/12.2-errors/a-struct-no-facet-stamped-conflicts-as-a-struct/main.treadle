@@ -1,0 +1,5 @@
+// A struct no facet stamps is a struct, whatever its keys look like: `mix` and `en` match
+// the standard library's locale tags, and each conflict is said as one of kinds (SPEC §3.3, §6.3,
+// §12.2).
+x:    { mix: 1 } & 1
+bake: { en: "Bake" } & "bake"

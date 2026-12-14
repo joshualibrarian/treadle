@@ -1,0 +1,7 @@
+// A struct left empty by the export's omissions — functions, formulas — is left out too, at any
+// depth; one written empty is data, and stays (SPEC §12.1).
+u:       { f(x): x * 2 }
+a:       u.f(3)
+later:   { at: $device.now }
+nested:  { inner: { g(x): x } }
+options: {}

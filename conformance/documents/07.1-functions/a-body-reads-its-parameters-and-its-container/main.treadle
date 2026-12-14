@@ -1,0 +1,5 @@
+// A function closes over the container it is declared in: its body reads its parameters and the
+// fields around it (SPEC §7.1).
+portion(extra): (3 * serves + extra) / 4
+serves: 6
+cups:   portion(1)

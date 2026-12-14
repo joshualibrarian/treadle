@@ -1,0 +1,4 @@
+// A field a claim leaves missing is ⊥ wherever it is read, a definition's field read in the claim
+// included: `missing-required` is said once, of `serves` (SPEC §3.5, §4.3).
+#recipe: { label: serves, serves: #int }
+supper:  #recipe & {}

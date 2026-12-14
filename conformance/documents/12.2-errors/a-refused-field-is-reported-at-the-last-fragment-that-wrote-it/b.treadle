@@ -1,0 +1,3 @@
+#order: { count: #int }
+gift:   #order & { colour: "red" }
+box:    { colour: "red" }

@@ -1,0 +1,3 @@
+// A contract may be any shape, not only a struct (SPEC §10.3).
+$port: #int & 1..65535
+url:   "host:${$port}"

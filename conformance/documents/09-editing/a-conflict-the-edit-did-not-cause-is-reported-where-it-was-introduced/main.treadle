@@ -1,0 +1,6 @@
+// hall's area: 7 conflicts with #rect's width * height whatever the width, so the conflict is
+// reported where the claim meets #plan's rule, here, and not at z's edit of the width (SPEC §9,
+// §12.2).
+#rect: { width: #int, height: #int, area: width * height }
+#plan: { _: #rect }
+x:     #plan & { hall: { width: 5, height: 2, area: 7 } }

@@ -1,0 +1,6 @@
+// A range of quantities may leave out a bound: `0s..` admits any duration that is not negative,
+// and `-5min & 0s..` is ⊥ (`out-of-range`) (SPEC §6.2).
+#elapsed: ~duration & 0s..
+a: #elapsed & 5min
+b: #elapsed & -5min
+c: 1km & ..1mi

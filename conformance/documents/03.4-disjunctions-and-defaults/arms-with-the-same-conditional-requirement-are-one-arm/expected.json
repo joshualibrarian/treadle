@@ -1,0 +1,18 @@
+{
+  "value": {
+    "mine": {
+      "size": "m",
+      "gift": true,
+      "message": "Enjoy"
+    },
+    "plain": {
+      "size": "m"
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "theirs"
+    }
+  ]
+}

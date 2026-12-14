@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "b.step2"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "c.other"
+    }
+  ]
+}

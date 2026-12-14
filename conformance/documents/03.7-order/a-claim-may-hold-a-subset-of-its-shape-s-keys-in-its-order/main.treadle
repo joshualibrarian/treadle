@@ -1,0 +1,8 @@
+// A claim's sequence may hold a subset of its shape's keys, in the shape's order; a required key it
+// lacks is ⊥ (`missing-required`), and a key the shape does not admit is ⊥ (`field-not-allowed`)
+// before any question of order arises (SPEC §3.7, §4.2, §4.3).
+#d: [ a: #int, b?: #int ]
+x:  #d & [ a: 1 ]
+#e: [ a: #int, b: #int ]
+y:  #e & [ a: 1 ]
+z:  #d & [ c: 1 ]

@@ -1,0 +1,4 @@
+// A fold's step is called with two arguments, and a function that takes another number is
+// ⊥ (`arity`) (SPEC §7.1, §7.5).
+same(x): x
+x: math.fold(1..3, 0, same)

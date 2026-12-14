@@ -1,0 +1,7 @@
+// A default one side marks survives in the arms of the other that admit it. The closed `{}`
+// refuses `q`, so it is no arm the default `{ q: 1 }` survives in, and `x` has one default, as `y`
+// does (SPEC §3.4).
+#open: (_ | {})
+pick:  (_ | *{ q: 1 })
+x:     #open & pick
+y:     pick & #open

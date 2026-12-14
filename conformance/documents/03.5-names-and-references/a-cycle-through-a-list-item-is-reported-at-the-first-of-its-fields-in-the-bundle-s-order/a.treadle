@@ -1,0 +1,6 @@
+// A cycle through a list's item is said once, at the first field or item on it in the bundle's
+// order, whichever fragment writes it: `a[0]` before `b`, and `q[0]`, which fragment b writes, before
+// `p` (SPEC §3.5, §12.2).
+a: [b]
+q: [_]
+p: q[0]

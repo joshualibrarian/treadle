@@ -1,0 +1,2 @@
+// The items at one position across fragments are one container (SPEC §3.5).
+l: [{ a: 1 }]

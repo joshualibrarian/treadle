@@ -1,0 +1,6 @@
+// The bodies two literals write for one field's conditional requirement compose into one shape,
+// judged where the definition is written, armed or not, and said there alone (`conflict`) (SPEC
+// §4.3, §12.2).
+#gift:  { g?: #bool, m?: #string, ?g: { m: "hi" } }
+#order: { gift?: #bool, message?: #string, ?gift: { message: "hi" } }
+o:      #order & { gift: true }

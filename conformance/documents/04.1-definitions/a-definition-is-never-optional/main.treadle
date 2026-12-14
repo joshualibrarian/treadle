@@ -1,0 +1,2 @@
+// `#n?:` is an error (`syntax`): a definition is never optional (SPEC §4.1).
+#n?: { a: #int }

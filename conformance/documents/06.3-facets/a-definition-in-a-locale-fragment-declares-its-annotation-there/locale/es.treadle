@@ -1,0 +1,4 @@
+// An annotation's declaration is shape, which no facet stamps: this Spanish fragment declares a
+// `@label` that is a string in every locale, so `#e`'s string is admitted and `#f`'s struct of
+// locales is not (`type-mismatch`) (SPEC §4.4, §6.3).
+#d: { @label?: #string }

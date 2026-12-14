@@ -1,0 +1,3 @@
+// A sum reads its source one item at a time, in order: adding the second item, "a", is ⊥
+// (`type-mismatch`), so the third, which meets "b" with 2, is never read (SPEC §7.5).
+total: math.sum([1, "a", "b" & 2])

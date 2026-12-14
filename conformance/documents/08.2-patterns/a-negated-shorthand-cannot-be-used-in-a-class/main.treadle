@@ -1,0 +1,3 @@
+// `\D`, `\W` and `\S` do not appear in a character class: there each is ⊥ (`pattern-refused`), and
+// the class is negated, as `[^\d]` (SPEC §8.2).
+x: pattern`[\Da]`

@@ -1,0 +1,4 @@
+// A definition written inside a shape's struct is vocabulary, not a field: it answers nothing
+// (SPEC §4.1, §4.3).
+#d: { c: { #i: 1 } }
+x:  #d & {}  // missing-required: c

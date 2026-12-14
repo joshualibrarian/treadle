@@ -1,0 +1,11 @@
+// `math.floor` rounds down and `math.ceil` up, and `math.floorDiv` divides and rounds down, on both
+// sides of zero, each keeping its argument's exactness: a float's floor is a float, and an exact
+// number's an integer (SPEC §12.5, Appendix B).
+a: math.floor(2.5)
+b: math.floor(-2.5)
+c: math.ceil(2.5)
+d: math.ceil(-2.5)
+e: math.floorDiv(7, 2)
+f: math.floorDiv(-7, 2)
+g: math.ceil(1/3)
+h: math.floor(-7/2)

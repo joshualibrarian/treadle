@@ -1,0 +1,4 @@
+// The standard library's `#text` is a string, or a struct whose keys are locale tags: a struct with
+// another key is ⊥ (`no-disjunct`), since no arm admits it (SPEC §4.2, Appendix B).
+title: #text & { en: "Batter", es: "Masa" }
+note:  #text & { NOTALOCALE: "x" }

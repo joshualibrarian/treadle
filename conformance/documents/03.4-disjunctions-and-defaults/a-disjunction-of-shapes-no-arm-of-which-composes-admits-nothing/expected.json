@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "#plate"
+    }
+  ]
+}

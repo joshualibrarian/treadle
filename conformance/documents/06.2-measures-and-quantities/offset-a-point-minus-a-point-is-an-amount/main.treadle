@@ -1,0 +1,2 @@
+// A point minus a point is an amount, in the measure's base unit (SPEC §6.2).
+a: 25°C - 20°C

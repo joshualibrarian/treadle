@@ -1,0 +1,28 @@
+{
+  "value": {
+    "p": {
+      "serves": 3,
+      "batter": {
+        "eggs": 3,
+        "milk": 300
+      }
+    },
+    "q": {
+      "serves": 2,
+      "batter": {
+        "eggs": 2,
+        "milk": 200
+      }
+    },
+    "t": {
+      "wrap": "gold",
+      "tag": "in gold"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "pan"
+    }
+  ]
+}

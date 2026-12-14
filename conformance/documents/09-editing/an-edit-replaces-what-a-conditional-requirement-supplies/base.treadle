@@ -1,0 +1,8 @@
+// What a conditional requirement supplies is a value a shape gives, so an edit replaces it, in the
+// claim's own literal or in a later fragment, and where two requirements arm each other (SPEC §4.3,
+// §9).
+#order: { gift?: #bool, label?: #string, ?gift: { label: "Thanks" } }
+#pack:  { boxes?: #int, bags?: #int, ?boxes: { bags: 1 }, ?bags: { boxes: 1 } }
+first:  #order & { gift: true, label = "Grace" }
+second: #order & { gift: true }
+third:  #pack & { bags = 2 }

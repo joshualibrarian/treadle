@@ -1,0 +1,4 @@
+// A selection of a key the facet lacks selects nothing, so it is an error (`unknown-axis`) for its
+// key alone, and no second selection (SPEC §6.3).
+~locale: "es"
+~locale: "XX"

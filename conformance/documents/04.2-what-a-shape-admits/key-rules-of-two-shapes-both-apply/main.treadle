@@ -1,0 +1,6 @@
+// Where shapes meet, a field satisfies the key rule each of them gives it, in either order
+// (SPEC §4.2).
+#a: { pattern`a.*`: #int }
+#b: { _: #string }
+x:  #a & #b & { ab: 1 }
+y:  #b & #a & { ab: 1 }

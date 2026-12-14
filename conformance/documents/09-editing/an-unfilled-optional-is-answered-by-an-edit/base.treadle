@@ -1,0 +1,3 @@
+// An edit may answer an optional field the claim left open, within its shape (SPEC §9).
+#d:    { opacity?: #number & 0..1 }
+layer: #d & {}

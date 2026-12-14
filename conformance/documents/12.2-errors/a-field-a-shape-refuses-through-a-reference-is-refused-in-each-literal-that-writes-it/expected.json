@@ -1,0 +1,24 @@
+{
+  "value": {
+    "x": {
+      "c": 1
+    },
+    "z": {
+      "c": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x.a"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "x.a"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "z.a"
+    }
+  ]
+}

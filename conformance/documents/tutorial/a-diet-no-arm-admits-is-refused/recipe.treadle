@@ -1,0 +1,16 @@
+// kitchen/recipe.treadle
+/// What every recipe in the book says. Its fields are required unless marked `?`.
+#recipe: {
+  name:        #string
+  serves:      #int & 1..12
+  diet:        *"any" | "vegetarian" | "vegan"
+  ingredients: [ _: #number ]
+  steps:       [ _: #step ]
+  prep:        #int
+  cook:        #int
+}
+
+#step: { text: #string, time?: #int }
+
+/// Meet a recipe with it, and its diet is vegan.
+#vegan: { diet: "vegan" }

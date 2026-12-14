@@ -1,0 +1,7 @@
+// Two keys are ordered through a key the chain holds between them: one shape orders the first
+// against it and another orders it against the second, whatever order the claims that fill them
+// are written in (SPEC §3.7).
+#first: [ mix?: #int, rest?: #int, _: #int ]
+#then:  [ rest?: #int, fry?: #int, _: #int ]
+a:      [ fry: 2 ] & [ mix: 1 ] & [ rest: 3 ] & #first & #then
+b:      #first & #then & [ rest: 3 ] & [ fry: 2 ] & [ mix: 1 ]

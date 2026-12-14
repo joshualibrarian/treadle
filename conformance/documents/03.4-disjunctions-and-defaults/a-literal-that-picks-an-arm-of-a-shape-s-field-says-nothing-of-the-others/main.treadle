@@ -1,0 +1,6 @@
+// A shape's field that reads only a definition, composed with a literal that picks one of its arms,
+// keeps that arm, and says nothing of the arms it drops (SPEC §3.4).
+#how:  ({ mode: "bake", minutes: #int } | { mode: "mix" } | { mode: "rest" })
+#step: { how?: #how }
+#stir: { step: #step & { how: { mode: "mix" } } }
+s:     #stir & {}

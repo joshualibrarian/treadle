@@ -1,0 +1,5 @@
+// Quantities compare exactly after conversion: three tenths of an hour are exactly eighteen
+// minutes (SPEC §6.2).
+a: 1h / 10 * 3 == 18min
+b: 1h / 10 * 3 < 18min
+c: 18min & (1h / 10 * 3)

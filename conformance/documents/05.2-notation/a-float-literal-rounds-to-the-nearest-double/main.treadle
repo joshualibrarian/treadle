@@ -1,0 +1,4 @@
+// A decimal is approximately its value: the literal is the double nearest it, so 2^53 + 1 written
+// with a decimal point is 2^53 (SPEC §5.2, §5.3).
+x: 9007199254740993.0
+y: x == 9007199254740992.0

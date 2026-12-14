@@ -1,0 +1,6 @@
+// An edit of a field replaces each claim's part of it, each arm's of a claim's disjunction among
+// them, and the arms are then decided as any are: `x`'s arms hold different data (`undecided`),
+// `y`'s are one, and `z`'s edit replaces the whole (SPEC §3.4, §9).
+x: { a: 1 } & ({ a: 2 } | { b: 1 })
+y: { a: 1 } & ({ a: 2 } | { b: 1 })
+z: { a: 1 } & ({ a: 2 } | { b: 1 })

@@ -1,0 +1,48 @@
+{
+  "value": {
+    "plan": {
+      "note": "mix",
+      "then": {
+        "note": "fry"
+      }
+    },
+    "logo": {
+      "next": {
+        "next": null,
+        "kind": "square"
+      },
+      "kind": "circle"
+    },
+    "links": {
+      "next": {
+        "next": null
+      }
+    },
+    "dinner": {
+      "course": {
+        "menu": {}
+      }
+    },
+    "stack": [
+      1,
+      [
+        2,
+        [
+          3
+        ]
+      ]
+    ],
+    "meal": {
+      "sides": [
+        "rice",
+        {
+          "sides": [
+            "peas",
+            {}
+          ]
+        }
+      ]
+    }
+  },
+  "errors": []
+}

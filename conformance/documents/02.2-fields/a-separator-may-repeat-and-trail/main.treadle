@@ -1,0 +1,4 @@
+// A separator may be repeated, and may come before the first entry or after the last (SPEC §2.2).
+x: { a: 1,, b: 2, }
+y: [1, 2,]
+z: { , c: 3 }

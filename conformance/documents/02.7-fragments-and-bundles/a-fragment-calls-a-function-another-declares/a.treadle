@@ -1,0 +1,3 @@
+// A bundle has one root scope: a fragment reads what another declares, whichever comes first
+// (SPEC §2.7).
+x: double(21)

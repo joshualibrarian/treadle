@@ -1,0 +1,8 @@
+// A definition's field reads the container it is met into as the bundle has it: `serves` comes
+// from another fragment; and `#mix.amount`, which another fragment declares, reads `cups`, which
+// the definition alone does not hold (`unknown-name`), anew in `bowl`, whose claim writes it
+// (SPEC §3.5).
+#batch:   { serves: #int, cups: serves * 2 }
+pancakes: #batch
+#mix:     { amount: #number, _: _ }
+bowl:     { cups: 13 } & #mix

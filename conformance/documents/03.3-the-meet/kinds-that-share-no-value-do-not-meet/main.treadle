@@ -1,0 +1,5 @@
+// Kinds that share no value do not meet: two types, a type and a constraint on another kind, and a
+// value and a type it is no instance of are each ⊥ (`type-mismatch`) (SPEC §3.3).
+types:      #int & #float
+constraint: #string & 0..5
+value:      "x" & #int

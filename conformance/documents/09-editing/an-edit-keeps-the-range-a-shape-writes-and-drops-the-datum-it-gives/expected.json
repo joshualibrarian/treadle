@@ -1,0 +1,13 @@
+{
+  "value": {
+    "y": {
+      "n": 7
+    }
+  },
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "x.n"
+    }
+  ]
+}

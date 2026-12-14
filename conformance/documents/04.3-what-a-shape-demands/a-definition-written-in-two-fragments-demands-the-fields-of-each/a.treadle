@@ -1,0 +1,3 @@
+// A definition written in two fragments demands what each writes: `serves`, from b, is missing
+// (SPEC §4.3, §2.7).
+#recipe: { title: #string, _: _ }

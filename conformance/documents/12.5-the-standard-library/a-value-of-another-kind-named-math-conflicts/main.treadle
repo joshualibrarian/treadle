@@ -1,0 +1,3 @@
+// `math` is the one name the library's fields take, and a document's own `math` meets it, so a
+// value of another kind there is ⊥, reported as `conflict` (SPEC §12.5).
+math: 95

@@ -1,0 +1,51 @@
+// An arm that holds a ⊥ reported elsewhere — in a field at any depth, in a list's item, in what it
+// is met with, in its own condition, in its key rule's shape once a claim's field meets it, or in
+// the body of what it requires — makes its disjunction ⊥ wherever it is read, on either side of
+// `&` and in either place among the arms, as a malformed arm does, with nothing more reported:
+// export, an operator and a meet read it, no default is taken, and nothing is said of the arms,
+// though none admits what meets it, whatever another fragment writes of the field; each arm's own
+// error is said once; an arm that admits the claim does not survive alone (SPEC §3.4, §4.3, §12.2).
+a: { p: 1 & "s" } | *2
+b: a + 1
+c: b & 4
+d: 3 & ({ p: 1 & "s" } | *2)
+g: ({ r: 1 & "u" } | *2) & 3
+h: 1 & ([true] | { s: 1 & 2 })
+#part:  { n: 1..5 }
+e: (*1 | #part & { n: true }) + 1
+#cup:   { c: lid }
+f: (#cup & { c: 13 } | null) & "t"
+#small: { size?: "s" }
+#large: { gift?: #bool, message?: #string, ?gift: { message: #note } }
+#order: #small | #large
+mine:   #order & { gift: true }
+#plain: { gift?: #bool }
+#fancy: { gift?: #bool, message?: #string, ?gift: { message: #nope } }
+yours:  (#plain | #fancy) & { gift: true }
+list:   ([nope] | 5) & 5
+held:   ({ r: 1 & "u" } | 3) & 3
+named:  ({ p: nope } | 5) & 5
+second: (5 | { p: nope }) & 5
+later:  5 & ({ q: nope } | 5)
+#seal:  { c: 13 }
+#tin:   { c: #seal & { c?: #string } }
+#rack:  [1]
+deep:   (#tin | #rack) & { b= { c: "s" } }
+#seq:   { k?: [for i in [1] { b: i }] }
+guard:  [n: "s"] | #seq & { if k { n: 1 } }
+listed: [n: "s"] | #seq & { if k { n: 1 } }
+keyed:  [n: "s"] | #seq & { if k { n: 1 } }
+plain:  [n: "s"] | #seq & { if k { n: 1 } }
+#twice:   { _: 1 & 2 } | { _: 1 & 2 }
+#garnish: { _: #topping } | { herb?: "basil" }
+#side:    { _: 1m & #int } | { _: 1m & #int }
+q:        #twice & { k: 5 }
+plate:    #garnish & { sauce: 5 }
+bowl:     #garnish & { herb: "basil" }
+mug:      #side & 5
+marked:   [n: "s"] | *(#seq & { if k { n: 1 } })
+first:    *[n: "s"] | (#seq & { if k { n: 1 } })
+open:     { if nope > 1 { b: 1 } } | *5
+#lone:    { k?: #bool, if k { n: 1 } }
+alone:    #lone | *5
+kept:     (#lone | *5) & { k: true }

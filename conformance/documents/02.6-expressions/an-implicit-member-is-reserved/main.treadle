@@ -1,0 +1,2 @@
+// `.name` with nothing before it is reserved, and is an error (`syntax`) (SPEC §2.6).
+size: .large

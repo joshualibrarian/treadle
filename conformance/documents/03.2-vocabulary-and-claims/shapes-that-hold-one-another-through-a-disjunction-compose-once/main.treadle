@@ -1,0 +1,9 @@
+// Shapes that hold one another, and themselves, through a disjunction compose once wherever they
+// meet again, however the meet groups or orders them: `x` is checked against both of two at every
+// depth it has, and three that each meet the next load within the budgets (SPEC §3.2, §3.4, §11).
+#A: { a?: (#A | #B) & #A & #B }
+#B: { a?: (#A | #B) & #A & #B }
+x:  #A & { a: {} }
+#P: { a?: (#P | #Q | #R) & #Q }
+#Q: { a?: (#P | #Q | #R) & #R }
+#R: { a?: (#P | #Q | #R) & #P }

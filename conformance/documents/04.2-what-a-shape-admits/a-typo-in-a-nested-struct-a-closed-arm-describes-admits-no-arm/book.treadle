@@ -1,0 +1,6 @@
+// A typo in a nested struct that a closed arm describes leaves no arm that admits it
+// (`no-disjunct`) (SPEC §3.4, §4.2).
+batter: #step & {
+  start: { haet: "high" }
+  makes: { cups: 2 }
+}

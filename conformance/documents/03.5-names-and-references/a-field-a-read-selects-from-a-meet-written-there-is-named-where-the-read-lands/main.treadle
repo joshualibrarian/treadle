@@ -1,0 +1,7 @@
+// A field a read selects from a meet written right there is named where the read lands, as one
+// selected from a literal is: the conflict in `b` is `u`'s, and the one in `a.c` is `w.c`
+// (SPEC §3.5).
+#tile: { b: 3 }
+u:     ({ a: 1, b: 3 } & { a: 1, b: 2 }).b
+v:     (#tile & { b: 2 }).b
+w:     ({ a: { c: 1 } } & { a: { c: 2 } }).a

@@ -1,0 +1,3 @@
+// A range may run between two quantities on one axis, and admits the quantities between them
+// (SPEC §6.2).
+a: 30s & 0s..1h

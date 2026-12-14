@@ -1,0 +1,5 @@
+// A float result that is not finite is ⊥ (`out-of-range`): no value is ever an infinity or a NaN
+// (SPEC §5.3).
+a: 10.0^200 * 10.0^200
+b: 10.0^308 + 10.0^308
+c: 10.0^300 / 0.5^100

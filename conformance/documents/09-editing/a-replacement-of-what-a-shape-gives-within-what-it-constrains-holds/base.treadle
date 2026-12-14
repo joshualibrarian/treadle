@@ -1,0 +1,5 @@
+// An edit replaces what a shape gives, and a replacement within what the shape constrains is kept
+// (SPEC §9).
+#cup: { holds: #int & 100..500 }
+#mug: #cup & { holds: 300 }
+mine: #mug & {}

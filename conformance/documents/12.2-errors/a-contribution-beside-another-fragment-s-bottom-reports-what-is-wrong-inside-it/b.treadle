@@ -1,0 +1,5 @@
+oven:  #tray & { lid: 1 }
+#rack: { ?b: { a: _ }, a: true }
+#cup:  { rows: 2 }
+pan:   #cup & { rows: 13 }
+loaf:  { steps: [1, 5] }

@@ -1,0 +1,4 @@
+count: 1
+y:     { b: "t" }
+#tray: { cups: rows + 1, rows: _ }
+fry:   #tray

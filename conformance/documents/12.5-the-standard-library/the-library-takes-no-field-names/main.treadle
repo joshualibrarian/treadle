@@ -1,0 +1,6 @@
+// The library's functions live in `math`, so a document's own `max` or `floor` is an ordinary
+// field, and inside a struct with fields `min` and `max`, `math.max` reaches the library's (SPEC
+// §12.5).
+max:   10
+floor: 2
+range: { min: 0, max: 100, lo: math.max(min, 10) }

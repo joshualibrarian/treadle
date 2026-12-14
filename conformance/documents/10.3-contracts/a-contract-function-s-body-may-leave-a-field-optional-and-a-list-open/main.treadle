@@ -1,0 +1,5 @@
+// A contract function's body is the shape of each answer, read as the contract's: an optional field
+// and a list's tail describe what the host may answer (SPEC §10.3).
+$pantry: { item(name): { qty: #int, unit?: #string }, shelf(row): [...#string] }
+flour:   $pantry.item("flour").qty
+top:     $pantry.shelf(1)

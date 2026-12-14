@@ -1,0 +1,11 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#next": {
+        "kind": "formula"
+      }
+    }
+  }
+}

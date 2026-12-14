@@ -1,0 +1,5 @@
+// A contract's function that reads an oracle the host answers at load reads it at load: the shape it
+// gives each answer refuses one at load (SPEC §10.2, §10.3, §10.4).
+$site: { max: #int }
+$fx:   { pick(a): a..$site.max }
+y:     $fx.pick(3)

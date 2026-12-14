@@ -1,0 +1,8 @@
+{
+  "value": {
+    "don't": true,
+    "a;b": 1,
+    "a\\b": 2
+  },
+  "errors": []
+}

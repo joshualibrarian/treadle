@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "z[0]"
+    },
+    {
+      "code": "unknown-name",
+      "path": "z[1]"
+    }
+  ]
+}

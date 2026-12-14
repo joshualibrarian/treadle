@@ -1,0 +1,13 @@
+{
+  "value": {
+    "times": {
+      "bake-time": 20,
+      "mix": true,
+      "steps": [
+        "mix"
+      ]
+    },
+    "method": "bake"
+  },
+  "errors": []
+}

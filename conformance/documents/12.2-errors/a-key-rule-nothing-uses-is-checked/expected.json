@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#courses.order"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#menu.dishes"
+    }
+  ]
+}

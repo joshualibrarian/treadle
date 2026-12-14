@@ -1,0 +1,23 @@
+{
+  "value": {
+    "f": 1
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    }
+  ]
+}

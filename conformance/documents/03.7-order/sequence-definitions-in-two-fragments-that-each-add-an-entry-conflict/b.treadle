@@ -1,0 +1,2 @@
+#steps: [ fry: 2 ]
+plan:   #steps & [ mix: 1, fry: 2 ]

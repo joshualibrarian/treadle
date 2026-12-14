@@ -1,0 +1,6 @@
+/// When a step starts: a named cue, a heat the pan reaches, or a wait after another step. The
+/// struct arms are closed, so `{ heat: … }` matches only the heat arm, and a typo is an error.
+#start: (#string | { heat: #string } | { after: #string })
+
+/// A step of the recipe: when it starts and what it makes; the open key rule admits the rest.
+#step: { start: #start, makes: _, label?: #label, _: _ }

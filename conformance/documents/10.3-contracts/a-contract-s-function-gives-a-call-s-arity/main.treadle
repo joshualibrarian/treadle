@@ -1,0 +1,4 @@
+// A contract's function says how many arguments a call passes, judged at load: a call with another
+// number is ⊥ (`arity`) (SPEC §10.3).
+$fx:   { rate(from, to): #number }
+total: $fx.rate("EUR")

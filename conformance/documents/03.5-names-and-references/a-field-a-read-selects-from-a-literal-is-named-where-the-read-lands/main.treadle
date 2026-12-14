@@ -1,0 +1,9 @@
+// A field a read selects from a literal written right there is named by its path in the bundle,
+// where the read lands, through a chain of reads as through one, an item an index selects too; a
+// definition the read does not reach keeps the literal's path, and its own cycle is said as the
+// definition alone says it, at its first field, whatever reads it first (SPEC §3.5).
+peek:  tray.rows
+tray:  { #pan: { cups: rows, rows: cups }, pan: #pan & { cups: 1 } }.pan
+stack: { top: { pan: { cups: rows, rows: cups } } }.top.pan
+shelf: { #pan: { cups: rows, rows: cups }, pan: #pan }.pan
+first: [ { cups: 1 & 2 } ][0]

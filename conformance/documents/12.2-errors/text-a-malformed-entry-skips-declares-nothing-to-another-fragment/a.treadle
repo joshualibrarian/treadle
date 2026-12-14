@@ -1,0 +1,11 @@
+// Text a malformed entry skips declares nothing, so a name only that text holds is unknown to
+// another fragment's operand, an earlier one or a later one, and braces holding only malformed
+// entries silence nothing another fragment writes beside them; an entry a refused character
+// malforms, `n` after its U+2066, writes nothing of the text after it either (SPEC §12.2).
+x: { y z }
+v: { q: { ) y z } }
+u: { q: { ) } }
+n:⁦ { q: { y z } }
+p: { s: crowd }
+r: 1 {
+cups: 13

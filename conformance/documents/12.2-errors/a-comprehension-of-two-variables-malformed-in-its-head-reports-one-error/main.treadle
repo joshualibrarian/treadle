@@ -1,0 +1,7 @@
+// A comprehension of two variables malformed in its source or its guard reports that one error,
+// and its body is skipped with it (SPEC §12.2).
+pantry: { flour: 1 }
+stocked: true
+copied: { for name, amount in *pantry { (name): amount } }
+met: { for name, amount in (pantry & *stocked) { (name): amount } }
+kept: { for name, amount in pantry if *stocked { (name): amount } }

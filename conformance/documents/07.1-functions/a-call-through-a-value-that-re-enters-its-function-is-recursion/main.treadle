@@ -1,0 +1,5 @@
+// A call that re-enters a function already being called is ⊥ (`recursion`), though the function
+// arrived as a value and no name calls it back (SPEC §7.1).
+apply(g, x): g(x)
+f(x):        apply(f, x)
+y: f(1)

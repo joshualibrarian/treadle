@@ -1,0 +1,4 @@
+// `wrapping` is ⊥ by its own `conflict`, and what the armed rule says of it is read: its unknown
+// name is reported too (SPEC §4.3, §12.2).
+#order: { gift?: #bool, wrapping?: 1 & 2, ?gift: { wrapping: { lining: nope } } }
+x:      #order & { gift: true }

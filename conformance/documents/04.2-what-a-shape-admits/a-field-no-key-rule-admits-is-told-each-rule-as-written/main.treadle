@@ -1,0 +1,8 @@
+// A field a closed shape refuses is told what the shape admits: the fields it names, and each key
+// rule as written, once however many shapes give it; a field a key rule admits, `nmae`, is no error
+// (SPEC §4.2).
+#c:    { name: #string, pattern`n.*`: #int }
+x:     #c & { name: "a", nmae: 1, zzz: 2 }
+#keys: { pattern`[a-z]+`: #int }
+#k2:   #keys & { x?: #int }
+y:     #k2 & #keys & { Bad: 2 }

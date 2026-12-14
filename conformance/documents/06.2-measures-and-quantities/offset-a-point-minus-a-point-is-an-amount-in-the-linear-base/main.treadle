@@ -1,0 +1,8 @@
+// A point minus a point is an amount in the base unit: the measure's linear unit of size 1, never a
+// logarithmic one declared before it whose reference is one base unit (SPEC §6.2).
+~heat: {
+  lu:  { ref: 1u, decade: 10dB }
+  u:   1
+  deg: { step: 1, zero: 0 }
+}
+d: 25deg - 20deg

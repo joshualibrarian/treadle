@@ -1,0 +1,4 @@
+// An edit replaces whatever the field held, a ⊥ too: `limit`'s conflict is reported where it is
+// written, and `check` reads the replacement, 5, which conflicts with its 6 (SPEC §9, §12.2).
+limit: 1 & 2
+check: limit & 6

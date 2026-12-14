@@ -1,0 +1,4 @@
+// A malformed entry in a template reports its first error and no other, an entry a template does
+// not hold included (SPEC §7.2, §12.2).
+a: { for i in [1] { #d } }
+b: { for i in [1] { #e: 1 2 } }

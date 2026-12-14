@@ -1,0 +1,4 @@
+// A document reads only what a contract names: a member the contract does not name is
+// ⊥ (`unknown-name`) at load, whatever a host would answer at a run (SPEC §10.3).
+$order: { guests: #int }
+seats:  $order.gests + 1

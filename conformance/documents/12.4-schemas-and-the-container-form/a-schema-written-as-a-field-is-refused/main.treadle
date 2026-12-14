@@ -1,0 +1,3 @@
+// The schema a bundle names is an annotation, `@schema`: a field named `schema` names none, and the
+// check refuses it (SPEC §12.4).
+schema: { id: "example.recipe", version: 1 }

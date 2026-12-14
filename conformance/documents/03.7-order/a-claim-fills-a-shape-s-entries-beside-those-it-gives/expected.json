@@ -1,0 +1,14 @@
+{
+  "value": {
+    "s": {
+      "host": "example.org",
+      "port": 80
+    },
+    "p": {
+      "mix": 1,
+      "rest": 2,
+      "serve": "plate"
+    }
+  },
+  "errors": []
+}

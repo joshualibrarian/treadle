@@ -1,0 +1,19 @@
+{
+  "value": {
+    "stir": 1
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "mix"
+    },
+    {
+      "code": "recursion",
+      "path": "mix"
+    },
+    {
+      "code": "recursion",
+      "path": "stir"
+    }
+  ]
+}

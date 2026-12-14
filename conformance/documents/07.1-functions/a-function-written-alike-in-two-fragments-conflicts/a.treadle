@@ -1,0 +1,3 @@
+// A function meets only itself, the same declaration: two written alike, in two fragments, are
+// ⊥ (`conflict`) at the later one (SPEC §7.1).
+f(x): x * 2

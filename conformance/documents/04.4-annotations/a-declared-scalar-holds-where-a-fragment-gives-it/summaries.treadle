@@ -1,0 +1,2 @@
+#recipe:  { @summary: "Something to cook" }
+#dessert: #recipe & { @summary: 3 }  // type-mismatch: 3 is not a #string

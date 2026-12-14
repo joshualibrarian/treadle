@@ -1,0 +1,2 @@
+// A scalar against a container is ⊥ (`conflict`) (SPEC §3.3).
+a: { b: 1 } & 1

@@ -1,0 +1,16 @@
+// A selecting fragment stamps its claims' values, but never a definition, nor a `#reference` or a
+// meet of them alone, in a claim or an edit, whose claim takes what the definition gives for every
+// key: `caption` names the library's `#label` in both fragments, `bake` meets `#tray` as written,
+// `y` meets `#d`, `z` meets `#d & #e`, `w` is replaced by `#e`, and the `#mix` `cake` writes is
+// unstamped, so its batter's `sugar` is 1; `caption` and `w`, naming definitions that only
+// describe, wait (SPEC §3.2, §6.3, §9).
+caption: #label
+#tray:   { cups: 5 }
+bake:    { cups: 1..3 }
+#d:      { a: #int }
+y:       {}
+#recipe: { batter: #mix }
+#mix:    { sugar?: #int }
+#e:      { b?: #int }
+z:       { a: 1 }
+w:       { b: 2 }

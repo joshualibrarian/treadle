@@ -1,0 +1,9 @@
+// The README's "The ideas": a key can be computed, and units convert, compound, offset and
+// logarithmic units included (SPEC §2.3, §6.2).
+kind:  "bake"
+times: { (kind + "-time"): 20 }
+span:  30min + 1h
+trip:  90km/h * 2h
+boil:  100°C == 212°F
+level: 30dBm & 1W
+spelt: 90s & 90_000ms

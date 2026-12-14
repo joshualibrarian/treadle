@@ -1,0 +1,5 @@
+// The name after `$` is an identifier where an oracle is read, as where its contract declares it:
+// `$"a b"`, and a `$` with no name after it, are errors (`syntax`) (SPEC §2.3, Appendix A).
+a: $"a b"
+b: $
+c: 1

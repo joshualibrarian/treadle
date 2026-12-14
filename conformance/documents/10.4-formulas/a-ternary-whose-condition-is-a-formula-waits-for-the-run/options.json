@@ -1,0 +1,23 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "items": [
+            1
+          ],
+          "n": 2
+        }
+      },
+      "value": {
+        "big": "many"
+      },
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "picked"
+        }
+      ]
+    }
+  ]
+}

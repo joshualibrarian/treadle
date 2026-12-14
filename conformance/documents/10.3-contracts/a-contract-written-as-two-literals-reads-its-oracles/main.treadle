@@ -1,0 +1,5 @@
+// A contract reads oracles however it is written, two literals met alike included: each finds
+// `$site` (SPEC §3.5, §10.3).
+$site: { max: #int }
+$fx:   ({ n: 1..$site.max }) & ({ n: 1..$site.max })
+x:     $fx.n

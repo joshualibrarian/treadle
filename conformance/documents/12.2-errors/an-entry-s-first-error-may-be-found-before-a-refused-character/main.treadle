@@ -1,0 +1,3 @@
+// The grammar's error is found at the `/`, which begins no value, so the U+200B refused after it
+// is not the entry's error (SPEC §2.1, §12.2).
+a: / ​ 1

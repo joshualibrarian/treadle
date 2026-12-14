@@ -1,0 +1,4 @@
+// The meet is idempotent: a constraint met with itself is that constraint, not both of them, so it
+// reflects as its own kind, a measure as a measure and a type as one (SPEC §3.3, §12.3).
+#twice: ~length & ~length
+#again: #int & #int

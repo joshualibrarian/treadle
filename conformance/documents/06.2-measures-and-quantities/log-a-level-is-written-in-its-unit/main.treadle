@@ -1,0 +1,2 @@
+// A level's unit is written as its name (SPEC §6.2).
+a: "tx at ${30dBm}, down ${3dB}"

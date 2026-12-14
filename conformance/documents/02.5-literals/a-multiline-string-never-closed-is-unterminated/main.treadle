@@ -1,0 +1,4 @@
+// A multiline string runs to its closing `"""`, and one never closed is an error
+// (`unterminated-string`), however far the text goes on (SPEC §2.5).
+a: """text
+b: 1

@@ -1,0 +1,6 @@
+// A shape that requires itself answers nothing through itself: no finite claim holds
+// `#chain: { next: #chain }`, so each claim is missing the `next` its deepest container demands
+// (SPEC §4.3).
+#chain: { next: #chain }
+a:      #chain & {}
+b:      #chain & { next: { next: {} } }

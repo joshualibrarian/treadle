@@ -1,0 +1,14 @@
+// A shape that holds itself, composed with another shape that holds it, in one meet or across
+// fragments, is the value being built and no cycle: each loads, keeps what its claims write and
+// judges them at every depth, so `#R` refuses the `c` that `z` writes (`field-not-allowed`) (SPEC
+// §3.2, §3.3).
+#tree:  ([...#tree]) & (#int | [...#tree])
+t:      #tree & [[], [[]]]
+#nest:  [...#nest]
+#chain: { next?: #chain | null }
+#A:     { a?: (#A | #B) & #A & #B }
+#B:     { a?: (#B | #A) & #B & #A }
+y:      #B & { a: { a: {} } }
+#R:     { a?: #R & { a: #R | #S } }
+#S:     { @name?: #label }
+z:      #R & { c: null }

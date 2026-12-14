@@ -1,0 +1,9 @@
+// A claim's sequence holds its shape's keys in the shape's order: ordered differently, it does not
+// meet the shape (`sequence-order`), whether the shape writes its entries, computes them or
+// generates them (SPEC §3.7, §7.2).
+#steps: [ mix: #int, fry: #int ]
+#timed: [ mix: #int, rest: mix * 2, _: #int ]
+#made:  [ for k in ["mix", "fry"] { (k): #int } ]
+t:      #steps & [ fry: 1, mix: 1 ]
+u:      #made & [ fry: 1, mix: 1 ]
+v:      #timed & [ rest: 10, mix: 5 ]

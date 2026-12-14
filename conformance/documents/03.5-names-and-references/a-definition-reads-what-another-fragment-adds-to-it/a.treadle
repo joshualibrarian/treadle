@@ -1,0 +1,4 @@
+// A definition is searched as the bundle has it: a field of `#batch` reads `serves`, which
+// another fragment's `#batch` adds (SPEC §3.5).
+#batch:   { cups: serves * 2 }
+pancakes: #batch & {}

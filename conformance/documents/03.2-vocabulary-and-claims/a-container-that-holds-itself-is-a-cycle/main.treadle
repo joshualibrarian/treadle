@@ -1,0 +1,5 @@
+// A claim is finite: a struct or a list that holds itself, directly or through a list, is ⊥
+// (`reference-cycle`) (SPEC §3.2).
+x: { q: x }
+l: [l]
+y: { q: [y] }

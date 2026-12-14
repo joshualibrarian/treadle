@@ -1,0 +1,48 @@
+{
+  "runs": [
+    {
+      "call": [
+        "twice"
+      ],
+      "with": [
+        21
+      ],
+      "value": 42
+    },
+    {
+      "call": [
+        "second"
+      ],
+      "with": [
+        {
+          "a": 1,
+          "b": 7
+        }
+      ],
+      "value": 7
+    },
+    {
+      "call": [
+        "total"
+      ],
+      "with": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "value": 6
+    },
+    {
+      "call": [
+        "tools",
+        "half"
+      ],
+      "with": [
+        8
+      ],
+      "value": 4
+    }
+  ]
+}

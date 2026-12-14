@@ -1,0 +1,3 @@
+// A malformed entry's field is ⊥ in a locale fragment as anywhere: it is not stamped with the
+// locale, so it does not conflict with the field another fragment writes (SPEC §6.3, §12.2).
+x

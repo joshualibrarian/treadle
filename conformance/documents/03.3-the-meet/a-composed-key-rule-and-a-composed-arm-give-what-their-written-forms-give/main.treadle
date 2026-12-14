@@ -1,0 +1,16 @@
+// A chain comes to one value however its shapes are grouped: a shape composed with `_: _`, and a
+// disjunction a composed shape gives, judge a claim as the forms written in one literal do.
+// `#plate`'s and `#bowl`'s `sauce` holds a malformed entry, so `plate` and `bowl` are ⊥ alike; and
+// `#dish`'s second arm holds one, so the disjunction is ⊥ where it is read, and so is what
+// `menu.main` and `set.first` write, with nothing more said (SPEC §3.3, §3.4, §12.2).
+#open:     { _: _ }
+#plate:    #open & { sauce: { thick q } }
+#bowl:     { _: _, sauce: { thick q } }
+plate:     #plate & { sauce: { thin: 1 } }
+bowl:      #bowl & { sauce: { thin: 1 } }
+#dish:     { name: #string } | { part: #dish, s]ize: #int }
+#course:   { main?: #dish, _: _ }
+#menu:     #course & { main: #dish, _: _ }
+#set:      { first: #dish, _: _ }
+menu:      #menu & { main: { part: { name: "y" }, size: 1 } }
+set:       #set & { first: { part: { name: "y" }, size: 1 } }

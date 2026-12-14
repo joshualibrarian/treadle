@@ -1,0 +1,12 @@
+{
+  "value": {
+    "max": 10,
+    "floor": 2,
+    "range": {
+      "min": 0,
+      "max": 100,
+      "lo": 10
+    }
+  },
+  "errors": []
+}

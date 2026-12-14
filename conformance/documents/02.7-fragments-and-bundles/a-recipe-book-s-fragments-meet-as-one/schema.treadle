@@ -1,0 +1,22 @@
+// The schema fragment: the shapes as their own file. Any fragment of the bundle can reference
+// these definitions, and call its helpers, lexically — as it can the standard library's `#label`.
+
+/// When a step starts: a named cue, a heat the pan reaches, or a wait after another step. The
+/// struct arms are closed, so `{ heat: … }` matches only the heat arm, and a typo is an error.
+#start: (#string | { heat: #string } | { after: #string })
+
+/// A step of the recipe: when it starts and what it makes. Everything else is optional, and the
+/// open key rule admits a recipe's own details.
+#step: {
+  tag?:   #bool | #string
+  start:  #start
+  makes:  _
+  label?: #label
+  _:      _
+}
+
+/// An oracle: what the host answers at each run.
+$run: { guests: #int }
+
+/// A helper that travels with the schema.
+atLeast(n): n < 10 ? 10 : n

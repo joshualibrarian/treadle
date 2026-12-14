@@ -1,0 +1,6 @@
+// Edits are steps of their field's chain in order: a shape met after an edit meets its
+// replacement with the data it gives, so `#mug`'s "white" conflicts with "blue" (`conflict`),
+// while one met before is replaced (SPEC §9).
+#mug: { colour: "white" }
+x:    { colour = "blue" } & #mug
+y:    #mug & { colour = "blue" }

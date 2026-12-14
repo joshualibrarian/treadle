@@ -1,0 +1,4 @@
+// A selecting fragment stamps its functions as it stamps every leaf, so each language writes its
+// own, closing over the container as the bundle has it; a reader reads one at its key, and the
+// export leaves the stamped functions out (SPEC §6.3, §7.1, §12.1).
+basket: { eggs(n): "${n} of ${count} eggs" }

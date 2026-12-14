@@ -1,0 +1,3 @@
+// Only `=` replaces: a later fragment that writes a field with `:` meets it, and a different value
+// conflicts (SPEC §9).
+theme: "light"

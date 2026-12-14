@@ -1,0 +1,4 @@
+// A field an editing fragment writes is checked as any claim is: a misspelt one is refused
+// (SPEC §9).
+#s: { a: #int }
+x:  #s & { a: 1 }

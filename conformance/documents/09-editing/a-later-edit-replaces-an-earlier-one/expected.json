@@ -1,0 +1,12 @@
+{
+  "value": {
+    "menu": {
+      "pancakes": {
+        "total": 102,
+        "batter": 100,
+        "topping": 2
+      }
+    }
+  },
+  "errors": []
+}

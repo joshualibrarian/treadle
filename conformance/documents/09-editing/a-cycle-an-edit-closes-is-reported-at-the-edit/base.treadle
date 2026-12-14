@@ -1,0 +1,4 @@
+// An edit replaces what came before it, a malformed entry's ⊥ too, and a cycle the edit closes is
+// reported at the edit (SPEC §9, §12.2).
+limit
+level: limit

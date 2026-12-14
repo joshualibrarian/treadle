@@ -1,0 +1,6 @@
+// A function that reaches itself is an error (`recursion`) whether or not anything calls it: in the
+// body of a function nothing calls, in an arm not taken, in a template nothing generates from
+// (SPEC §7.1).
+mix(n): { stir(m): stir(m) }
+dish:  false ? { fry(m): fry(m) } : 1
+steps: { for s in [] { bake(m): bake(m) } }

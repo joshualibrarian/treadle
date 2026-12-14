@@ -1,0 +1,4 @@
+x: { n = 70 }
+mine: { holds = 900 }
+#lid: { a?: 1..5, b: { b: 4 } }
+z: { a = b } & #lid

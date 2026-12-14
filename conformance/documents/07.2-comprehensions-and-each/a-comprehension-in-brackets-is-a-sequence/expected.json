@@ -1,0 +1,27 @@
+{
+  "value": {
+    "names": [
+      "mix",
+      "rest",
+      "fry"
+    ],
+    "steps": {
+      "mix": {
+        "index": 0
+      },
+      "rest": {
+        "index": 1
+      },
+      "fry": {
+        "index": 2
+      }
+    },
+    "cells": {
+      "r1c1": 1,
+      "r1c2": 1,
+      "r2c1": 1,
+      "r2c2": 1
+    }
+  },
+  "errors": []
+}

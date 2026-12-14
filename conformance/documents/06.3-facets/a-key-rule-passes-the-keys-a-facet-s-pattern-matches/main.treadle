@@ -1,0 +1,4 @@
+// ~locale declares its keys by a pattern, canonical BCP 47 tags, and its key rule passes the names
+// that pattern matches: en and es-419 are keys, and en-us, not in canonical case, is not (SPEC §6.3).
+#counts: { (~locale): #int }
+n:       #counts & { en: 1, "es-419": 2, "en-us": 3 }

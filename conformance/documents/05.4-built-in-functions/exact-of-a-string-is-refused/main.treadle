@@ -1,0 +1,2 @@
+// `math.exact` takes a number or a quantity: a string is ⊥ (`type-mismatch`) there (SPEC §5.4).
+a: math.exact("x")

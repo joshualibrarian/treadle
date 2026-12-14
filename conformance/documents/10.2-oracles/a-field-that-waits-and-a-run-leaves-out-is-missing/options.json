@@ -1,0 +1,29 @@
+{
+  "constants": {
+    "site": {
+      "name": "Kitchen"
+    }
+  },
+  "runs": [
+    {
+      "answers": {},
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.port"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {}
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.port"
+        }
+      ]
+    }
+  ]
+}

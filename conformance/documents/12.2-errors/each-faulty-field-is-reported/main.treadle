@@ -1,0 +1,5 @@
+// Each faulty field is reported once, and one field's conflict hides none of its siblings': every
+// field a shape refuses, and every field it mistypes (SPEC §12.2).
+#a: { n: #int }
+x:  #a & { n: "s", m: 2 }      // type-mismatch at n, field-not-allowed at m
+y:  #a & { n: 1, m: 2, o: 3 }  // field-not-allowed at m and at o

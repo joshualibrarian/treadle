@@ -1,0 +1,19 @@
+{
+  "value": {
+    "tree": {
+      "sub": {
+        "sub": {},
+        "label": "b"
+      },
+      "label": "a"
+    },
+    "shrub": {
+      "sub": {
+        "sub": {},
+        "label": "b"
+      },
+      "label": "a"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,3 @@
+// A shape may refer to itself in a list's items or tail (SPEC §3.2).
+#tree: #int | [...#tree]
+t:     #tree & [1, [2, 3]]

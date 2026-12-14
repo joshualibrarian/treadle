@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "vocabulary-in-claim",
+      "path": ""
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "x"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// Two fragments that conflict make the field ⊥, and a third that writes another kind of value
+// reports nothing more: the first conflict explains the rest (SPEC §12.2).
+tray: 2

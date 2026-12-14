@@ -1,0 +1,24 @@
+{
+  "value": {
+    "x1": 1,
+    "x2": 2
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#f.h"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "z"
+    }
+  ]
+}

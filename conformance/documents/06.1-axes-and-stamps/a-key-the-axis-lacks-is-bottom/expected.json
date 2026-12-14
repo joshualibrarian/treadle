@@ -1,0 +1,37 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "amount"
+    },
+    {
+      "code": "unknown-axis",
+      "path": "axis"
+    },
+    {
+      "code": "conflict",
+      "path": "differ"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "length"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "nope"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "other"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "text"
+    },
+    {
+      "code": "unknown-axis",
+      "path": "tone"
+    }
+  ]
+}

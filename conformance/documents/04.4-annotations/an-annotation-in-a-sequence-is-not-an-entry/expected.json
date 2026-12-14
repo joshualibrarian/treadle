@@ -1,0 +1,12 @@
+{
+  "value": {
+    "first": {
+      "mix": 1,
+      "fry": 2
+    },
+    "last": {
+      "mix": 1
+    }
+  },
+  "errors": []
+}

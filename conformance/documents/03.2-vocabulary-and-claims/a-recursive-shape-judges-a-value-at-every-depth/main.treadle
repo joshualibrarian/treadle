@@ -1,0 +1,4 @@
+// A recursive shape judges a value at every depth: one that fails it below its first level fits no
+// arm, and is ⊥ (`no-disjunct`) (SPEC §3.2, §3.4).
+#tree: { leaf: #string } | { kid: #tree, size: #int }
+bad:   #tree & { kid: { leaf: 7 }, size: 1 }

@@ -1,0 +1,35 @@
+{
+  "value": {
+    "first": {
+      "next": {
+        "next": {}
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "first.next.next.weight"
+    },
+    {
+      "code": "missing-required",
+      "path": "first.next.weight"
+    },
+    {
+      "code": "conflict",
+      "path": "second.next.next"
+    },
+    {
+      "code": "missing-required",
+      "path": "second.next.weight"
+    },
+    {
+      "code": "conflict",
+      "path": "third.next.next"
+    },
+    {
+      "code": "missing-required",
+      "path": "third.next.weight"
+    }
+  ]
+}

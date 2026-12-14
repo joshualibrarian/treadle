@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "first.next"
+    },
+    {
+      "code": "out-of-range",
+      "path": "muffins.oven"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "value": {
+    "serves": 4,
+    "rest": {
+      "value": 90000,
+      "unit": "ms"
+    },
+    "more": 5,
+    "fixed": 4
+  },
+  "errors": []
+}

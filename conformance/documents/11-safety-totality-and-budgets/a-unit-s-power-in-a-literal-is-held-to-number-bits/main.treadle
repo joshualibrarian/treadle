@@ -1,0 +1,2 @@
+// A unit's power in a literal is held to `numberBits`, as one written with `^` is (SPEC §6.2, §11).
+a: 1m⁴⁰⁹⁷

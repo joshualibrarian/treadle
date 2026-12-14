@@ -1,0 +1,5 @@
+// A sequence keeps the order its entries are written in, under a shape whose key rule admits them
+// (SPEC §3.7).
+#step:    { minutes: #int }
+#recipe:  { steps?: [ pattern`[a-z]+`: #step ] }
+pancakes: #recipe & { steps: [ rest: { minutes: 10 }, mix: { minutes: 2 }, fry: { minutes: 5 } ] }

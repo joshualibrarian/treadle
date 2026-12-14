@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "w.h"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x.b"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "y.a"
+    },
+    {
+      "code": "conflict",
+      "path": "z.b"
+    }
+  ]
+}

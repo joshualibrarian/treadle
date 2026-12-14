@@ -1,0 +1,19 @@
+// What a conditional requirement supplies is the container's, however it is reached: through a
+// nested path, a list's item and a value met in, in a container another fragment gives the field
+// the rule names — and through another rule, which a supplied field arms (SPEC §3.5, §4.3).
+#order: {
+  gift?:     #bool
+  rush?:     #bool
+  wrapping?: #string
+  courier?:  #string
+  note?:     #string
+  ?gift:     { wrapping: "paper", rush: true }
+  ?rush:     { courier: "bike" }
+}
+shop:   { order: #order & { gift: true } }
+orders: [#order & { gift: false }]
+copy:   shop.order & {}
+split:  #order & { note: "by ${courier}" }
+nested: shop.order.courier
+item:   orders[0].wrapping
+copied: copy.wrapping

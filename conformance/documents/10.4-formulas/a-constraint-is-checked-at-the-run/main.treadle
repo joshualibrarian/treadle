@@ -1,0 +1,4 @@
+// A formula keeps the constraints it meets, and they are checked at each run (SPEC §10.4).
+$site: { n: #int }
+#p:    { n: 1..5 }
+c:     #p & { n: $site.n }

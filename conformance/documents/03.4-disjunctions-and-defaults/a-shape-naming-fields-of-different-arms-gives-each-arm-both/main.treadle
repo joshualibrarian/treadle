@@ -1,0 +1,7 @@
+// A shape naming fields that different arms name gives each arm both, as any composition does:
+// `#both` is the circle and the square, each with a radius and a side, and a claim selects its arm
+// by `kind` (SPEC §3.4).
+#circle: { kind: "circle", radius: _ }
+#square: { kind: "square", side: _ }
+#both:   (#circle | #square) & { radius: 1..9, side: 1..9 }
+both:    #both & { kind: "square", side: 2, radius: 3 }

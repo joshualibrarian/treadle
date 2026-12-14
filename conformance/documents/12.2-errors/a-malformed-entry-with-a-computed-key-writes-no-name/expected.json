@@ -1,0 +1,22 @@
+{
+  "value": {
+    "order": {
+      "count": 1,
+      "key": "extra"
+    },
+    "side": {
+      "count": 1,
+      "key": "extra"
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    }
+  ]
+}

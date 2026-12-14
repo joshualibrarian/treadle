@@ -1,0 +1,8 @@
+// A claim no field holds is judged where it is read, once for each read: one a function's body
+// builds and reads is judged under each field that calls it, with the same arguments or others
+// (`field-not-allowed`) (SPEC §3.5, §12.2).
+#info:     { name: #string }
+nameOf(n): (#info & { name: n, nmae: n }).name
+a:         nameOf("Ada")
+b:         nameOf("Ada")
+c:         { first: nameOf("Cy") }

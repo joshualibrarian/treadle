@@ -1,0 +1,7 @@
+// A doc comment before a list's item documents no entry, and is refused once, so the list holds a
+// malformed item and is ⊥ as that item is: reading it reports nothing more (SPEC §2.1, §12.2).
+xs: [
+  /// first
+  1
+]
+n: xs[0] + "a"

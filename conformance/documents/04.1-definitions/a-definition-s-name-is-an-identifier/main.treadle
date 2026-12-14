@@ -1,0 +1,7 @@
+// A definition's name is an identifier: one quoted or computed is an error (`syntax`), where it is
+// declared and where it is read, and what reads the entry says nothing more (SPEC §4.1, §12.2).
+#"t t": { c: 1 }
+#"a": { b: 1 }
+#("k" + "x"): { b: 2 }
+z: #a & { b: 1 }
+w: #"a" & { b: 1 }

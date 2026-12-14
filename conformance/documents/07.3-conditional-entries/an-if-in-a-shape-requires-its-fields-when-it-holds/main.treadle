@@ -1,0 +1,5 @@
+// An `if` in a shape whose condition holds requires its template's fields of every claim
+// (SPEC §7.3).
+secure:  true
+#server: { port: #int, if secure { tls: #string } }
+s:       #server & { port: 1 }

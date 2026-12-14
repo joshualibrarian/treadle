@@ -1,0 +1,39 @@
+{
+  "value": {
+    "cup": {
+      "full": "Cup",
+      "icon": "☕"
+    },
+    "drawn": {
+      "full": "Cup",
+      "icon": {
+        "drawing": "<svg viewBox=\"0 0 8 8\"><circle cx=\"4\" cy=\"4\" r=\"3\"/></svg>"
+      }
+    },
+    "stored": {
+      "full": "Cup",
+      "icon": {
+        "hash": "sha256-9f2c41",
+        "mime": "image/png"
+      }
+    },
+    "beside": {
+      "full": "Cup",
+      "icon": {
+        "file": "cup.png"
+      }
+    },
+    "half": {
+      "full": "Cup",
+      "icon": {
+        "hash": "sha256-9f2c41"
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "half.icon.mime"
+    }
+  ]
+}

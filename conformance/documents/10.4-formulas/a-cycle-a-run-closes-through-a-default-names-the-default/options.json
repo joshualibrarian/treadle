@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 1
+        }
+      },
+      "errors": [
+        {
+          "code": "reference-cycle",
+          "path": "b"
+        }
+      ]
+    }
+  ]
+}

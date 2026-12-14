@@ -1,0 +1,18 @@
+// A list a definition gives is replaced whole by an edit of one claim, however deep the list lies
+// and whatever its items read, and its kind with it, `= _` included: no list it replaced stays as a
+// constraint, and nor does a float a claim wrote (SPEC §9).
+#recipe:  { tools: [{ name: "whisk" }], kit: { pans: [{ pan: cast }] } }
+cast:     { name: "cast iron" }
+steel:    { name: "steel" }
+pancakes: #recipe & {}
+crepes:   #recipe & {}
+#lid:     { seal?: [] }
+#rim:     { marks: [1] }
+#pair:    [1, 2]
+#rack:    { slots: [] }
+jar:      #lid
+pot:      #rim & {}
+two:      #pair
+tray:     #rack
+shelf:    #rack
+limit:    10.0

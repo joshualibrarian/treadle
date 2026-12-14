@@ -1,0 +1,5 @@
+// A ternary whose condition reads an oracle, through a meet too, waits for the run, which judges the
+// condition (SPEC §7.4, §10.4).
+$site:  { items?: [...#int], n: #int }
+big:    ($site.n > 1) ? "many" : "few"
+picked: ((*true | $site.items) & 1..5) ? 1 : 2

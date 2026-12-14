@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "badge.height"
+    },
+    {
+      "code": "missing-required",
+      "path": "logo.height"
+    }
+  ]
+}

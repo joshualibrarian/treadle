@@ -1,0 +1,9 @@
+// An arm of a disjunction a shape's field holds, an item's shape a list's tail gives, or a key
+// rule's shape is read in the container it is met into, at any depth: each computes its fields from
+// the claim's there (SPEC §3.5).
+#rect:   { width: #int, height: #int, area?: width * height }
+#square: { side: #int, area?: side * side }
+#frame:  { label?: #string, inner?: #rect | #square }
+#board:  { tiles?: [...(#rect | #square)], pattern`spare.*`: #rect | #square }
+framed:  #frame & { label: "door", inner: { side: 3 } }
+board:   #board & { tiles: [{ side: 2 }, { width: 2, height: 3 }], spare1: { side: 5 } }

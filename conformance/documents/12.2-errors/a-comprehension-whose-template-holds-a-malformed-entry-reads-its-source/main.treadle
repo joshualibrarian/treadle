@@ -1,0 +1,3 @@
+// An entry whose value holds a malformed entry is not itself malformed: a comprehension whose
+// template holds one still reads its source, and what is wrong there is said (SPEC §12.2).
+x: { for i in [y] { w: i- } }

@@ -1,0 +1,4 @@
+// The armed rule gives `label` its unknown name, ⊥ (`unknown-name`), which explains the field: it
+// is not reported missing as well (SPEC §4.3, §12.2).
+#order: { gift?: #bool, label?: #string, ?gift: { label: nope } }
+x:      #order & { gift: true }

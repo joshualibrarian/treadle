@@ -1,0 +1,2 @@
+// A `\r` not before a `\n` is whitespace, so it does not separate two entries (SPEC §2.1).
+a: 1b: 2

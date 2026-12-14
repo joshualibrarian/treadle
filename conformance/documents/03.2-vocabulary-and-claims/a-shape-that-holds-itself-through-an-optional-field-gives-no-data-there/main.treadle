@@ -1,0 +1,9 @@
+// A shape that holds itself through an optional field gives its claim no data there: the field is
+// the shape, left out of export, a read through it reads what the shape gives, the claim's value an
+// edit restates included, and a claim that names it claims it (SPEC §3.2, §9, §12.1).
+#node: { label: 1, next?: #node }
+x:     #node & {}
+y:     x.next
+z:     x.next.next.label
+w:     #node
+v:     w.next

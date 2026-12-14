@@ -1,0 +1,2 @@
+// A constant is in scope for anything that reads it, a computed key included (SPEC §10.2).
+s: { ($site.k): 1 }

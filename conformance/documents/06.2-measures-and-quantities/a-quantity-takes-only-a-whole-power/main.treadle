@@ -1,0 +1,3 @@
+// A quantity's power is whole, since its unit's powers are whole numbers: `(4m²)^0.5` is ⊥
+// (`type-mismatch`) (SPEC §6.2).
+a: (4m²)^0.5

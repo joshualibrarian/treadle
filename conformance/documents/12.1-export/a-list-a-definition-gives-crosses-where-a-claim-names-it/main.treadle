@@ -1,0 +1,10 @@
+// A list a definition writes is data, as a scalar is, and crosses where a claim names the
+// definition: `steps`, `meal.steps` and `plan`'s item each take it, as `mine` takes the list its
+// shape fixes, and an item read from the list is a value, so `first` is "mix" (SPEC §3.2, §12.1).
+#method: ["mix", "fry"]
+#recipe: { steps: ["mix", "fry"] }
+steps:   #method
+meal:    { steps: #method }
+plan:    [#method]
+mine:    #recipe & {}
+first:   #method[0]

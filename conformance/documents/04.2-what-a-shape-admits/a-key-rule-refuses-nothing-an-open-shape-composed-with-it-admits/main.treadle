@@ -1,0 +1,5 @@
+// A key rule composed with an open shape refuses nothing the open shape admits: `BIG`, which the
+// pattern does not match, is admitted by `_: _` (SPEC §4.2).
+#tagged: { pattern`[a-z]{2}`: #string }
+#open:   #tagged & { _: _ }
+x:       #open & { en: "ok", BIG: "fine" }

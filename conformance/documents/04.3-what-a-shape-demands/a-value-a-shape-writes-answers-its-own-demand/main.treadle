@@ -1,0 +1,4 @@
+// A value a shape writes answers its own demand: `kind: "circle"` asks nothing of the claim
+// (SPEC §4.3, §12.1).
+#circle: { kind: "circle", radius: #int }
+x:       #circle & { radius: 1 }

@@ -1,0 +1,3 @@
+// A pattern key rule admits the fields whose names it matches, and no others (SPEC §4.2).
+#p: { pattern`[a-z]+`: #int }
+x:  #p & { ok: 1, NOPE: 2 }

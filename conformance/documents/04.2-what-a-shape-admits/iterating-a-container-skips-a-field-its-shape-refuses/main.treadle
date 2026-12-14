@@ -1,0 +1,12 @@
+// A field a closed shape refuses is ⊥, so whatever iterates its container skips it, as a read of it
+// finds nothing: a comprehension, `each`, `math.sum` and `math.fold` alike (SPEC §4.2, §7.2, §7.5).
+#info:   { name: #string, serves?: #int }
+pancake: #info & { name: "Pancake", serves: 4, srves: 4 }
+copy:    { for key, value in pancake { (key): value } }
+keys:    [each key, value in pancake: key]
+counted: math.sum([each key, value in pancake: 1])
+#tally:  { a: #int, b: #int }
+tally:   #tally & { a: 1, b: 2, c: 3 }
+total:   math.sum(tally)
+add(sofar, x): sofar + x
+folded:  math.fold(tally, 0, add)

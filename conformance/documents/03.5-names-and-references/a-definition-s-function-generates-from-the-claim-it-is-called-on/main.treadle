@@ -1,0 +1,10 @@
+// A function a definition writes is read in each claim it is met into, and what its body generates
+// is read where it is called, from that claim's fields: a call's result is no field of the
+// definition (SPEC §3.5, §7.1).
+#recipe: {
+  ingredients: [ _: #int ]
+  serves:      #int
+  scaled(people): [ for name, amount in ingredients { (name): amount * people / serves } ]
+}
+cake:  #recipe & { ingredients: [ eggs: 2, sugar: 3 ], serves: 2 }
+party: cake.scaled(4)

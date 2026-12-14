@@ -1,0 +1,14 @@
+// In a value position, `~name.key` is a key of the axis: a measure's unit, or any unit of its
+// dimension, a compound one quoted, and a facet's key. A key meets only an equal key, compares so,
+// and exports and interpolates as its text, one a shape gives included; `~name._` admits the axis's
+// keys (SPEC §6.1, §12.1).
+~tone:     ["formal", "casual"]
+#settings: { pressure?: ~pressure._, temperature?: ~temperature._, tone?: ~tone._ }
+settings:  #settings & { pressure: ~pressure.kPa, temperature: ~temperature."°F", tone: ~tone.casual }
+asked:     { unit: ~pressure.mmHg, speed: ~speed."km/h", also: ~speed.mph }
+same:      ~pressure.kPa & ~pressure.kPa
+equal:     ~pressure.kPa == ~pressure.kPa
+unequal:   ~pressure.kPa != ~pressure.Pa
+said:      "in ${~pressure.mmHg}"
+#asked:    { unit: ~pressure.mmHg }
+given:     #asked & {}

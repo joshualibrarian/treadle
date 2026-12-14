@@ -1,0 +1,7 @@
+// A default either side marks survives the meet if its arm does, whichever side it is on, and
+// whoever wrote it: the shape's `*2` marks the arm the claim's `2` meets (SPEC §3.4).
+#sizes: *2 | 3 | 4
+a:      (1 | 2 | 3) & (*2 | 3 | 4)
+b:      (*2 | 3 | 4) & (1 | 2 | 3)
+c:      (1 | 2 | 3) & #sizes
+d:      #sizes & (1 | 2 | 3)

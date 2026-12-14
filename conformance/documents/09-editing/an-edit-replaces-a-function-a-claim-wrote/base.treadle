@@ -1,0 +1,6 @@
+// A function a claim writes is replaced as any value is, by a function the edit declares or by
+// what the edit writes, read in the container it lands in: `lo` is the field beside it (SPEC §9).
+pancakes: { serves: 4, batches(guests): guests / serves }
+needed:   pancakes.batches(10)
+dice:     { lo: 5, hi(a, b): b }
+roll:     dice.hi

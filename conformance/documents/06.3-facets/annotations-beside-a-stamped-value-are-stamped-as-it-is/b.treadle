@@ -1,0 +1,8 @@
+// What braces beside a value say of the field a selecting fragment writes is stamped as the value
+// is: each annotation's value under the fragment's keys, so it conflicts with an unstamped one as
+// the value does, a definition's too, beside the conflict inside the stamped annotation; and an
+// edit's `#label` beside its braces is never stamped (SPEC §4.4, §6.3).
+mark:   2 & { @name: "y" }
+pin =   2 & { @name: "y" }
+#clash: { @title: "a" }
+shelf:  { badge = #label }

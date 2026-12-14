@@ -1,0 +1,2 @@
+// `2000-02-29` exists in the reckoning an instant's dates follow (SPEC §8.3).
+a: instant`2000-02-29T00:00:00Z`

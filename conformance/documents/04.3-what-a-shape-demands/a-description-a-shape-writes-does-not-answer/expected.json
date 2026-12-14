@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "pancakes.notes"
+    },
+    {
+      "code": "missing-required",
+      "path": "pancakes.sizes"
+    },
+    {
+      "code": "missing-required",
+      "path": "pancakes.steps"
+    }
+  ]
+}

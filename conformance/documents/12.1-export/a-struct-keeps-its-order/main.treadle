@@ -1,0 +1,3 @@
+// A struct crosses to the host in its own order, keys that look like integers included
+// (SPEC §12.1).
+x: { "2": "b", "10": "c", "1": "a", k: "d" }

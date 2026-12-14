@@ -1,0 +1,33 @@
+{
+  "value": {
+    "y": {
+      "n": 2
+    },
+    "r": 2,
+    "p": {
+      "b": 2,
+      "c": 2
+    },
+    "s": {
+      "b": 2,
+      "c": 3
+    },
+    "q": {
+      "n": null
+    }
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "#count.n"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "#pair.b"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "#step.b"
+    }
+  ]
+}

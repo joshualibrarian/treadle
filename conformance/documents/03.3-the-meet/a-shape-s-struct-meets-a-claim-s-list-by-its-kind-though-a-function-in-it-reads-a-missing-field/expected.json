@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "z.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.b"
+    }
+  ]
+}

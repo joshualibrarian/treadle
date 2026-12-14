@@ -1,0 +1,4 @@
+// A chain whose claim orders its shape's keys differently is ⊥ (`sequence-order`) where it is
+// written, once; what an earlier fragment's edit writes in it is part of that meet, and says
+// nothing more (SPEC §3.7, §9, §12.2).
+steps: [ fry = 3 ]

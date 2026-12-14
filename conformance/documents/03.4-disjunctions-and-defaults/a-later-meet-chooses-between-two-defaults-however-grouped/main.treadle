@@ -1,0 +1,15 @@
+// Two defaults that do not meet both stay marked, and a later meet that leaves one chooses it:
+// `(1 | 3)` leaves 1, which the first disjunction marks, and 3, which none marks, so each of these
+// is `*1 | 3`, however the chain is grouped or ordered and through names. Each exports 1, and
+// meets 3 (SPEC §3.4).
+#ab:      (*1 | 2 | 3) & (1 | *2 | 3)
+#bc:      (1 | *2 | 3) & (1 | 3)
+#ac:      (*1 | 2 | 3) & (1 | 3)
+chain:    (*1 | 2 | 3) & (1 | *2 | 3) & (1 | 3)
+left:     ((*1 | 2 | 3) & (1 | *2 | 3)) & (1 | 3)
+right:    (*1 | 2 | 3) & ((1 | *2 | 3) & (1 | 3))
+reversed: (1 | 3) & (1 | *2 | 3) & (*1 | 2 | 3)
+ab:       #ab & (1 | 3)
+bc:       (*1 | 2 | 3) & #bc
+ac:       #ac & (1 | *2 | 3)
+three:    [chain & 3, left & 3, right & 3, reversed & 3, ab & 3, bc & 3, ac & 3]

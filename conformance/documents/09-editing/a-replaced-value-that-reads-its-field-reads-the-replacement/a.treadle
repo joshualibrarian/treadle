@@ -1,0 +1,11 @@
+// What an edit replaces is still read, and it reads the replacement: `x.n` reads `"s"`, which has no
+// field `n`; `pan.a` reads the struct that replaces it; `tin.a` and `cup.a`, replaced inside one
+// chain, read the replacement through the path of their own field; the `7` that replaces `jar`
+// meets `#jar` (`conflict`), and the `b` it replaces is still judged where it is written, refused
+// by `#jar`; and no cycle closes (SPEC §9, §12.2).
+x:   x.n
+pan: { a: a + 1 }
+tin: { a: b } & { a= true, b: tin.a.b + 1 }
+cup: lid & { a= { a= {} } }
+lid: { a: cup.a.b + 1 }
+jar: #jar & { b: a + 1 }

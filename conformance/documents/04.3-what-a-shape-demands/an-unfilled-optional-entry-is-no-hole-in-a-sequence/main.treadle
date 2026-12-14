@@ -1,0 +1,4 @@
+// An unfilled optional entry is no hole in a sequence a shape writes, as an optional field is none
+// in a struct: the sequence answers, and crosses as a value the shape fixes (SPEC §4.3, §12.1).
+#tray: { slots: [ wide: 2, narrow?: #int ] }
+tray:  #tray & {}

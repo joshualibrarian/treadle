@@ -1,0 +1,12 @@
+// An operator reads a disjunction's default: arithmetic, a power, equality, comparison, a range's
+// bounds, logic, `!` and `-` (SPEC §3.4).
+c:       *2 | 3
+on:      *true | false
+next:    c + 1
+power:   c ^ 2
+equal:   c == 2
+less:    c < 3
+bounded: 5 & (c..9)
+and:     on && true
+not:     !on
+negated: -c

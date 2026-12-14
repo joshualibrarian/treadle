@@ -1,0 +1,5 @@
+// A string built by `+` is checked against `stringLength` before it is built: past it, the load
+// stops, naming no fragment (SPEC §11).
+a0: "xxxx"
+a1: a0 + a0
+a2: a1 + a1

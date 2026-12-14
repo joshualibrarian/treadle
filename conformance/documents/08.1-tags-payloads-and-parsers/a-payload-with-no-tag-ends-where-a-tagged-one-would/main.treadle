@@ -1,0 +1,6 @@
+// A payload with no tag is read as a tagged one is: an interpolation unclosed on its line ends it
+// there, so the next line is an entry, and a payload never closed takes the rest (SPEC §8.1, §2.5).
+a: `x${
+b: 1
+c: `
+d: 2

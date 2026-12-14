@@ -1,0 +1,5 @@
+// Each fragment's name for a definition is met in load order, whether it is written beside
+// fields or in braces of its own: a's and b's conflict, at b, and c's meets that ⊥ and says
+// nothing more (SPEC §2.7, §4.4, §12.2).
+#d: { @name: "a", k?: #int }
+#e: { @name: "a", k?: #int }

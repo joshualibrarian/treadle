@@ -1,0 +1,12 @@
+// A claim's disjunction no arm of which meets a shape is ⊥, said at the disjunction the claim
+// wrote, the value judged noted where the shape gives it: where a field of the shape refuses each
+// arm, and where a key rule of a definition composed of two literals judges it, each arm a value of
+// another kind (`conflict`), and where it holds a container and a scalar, a claim too, refused for
+// different reasons (`no-disjunct`), whichever fragment writes the shape, an earlier one or a later
+// one (SPEC §3.3, §3.4, §4.2, §12.2).
+#pan:    { size: #int }
+#box:    { lid?: { colour: "red" } }
+#shelf:  { label?: #string } & { _: #shelf }
+crate:   #box & { lid: "none" | null }
+rack:    #shelf & { side: true | 2 }
+skillet: #pan

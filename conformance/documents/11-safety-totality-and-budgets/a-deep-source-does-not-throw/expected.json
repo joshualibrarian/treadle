@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "budget-depth",
+      "fragment": "main"
+    },
+    {
+      "code": "budget-depth",
+      "fragment": "main"
+    },
+    {
+      "code": "budget-depth",
+      "fragment": "main"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+cake: #tray
+pie:  { steps: [ for k in ["bake", "mix"] { (k): 1 } ] }
+stew: #plan & #cook & #fried
+soup: { steps: [ mix: 1 ] }

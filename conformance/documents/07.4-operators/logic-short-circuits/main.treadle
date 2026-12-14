@@ -1,0 +1,5 @@
+// `&&` and `||` evaluate their right operand only when the left does not decide, so a test of `x`
+// written first keeps `x.y` from being read (SPEC §7.4).
+x: null
+a: x != null && x.y > 1
+b: x == null || x.y > 1

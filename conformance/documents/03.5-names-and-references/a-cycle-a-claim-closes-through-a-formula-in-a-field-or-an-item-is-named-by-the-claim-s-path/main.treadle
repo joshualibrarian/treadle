@@ -1,0 +1,5 @@
+// A cycle a claim closes through a definition's formula, in a nested field or in a list's item, is
+// named by the claim's path there and said at the formula (SPEC §3.5, §12.2).
+#tray: { pan: { cups: rows + 1, rows: _ } }
+bake:  #tray & { pan: { rows: cups } }
+fry:   [#tray.pan & { rows: cups }]

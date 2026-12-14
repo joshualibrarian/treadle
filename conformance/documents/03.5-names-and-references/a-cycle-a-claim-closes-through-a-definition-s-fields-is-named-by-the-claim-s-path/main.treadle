@@ -1,0 +1,5 @@
+// A cycle a claim's own values close through the fields a definition gives it is named by the
+// claim's path, as what is wrong in the claim's operand that needs itself (SPEC §3.5, §12.2).
+#pair: { b: { c: _, d: _ } }
+k:     1
+a:     #pair & { b: { c: d + k, d: c } }

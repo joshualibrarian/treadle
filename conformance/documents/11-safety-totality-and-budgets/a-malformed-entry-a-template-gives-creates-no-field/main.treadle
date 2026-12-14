@@ -1,0 +1,4 @@
+// A malformed entry writes its field as ⊥ and creates no field the `fields` budget counts, however
+// many times a template gives it: the load says only why it is malformed (`syntax`) (SPEC §11,
+// §12.2).
+x: { for i in 1..10 { "k${i}": i } }

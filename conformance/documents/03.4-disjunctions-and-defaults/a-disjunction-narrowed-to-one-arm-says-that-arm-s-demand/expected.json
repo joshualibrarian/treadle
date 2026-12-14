@@ -1,0 +1,13 @@
+{
+  "value": {
+    "pane": {
+      "width": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "pane.height"
+    }
+  ]
+}

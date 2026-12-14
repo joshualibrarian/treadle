@@ -1,0 +1,14 @@
+// A comprehension whose source or guard is ⊥, written in its container or in another's template,
+// generates nothing, so a read of a name it could give is ⊥ with no error of its own, even where a
+// container around it binds the name, and one it could not give is unknown, as where the container
+// writes it itself (SPEC §12.2).
+x: { for i in [1] { for j in nope { (j): 1 } }, a: 2 }
+y: x.b
+w: { for i in [1] { if nope { b: 1 } }, a: 2 }
+v: w.b
+u: w.c
+t: { if true { c: 1, if nope { d: 1 } } }
+s: t.d
+r: t.e
+k: 1
+q: { z: k, a: 2, for i in nope { (i): 1 } }

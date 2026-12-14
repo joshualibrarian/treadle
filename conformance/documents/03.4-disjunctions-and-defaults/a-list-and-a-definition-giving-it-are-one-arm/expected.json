@@ -1,0 +1,14 @@
+{
+  "value": {
+    "steps": [
+      "mix",
+      "fry"
+    ],
+    "first": "mix",
+    "fixed": [
+      "mix",
+      "fry"
+    ]
+  },
+  "errors": []
+}

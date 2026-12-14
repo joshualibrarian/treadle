@@ -1,0 +1,3 @@
+// A `@schema` that is not a struct holding `id` and `version` is a mismatch, reported at the
+// annotation (SPEC §12.4).
+@schema: 1

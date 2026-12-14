@@ -1,0 +1,5 @@
+// A size reads units and definitions, but nothing a host answers, even through a definition, and
+// not the standard library's `math`, which is a claim (SPEC §6.2, §12.5).
+#n: $site.n
+~m: { u: 1, v: #n }
+~k: { p: 1, q: math.max(1, 2) }

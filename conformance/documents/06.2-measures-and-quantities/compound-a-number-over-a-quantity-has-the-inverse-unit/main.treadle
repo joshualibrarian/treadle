@@ -1,0 +1,2 @@
+// A number divided by a quantity has the inverse unit (SPEC §6.2).
+a: 1 / 1s

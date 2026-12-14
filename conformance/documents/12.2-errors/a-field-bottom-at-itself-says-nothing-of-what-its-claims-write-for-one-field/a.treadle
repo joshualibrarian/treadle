@@ -1,0 +1,5 @@
+// A field ⊥ at itself has no fields, so nothing is said of what its claims write for one of them
+// together: `x` and `y` each report that no arm of `1 | 2` admits a struct (`conflict`), and
+// nothing of the two values of `b`, in one operand or across fragments (SPEC §3.4, §12.2).
+x: { b: 13 } & { b: 14 } & (1 | 2)
+y: { b: 13 }

@@ -1,0 +1,4 @@
+// A measure whose unit is sized by a number is a base measure, and its other units are sized by
+// numbers or by its own units: a quantity of another measure there is an error (`bad-axis`)
+// (SPEC §6.2).
+~span: { x: 1, y: 3m }

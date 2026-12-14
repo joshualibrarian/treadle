@@ -1,0 +1,4 @@
+// A field the host's answer to a contract function lacks takes what the function's body gives, as a
+// field of any answer takes what its contract gives (SPEC §10.3).
+$pantry: { item(name): { qty: *1 | #int } }
+flour:   $pantry.item("flour")

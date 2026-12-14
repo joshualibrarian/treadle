@@ -1,0 +1,8 @@
+// Whether `a` reads `b` is the oracle's to decide, so the load sees no cycle; a run that closes it
+// reports it once (`reference-cycle`), though both formulas on the ring reach it, whether the other
+// reads it bare, as `b` does, or in an operation, as `d` does (SPEC §3.5, §10.4, §12.2).
+$site: { n: #int }
+a:     $site.n > 0 ? b : 1
+b:     a
+c:     $site.n > 0 ? d : 1
+d:     c + 0

@@ -1,0 +1,25 @@
+{
+  "value": {
+    "serves": 2,
+    "pancakes": {
+      "serves": 4,
+      "step1": {
+        "portions": 4,
+        "note": "mix",
+        "minutes": 5,
+        "total": 20
+      },
+      "step2": {
+        "portions": 4,
+        "minutes": 2,
+        "total": 8
+      }
+    },
+    "crepes": {
+      "step1": {
+        "minutes": 1
+      }
+    }
+  },
+  "errors": []
+}

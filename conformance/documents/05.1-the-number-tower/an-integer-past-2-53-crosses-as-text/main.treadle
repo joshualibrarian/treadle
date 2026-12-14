@@ -1,0 +1,4 @@
+// An `#int` has any size: past 2^53 it stays exact, and crosses as its decimal text (SPEC §5.1,
+// §12.1).
+a: 340282366920938463463374607431768211456
+b: 2 * 9007199254740993

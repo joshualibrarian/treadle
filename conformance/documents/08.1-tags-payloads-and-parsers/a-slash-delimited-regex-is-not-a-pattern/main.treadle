@@ -1,0 +1,3 @@
+// A pattern is a tagged literal: treadle has no `/…/` literal, and a regular expression written so
+// is an error (`syntax`) (SPEC §8.1).
+x: /[a-z]+/

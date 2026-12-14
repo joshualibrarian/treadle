@@ -1,0 +1,3 @@
+// An `each` over a range longer than the steps that remain is refused before it starts, naming no
+// fragment (SPEC §11).
+a: [each i in 0..10000000: i]

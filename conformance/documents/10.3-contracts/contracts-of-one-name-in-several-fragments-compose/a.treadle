@@ -1,0 +1,4 @@
+// Several fragments' contracts for one name compose, each part judged with the others, as one
+// written in one chain is: a struct against an `#int` (SPEC §2.7, §10.3).
+#lab:  { full?: #string }
+$fx:   { m?: #lab }

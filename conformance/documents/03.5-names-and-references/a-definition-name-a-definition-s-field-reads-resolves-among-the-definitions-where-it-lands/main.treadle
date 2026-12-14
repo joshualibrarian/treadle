@@ -1,0 +1,6 @@
+// A `#name` a definition's field reads resolves among the definitions of the container it lands
+// in, as a bare name does among its fields: `bake.batter` reads `bake`'s `#mix`, which the claim
+// adds to, and `#recipe` alone reads its own (SPEC §3.5).
+#recipe: { #mix: { flour: #int }, batter: #mix & { flour: 2 } }
+bake:    #recipe & { #mix: { sugar?: 1 } }
+plain:   #recipe & {}

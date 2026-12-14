@@ -1,0 +1,4 @@
+// A quoted key does not interpolate: a computed key, `("${k}"): 1`, builds a key from a value
+// (SPEC §2.3).
+k: "a"
+"${k}": 1

@@ -1,0 +1,7 @@
+// A field a closed shape refuses is one fault, though the container holding it is met into another:
+// `r` is said once, at `a`, the first container in the bundle's order, while `s`, which `b` adds, is
+// a fault of its own (SPEC §12.2).
+#closed: {}
+a:       #closed & { r: 1 }
+b:       a & { s: 2 }
+c:       a

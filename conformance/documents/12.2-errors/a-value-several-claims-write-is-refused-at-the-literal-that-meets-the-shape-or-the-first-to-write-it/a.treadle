@@ -1,0 +1,12 @@
+// Where the claims of several fragments together write a value a shape refuses, it is said at the
+// fragment whose own literal both writes the value and meets the shape, where one does, as `b`'s
+// does for `box`, and otherwise at the first of them in load order to write it; where several
+// literals do, as for `tin`, it is said once, at the first. So is a value no arm of a disjunction
+// admits, said at the first fragment to write it, whichever fragment writes the disjunction, a
+// sequence two claims write among them (SPEC §12.2).
+order: { gift: { note: "for Ada" } }
+box:   { count: 9 }
+tin:   { lid: {} } & #tin
+shape: { colour: "red" }
+plain: { colour: "red" }
+steps: [mix: 1, rest: 13]

@@ -1,0 +1,3 @@
+// A load reports everything it finds: each arm of a disjunction that is ⊥ reports its own error
+// (SPEC §12.2).
+o: (c | t)

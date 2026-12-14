@@ -1,0 +1,2 @@
+// party.treadle — its name sorts after pancakes.treadle, so it loads after it
+pancakes: { cook = 20min }  // cook is 20min, and total, which reads it, is 30min

@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "asleep.wrapping.ribbon"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "bow.wrapping.bow"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "typed.wrapping.ribbon"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// A bare number is dimensionless, so a range of durations does not admit it: `5 & 0s..10s` is ⊥
+// (`unit-mismatch`) (SPEC §6.2).
+a: 5 & 0s..10s

@@ -1,0 +1,4 @@
+// Only `@schema` written at a fragment's root makes its directory a bundle's own: a struct's
+// `@schema` says something of that struct, so `notes/card` is this bundle's fragment (SPEC §2.7,
+// §4.4).
+name: "kitchen"

@@ -1,0 +1,13 @@
+{
+  "value": {
+    "tally": {
+      "eggs": 2,
+      "milk": 1
+    },
+    "order": {
+      "count": 1,
+      "total": 2
+    }
+  },
+  "errors": []
+}

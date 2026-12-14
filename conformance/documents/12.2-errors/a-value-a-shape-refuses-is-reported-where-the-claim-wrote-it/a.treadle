@@ -1,0 +1,3 @@
+// A value a shape refuses is reported where a fragment wrote it into the claim, whichever fragment
+// meets the claim with the shape: the 25 here, not the later `#service & {}` (SPEC §12.2).
+web: { replicas: 25 }

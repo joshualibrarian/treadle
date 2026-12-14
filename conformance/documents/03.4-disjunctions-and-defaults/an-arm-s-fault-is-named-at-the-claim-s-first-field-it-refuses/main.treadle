@@ -1,0 +1,8 @@
+// Where no arm admits a claim, each arm is named by its first fault in the order the claim writes
+// its fields; a list arm by its first item (SPEC §3.4, §12.2).
+#small: { serves?: 1 }
+#large: { flour?: 1 }
+#pair:  [#int, #int]
+#names: [#string, #string]
+order:  (#small | #large) & { serves: 2, flour: 2 }
+rows:   (#pair | #names) & [1, "two"]

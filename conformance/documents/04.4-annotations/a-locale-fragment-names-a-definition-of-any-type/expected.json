@@ -1,0 +1,18 @@
+{
+  "value": {
+    "c": "red"
+  },
+  "errors": [],
+  "reflect": {
+    "annotations": {
+      "#colour": {
+        "name": {
+          "full": {
+            "en": "Colour",
+            "es": "Color"
+          }
+        }
+      }
+    }
+  }
+}

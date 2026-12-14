@@ -1,0 +1,7 @@
+// An edit's replacement meets the shapes the values it replaces are written against, and nothing
+// of their data: not a name another operand reads, not a datum, not what describes it (SPEC §9).
+#order: { from: #string, to?: #string }
+limit:  10
+level:  limit
+second: { from: "Ada" }
+third:  { @name: "first" }

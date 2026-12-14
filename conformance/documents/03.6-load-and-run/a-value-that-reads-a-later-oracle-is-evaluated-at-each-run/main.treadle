@@ -1,0 +1,5 @@
+// What reads only the document is evaluated at load; what reads an oracle answered later is kept as
+// a formula, and evaluated anew at each run, with that run's answers (SPEC §3.6).
+$sensor: { reading: #float }
+port:    8080
+alert:   $sensor.reading > 30.0

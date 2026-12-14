@@ -1,0 +1,3 @@
+// `º` is a letter: in a name it is part of the name, and it is read as `°` only where a unit begins
+// (SPEC §2.1).
+nº: 5

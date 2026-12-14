@@ -1,0 +1,5 @@
+enemies: {
+  goblin: { speed: 3m/s }
+  orc:    { armour: 2, speed: 2m/s }
+  troll:  { armour: 4, speed: 1m/s }
+}

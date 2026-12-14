@@ -1,0 +1,4 @@
+// A bundle naming the schema id and version the host has passes the schema check, and its
+// `@schema`, an annotation, describes the bundle and does not cross on export (SPEC §12.1, §12.4).
+@schema: { id: "example.recipe", version: 1 }
+title:   "Pancakes"

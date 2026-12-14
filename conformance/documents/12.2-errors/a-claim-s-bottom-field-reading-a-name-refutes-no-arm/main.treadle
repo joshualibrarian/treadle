@@ -1,0 +1,5 @@
+// Only a conflict an arm's own meet introduces refutes the arm. The en-US note reads oven, a point
+// on a temperature scale, and divides it: a ⊥ reported where it is written, which the claim holds
+// before #text meets it, so #text's struct arm is not refuted, and the `unit-mismatch` is the one
+// error (SPEC §3.4, §12.2).
+step: { oven: 200°C, note: #text }

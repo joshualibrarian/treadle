@@ -1,0 +1,3 @@
+// A shape's default may be a container, and a claim that leaves the field out takes it (SPEC §3.4).
+#d: { c: *{ a: 1 } | { b: 2 } }
+x:  #d & {}  // { c: { a: 1 } }

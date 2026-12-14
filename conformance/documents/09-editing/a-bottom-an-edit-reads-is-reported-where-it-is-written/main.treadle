@@ -1,0 +1,4 @@
+// A ⊥ an edit's replacement only reads is the replaced value's, reported once, where it is written
+// (SPEC §9, §12.2).
+p: {}.c
+v: {}

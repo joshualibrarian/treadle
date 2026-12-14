@@ -1,0 +1,6 @@
+caption: #label
+bake:    #tray
+y:       #d
+cake:    #recipe & { #mix: { sugar?: 1 } }
+z:       #d & #e
+w =      #e

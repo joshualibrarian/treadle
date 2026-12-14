@@ -1,0 +1,8 @@
+{
+  "constants": {
+    "site": {
+      "name": "example.org",
+      "port": "eighty"
+    }
+  }
+}

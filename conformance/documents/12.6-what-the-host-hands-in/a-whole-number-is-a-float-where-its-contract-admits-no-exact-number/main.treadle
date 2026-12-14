@@ -1,0 +1,5 @@
+// A host number that cannot say whether it is exact is a float where its contract admits a
+// `#float` and no exact number, as `#float` and `#float | #string` do (SPEC §12.6).
+$site: { scale: #float, port: #float | #string }
+half:  $site.scale / 4
+y:     $site.port / 2

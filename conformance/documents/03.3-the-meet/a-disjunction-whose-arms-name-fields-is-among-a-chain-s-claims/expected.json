@@ -1,0 +1,31 @@
+{
+  "value": {
+    "d": {
+      "a": 1
+    },
+    "e": {
+      "a": 1
+    },
+    "c": {
+      "a": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "w.v"
+    },
+    {
+      "code": "undecided",
+      "path": "x.v"
+    },
+    {
+      "code": "undecided",
+      "path": "y.v"
+    },
+    {
+      "code": "undecided",
+      "path": "z.v"
+    }
+  ]
+}

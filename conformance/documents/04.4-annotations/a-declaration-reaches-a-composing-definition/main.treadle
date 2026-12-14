@@ -1,0 +1,4 @@
+// What a definition declares an annotation holds is checked in a definition that composes it
+// (SPEC §4.4).
+#recipe:  { @name?: { full: #string } }
+#dessert: #recipe & { @name: { fulll: "Dessert" } }  // field-not-allowed

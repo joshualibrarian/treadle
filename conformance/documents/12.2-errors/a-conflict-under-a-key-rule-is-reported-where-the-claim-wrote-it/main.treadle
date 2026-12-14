@@ -1,0 +1,5 @@
+// A value a key rule's shape refuses is reported where the claim wrote it: `#plan`'s rule types
+// `hall` by `#rect`, so q's `area: 7` conflicts with `width * height` (`conflict`) at q, though r
+// writes the width the area reads (SPEC §4.2, §12.2).
+#rect: { width: #int, height: #int, area: width * height }
+#plan: { _: #rect }

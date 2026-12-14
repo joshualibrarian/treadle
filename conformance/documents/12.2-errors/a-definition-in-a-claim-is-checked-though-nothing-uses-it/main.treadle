@@ -1,0 +1,11 @@
+// A definition written inside a claim, or inside another definition, is a shape like the bundle's
+// own: what the load finds in it is reported though nothing uses it (SPEC §12.2).
+order: {
+  gift:  true
+  #note: { text: #int & "Happy birthday" }             // type-mismatch
+  #tags: { _: #lable }                                 // unknown-name: no #lable
+  #card: { ?signed: { by: #string }, signed?: #bool }  // unknown-name: `by` is not declared
+}
+#shop: {
+  #wrap: { paper: 1 & 2 }  // conflict
+}

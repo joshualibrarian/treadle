@@ -1,0 +1,2 @@
+math: { twice(x): x * 2 }
+eggs: math.twice(3)

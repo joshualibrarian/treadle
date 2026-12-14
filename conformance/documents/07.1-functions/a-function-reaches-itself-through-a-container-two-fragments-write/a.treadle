@@ -1,0 +1,4 @@
+// A function closes over its container as the bundle has it: `mix` calls the `stir` another
+// fragment adds to the same container, which calls `mix` back, an error (`recursion`) reported
+// once, at its first function's fragment (SPEC §3.5, §7.1).
+pan: { mix(n): stir(n) }

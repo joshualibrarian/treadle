@@ -1,0 +1,3 @@
+// An `if`'s condition reads the bundle as a whole: `on` comes from a fragment loaded after it
+// (SPEC §3.5).
+x: { if on { f: 1 } }

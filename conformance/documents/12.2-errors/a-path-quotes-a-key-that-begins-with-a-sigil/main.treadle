@@ -1,0 +1,4 @@
+// A key that begins with `$` or `~` is quoted where a path names it, as any key that is no
+// identifier is; a contract's own path is `$name` (SPEC §2.3, §12.2).
+tags:  { "$cost": 1 & 2, "~size": 1 & 2 }
+$site: { port: 1 & 2 }

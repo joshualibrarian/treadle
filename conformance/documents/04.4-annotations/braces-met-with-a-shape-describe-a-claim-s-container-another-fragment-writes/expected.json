@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a.@k"
+    },
+    {
+      "code": "conflict",
+      "path": "b.@k"
+    },
+    {
+      "code": "conflict",
+      "path": "m.s.e.@k"
+    },
+    {
+      "code": "conflict",
+      "path": "m.t.e.@k"
+    }
+  ]
+}

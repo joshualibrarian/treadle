@@ -1,0 +1,4 @@
+// A function a shape declares is not data, so no edit replaces it: the edit's value meets the
+// function, and a scalar against a function is ⊥, reported as `conflict` (SPEC §7.1, §9).
+#d: { f(x): x }
+v:  #d & { f = 1 }

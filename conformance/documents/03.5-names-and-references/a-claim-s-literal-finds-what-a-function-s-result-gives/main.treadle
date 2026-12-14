@@ -1,0 +1,5 @@
+// A claim's literal finds its names in its field's container as the bundle has it: what a function's
+// result brings there as well (SPEC §3.5).
+#rect: { width: #int, height: #int, kind: "rect", label?: #string, area: width * height }
+sized(w): #rect & { width: w }
+x:     sized(3) & { height: 2, label: kind }

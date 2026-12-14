@@ -1,0 +1,3 @@
+// A claim closes a cycle through its shape's formula: the cycle is said at its member first in the
+// shape's order, `eggs`, whose operand in it is the claim's `flour` (SPEC §3.5, §3.7, §12.2).
+#batch: { eggs: #int, flour: eggs * 2 }

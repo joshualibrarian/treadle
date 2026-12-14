@@ -1,0 +1,5 @@
+// An edit's replacement that reads a name is read where the field lands, and meets the shape the
+// field was written against: `crowd` is 13, outside the range (SPEC §3.5, §9).
+#recipe:  { serves?: #int & 1..12 }
+pancakes: #recipe & {}
+crowd:    13

@@ -1,0 +1,19 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#recipe.srves"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#recipe": {
+        "kind": "struct",
+        "fields": {
+          "serves": "optional"
+        },
+        "closed": true
+      }
+    }
+  }
+}

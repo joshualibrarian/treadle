@@ -1,0 +1,5 @@
+// The standard library declares `$device`, and the implementation answers it: its settings at load,
+// and the time at a run, so what reads `$device.now` is a formula (SPEC §10.5).
+later: $device.now + 1h
+named: $device.zone != "" && $device.locale != ""
+k:     1

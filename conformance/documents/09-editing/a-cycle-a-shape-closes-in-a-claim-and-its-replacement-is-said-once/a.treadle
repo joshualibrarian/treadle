@@ -1,0 +1,5 @@
+// A cycle a shape's fields close in a claim and again in the edit that replaces it, which reads the
+// replacement, is one cycle, said once (SPEC §3.5, §9, §12.2).
+#base: { cups: rows, rows: _ }
+#tray: #base & { rows: cups }
+bake:  #tray & { cups: 1 }

@@ -1,0 +1,4 @@
+// Two fragments' claims on one disjunction co-author, whichever narrows it first (SPEC §3.4).
+#p: { k: "a", v?: #int } | { k: "b", v?: #int }
+x:  #p
+y:  #p & { k: "a", v: 1 }

@@ -1,0 +1,6 @@
+// A field a shape computes from what the claim writes is the claim's data, and an edit replaces it,
+// ⊥ or not: `"four" * 2` is ⊥, and where the edit replaces it nothing is said of it; where nothing
+// does, as in `pie`, it is said at the field (SPEC §9, §12.2).
+#batch: { servings: _, eggs: servings * 2 }
+cake:   #batch & { servings: "four" }
+pie:    #batch & { servings: "two" }

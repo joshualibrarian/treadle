@@ -1,0 +1,27 @@
+{
+  "value": {
+    "lunch": {
+      "main": {},
+      "side": {}
+    },
+    "supper": {
+      "main": {
+        "serves": 6
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "lunch.main.serves"
+    },
+    {
+      "code": "missing-required",
+      "path": "lunch.side.serves"
+    },
+    {
+      "code": "out-of-range",
+      "path": "supper.side.serves"
+    }
+  ]
+}

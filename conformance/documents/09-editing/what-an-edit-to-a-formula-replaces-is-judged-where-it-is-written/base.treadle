@@ -1,0 +1,3 @@
+// The edit makes `ready` a formula, and what it replaces is read and judged where it is written
+// (SPEC §9, §10.4, §12.2).
+ready: { at: 1 / 0 }

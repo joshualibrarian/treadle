@@ -1,0 +1,33 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#shape": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#circle"
+          },
+          {
+            "names": "#rect"
+          }
+        ]
+      },
+      "#sized": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#circle"
+          },
+          {
+            "names": "#rect"
+          }
+        ]
+      },
+      "#twice": {
+        "kind": "any"
+      }
+    }
+  }
+}

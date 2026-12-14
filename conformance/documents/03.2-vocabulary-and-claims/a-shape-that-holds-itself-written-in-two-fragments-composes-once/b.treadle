@@ -1,0 +1,2 @@
+#chain: { next?: #chain } | { next?: #chain | null }
+#link:  { next?: #link } | { next?: #link | null }

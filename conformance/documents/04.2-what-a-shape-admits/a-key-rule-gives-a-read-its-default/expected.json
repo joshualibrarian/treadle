@@ -1,0 +1,15 @@
+{
+  "value": {
+    "sides": {
+      "rice": {
+        "default": true
+      },
+      "salad": {
+        "default": false
+      }
+    },
+    "read": false,
+    "picked": "rice"
+  },
+  "errors": []
+}

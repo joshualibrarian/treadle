@@ -1,0 +1,11 @@
+{
+  "value": {
+    "x": {
+      "a": {
+        "kind": "box",
+        "note": "box"
+      }
+    }
+  },
+  "errors": []
+}

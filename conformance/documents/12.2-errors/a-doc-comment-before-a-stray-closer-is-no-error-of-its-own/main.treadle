@@ -1,0 +1,6 @@
+// A stray `}` at the root is the token at fault, so the doc comment before it reports nothing
+// (SPEC §12.2).
+a: 1
+/// doc
+}
+b: 2

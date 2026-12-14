@@ -1,0 +1,3 @@
+// A definition's sequence orders the entries that hold data, nested data included: two fragments
+// that write `#menu` in two orders are ⊥ (`sequence-order`) (SPEC §3.7).
+#menu: [ starter: { soup: {} }, main: 1 ]

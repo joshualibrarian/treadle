@@ -1,0 +1,3 @@
+// Zero watts lies below every level, so a range of levels does not admit it: `0W & 1dBm..10dBm` is
+// ⊥ (`out-of-range`) (SPEC §6.2).
+a: 0W & 1dBm..10dBm

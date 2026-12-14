@@ -1,0 +1,3 @@
+// A facet declares at least one key: an empty list declares none, and is an error (`bad-axis`)
+// (SPEC §6.3).
+~mood: []

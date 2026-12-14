@@ -1,0 +1,4 @@
+// Claim arms keep the `?` marks of the shapes they are met from, so arms that differ only in a mark
+// are two arms, and `v` is ⊥ (`undecided`) (SPEC §3.4).
+#v: { a: #int } | { a: #int, b?: 2 }
+v:  #v & { a: 1 }

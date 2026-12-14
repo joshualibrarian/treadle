@@ -1,0 +1,15 @@
+{
+  "value": {
+    "y": {}
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "y.x0"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.x1"
+    }
+  ]
+}

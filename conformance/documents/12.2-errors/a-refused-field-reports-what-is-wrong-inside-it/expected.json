@@ -1,0 +1,52 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "box.lid"
+    },
+    {
+      "code": "conflict",
+      "path": "box.lid.colour"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "crate.lids"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "crate.lids.size"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "cut.b"
+    },
+    {
+      "code": "out-of-range",
+      "path": "cut.b"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "gift.note"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "gift.note"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "tag.lable"
+    },
+    {
+      "code": "unknown-name",
+      "path": "tag.lable"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "wrap.paper"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "wrap.paper.colour"
+    }
+  ]
+}

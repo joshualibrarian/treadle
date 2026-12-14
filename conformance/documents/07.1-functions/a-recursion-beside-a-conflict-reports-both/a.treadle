@@ -1,0 +1,4 @@
+// A function that calls itself is refused (`recursion`) beside the conflict another fragment's value
+// for its name makes, and beside an edit that replaces it, which makes none (SPEC §7.1, §9, §12.2).
+mix(n):  { batter: mix(n) }
+stir(n): { batter: stir(n) }

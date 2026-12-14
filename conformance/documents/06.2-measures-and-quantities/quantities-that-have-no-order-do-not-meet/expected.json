@@ -1,0 +1,32 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "a"
+    },
+    {
+      "code": "out-of-range",
+      "path": "c.p"
+    },
+    {
+      "code": "out-of-range",
+      "path": "d.p"
+    },
+    {
+      "code": "out-of-range",
+      "path": "e"
+    },
+    {
+      "code": "out-of-range",
+      "path": "f"
+    },
+    {
+      "code": "out-of-range",
+      "path": "h[0]"
+    },
+    {
+      "code": "out-of-range",
+      "path": "x"
+    }
+  ]
+}

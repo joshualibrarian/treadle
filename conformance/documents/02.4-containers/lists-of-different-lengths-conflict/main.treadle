@@ -1,0 +1,3 @@
+// A list's length is part of what it says: lists of different lengths are ⊥ (`conflict`)
+// (SPEC §2.4, §3.3).
+x: [1, 2] & [1, 2, 3]

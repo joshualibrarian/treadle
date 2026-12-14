@@ -1,0 +1,6 @@
+// A key followed by a value without its colon is a malformed entry, as a key written alone is: the
+// field it writes is ⊥, and whatever reads it is ⊥ with no error of its own (SPEC §2.2, §12.2).
+name value
+b: name + 1
+c: { size 2 }
+d: c.size & #string

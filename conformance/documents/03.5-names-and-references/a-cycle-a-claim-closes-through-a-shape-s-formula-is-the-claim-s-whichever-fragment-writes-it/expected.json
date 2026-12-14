@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "bake.cups"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "fry.cups"
+    }
+  ]
+}

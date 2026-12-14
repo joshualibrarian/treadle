@@ -1,0 +1,3 @@
+// Text after a root entry's value makes the entry malformed, so nothing of it is evaluated: the
+// index is not read (SPEC §12.2).
+x: { a: 1, f }[1] n

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "pancakes.pan"
+    },
+    {
+      "code": "missing-required",
+      "path": "pancakes.serves"
+    }
+  ]
+}

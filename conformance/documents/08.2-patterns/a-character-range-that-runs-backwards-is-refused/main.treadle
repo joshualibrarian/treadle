@@ -1,0 +1,3 @@
+// A character range runs from its low end to its high one: `z-a` runs backwards, and is
+// ⊥ (`pattern-syntax`) (SPEC §8.2).
+x: pattern`[z-a]`

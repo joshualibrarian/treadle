@@ -1,0 +1,2 @@
+#oven: { heat?: { @about: "The heat to reach." } }
+#tray: { heat: { @about: "The heat to reach." } }

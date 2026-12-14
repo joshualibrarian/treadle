@@ -1,0 +1,7 @@
+// A key written alone is a malformed entry: the field it writes is ⊥, and whatever reads it, an
+// operator, a type or a shape, is ⊥ with no error of its own (SPEC §2.2, §12.2).
+flag
+n: flag + 1
+s: flag & #string
+#d: { size? }
+x: #d & { size: 2 }

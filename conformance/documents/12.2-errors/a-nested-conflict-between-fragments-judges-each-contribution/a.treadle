@@ -1,0 +1,3 @@
+// Each operand reports what is wrong in it at any depth: where two fragments' `s` conflict, what is
+// wrong inside b's is reported (SPEC §12.2).
+x: { s: 1 }

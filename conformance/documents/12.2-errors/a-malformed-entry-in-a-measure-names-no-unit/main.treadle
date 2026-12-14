@@ -1,0 +1,3 @@
+// An entry the lexer refuses is malformed, in an axis's body as anywhere: it names no unit, and
+// reports nothing but its own error (SPEC §6.2, §12.2).
+~t: {x: 1, "\u°X" {}}

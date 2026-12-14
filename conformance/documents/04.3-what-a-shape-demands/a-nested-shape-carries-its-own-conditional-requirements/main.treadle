@@ -1,0 +1,4 @@
+// A shape nested in another carries its own conditionals (SPEC §4.3).
+#batch: { kind?: #string, count?: #int, ?kind: { count: _ } }
+#order: { makes?: #batch }
+x:      #order & { makes: { kind: "pancakes" } }

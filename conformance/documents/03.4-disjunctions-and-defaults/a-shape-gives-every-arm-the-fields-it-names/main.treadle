@@ -1,0 +1,6 @@
+// A shape composed with a disjunction gives every arm the fields it names, and a claim selects its
+// arm by `kind` (SPEC §3.4).
+#circle: { kind: "circle", radius: _ }
+#square: { kind: "square", side: _ }
+#round:  (#circle | #square) & { radius: 1..9, label?: #string }
+x:       #round & { kind: "circle", radius: 3, label: "c" }

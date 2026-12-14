@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "caption.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "heading.@title"
+    }
+  ]
+}

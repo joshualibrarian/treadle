@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "ratio"
+    },
+    {
+      "code": "out-of-range",
+      "path": "ratio[0]"
+    }
+  ]
+}

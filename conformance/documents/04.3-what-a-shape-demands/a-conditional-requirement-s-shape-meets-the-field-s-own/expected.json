@@ -1,0 +1,25 @@
+{
+  "value": {
+    "plain": {
+      "gift": true,
+      "wrapping": {
+        "paper": "gold"
+      }
+    },
+    "both": {
+      "gift": true,
+      "wrapping": {
+        "paper": "gold",
+        "ribbon": "red"
+      }
+    },
+    "ribbon": {
+      "gift": true,
+      "wrapping": {
+        "ribbon": "red"
+      }
+    },
+    "none": {}
+  },
+  "errors": []
+}

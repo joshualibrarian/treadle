@@ -1,0 +1,3 @@
+// A definition a replaced literal writes reads the container as the edit leaves it: `first:
+// second` reads the replacement's `#pair`, which has no `second` (SPEC §9, §12.2).
+menu: { #pair: { first: second, second: first } }

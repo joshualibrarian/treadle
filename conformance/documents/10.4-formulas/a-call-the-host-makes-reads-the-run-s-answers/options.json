@@ -1,0 +1,46 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 5
+        }
+      },
+      "call": [
+        "plus"
+      ],
+      "with": [
+        1
+      ],
+      "value": 6
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 5
+        }
+      },
+      "call": [
+        "pick"
+      ],
+      "with": [
+        4
+      ],
+      "value": 8
+    },
+    {
+      "answers": {
+        "site": {
+          "n": -5
+        }
+      },
+      "call": [
+        "pick"
+      ],
+      "with": [
+        4
+      ],
+      "value": -1
+    }
+  ]
+}

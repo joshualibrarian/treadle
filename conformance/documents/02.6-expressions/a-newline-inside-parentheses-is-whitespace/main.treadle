@@ -1,0 +1,4 @@
+// Inside `( )` a newline is whitespace, so the index applies to the list (SPEC §2.6).
+a: ([1,
+2]
+[0])

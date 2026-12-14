@@ -1,0 +1,7 @@
+// An undecided disjunction, with no default, answers no demand: one a shape gives, which may leave
+// its choices open, leaves `y.a` missing (`missing-required`), and a claim's is ⊥ itself
+// (`undecided`), said once at `x.a` (SPEC §3.4, §4.3).
+#s: { a: #int }
+#t: { a: 1 | 2 }
+x:  #s & { a: 1 | 2 }
+y:  #t & {}

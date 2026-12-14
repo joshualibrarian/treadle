@@ -1,0 +1,3 @@
+#step:   { minutes?: #int, note?: #string, seconds?: minutes * 60 }
+#recipe: { steps?: [...#step], first?: #step }
+split:   #recipe

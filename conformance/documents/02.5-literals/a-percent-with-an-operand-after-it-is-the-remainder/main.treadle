@@ -1,0 +1,9 @@
+// After a number, a `%` with an operand after it is the remainder, however it is spaced
+// (SPEC §2.5).
+n: 3
+a: 40 % 3
+b: 40%3
+c: 40 % n
+d: 40 % (n + 1)
+e: (40 %
+  3)

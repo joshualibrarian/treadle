@@ -1,0 +1,7 @@
+// A field a shape computes from one the claim leaves missing is ⊥, as what reads a missing field
+// is, though the claim gives it a value: `total` is ⊥ with `count`, and so is `shown`, which reads
+// it; the one error is `count`'s (SPEC §3.5).
+#tally: { count: #int, total: count + 1 }
+pile:   { total: 7 } & #tally
+shown:  pile.total
+kept:   1

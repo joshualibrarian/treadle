@@ -1,0 +1,2 @@
+// A `@schema` whose `id` is no string is a mismatch, which says what is wrong (SPEC §12.4).
+@schema: { id: 5, version: 1 }

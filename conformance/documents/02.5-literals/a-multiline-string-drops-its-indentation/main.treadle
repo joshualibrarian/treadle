@@ -1,0 +1,6 @@
+// A multiline string's closing delimiter, on a line of its own, gives the indentation removed from
+// every line (SPEC §2.5).
+s: """
+  line one
+    indented
+  """

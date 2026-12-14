@@ -1,0 +1,7 @@
+// A power that is not an exact base to a whole exponent is the float fdlibm's pow returns: one
+// call, not a chain of rounded products (SPEC §5.3).
+a: 2^0.5
+b: 4^(1/2) & #float
+c: 1.05^2.5
+d: 1.1^10
+e: 10^(-0.5)

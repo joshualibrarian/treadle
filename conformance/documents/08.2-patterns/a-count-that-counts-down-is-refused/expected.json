@@ -1,0 +1,19 @@
+{
+  "value": {
+    "kept": "aaa"
+  },
+  "errors": [
+    {
+      "code": "pattern-refused",
+      "fragment": "main"
+    },
+    {
+      "code": "pattern-refused",
+      "fragment": "main"
+    },
+    {
+      "code": "pattern-refused",
+      "fragment": "main"
+    }
+  ]
+}

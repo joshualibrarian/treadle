@@ -1,0 +1,8 @@
+// A name is declared once in each struct as written, by whichever entry: in a definition, `a = 2`
+// beside `a?: #int` declares `a` twice, and the edit's own form is judged too, so in either order it
+// reports both `duplicate-name` and `syntax`, with a computed key's edit as with a name's
+// (SPEC §2.2, §9).
+#s: { a?: #int, a = 2 }
+#t: { a = 2, a?: #int }
+#u: { ("a") = 2, a: 1 }
+#v: { a: 1, ("a") = 2 }

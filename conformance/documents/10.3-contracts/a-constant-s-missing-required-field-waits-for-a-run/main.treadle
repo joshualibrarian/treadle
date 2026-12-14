@@ -1,0 +1,5 @@
+// A constant that leaves out a field its contract requires leaves it to a run: one that does not
+// answer it makes it ⊥ (`missing-required`), reported at the contract (SPEC §10.2, §10.3).
+$site: { name: #string, port: #int }
+url:   $site.name
+port:  $site.port

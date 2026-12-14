@@ -1,0 +1,9 @@
+/// The host says how many are eating.
+$table: { guests: #int & 1..48 }
+
+tonight: {
+  exact:   muffins.scaled($table.guests)
+  batches: muffins.batches($table.guests)
+  buy:     muffins.shopping($table.guests)
+  ready:   $device.now + muffins.total
+}

@@ -1,0 +1,6 @@
+// A shape's field that reads the claim it is met into, at any depth, makes that claim contain
+// itself, which is a cycle (SPEC §3.5).
+#a: { b: a }
+a:  #a & {}
+#c: { d: { e: c } }
+c:  #c & {}

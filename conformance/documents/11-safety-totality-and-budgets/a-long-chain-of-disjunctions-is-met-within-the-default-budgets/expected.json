@@ -1,0 +1,11 @@
+{
+  "value": {
+    "y": 4
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x"
+    }
+  ]
+}

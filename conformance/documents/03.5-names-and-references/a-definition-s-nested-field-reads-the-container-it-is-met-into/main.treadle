@@ -1,0 +1,4 @@
+// A field nested in a definition's struct is read in the container the definition is met into,
+// as a top-level field is (SPEC §3.5, §4.3).
+#batch:   { serves: #int, pan: { eggs: serves + 1 } }
+pancakes: #batch & { serves: 5 }

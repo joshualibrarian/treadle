@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "x"
+    }
+  ]
+}

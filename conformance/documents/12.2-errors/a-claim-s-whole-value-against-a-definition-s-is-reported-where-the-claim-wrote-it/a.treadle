@@ -1,0 +1,5 @@
+// A field's whole value that differs from a definition's value is ⊥ (`conflict`), said where the
+// claim wrote it, whichever fragment brings the definition, earlier or later (SPEC §12.2).
+#size: 12
+cups:  6
+pans:  #size

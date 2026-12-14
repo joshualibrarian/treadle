@@ -1,0 +1,8 @@
+{
+  "constants": {
+    "site": {
+      "scale": 2,
+      "port": 81
+    }
+  }
+}

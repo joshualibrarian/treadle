@@ -1,0 +1,4 @@
+// `!`, `&&` and `||` take booleans, and anything else is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: !3
+b: 1 && true
+c: "x" || false

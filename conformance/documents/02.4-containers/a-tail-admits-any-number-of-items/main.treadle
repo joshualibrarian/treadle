@@ -1,0 +1,4 @@
+// A tail stands for every further position, so a list that is only a tail admits a list of any
+// length (SPEC §2.4, §4.2).
+#l: [...#int]
+x:  #l & [1, 2, 3]

@@ -1,0 +1,6 @@
+// A computed key that gives a name a field of its literal writes is the duplicate
+// (`duplicate-name`), said at the computed key, before the field or after it, as a generated key is
+// (SPEC §2.2, §7.2).
+k: "z"
+x: { (k): 3, z: 1 }
+y: { z: 1, (k): 3 }

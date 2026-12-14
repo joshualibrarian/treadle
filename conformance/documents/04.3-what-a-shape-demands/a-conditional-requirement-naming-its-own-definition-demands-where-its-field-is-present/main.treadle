@@ -1,0 +1,4 @@
+// A conditional requirement that names its own definition demands at each depth where its field is
+// present: `then.note` is present, so `then.then` is required, and missing (SPEC §4.3).
+#task: { note?: #string, ?note: { then: #task }, then?: #task }
+work:  #task & { note: "mix", then: { note: "fry" } }

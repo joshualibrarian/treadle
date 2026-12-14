@@ -1,0 +1,12 @@
+{
+  "value": {
+    "x": {
+      "width": 3,
+      "height": 2,
+      "kind": "rect",
+      "label": "rect",
+      "area": 6
+    }
+  },
+  "errors": []
+}

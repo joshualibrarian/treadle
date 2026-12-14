@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#shop.#wrap.paper"
+    },
+    {
+      "code": "unknown-name",
+      "path": "order.#card"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "order.#note.text"
+    },
+    {
+      "code": "unknown-name",
+      "path": "order.#tags"
+    }
+  ]
+}

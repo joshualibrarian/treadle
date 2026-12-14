@@ -1,0 +1,8 @@
+// A message names a function by the path that declares it: a root field's name, a nested field's
+// path, a definition's path, and the standard library's `math.abs` (SPEC §7.1).
+h(x): x
+box: { g(x): x }
+#d:  { k(x): x, v: k(1, 2) }
+a:   h(1, 2)
+b:   box.g(1, 2)
+c:   math.abs(1, 2)

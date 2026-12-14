@@ -1,0 +1,5 @@
+// A conditional requirement is armed by a value a shape gives, as by one a claim writes
+// (SPEC §4.3).
+#order:    { gift?: #bool | #string, message?: #string, ?gift: { message: _ } }
+#birthday: #order & { gift?: "birthday" }
+party:     #birthday & {}

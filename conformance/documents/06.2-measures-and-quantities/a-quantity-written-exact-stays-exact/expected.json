@@ -1,0 +1,21 @@
+{
+  "value": {
+    "a": {
+      "value": 90,
+      "unit": "min"
+    },
+    "b": {
+      "value": "3/2",
+      "unit": "h"
+    },
+    "c": {
+      "value": 180,
+      "unit": "s"
+    },
+    "d": {
+      "value": 2.75,
+      "unit": "min"
+    }
+  },
+  "errors": []
+}

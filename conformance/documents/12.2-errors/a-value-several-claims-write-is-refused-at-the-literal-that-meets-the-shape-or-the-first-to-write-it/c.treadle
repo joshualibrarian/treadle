@@ -1,0 +1,7 @@
+#order: { gift: 1..3 }
+order:  #order
+#circle: { radius?: 1 }
+#square: { radius?: 2 }
+shape:   #circle | #square
+plain:   #circle | #square
+steps:   "s" | 90s

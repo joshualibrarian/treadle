@@ -1,0 +1,2 @@
+// A measure's struct holds only units: an annotation there is an error (`bad-axis`) (SPEC §6.2).
+~e: { u: 1, @n: 1 }

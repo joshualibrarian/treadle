@@ -1,0 +1,25 @@
+{
+  "value": {
+    "serves": 4,
+    "pancakes": {
+      "batter": {
+        "eggs": 4,
+        "flour": "plain"
+      }
+    },
+    "waffles": {
+      "batter": {
+        "eggs": 4,
+        "flour": "plain",
+        "milk": "whole"
+      }
+    },
+    "loaf": {
+      "dough": {
+        "flour": "rye",
+        "water": 400
+      }
+    }
+  },
+  "errors": []
+}

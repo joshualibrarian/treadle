@@ -1,0 +1,22 @@
+{
+  "value": {
+    "limit": 10,
+    "x": {
+      "n": 3
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "$calc.n"
+    },
+    {
+      "code": "unknown-name",
+      "path": "$fx.n"
+    },
+    {
+      "code": "unknown-name",
+      "path": "picked"
+    }
+  ]
+}

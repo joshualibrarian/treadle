@@ -1,0 +1,6 @@
+// What a definition's formula reads from a claim is still the definition's operand: it meets
+// another fragment's definition of the field as two shapes do, and their conflict (`conflict`) is
+// said in the later fragment, whichever fragment writes the formula (SPEC §12.2).
+#tray: { cups?: #int, rows: cups }
+#dish: { rows: 2 }
+bake:  { pan: #tray & { cups: 3 }, plate: #dish & { cups: 3 } }

@@ -1,0 +1,4 @@
+// A key rule types the fields its shape does not name: a field the shape names is governed by its
+// own declaration alone, though its name passes the rule's test (SPEC §4.2).
+#labels: { en: #int, pattern`[a-z]{2}`: #string }
+x:       #labels & { en: 1, fr: "oui" }

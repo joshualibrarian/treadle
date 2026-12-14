@@ -1,0 +1,4 @@
+// Over a sequence, a comprehension's two variables are each entry's key and its value
+// (SPEC §7.2).
+base:    [ a: 1, b: 2 ]
+doubled: [ for k, v in base { (k): v * 2 } ]

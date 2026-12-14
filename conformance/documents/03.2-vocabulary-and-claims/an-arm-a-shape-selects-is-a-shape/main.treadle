@@ -1,0 +1,10 @@
+// A disjunction narrowed to one arm is that arm in its own role: a shape selecting among shapes
+// leaves a shape, so `#breakfast` is vocabulary, though its fields are fixed; a claim selecting
+// among them leaves a claim, `order`, and so does a claim naming the shape, `menu` (SPEC §3.2,
+// §3.4).
+#pancakes:  { dish: "pancakes", serves: 4 }
+#waffles:   { dish: "waffles", minutes: 5 }
+#served:    { dish: "pancakes", serves: #int }
+#breakfast: (#pancakes | #waffles) & #served
+order:      (#pancakes | #waffles) & { serves: 4 }
+menu:       #breakfast

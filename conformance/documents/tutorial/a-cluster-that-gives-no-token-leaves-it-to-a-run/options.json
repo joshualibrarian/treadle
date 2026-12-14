@@ -1,0 +1,43 @@
+{
+  "constants": {
+    "cluster": {
+      "host": "example.org",
+      "port": 443
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "device": {
+          "now": 1767225600000
+        }
+      },
+      "value": {
+        "web": {
+          "name": "web",
+          "image": "registry.example.org/web:1.4",
+          "port": 8080,
+          "replicas": {
+            "dev": 1,
+            "stage": 2,
+            "prod": 6
+          },
+          "memory": {
+            "value": 512,
+            "unit": "MiB"
+          },
+          "url": "https://example.org:443/web"
+        },
+        "rollout": {
+          "deadline": 1767226200000
+        }
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$cluster.token"
+        }
+      ]
+    }
+  ]
+}

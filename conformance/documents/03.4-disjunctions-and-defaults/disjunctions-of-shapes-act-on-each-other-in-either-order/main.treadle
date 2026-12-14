@@ -1,0 +1,11 @@
+// Two disjunctions of shapes meet arm with arm, in either order, each pair composed: `side` alone
+// selects the square, and `radius` with `label` the labelled circle (SPEC §3.4).
+#circle:   { radius: #int }
+#square:   { side: #int }
+#labelled: { label: #string }
+#one:      (#circle | #square) & (#labelled | #square)
+#other:    (#labelled | #square) & (#circle | #square)
+a:         #one & { side: 1 }
+b:         #other & { side: 1 }
+c:         #one & { radius: 1, label: "x" }
+d:         #other & { radius: 1, label: "x" }

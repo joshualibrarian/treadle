@@ -1,0 +1,2 @@
+// A gain moves a level from either side (SPEC §6.2).
+a: 3dB + 30dBm

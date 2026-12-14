@@ -1,0 +1,48 @@
+{
+  "value": {
+    "plan": {
+      "note": "mix",
+      "then": {
+        "note": "fry",
+        "then": {
+          "note": "serve"
+        },
+        "time": 5
+      }
+    },
+    "work": {
+      "note": "mix",
+      "then": {
+        "then": {
+          "note": "rest"
+        }
+      }
+    },
+    "pair": {
+      "note": "a",
+      "both": [
+        {
+          "note": "b"
+        },
+        {
+          "both": [
+            {},
+            {
+              "note": "c"
+            }
+          ]
+        }
+      ]
+    },
+    "frame": {
+      "kind": "rect",
+      "inner": {
+        "kind": "rect",
+        "inner": {
+          "kind": "circle"
+        }
+      }
+    }
+  },
+  "errors": []
+}

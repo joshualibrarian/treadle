@@ -1,0 +1,13 @@
+// The field a malformed entry writes is judged by no shape: a closed shape does not refuse `nme`,
+// and `name`, which the claim lacks, is missing; nor does it refute an arm, so
+// `{ count: 1, nte "for you" }` selects `#order` as `{ count: 1 }` alone would, and reports only
+// its `syntax` error; and where an arm's own field is malformed, as `#tray`'s `size` is by U+180B,
+// a character the lexer refuses, before it, the claim's field beside it still reports its own
+// conflict (SPEC §3.4, §12.2).
+#recipe:  { name: #string, serves: #int }
+pancakes: #recipe & { nme "Pancakes", serves: 4 }
+#order:   { count: #int }
+#refund:  { reason: #string }
+#tray:    { ᠋ size: #int, rows: size * 2 }
+gift:     (#order | #refund) & { count: 1, nte "for you" }
+pan:      (#tray | #int) & { size: 1 & 2 }

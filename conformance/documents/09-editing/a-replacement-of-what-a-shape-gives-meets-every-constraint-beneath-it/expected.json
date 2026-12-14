@@ -1,0 +1,35 @@
+{
+  "value": {
+    "z": {
+      "b": {
+        "b": 4
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#lid.a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#mug.holds"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#pot.b"
+    },
+    {
+      "code": "out-of-range",
+      "path": "mine.holds"
+    },
+    {
+      "code": "out-of-range",
+      "path": "x.n"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "y.b"
+    }
+  ]
+}

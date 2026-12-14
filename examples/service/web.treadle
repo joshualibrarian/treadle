@@ -1,0 +1,7 @@
+web: #service & {
+  name:   "web"
+  image:  "registry.example.org/web:1.4"
+  port:   8080
+  memory: 512MiB
+  cpu:    250millicore
+}

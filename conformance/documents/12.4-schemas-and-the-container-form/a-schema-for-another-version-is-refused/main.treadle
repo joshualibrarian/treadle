@@ -1,0 +1,2 @@
+// The schema check refuses a bundle that names another version of the host's schema (SPEC §12.4).
+@schema: { id: "example.recipe", version: 2 }

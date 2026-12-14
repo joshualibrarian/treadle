@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "x"
+    },
+    {
+      "code": "out-of-range",
+      "path": "y.kid.kid.v"
+    }
+  ]
+}

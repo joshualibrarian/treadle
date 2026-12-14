@@ -1,0 +1,6 @@
+// kitchen/tonight.treadle
+tonight: {
+  guests: 3
+  eggs:   pancakes.ingredients.eggs * guests / pancakes.serves
+  milk:   pancakes.ingredients.milk * guests / pancakes.serves
+}

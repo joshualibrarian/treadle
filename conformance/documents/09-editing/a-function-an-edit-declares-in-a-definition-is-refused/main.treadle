@@ -1,0 +1,3 @@
+// A field written in a definition is never edited, a function as any other: `f(x) = …` there is an
+// error, reported as `syntax` (SPEC §9).
+#d: { f(x) = x + 1 }

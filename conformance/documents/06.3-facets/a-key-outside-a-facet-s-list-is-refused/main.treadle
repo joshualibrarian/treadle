@@ -1,0 +1,3 @@
+// A key a facet's list does not hold is an error (`unknown-axis`), whether a fragment's directory
+// names it or a selection does (SPEC §2.7, §6.3).
+~env: ["dev", "prod"]

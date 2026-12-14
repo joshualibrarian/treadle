@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unit-mismatch",
+      "path": "#plate.width"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "#tray.width"
+    }
+  ]
+}

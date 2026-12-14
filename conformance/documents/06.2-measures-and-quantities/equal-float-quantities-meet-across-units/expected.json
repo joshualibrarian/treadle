@@ -1,0 +1,21 @@
+{
+  "value": {
+    "a": {
+      "value": 2.5,
+      "unit": "W"
+    },
+    "b": {
+      "value": 2500,
+      "unit": "mW"
+    },
+    "c": {
+      "value": 1.5,
+      "unit": "min"
+    },
+    "d": {
+      "value": 90,
+      "unit": "s"
+    }
+  },
+  "errors": []
+}

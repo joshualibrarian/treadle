@@ -1,0 +1,4 @@
+// An edit replaces the default a shape gives, and the replacement meets the shape's choices (SPEC
+// §9, §3.4).
+#d: { a: *1 | 2 }
+x:  #d & {}

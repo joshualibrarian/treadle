@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "x.k1.bad"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.k1.bad"
+    }
+  ]
+}

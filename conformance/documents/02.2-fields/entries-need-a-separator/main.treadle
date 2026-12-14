@@ -1,0 +1,4 @@
+// Two entries on one line need a separator between them, at the root as in a struct, or they are an
+// error (`syntax`) (SPEC §2.2).
+a: 1 b: 2
+x: { a: 1 b: 2 }

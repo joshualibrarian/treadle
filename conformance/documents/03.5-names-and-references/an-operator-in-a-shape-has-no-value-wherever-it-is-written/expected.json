@@ -1,0 +1,14 @@
+{
+  "value": {
+    "tray": {
+      "k": 1,
+      "next": 6
+    },
+    "low": {
+      "rate": 100,
+      "cutoff": 50,
+      "floor": 30
+    }
+  },
+  "errors": []
+}

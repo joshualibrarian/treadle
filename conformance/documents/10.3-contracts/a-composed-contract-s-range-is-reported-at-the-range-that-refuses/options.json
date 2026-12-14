@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$site.n"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 12
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$site.n"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 7
+        }
+      },
+      "value": {
+        "x": 7
+      }
+    }
+  ]
+}

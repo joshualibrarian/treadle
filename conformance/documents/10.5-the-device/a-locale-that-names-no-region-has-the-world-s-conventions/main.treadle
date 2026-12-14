@@ -1,0 +1,5 @@
+// A locale that names no region has the world's conventions (SPEC §10.5).
+first:   $device.region.firstDay
+weekend: $device.region.weekend
+hours:   $device.region.hours
+code:    $device.region.code

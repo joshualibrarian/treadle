@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "red.indexed.colour"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "red.passed.colour"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "red.selected.colour"
+    }
+  ]
+}

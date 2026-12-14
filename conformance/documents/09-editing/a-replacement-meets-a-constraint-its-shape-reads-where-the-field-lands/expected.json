@@ -1,0 +1,13 @@
+{
+  "value": {
+    "gap": {
+      "low": 5
+    }
+  },
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "gap.high"
+    }
+  ]
+}

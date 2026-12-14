@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "xs[1]"
+    },
+    {
+      "code": "out-of-range",
+      "path": "z"
+    }
+  ]
+}

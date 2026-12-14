@@ -1,0 +1,6 @@
+// A conditional entry's fields join a part a key rule types as one of two kinds, where a demand left unanswered drops
+// the other: `base` is an assembly, and the entry's `top` is one of its parts (SPEC §3.4, §4.2, §4.3, §7.3).
+#assembly: { count?: _, pattern`[a-z]+`: (#part | #assembly) }
+#part: { kind: "panel" | "screw", finish?: _, pattern`[a-z]+`: _ }
+#frame: #assembly
+desk: #assembly & { base: #frame & { count: 1, if true { top: { kind: "panel", finish: "oak", oak: {}, pine: {} } } } }

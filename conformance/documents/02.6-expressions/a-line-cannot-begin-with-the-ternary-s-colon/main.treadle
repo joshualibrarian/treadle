@@ -1,0 +1,5 @@
+// A line that begins with the ternary's `:` does not continue the line before it: the ternary there
+// lacks its `:`, and the line is an entry of its own, each an error (`syntax`) (SPEC §2.6).
+c: true
+a: c ? 1
+  : 2

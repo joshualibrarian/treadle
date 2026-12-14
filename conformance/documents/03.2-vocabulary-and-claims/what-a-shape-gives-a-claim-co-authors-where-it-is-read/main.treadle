@@ -1,0 +1,5 @@
+// What a shape gives a claim is the claim's where it is read, so a claim met with it co-authors, and
+// the shape's closedness stays with the shape (SPEC §3.2, §3.3).
+#s: { b: { c: 1 } }
+x:  #s & {}
+z:  x.b & { d: 2 }

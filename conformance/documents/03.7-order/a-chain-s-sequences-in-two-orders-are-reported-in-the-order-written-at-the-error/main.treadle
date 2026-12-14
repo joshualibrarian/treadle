@@ -1,0 +1,3 @@
+// Two sequences of one chain that order their entries two ways are ⊥ (`sequence-order`), said at
+// the later, whose order the message calls "here" (SPEC §3.7, §12.2).
+#menu: [ starter: 1, main: 1 ] & [ main: 1, starter: #int ]

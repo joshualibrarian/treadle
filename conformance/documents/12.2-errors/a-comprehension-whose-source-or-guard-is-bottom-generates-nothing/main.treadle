@@ -1,0 +1,10 @@
+// A comprehension whose source is ⊥, or whose guard is ⊥ in any round, generates nothing, and its
+// container holds what its other entries write; an `each` whose source or guard is ⊥ makes its
+// list ⊥ (SPEC §12.2).
+c: { a: 1, for k, v in nope { (k): v } }
+g: { a: 1, for k in ["b"] if nope { (k): 1 } }
+f: { for i in 1 & 2 { ("x${i}"): i }, b: 2 }
+l: [each n in nope: n]
+q: { a: { first: true }, b: {} }
+p: { a: 1, for k, v in q if v.first { (k): 2 } }
+e: [each k, v in q if v.first: k]

@@ -1,0 +1,3 @@
+// The cellar's own fragment, which makes its directory a bundle's own (SPEC §2.7).
+@schema: { id: "example.cellar", version: 1 }
+bottles: 12

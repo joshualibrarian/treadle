@@ -1,0 +1,3 @@
+// Text the pattern grammar does not produce, as an unclosed class, is ⊥ (`pattern-syntax`) at load
+// (SPEC §8.1, §8.2).
+a: pattern`[a-z`

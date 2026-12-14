@@ -1,0 +1,5 @@
+// A container an edit gives meets what lies beneath it field by field, each its own place: the
+// field its shape refuses is ⊥, and the container and every reader of it keep the others (SPEC §9,
+// §12.2).
+#box: { a: k + 1, k?: #int }
+y: {} & #box

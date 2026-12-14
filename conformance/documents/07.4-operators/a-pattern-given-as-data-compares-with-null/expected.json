@@ -1,0 +1,11 @@
+{
+  "value": {
+    "named": {
+      "match": "[a-z]+"
+    },
+    "blank": {},
+    "a": "some",
+    "b": true
+  },
+  "errors": []
+}

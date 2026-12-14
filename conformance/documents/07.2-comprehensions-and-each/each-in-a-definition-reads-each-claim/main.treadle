@@ -1,0 +1,4 @@
+// An `each` in a definition over a field the definition leaves open gives each claim the items its
+// own field bounds (SPEC §7.2, §3.5).
+#counted: { n: #int, xs: [each x in 1..n: x] }
+three:    #counted & { n: 3 }

@@ -1,0 +1,9 @@
+// A value of any kind may be compared with `null`, on either side, and only `null` equals it
+// (SPEC §7.4).
+a: "x" == null
+b: null == null
+c: [1] != null
+d: { p: 1 } != null
+e: null == 0
+f: null != null
+g: instant`2000-01-01T00:00:00Z` != null

@@ -1,0 +1,15 @@
+{
+  "value": {
+    "order": {
+      "soups": [
+        {
+          "kind": "soup"
+        }
+      ],
+      "side": {
+        "kind": "bread"
+      }
+    }
+  },
+  "errors": []
+}

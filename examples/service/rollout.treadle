@@ -1,0 +1,5 @@
+/// How the deploy signs in to the cluster, and when its rollout must be done by.
+rollout: {
+  auth:     "Bearer ${$cluster.token}"
+  deadline: $device.now + 10min
+}

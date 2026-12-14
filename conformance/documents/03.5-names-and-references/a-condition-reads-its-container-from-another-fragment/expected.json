@@ -1,0 +1,21 @@
+{
+  "value": {
+    "x": {
+      "f": 1,
+      "on": true
+    },
+    "y": {
+      "box": {
+        "lid": true,
+        "size": 1
+      }
+    },
+    "z": {
+      "box": {
+        "lid": true,
+        "size": 1
+      }
+    }
+  },
+  "errors": []
+}

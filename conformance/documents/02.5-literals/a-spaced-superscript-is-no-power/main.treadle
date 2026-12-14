@@ -1,0 +1,5 @@
+// A superscript is a power only directly after its base, and only with its digits: spaced off, or
+// a bare `⁻`, it makes the entry malformed (SPEC §2.5, §5.3).
+x: 3
+a: x ²
+b: 2⁻

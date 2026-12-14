@@ -1,0 +1,36 @@
+// A reference to a definition takes the role of where it is written: in a claim it is a claim,
+// which takes what the definition gives and answers what it demands, and in a definition it is
+// vocabulary. `q` and `items` take `#pt`'s data, while `p` names `#prefs`, which only describes,
+// and waits; `menu[0].starter` leaves `vegan` missing (`missing-required`); `both` and `c` are
+// claims' disjunctions whose arms hold different data, each ⊥ (`undecided`) as `z` is; `n` and
+// `port` hold only a constraint, and export nothing; `held.bowl.mix`, `named.mix` and `given.mix`
+// each take the arm of `#mixer` that answers, whether a claim names `#mixer` or a definition gives
+// it; `curry` takes `#heat`'s scalar; and `#lunch`, which names `#salad` in a definition, demands
+// nothing itself (SPEC §3.2, §3.4, §4.3, §12.1).
+#pt:     { x: 0, y: 0 }
+#prefs:  { theme?: #string }
+#salad:  { dish: "salad", vegan: #bool }
+#ab:     { k: 0 } | { k: 1 }
+#colour: "red" | "blue"
+#port:   1..65535
+#heat:   "medium"
+#pick:   { tool: "whisk", speed: 3 }
+#blend:  { tool: "blender", speed: #int }
+#mixer:  #pick | #blend
+#bowl:   { size?: #string, mix?: #mixer }
+#given:  #bowl & { mix: #mixer }
+#lunch:  { starter: #salad }
+q:       #pt
+p:       #prefs
+menu:    [{ starter: #salad }]
+both:    #ab
+c:       #colour
+z:       "red" | "blue"
+n:       #int
+port:    #port
+items:   [#pt, #pt]
+held:    { bowl: #bowl & { mix: #mixer } }
+named:   #bowl & { mix: #mixer }
+given:   #given & {}
+curry:   #heat
+lunch:   #lunch & { starter: { vegan: true } }

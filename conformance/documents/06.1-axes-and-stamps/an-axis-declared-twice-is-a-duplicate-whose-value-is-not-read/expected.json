@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "~mood"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "~portion"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~shelf"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "~shelf"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "~tone"
+    }
+  ]
+}

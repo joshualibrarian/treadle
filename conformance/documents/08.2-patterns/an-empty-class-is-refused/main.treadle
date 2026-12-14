@@ -1,0 +1,2 @@
+// A character class holds at least one item: `[]` is empty, and ⊥ (`pattern-syntax`) (SPEC §8.2).
+x: pattern`[]a]`

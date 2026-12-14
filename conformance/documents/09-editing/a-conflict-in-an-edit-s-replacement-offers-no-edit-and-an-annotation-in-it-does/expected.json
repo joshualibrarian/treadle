@@ -1,0 +1,33 @@
+{
+  "value": {
+    "first": {
+      "gift": true
+    },
+    "mark": 2,
+    "box": {
+      "mark": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "box.mark.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "first.label"
+    },
+    {
+      "code": "conflict",
+      "path": "mark.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "second.size"
+    },
+    {
+      "code": "conflict",
+      "path": "third.inner.size"
+    }
+  ]
+}

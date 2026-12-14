@@ -1,0 +1,8 @@
+// A computed key that is ⊥ reports nothing inside it: the key that is a struct is reported, and the
+// keys inside that struct report nothing; a field such a key reads says its own faults, whether it
+// is written before the key or after it (SPEC §12.2).
+x: { ({ ({ (1): 1 }): 1 }): 1 }
+y: { (r): 2 }
+r: { a?: 1 }
+s: [1, ...#int]
+t: { (s): 2 }

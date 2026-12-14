@@ -1,0 +1,20 @@
+{
+  "value": {
+    "t": {
+      "mix": 1,
+      "rest": 3,
+      "fry": 2
+    },
+    "u": {
+      "mix": 1,
+      "rest": 3,
+      "fry": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "v"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// A locale fragment's annotations are checked as any fragment's are: what a definition declares
+// an annotation holds, it holds in every locale (SPEC §4.4, §6.3).
+#recipe: { @name?: #label, serves?: #int }

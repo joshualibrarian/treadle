@@ -1,0 +1,20 @@
+{
+  "value": {
+    "c": {
+      "width": 3
+    },
+    "x": {
+      "width": 3,
+      "height": 2,
+      "area": 6,
+      "note": 3
+    },
+    "y": {
+      "width": 3,
+      "height": 2,
+      "area": 6,
+      "note": 3
+    }
+  },
+  "errors": []
+}

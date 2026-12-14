@@ -1,0 +1,4 @@
+// Selecting a key the facet does not have is an error (`unknown-axis`): `ENGLISH` is no locale tag
+// (SPEC §6.3).
+~locale: "ENGLISH"
+g:       "hi"

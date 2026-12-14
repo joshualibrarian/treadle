@@ -1,0 +1,5 @@
+// A derived measure as a type admits any quantity of its dimension, named unit or compound
+// (SPEC §6.2).
+#trip: { pace: ~speed }
+a:     #trip & { pace: 90km/h }
+b:     #trip & { pace: 25mph }

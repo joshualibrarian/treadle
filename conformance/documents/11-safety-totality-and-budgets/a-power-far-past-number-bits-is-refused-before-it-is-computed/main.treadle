@@ -1,0 +1,2 @@
+// An exact power far past `numberBits` is refused before it is computed (SPEC §5.3, §11).
+a: 2^100000

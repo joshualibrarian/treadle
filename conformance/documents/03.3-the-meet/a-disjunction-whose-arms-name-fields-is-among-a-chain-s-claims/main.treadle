@@ -1,0 +1,15 @@
+// A disjunction with an arm that is a claim naming a field is among a chain's claims: `c` and `d`
+// co-author first, wherever they are written, and come to one value, which keeps no mark, and so
+// do `c` and `e`, whose second arm `#a2` gives; the shapes `#s` gives `v` then leave two arms and
+// no default, so `x.v`, `y.v`, `z.v` and `w.v` are each ⊥ (`undecided`) (SPEC §3.3, §3.4).
+#r:  { a: #int, k: "r" }
+#q:  { a: #int, k: "q" }
+#a2: { a: 2 }
+#s:  { v: #r | #q }
+d:   *{ a: 1 } | { a: 2 }
+e:   *{ a: 1 } | #a2
+c:   { a: 1 }
+x:   { v: c & d } & #s
+y:   #s & { v: c } & { v: d }
+z:   { v: d } & #s & { v: c }
+w:   #s & { v: e & c }

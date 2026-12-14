@@ -1,0 +1,15 @@
+{
+  "value": {
+    "z": 1
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+// Two lists of different lengths are ⊥ (`conflict`) unless a tail covers the extra positions: a
+// shape's item at a position the claim lacks does not fill it (SPEC §3.3).
+#t: [1, 2, ...#int]
+v:  #t & [1]

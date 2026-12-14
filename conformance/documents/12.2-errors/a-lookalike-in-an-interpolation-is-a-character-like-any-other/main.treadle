@@ -1,0 +1,4 @@
+// In an interpolation too, a lookalike is a character like any other: `name：` is one name
+// (SPEC §2.1, §12.2).
+name: "Ada"
+greeting: "${name：}"

@@ -1,0 +1,32 @@
+/// A cook's spoons and cups, sized in millilitres, so they convert with every other volume.
+~kitchen: { tsp: 5ml, tbsp: 15ml, cup: 250ml }
+
+/// How much of an ingredient: a weight, a volume, or a count of whole things.
+#amount: ~mass | ~volume | #number
+
+/// What every recipe in the book says. Its fields are required unless marked `?`.
+#recipe: {
+  name:        #text
+  serves:      #int & 1..12
+  diet:        *"any" | "vegetarian" | "vegan"
+  ingredients: [ _: #amount ]
+  steps:       [ _: #step ]
+  prep:        ~duration
+  cook:        ~duration
+  total:       prep + cook
+
+  /// The ingredients for `people`, scaled exactly from those for `serves`.
+  scaled(people): [ for name, amount in ingredients { (name): amount * people / serves } ]
+  /// How many whole batches feed `people`.
+  batches(people): math.ceil(people / serves)
+  /// What to buy for `people`, in whole batches, each item named as the pantry names it.
+  shopping(people): [ for name, quantity in ingredients { (name): { item: pantry[name], amount: quantity * batches(people) } } ]
+}
+
+#step: { text: #text, time?: ~duration }
+
+/// Meet a recipe with it, and its diet is vegan.
+#vegan: { diet: "vegan" }
+
+/// Meet a recipe with it, and it says how hot the oven is.
+#baked: { oven: ~temperature & 140°C..240°C }

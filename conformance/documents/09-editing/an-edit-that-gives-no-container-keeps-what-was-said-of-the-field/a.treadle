@@ -1,0 +1,5 @@
+// What is said of a field outlives an edit of its value that gives no container: an edit of braces
+// holding only annotations meets what the earlier edit's braces said, and a later claim's braces
+// meet what an earlier edit's braces say (SPEC §4.4, §9).
+third = { k: 1 } & { @name: "last" }
+badge = #label & { @name: "second" }

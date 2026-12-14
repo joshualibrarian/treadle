@@ -1,0 +1,2 @@
+// Reading a name that nothing binds is ⊥ (`unknown-name`), wherever it is written (SPEC §3.5).
+a: nope

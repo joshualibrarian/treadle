@@ -1,0 +1,10 @@
+// A chain of `&` is one meet, however its parentheses group it: the orders its shapes declare are
+// heard by every meet of two of its sequences, so a shape orders claims met before it, a sequence
+// one field down included (SPEC §3.3, §3.7).
+#steps: [ mix?: #int, fry?: #int, _: #int ]
+#plan:  { steps?: [ mix?: #int, fry?: #int, _: #int ] }
+a:      (#steps & [ fry: 2 ]) & [ mix: 1 ]                       // [ mix: 1, fry: 2 ]
+b:      ([ fry: 2 ] & [ mix: 1 ]) & #steps                       // [ mix: 1, fry: 2 ]
+c:      [ fry: 2 ] & ([ mix: 1 ] & #steps)                       // [ mix: 1, fry: 2 ]
+d:      [ fry: 2 ] & [ mix: 1 ] & #steps                         // [ mix: 1, fry: 2 ]
+e:      ({ steps: [ fry: 2 ] } & { steps: [ mix: 1 ] }) & #plan  // { steps: [ mix: 1, fry: 2 ] }

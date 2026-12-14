@@ -1,0 +1,9 @@
+// `for`, `in`, `if` and `use` are contextual: followed by `:`, `?:` or `=`, each is an ordinary
+// field name, in a claim and in a shape alike, so treadle reserves no word (SPEC §2.3).
+a:   { if: 1, for = 2 }
+#s:  { use?: #int, if?: #string }
+b:   #s & { use: 3 }
+x:   { if = 2 }
+#a:  { if?: #int }
+for: 1
+use: 2

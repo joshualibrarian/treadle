@@ -1,0 +1,6 @@
+// A range may leave out either bound: `lo..` admits every value from `lo` up, and `..hi` every
+// value up to `hi`; two ranges meet as the range they share (SPEC §5.3).
+a: 3 & 0..
+b: -2 & ..10
+c: 1.5 & 0..
+d: 0.. & ..5 & 4

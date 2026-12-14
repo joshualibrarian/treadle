@@ -1,0 +1,8 @@
+// A claim's own fault is said beside a disjunction no arm of which admits the claim, as it is
+// without the disjunction: `y.a` meets `#word` against a struct; where every arm refuses the claim
+// by its kind, nothing reads its fields, and nothing more is said (SPEC §7.4, §12.2).
+#word: "s"
+#tag:   null | "t" | { a?: 2 }
+#mark:  null | "t"
+y: #tag & { a: #word & { k: "s" }, b: {} }
+z: #mark & { a: #word & { k: "s" } }

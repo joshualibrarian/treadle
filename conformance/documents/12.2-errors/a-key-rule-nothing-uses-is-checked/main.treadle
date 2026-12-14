@@ -1,0 +1,5 @@
+// A key rule is checked like the rest of its shape, a sequence's too, though no field uses it and
+// nothing writes against the shape (SPEC §12.2).
+#menu:    { dishes: { _: #recipee } }  // unknown-name: no #recipee
+#courses: { order: [ _: #recipee ] }   // unknown-name
+#recipe:  { name: #text }

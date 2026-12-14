@@ -1,0 +1,9 @@
+// A required field that is ⊥ by its own error is said once, and what reads it is ⊥ with no error
+// of its own: every arm of `x.v`'s shape leaves a demand unanswered (`no-disjunct`), and `r0` and
+// `r1` report nothing, a missing field least of all (SPEC §3.4, §3.5, §4.3).
+#a: { kind: "a", x: #int }
+#b: { kind: "b", y: #int }
+#s: { v: #a | #b }
+x:  #s & {}
+r0: x.v
+r1: x.v

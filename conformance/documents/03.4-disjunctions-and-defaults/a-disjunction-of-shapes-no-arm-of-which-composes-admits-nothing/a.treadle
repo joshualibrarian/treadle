@@ -1,0 +1,3 @@
+// A definition composed with a disjunction of shapes no arm of which composes with it admits no arm
+// (`no-disjunct`): 13 is no struct, and `#portion`'s `size` is no `#measure` (SPEC §3.3, §3.4).
+#plate: { size?: #measure }

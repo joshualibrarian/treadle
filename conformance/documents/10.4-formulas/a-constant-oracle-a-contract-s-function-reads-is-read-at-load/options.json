@@ -1,0 +1,17 @@
+{
+  "constants": {
+    "site": {
+      "max": 5
+    },
+    "fx": {
+      "pick": [
+        {
+          "with": [
+            3
+          ],
+          "answer": 7
+        }
+      ]
+    }
+  }
+}

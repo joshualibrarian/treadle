@@ -1,0 +1,5 @@
+// A computed key is normalized to NFC: a decomposed name and a precomposed index reach one field
+// (SPEC §2.1).
+s: "café"
+x: { (s): 1 }
+y: x["café"]

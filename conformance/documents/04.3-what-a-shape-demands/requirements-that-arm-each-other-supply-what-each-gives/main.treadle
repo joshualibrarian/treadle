@@ -1,0 +1,8 @@
+// Two conditional requirements that arm each other each supply their value once the field they name
+// is present, whichever is written first, and what one supplies meets what the claim wrote (SPEC §4.3).
+#order: { boxes?: #int, bags?: #int, ?boxes: { bags: 1 }, ?bags: { boxes: 1 } }
+#later: { boxes?: #int, bags?: #int, ?bags: { boxes: 1 }, ?boxes: { bags: 1 } }
+a:      #order & { boxes: 1 }
+b:      #later & { boxes: 1 }
+c:      #order & { bags: 2 }
+d:      #later & { bags: 2 }

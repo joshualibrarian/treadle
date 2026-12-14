@@ -1,0 +1,5 @@
+// A definition a shape's field names is vocabulary, which an edit keeps, and the datum beside it
+// is data, which the edit replaces: `n = 11` meets #r's 1..10 (`out-of-range`) (SPEC §3.2, §9).
+#r: 1..10
+#s: { n: #r & 4 }
+x:  #s & {}

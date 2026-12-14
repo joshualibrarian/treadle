@@ -1,0 +1,10 @@
+// A cycle through many fields is reported by the first few fields it goes through and the one that
+// reads back (SPEC §3.5, §12.2).
+a: b
+b: c
+c: d
+d: e
+e: f
+f: g
+g: h
+h: a

@@ -1,0 +1,24 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#method": {
+        "kind": "sequence",
+        "fields": {},
+        "closed": true,
+        "keyRules": [
+          "pattern`step[0-9]`"
+        ]
+      },
+      "#recipe": {
+        "kind": "struct",
+        "fields": {},
+        "closed": true,
+        "keyRules": [
+          "pattern`step[0-9]`"
+        ]
+      }
+    }
+  }
+}

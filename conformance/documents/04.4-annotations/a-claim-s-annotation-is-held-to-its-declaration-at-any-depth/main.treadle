@@ -1,0 +1,7 @@
+// A declaration judges the annotation of every claim that meets its shape, the claim's field of a
+// shape's field and a sequence's annotation alike (SPEC §4.4).
+#badge: { @title?: #string, size: 1 }
+#card:  { badge: #badge }
+#row:   [ @title?: #string, a: 1 ]
+c:      #card & { badge: { @title: 6, size: 1 } }
+r:      #row & [ @title: 7, a: 1 ]

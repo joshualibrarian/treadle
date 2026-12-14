@@ -1,0 +1,3 @@
+// What comes after an edit meets it: a later fragment's `:` meets the replacement, and a different
+// value conflicts there (SPEC §9).
+a: 1

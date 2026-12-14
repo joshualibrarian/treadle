@@ -1,0 +1,3 @@
+// A facet is declared by the list of its keys, and a fragment in its directory selects one of them
+// (SPEC §6.3).
+~theme: ["light", "dark"]

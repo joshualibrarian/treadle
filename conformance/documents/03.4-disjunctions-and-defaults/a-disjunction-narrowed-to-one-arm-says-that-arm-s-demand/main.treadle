@@ -1,0 +1,6 @@
+// A field an arm computes from one the claim leaves missing refutes no arm: the disjunction narrows
+// to the arm the claim's fields admit, and that arm's demand is unanswered (SPEC §3.4, §3.5, §4.3).
+#rect:   { width: #int, height: #int, area: width * height }
+#square: { side: #int, area: side * side }
+#shape:  #rect | #square
+pane:    #shape & { width: 1 }

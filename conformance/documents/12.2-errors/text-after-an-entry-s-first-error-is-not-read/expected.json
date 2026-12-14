@@ -1,0 +1,26 @@
+{
+  "value": {
+    "y": 1,
+    "z": {
+      "b": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

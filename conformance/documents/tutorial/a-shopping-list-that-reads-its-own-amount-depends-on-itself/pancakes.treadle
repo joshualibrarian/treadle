@@ -1,0 +1,9 @@
+// kitchen/pancakes.treadle
+pancakes: #recipe & {
+  serves:      4
+  diet:        "vegetarian"
+  ingredients: [ flour: 200g, milk: 300ml, eggs: 2, sugar: 1tbsp, butter: 20g ]
+  steps:       [ mix: {}, rest: { time: 30min }, fry: { time: 3min } ]
+  prep:        10min
+  cook:        15min
+}

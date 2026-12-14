@@ -1,0 +1,4 @@
+// Two fragments that conflict report the conflict, though a third writes the field as a malformed
+// entry (SPEC §12.2).
+#small: { size: "" }
+tile:   { size: "m" }

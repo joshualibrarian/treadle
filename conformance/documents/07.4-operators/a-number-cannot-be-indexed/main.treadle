@@ -1,0 +1,2 @@
+// A number is no list or struct, and indexing it is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: 5["x"]

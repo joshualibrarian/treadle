@@ -1,0 +1,8 @@
+// A disjunction's default is taken when it is interpolated, iterated or called (SPEC §3.4).
+size:         *"m" | "s"
+interpolated: "size ${size}"
+iterated:     { for i in (*[1, 2] | [3]) { ("k${i}"): i } }
+f(x): x
+g(x): x + 1
+h:            *f | g
+called:       h(1)

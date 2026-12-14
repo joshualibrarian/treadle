@@ -1,0 +1,3 @@
+// Two locales co-author a claim met with its shape as they do a bare struct: the leaves are
+// stamped, the shape is not (SPEC §6.3).
+#step: { label?: #label }

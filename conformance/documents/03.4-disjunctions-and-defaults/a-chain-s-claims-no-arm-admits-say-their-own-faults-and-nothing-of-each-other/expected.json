@@ -1,0 +1,17 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "can"
+    },
+    {
+      "code": "conflict",
+      "path": "can.seal"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "pot"
+    }
+  ]
+}

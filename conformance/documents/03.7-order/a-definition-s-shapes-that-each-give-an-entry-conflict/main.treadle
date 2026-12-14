@@ -1,0 +1,3 @@
+// Two shapes a definition composes, each giving an entry nothing orders, are ⊥ (`sequence-order`),
+// an entry that holds a struct of data as one holding a scalar (SPEC §3.7).
+#steps: [ prep?: 2 ] & [ bake: { minutes: 30 } ]

@@ -1,0 +1,3 @@
+// A contract and an axis live in two namespaces, so `$tone` beside `~tone` is no clash (SPEC §2.3).
+~tone: ["warm", "cool"]
+$tone: { level: #int }

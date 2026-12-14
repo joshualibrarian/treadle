@@ -1,0 +1,7 @@
+// Where a conversion is not exact, it is fixed: 10^e is the float power, so 33 dBm is 1 mW ×
+// pow(10, 3.3), which as a double of watts is 1.9952623149688788, below 2 W; and 33 dBm and 3 dBW
+// lie the same exact number of decades above the base (SPEC §6.2).
+a: 33dBm == 1.9952623149688788W
+b: 1.9952623149688788W == 33dBm
+c: 33dBm < 2W
+d: 33dBm & 3dBW

@@ -1,0 +1,2 @@
+// A `_` in a number comes between two digits, so one before its unit is refused (SPEC §2.5).
+a: 5_m

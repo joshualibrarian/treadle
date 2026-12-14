@@ -1,0 +1,9 @@
+{
+  "value": {
+    "secure": true,
+    "tls": {
+      "on": true
+    }
+  },
+  "errors": []
+}

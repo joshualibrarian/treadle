@@ -1,0 +1,7 @@
+// Another fragment makes the field ⊥ (`conflict`), and each operand still reports what is wrong in
+// it: what its own meets refuse (`field-not-allowed`), and not a demand it leaves unanswered, as a
+// ⊥ field demands nothing (SPEC §12.2).
+#site: { port: #int }
+#tray: { cups: #int, rows?: _ }
+site:  "s"
+pan:   #tray & { rows: cups }

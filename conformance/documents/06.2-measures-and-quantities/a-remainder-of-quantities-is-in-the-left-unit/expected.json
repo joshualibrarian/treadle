@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "value": 10,
+      "unit": "s"
+    },
+    "b": {
+      "value": 1,
+      "unit": "m"
+    },
+    "c": {
+      "value": "1/6",
+      "unit": "h"
+    }
+  },
+  "errors": []
+}

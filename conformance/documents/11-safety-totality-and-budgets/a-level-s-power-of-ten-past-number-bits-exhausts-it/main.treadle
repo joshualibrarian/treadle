@@ -1,0 +1,5 @@
+// A level in a logarithmic unit is `ref × 10^(L / n)`, so converting 2,000,000dBm to watts needs
+// 10^200,000, past `numberBits`, which it exhausts before it is built, compared or met with a
+// range (SPEC §6.2, §11).
+x: 2_000_000dBm == 1W
+y: 2_000_000dBm & (0W..1W)

@@ -1,0 +1,4 @@
+// An edit whose own fields close a cycle through the fields a definition gives them is said where
+// the edit writes the field that needs itself, as a claim's is (SPEC §3.5, §9, §12.2).
+#tray: { cups: _, rows: _ }
+bake = #tray & { cups: rows, rows: cups }

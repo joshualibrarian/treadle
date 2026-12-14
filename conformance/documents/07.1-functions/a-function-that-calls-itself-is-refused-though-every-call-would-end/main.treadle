@@ -1,0 +1,4 @@
+// A function that calls itself by name is an error (`recursion`), even where every call of it would
+// end (SPEC §7.1).
+f(n): n == 0 ? 0 : f(n - 1)
+x: f(0)

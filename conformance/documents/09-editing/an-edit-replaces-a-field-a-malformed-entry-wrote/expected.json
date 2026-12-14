@@ -1,0 +1,24 @@
+{
+  "value": {
+    "editor": {
+      "display": {
+        "scale": true,
+        "other": 1
+      }
+    },
+    "pancakes": {
+      "serves": 4
+    },
+    "named": "brunch for 4"
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "base"
+    },
+    {
+      "code": "syntax",
+      "fragment": "base"
+    }
+  ]
+}

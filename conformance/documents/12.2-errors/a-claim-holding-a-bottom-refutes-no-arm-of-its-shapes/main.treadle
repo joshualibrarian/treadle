@@ -1,0 +1,5 @@
+// A claim holding a ⊥ refutes no arm of the shapes it meets, since the ⊥ is reported where it is
+// written: the `conflict` inside the claim is the one error (SPEC §3.4, §12.2).
+#a: { p: #int }
+#b: { p: #string }
+x:  (#a | #b) & { p: 1 & "s" }

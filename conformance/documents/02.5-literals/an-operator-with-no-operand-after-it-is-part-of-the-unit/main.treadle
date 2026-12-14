@@ -1,0 +1,7 @@
+// After a number, an operator with no operand of its own after it is part of the unit, so a `%`
+// before another operator is a unit (SPEC §2.5).
+a: 40% + 5%
+b: 40% * 2
+c: 50% - 10%
+d: 50% & 40%..60%
+e: true ? 40% : 0%

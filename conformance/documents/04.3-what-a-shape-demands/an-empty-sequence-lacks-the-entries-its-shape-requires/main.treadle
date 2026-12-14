@@ -1,0 +1,4 @@
+// `[]` met with a sequence shape that requires an entry must have it (SPEC §4.3).
+#s: { l?: [ a: #int ] }
+#k: #s & { l: [] }
+x:  #k & {}  // missing-required: l

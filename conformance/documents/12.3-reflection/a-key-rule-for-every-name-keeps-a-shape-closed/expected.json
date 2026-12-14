@@ -1,0 +1,26 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#d1": {
+        "kind": "struct",
+        "fields": {
+          "k": "required"
+        },
+        "closed": true,
+        "keyRules": [
+          "_"
+        ]
+      },
+      "#d2": {
+        "kind": "struct",
+        "fields": {},
+        "closed": true,
+        "keyRules": [
+          "_"
+        ]
+      }
+    }
+  }
+}

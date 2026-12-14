@@ -1,0 +1,13 @@
+// A field ⊥ at itself reports the conflict at itself, and none between the fields of its operands,
+// across fragments, or of an operand's terms, in one chain, whether one of another kind makes it ⊥
+// or one ⊥ by its own error: the `cups`, the `mix`, `@schema`'s `version` and the `size` in
+// `#lid`'s `@note` they write disagree, and each field is ⊥ by its kinds (`conflict`), its order
+// (`sequence-order`) or `rows`, which nothing binds, alone (SPEC §3.7, §4.4, §12.2).
+oven:  { cups: 13 }
+#tray: { cups: 13 }
+#rows: [ mix: #int, rest?: #int ]
+pan:   { cups: 13 } & { cups: 14 } & 1
+steps: [ rest: 1, mix: 1 ] & [ mix: 2 ] & [ mix: 1 ] & #rows
+bake:  { cups: ["t"] }
+@schema: { version: 2 }
+#lid:  { @note: { size: 2 } }

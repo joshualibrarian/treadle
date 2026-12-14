@@ -1,0 +1,4 @@
+// A field its shape requires, and a conditional requirement too, is one demand left unanswered,
+// reported once (SPEC §4.3, §12.2).
+#o: { gift: #bool, w: #string, ?gift: { w: _ } }
+x:  #o & { gift: true }

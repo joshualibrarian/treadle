@@ -1,0 +1,30 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 4
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#recipe": {
+        "kind": "struct",
+        "fields": {
+          "serves": "required"
+        },
+        "closed": true,
+        "docs": {
+          "serves": "How many people one batch feeds."
+        }
+      }
+    },
+    "annotations": {
+      "#recipe": {
+        "name": {
+          "full": "Recipe"
+        },
+        "summary": "A dish, and how to make it"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+// Arms are one where the fields they give are the same, whatever gives them: an arm a comprehension
+// or an `if` gives a field is another arm than `{}`, so each disjunction keeps its default, and one
+// arm with a literal or another `if` that gives the same field (SPEC §3.4).
+x: { for i in [1] { a: i } } | *{}
+y: *{ for i in [1] { a: i } } | {}
+z: { if true { a: 1 } } | *{}
+q: { for k in ["a"] { (k): 1 } } | *{}
+w: { for i in [1] { a: i } } | { a: 1 }
+v: { if true { a: 1 } } | { if true { a: 1 } }

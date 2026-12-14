@@ -1,0 +1,3 @@
+// `+` converts the right operand into the left one's unit, exactly (SPEC §6.2).
+a: 1h + 30min
+b: 90s + 1min

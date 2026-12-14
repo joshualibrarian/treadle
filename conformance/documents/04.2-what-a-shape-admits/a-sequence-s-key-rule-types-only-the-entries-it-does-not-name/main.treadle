@@ -1,0 +1,6 @@
+// In a sequence as in a struct, a key rule types only the entries its shape does not name: `mix` is
+// a #special, and `fry`, which the rule types, is a #timed, which admits no `special` (SPEC §4.2).
+#timed:   { timed?: #bool }
+#special: { special?: #bool }
+#recipe:  { steps: [ mix: #special, pattern`[a-z]+`: #timed ] }
+pancakes: #recipe & { steps: [ mix: { special: true }, fry: { special: true } ] }

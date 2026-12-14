@@ -1,0 +1,4 @@
+// A level is a quantity of its measure, and the measure as a type admits it (SPEC §6.2).
+#link: { tx: ~power, loss: ~gain }
+link:  #link & { tx: 30dBm, loss: 3dB }
+rx:    link.tx - link.loss

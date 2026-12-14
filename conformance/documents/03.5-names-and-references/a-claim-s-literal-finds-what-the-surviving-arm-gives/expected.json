@@ -1,0 +1,24 @@
+{
+  "value": {
+    "x": {
+      "width": 3,
+      "height": 2,
+      "kind": "rect",
+      "label": "rect"
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "y"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "z"
+    },
+    {
+      "code": "unknown-name",
+      "path": "z.label"
+    }
+  ]
+}

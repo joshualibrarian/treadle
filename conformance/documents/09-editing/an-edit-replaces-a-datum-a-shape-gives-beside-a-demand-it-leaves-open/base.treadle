@@ -1,0 +1,6 @@
+// An edit replaces every datum its field held, though the shape that gives one leaves a demand
+// beside it open: `size` is replaced with the rest, whether the edit is of `mine.lid` or of
+// `yours`, and the replacement leaves it missing (`missing-required`), said at the edit (SPEC §9).
+#box:  { lid: { size: 12, colour: #string } }
+mine:  #box
+yours: #box

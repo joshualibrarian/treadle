@@ -1,0 +1,9 @@
+// Each operand of a field reports its own conflict, whatever the field's other operands hold and in
+// either load order: `z` and `v` each report `#B` against "t" (`conflict`) beside a read of `y`,
+// which is ⊥ with no error of its own; written as one operand, `w` is ⊥ at its first term, the read
+// of `y`, and says nothing more (SPEC §3.3, §12.2).
+#B: {}
+y:  1 & 2
+z:  y.a
+v:  #B & "t"
+w:  y.a & #B & "t"

@@ -1,0 +1,10 @@
+{
+  "value": {
+    "w": {
+      "formal": 1,
+      "casual": "Hi",
+      "other": true
+    }
+  },
+  "errors": []
+}

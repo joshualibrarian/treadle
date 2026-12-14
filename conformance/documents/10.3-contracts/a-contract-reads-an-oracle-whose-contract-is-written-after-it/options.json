@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "max": 5
+        },
+        "gauge": {
+          "max": 5
+        },
+        "fx": {
+          "n": 3
+        },
+        "tool": {
+          "n": 2
+        }
+      },
+      "value": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "max": 5
+        },
+        "gauge": {
+          "max": 5
+        },
+        "fx": {
+          "n": 9
+        },
+        "tool": {
+          "n": 9
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$fx.n"
+        },
+        {
+          "code": "out-of-range",
+          "path": "$tool.n"
+        }
+      ]
+    }
+  ]
+}

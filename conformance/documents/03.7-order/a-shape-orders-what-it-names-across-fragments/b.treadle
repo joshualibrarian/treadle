@@ -1,0 +1,4 @@
+// The fields a shape names come first, in its order, though an earlier fragment named one of them
+// first (SPEC §3.7).
+#d: { k: 2, a: 20 }
+x:  #d & {}

@@ -1,0 +1,24 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#note": {
+        "kind": "struct",
+        "fields": {
+          "text": "optional",
+          "reply": "optional"
+        },
+        "closed": true
+      },
+      "#thread": {
+        "kind": "struct",
+        "fields": {
+          "title": "optional",
+          "notes": "optional"
+        },
+        "closed": true
+      }
+    }
+  }
+}

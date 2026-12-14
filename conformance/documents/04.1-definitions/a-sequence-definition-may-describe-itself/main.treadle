@@ -1,0 +1,4 @@
+// A sequence definition may describe itself, composed with another sequence or with `[]`
+// (SPEC §3.2, §4.1).
+#tree:  [ left?: #tree ] & [ right?: #tree ]
+#chain: [] & [ next: #chain ]

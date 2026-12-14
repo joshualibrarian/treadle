@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "#t.@name"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "@note"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "@note"
+    }
+  ]
+}

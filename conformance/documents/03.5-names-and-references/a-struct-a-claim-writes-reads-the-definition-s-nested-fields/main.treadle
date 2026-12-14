@@ -1,0 +1,4 @@
+// A struct the claim writes where its definition fixes one is one container with it: the claim's
+// fields read the definition's, and the definition's are read in the claim (SPEC §3.5).
+#batch:   { serves: #int, pan: { eggs: serves + 1, butter?: #int } }
+pancakes: #batch & { serves: 5, pan: { butter: eggs * 10 } }

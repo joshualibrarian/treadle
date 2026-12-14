@@ -1,0 +1,4 @@
+// A float result of -0.0 is 0.0: there is no negative zero, in the export or in text (SPEC §5.3).
+a: -0.0
+b: 0.0 * (-1.0)
+c: "${-0.0}"

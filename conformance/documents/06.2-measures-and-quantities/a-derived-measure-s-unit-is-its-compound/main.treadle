@@ -1,0 +1,3 @@
+// A derived measure's unit is its compound: a litre is a thousand cubic centimetres (SPEC §6.2).
+a: 1l & 1000cm³
+b: 1ha == 10_000m²

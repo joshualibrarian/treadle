@@ -1,0 +1,27 @@
+{
+  "value": {
+    "y": {
+      "cook": {
+        "tool": "oven",
+        "setting": "grill",
+        "temps": [
+          "180°C",
+          "220°C"
+        ],
+        "side": "top"
+      }
+    },
+    "loaf": {
+      "steps": {
+        "photos": [
+          {
+            "file": "f"
+          }
+        ]
+      }
+    },
+    "setting": "grill",
+    "file": "f"
+  },
+  "errors": []
+}

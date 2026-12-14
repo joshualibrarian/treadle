@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "ambiguous-default",
+      "path": "bake.size"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "fry.size"
+    }
+  ]
+}

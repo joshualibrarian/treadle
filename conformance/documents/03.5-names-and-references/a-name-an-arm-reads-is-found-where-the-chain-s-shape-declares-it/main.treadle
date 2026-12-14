@@ -1,0 +1,5 @@
+// A name an arm's literal reads is found in the container the arm makes, among the fields the
+// chain's shapes declare: `k` is `#d`'s, which no claim fills, so it is missing (`missing-required`),
+// and each `v` that reads it is ⊥ with no error of its own (SPEC §3.4, §3.5, §4.3).
+#d: { k: #int, v: k * 2 }
+x:  ({ v: k * 2 } | { r: 1 }) & #d & { v: k * 2 }

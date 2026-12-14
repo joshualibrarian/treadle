@@ -1,0 +1,25 @@
+{
+  "value": {
+    "l": {},
+    "s": {},
+    "p": {}
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "missing-required",
+      "path": "p.n"
+    }
+  ]
+}

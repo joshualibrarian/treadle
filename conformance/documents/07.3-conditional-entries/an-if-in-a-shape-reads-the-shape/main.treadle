@@ -1,0 +1,3 @@
+// An `if` in a shape reads the shape's own `gift`, a `#bool` no claim has chosen, so its condition
+// is ⊥ (`type-mismatch`) (SPEC §7.3).
+#order: { gift?: #bool, if gift { message: #string } }

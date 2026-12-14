@@ -1,0 +1,44 @@
+{
+  "value": {
+    "loaf": {
+      "mix": 1
+    },
+    "roll": {
+      "mix": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "batch"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "batch.fry"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "loaf.fry"
+    },
+    {
+      "code": "sequence-order",
+      "path": "pile"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "pile.mix"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "roll.fry"
+    },
+    {
+      "code": "sequence-order",
+      "path": "stack"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "stack.mix"
+    }
+  ]
+}

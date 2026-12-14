@@ -1,0 +1,4 @@
+// An edit replaces what an earlier fragment said, and everything that reads the field reads the
+// replacement (SPEC §9).
+theme: "light"
+page:  { scheme: theme }

@@ -1,0 +1,3 @@
+// An annotation is written `@name: value`, never as a function (SPEC §4.4, Appendix A.2).
+x: 1
+@f(a): a

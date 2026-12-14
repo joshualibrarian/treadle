@@ -1,0 +1,9 @@
+// A claim's `null` that differs from a shape's `true` is ⊥ (`conflict`), said where the claim wrote
+// it, in a field or as a whole value, whichever fragment brings the shape, earlier or later
+// (SPEC §3.1, §12.2).
+#tray:  { lined: true }
+#lined: true
+bake:   { lined: null }
+fry:    null
+stew:   #tray
+pie:    #lined

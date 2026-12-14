@@ -1,0 +1,6 @@
+// A unit's size is positive: a size of 0, or of -1, is an error (`bad-axis`), and the measure's
+// other units are kept (SPEC §6.2).
+~x: { a: 0, b: 1 }
+~w: { p: -1, q: 1 }
+y:  1b
+z:  1q

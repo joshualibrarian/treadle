@@ -1,0 +1,4 @@
+// An optional field a claim leaves out is absent: nothing is demanded, and nothing exported
+// (SPEC §4.3).
+#circle: { radius: #int, label?: #string }
+x:       #circle & { radius: 2 }

@@ -1,0 +1,6 @@
+// Braces holding only annotations constrain nothing; met into a field, they describe the field
+// (SPEC §4.4).
+#recipe: {
+  serves?: #int & { @name: { full: "Serves" } }
+}
+pancakes: #recipe & { serves: 4 }

@@ -1,0 +1,3 @@
+// An edit replaces the range a claim wrote, and meets the type it was written against: "x" is no
+// #int (SPEC §9).
+h: #int & 1..10

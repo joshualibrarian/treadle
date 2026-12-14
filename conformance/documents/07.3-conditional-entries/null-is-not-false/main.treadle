@@ -1,0 +1,3 @@
+// A condition is a `#bool` or it is ⊥ (`type-mismatch`): `null` is not false (SPEC §7.3).
+n: null
+if n { a: 1 }

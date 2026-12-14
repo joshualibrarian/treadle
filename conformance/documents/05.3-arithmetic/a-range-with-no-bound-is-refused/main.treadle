@@ -1,0 +1,3 @@
+// A range may leave out either bound, never both: `..` with no bound is an error (`syntax`)
+// (SPEC §5.3).
+a: ..

@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "m": 1
+        },
+        "site": {
+          "max": 9
+        }
+      },
+      "value": {},
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "$fx.m"
+        }
+      ]
+    }
+  ]
+}

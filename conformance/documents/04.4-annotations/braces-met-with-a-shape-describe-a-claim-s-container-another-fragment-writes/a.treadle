@@ -1,0 +1,8 @@
+// Braces holding only annotations, met with a shape in a claim, describe the container the claim
+// holds, so another fragment that writes its fields co-authors what they describe, and a third that
+// describes it differently conflicts: at the top, in a sequence's entry and in a struct's field, and
+// whether or not the second fragment names the shape (SPEC §4.4).
+#p: { x?: _, s?: [ _: #p ], t?: { _: #p } }
+a: #p & { @k: 1 }
+b: #p & { @k: 1 }
+m: #p & { s: [ e: #p & { @k: 1 } ], t: { e: #p & { @k: 1 } } }

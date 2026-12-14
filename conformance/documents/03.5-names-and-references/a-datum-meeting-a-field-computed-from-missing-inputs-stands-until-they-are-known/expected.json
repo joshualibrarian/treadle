@@ -1,0 +1,21 @@
+{
+  "value": {
+    "x": {
+      "v": 10
+    },
+    "y": 11,
+    "five": {
+      "k": 5,
+      "v": 10
+    },
+    "four": {
+      "k": 4
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "four.v"
+    }
+  ]
+}

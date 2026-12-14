@@ -1,0 +1,25 @@
+// What a document reads of an oracle is judged on what is read, however the read is written: a
+// read by a key, a field holding the oracle, a function given it, a meet with a literal, a field
+// holding that meet, a function that meets it, a function a literal holds that closes over it, and
+// a list or a struct a function writes around it each read `nmae`, which `$site` does not name, and
+// each read is ⊥ at load (`unknown-name`) though the host answers at a run; a field the meet's own
+// literal writes is the document's, and is read (SPEC §10.3).
+$site: { name: #string }
+k:     "nmae"
+a:     $site[k]
+s:     $site
+b:     s.nmae
+f(x): x.nmae
+c:     f($site)
+d:     ($site & {}).nmae
+t:     $site & {}
+e:     t.nmae
+g(x): (x & {}).nmae
+h:     g($site)
+i(x): { j(y): x.nmae }.j(1)
+l:     i($site)
+m(x): [x][0].nmae
+n:     m($site)
+o(x): { v: x }.v.nmae
+p:     o($site)
+own:   ($site & { extra: 1 }).extra

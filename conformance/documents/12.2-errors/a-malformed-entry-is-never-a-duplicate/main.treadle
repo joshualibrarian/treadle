@@ -1,0 +1,9 @@
+// A malformed entry is never a duplicate and never makes one: beside a well-formed entry of its
+// name, before or after it, it binds nothing and the well-formed entry is kept — so `c` and `d` read
+// 1 and 3, and conflict (SPEC §2.2, §12.2).
+a: 1
+a 2
+b "two"
+b: 3
+c: a & "one"
+d: b & "three"

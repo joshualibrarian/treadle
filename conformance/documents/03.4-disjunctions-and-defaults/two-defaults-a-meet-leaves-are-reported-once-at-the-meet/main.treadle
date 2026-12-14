@@ -1,0 +1,7 @@
+// Two different defaults that both survive a meet are ⊥ (`ambiguous-default`), reported once, at
+// the meet: reading the disjunction, as export and an operator do, says nothing more, however many
+// readers there are (SPEC §3.4, §12.2).
+v: (*1 | 2) & (1 | *2)
+n: v + 1
+m: v + 2
+w: v & 1

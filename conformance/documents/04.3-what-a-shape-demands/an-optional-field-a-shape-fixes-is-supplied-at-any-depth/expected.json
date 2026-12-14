@@ -1,0 +1,12 @@
+{
+  "value": {
+    "pancakes": {
+      "course": "main",
+      "yield": {
+        "unit": "cups",
+        "amount": 3
+      }
+    }
+  },
+  "errors": []
+}

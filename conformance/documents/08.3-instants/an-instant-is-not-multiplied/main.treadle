@@ -1,0 +1,2 @@
+// An instant is a point on the timeline: multiplying it is ⊥ (`type-mismatch`) (SPEC §8.3).
+a: instant`2026-01-01T00:00:00Z` * 2

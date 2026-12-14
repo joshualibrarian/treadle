@@ -1,0 +1,4 @@
+// A host's budgets judge its documents: the standard library's `#localeTag`, a pattern far larger
+// than this case's `patternProgram`, is compiled under the default, and a document may use it
+// (SPEC §11, §12.5).
+tag: "pt-BR" & #localeTag

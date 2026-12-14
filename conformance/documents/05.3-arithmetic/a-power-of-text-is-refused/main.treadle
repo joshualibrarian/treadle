@@ -1,0 +1,2 @@
+// `^` raises a number: a string has no power, and is ⊥ (`type-mismatch`) there (SPEC §5.3).
+a: "a" ^ 2

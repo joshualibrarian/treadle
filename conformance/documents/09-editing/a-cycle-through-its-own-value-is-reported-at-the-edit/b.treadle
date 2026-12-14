@@ -1,0 +1,7 @@
+// An edit's own value reads the replacement, so this is a cycle, reported at the edit that
+// caused it: a field the cycle runs through demands nothing, and a selecting fragment's stamp adds
+// no step to its path. The literal `y`'s edit writes beside the cycle is an operand of its own,
+// judged by itself, and reads `y` as the bundle holds it, whose `b` is "t" (`type-mismatch`)
+// (SPEC §6.3, §9, §12.2).
+count = count + 1
+fry   = { rows: cups }

@@ -1,0 +1,3 @@
+// A payload runs to its closing backtick, and one never closed is an error (`unterminated-string`)
+// (SPEC §8.1).
+a: pattern`[a-z]+

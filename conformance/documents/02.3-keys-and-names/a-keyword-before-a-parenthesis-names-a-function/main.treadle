@@ -1,0 +1,9 @@
+// `for`, `in` and `use` followed by `(` name a function; `if(` begins a conditional entry
+// (SPEC §2.3).
+for(x): x + 1
+in(x): x * 2
+use(x): x - 1
+a: for(1)
+b: in(2)
+c: use(3)
+if(a == 2) { d: 1 }

@@ -1,0 +1,5 @@
+// An entry reports its first error, lexical or syntactic, and no other, and each malformed item
+// of a list is an error of its own (SPEC §12.2).
+a: 1 2 ​
+b: "\q\z"
+c: [1, 2 ​ 3, 4 5]

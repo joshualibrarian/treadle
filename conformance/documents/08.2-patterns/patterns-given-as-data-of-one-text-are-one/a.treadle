@@ -1,0 +1,4 @@
+// Two patterns given as data for one field meet as values: the same text is one pattern
+// (SPEC §8.2).
+#s: { p: #pattern }
+x:  #s & { p: pattern`[a-z]+` }

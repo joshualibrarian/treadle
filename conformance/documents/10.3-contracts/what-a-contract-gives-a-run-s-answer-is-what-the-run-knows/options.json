@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "n": 5
+        },
+        "site": {}
+      },
+      "value": {
+        "s": 5
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.max"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// A `@schema` that is ⊥ as a whole is there to read, and in error: the check reports it at the
+// annotation, beside the conflict that makes it ⊥ (SPEC §12.4).
+@schema: { id: "example.recipe", version: 1 } & 5

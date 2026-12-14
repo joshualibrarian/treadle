@@ -1,0 +1,5 @@
+// A literal holding only annotations describes its field, in brackets as in braces: `t` is the 5
+// another fragment gives it, and `s`, which no fragment gives a value, is ⊥ (`unknown-name`) (SPEC
+// §4.4).
+s: [ @name: { full: "S" } ]
+t: 5

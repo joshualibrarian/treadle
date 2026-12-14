@@ -1,0 +1,4 @@
+// A later edit in a sequence's entry replaces an earlier one, beside an entry its own sequence adds
+// (SPEC §3.7, §9).
+#p: { x?: #int }
+s: [ b: #p & { x: 1 } ]

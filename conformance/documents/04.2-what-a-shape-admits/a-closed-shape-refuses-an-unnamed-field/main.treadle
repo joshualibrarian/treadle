@@ -1,0 +1,4 @@
+// A struct written in a definition is closed: a claim's field it does not name is refused
+// (SPEC §4.2).
+#s: { a: #int }
+x:  #s & { a: 1, b: 1 }

@@ -1,0 +1,46 @@
+{
+  "value": {
+    "s": {
+      "a": 1
+    },
+    "t": {
+      "a": 1
+    },
+    "u": {},
+    "v": {}
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    }
+  ]
+}

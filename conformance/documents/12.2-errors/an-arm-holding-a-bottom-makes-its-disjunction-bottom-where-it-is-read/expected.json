@@ -1,0 +1,115 @@
+{
+  "value": {
+    "alone": 5
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#cup.c"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#fancy.message"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#garnish"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#large.message"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#lone"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#side"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#side"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#tin.c.c"
+    },
+    {
+      "code": "conflict",
+      "path": "#twice"
+    },
+    {
+      "code": "conflict",
+      "path": "#twice"
+    },
+    {
+      "code": "conflict",
+      "path": "a.p"
+    },
+    {
+      "code": "conflict",
+      "path": "d.p"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e.n"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "first"
+    },
+    {
+      "code": "conflict",
+      "path": "g.r"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "guard"
+    },
+    {
+      "code": "conflict",
+      "path": "h.s"
+    },
+    {
+      "code": "conflict",
+      "path": "held.r"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "keyed"
+    },
+    {
+      "code": "unknown-name",
+      "path": "later.q"
+    },
+    {
+      "code": "unknown-name",
+      "path": "list[0]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "listed"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "marked"
+    },
+    {
+      "code": "unknown-name",
+      "path": "named.p"
+    },
+    {
+      "code": "unknown-name",
+      "path": "open"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "plain"
+    },
+    {
+      "code": "unknown-name",
+      "path": "second.p"
+    }
+  ]
+}

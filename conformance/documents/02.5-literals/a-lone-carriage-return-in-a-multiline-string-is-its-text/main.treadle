@@ -1,0 +1,5 @@
+// A `\r` not before a `\n` ends no line, so in a multiline string it and the indentation after it
+// are the text's (SPEC §2.1, §2.5).
+a: """
+  x  y
+  """

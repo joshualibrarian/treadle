@@ -1,0 +1,5 @@
+// Where every arm a meet left leaves a demand unanswered when the load is whole, none survives: the
+// field is ⊥ (`no-disjunct`), reported once, at the field (SPEC §3.4, §4.3).
+#circle: { radius: #int, label?: #string }
+#square: { side: #int, label?: #string }
+x:       (#circle | #square) & { label: "a" }

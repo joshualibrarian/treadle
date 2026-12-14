@@ -1,0 +1,4 @@
+// A pattern is a value like any other: passed to a function, it constrains what it meets there
+// (SPEC §7.1, §8.2).
+check(p): p & "ok"
+x: check(pattern`[a-z]+`)

@@ -1,0 +1,8 @@
+// A claim that holds itself through an annotation contains itself, and is ⊥ (`reference-cycle`),
+// met with more of itself too: left out of the export, and read as ⊥ with no error of its own
+// (SPEC §3.2, §3.3, §4.4).
+b: { @n: b, a: 1 }
+c: b.a
+e: { @n: e, a: 1 } & { a: 1 }
+f: e.a
+d: 2

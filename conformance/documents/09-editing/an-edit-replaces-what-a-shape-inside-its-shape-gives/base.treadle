@@ -1,0 +1,9 @@
+// An edit replaces every datum its field held, at any depth, a value a shape inside its shape gives
+// included, and the replacement meets what each shape constrains: a field it leaves unanswered is
+// missing (`missing-required`), and one outside its range is ⊥ (`out-of-range`), each said at the
+// edit (SPEC §9).
+#recipe: { serves: #int & 1..12 }
+#crepes: #recipe & { serves: 4 }
+#menu:   { main: #crepes, side: #recipe & { serves: 2 } }
+lunch:   #menu
+supper:  #menu & {}

@@ -1,0 +1,19 @@
+{
+  "value": {
+    "kept": 1
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#bad.p"
+    },
+    {
+      "code": "conflict",
+      "path": "x.p"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "y.j"
+    }
+  ]
+}

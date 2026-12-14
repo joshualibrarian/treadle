@@ -1,0 +1,16 @@
+{
+  "value": {
+    "bake": {
+      "batter": {
+        "flour": 2,
+        "sugar": 1
+      }
+    },
+    "plain": {
+      "batter": {
+        "flour": 2
+      }
+    }
+  },
+  "errors": []
+}

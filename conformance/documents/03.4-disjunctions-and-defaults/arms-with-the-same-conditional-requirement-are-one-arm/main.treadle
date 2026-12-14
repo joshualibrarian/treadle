@@ -1,0 +1,13 @@
+// Arms whose conditional requirements are the same, each on the same field with the same shape, are
+// one arm when they are otherwise one (SPEC §3.4, §4.3). A claim of size "m" leaves both arms of
+// `#order`, which are one: `mine` and `plain` are decided. The arms of `#wrapped` supply different
+// wrappings, so they stay two, and `theirs` is ⊥ (`undecided`).
+#small:   { size?: "s" | "m", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#large:   { size?: "m" | "l", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#order:   #small | #large
+#paper:   { size?: "s" | "m", gift?: #bool, wrapping?: #string, ?gift: { wrapping: "paper" } }
+#foil:    { size?: "m" | "l", gift?: #bool, wrapping?: #string, ?gift: { wrapping: "foil" } }
+#wrapped: #paper | #foil
+mine:     #order & { size: "m", gift: true, message: "Enjoy" }
+plain:    #order & { size: "m" }
+theirs:   #wrapped & { size: "m", gift: true }

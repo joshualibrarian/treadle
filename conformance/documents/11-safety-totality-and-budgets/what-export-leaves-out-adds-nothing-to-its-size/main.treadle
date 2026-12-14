@@ -1,0 +1,28 @@
+// A field export leaves out adds nothing to the export's size, however many paths reach it: `l0`'s
+// one field is ⊥, and a struct whose every field is left out is left out, so each level here is left
+// out, and the load exports `{}` within its steps (SPEC §11, §12.1).
+l0: { f: nope }
+l1: { a: l0, b: l0 }
+l2: { a: l1, b: l1 }
+l3: { a: l2, b: l2 }
+l4: { a: l3, b: l3 }
+l5: { a: l4, b: l4 }
+l6: { a: l5, b: l5 }
+l7: { a: l6, b: l6 }
+l8: { a: l7, b: l7 }
+l9: { a: l8, b: l8 }
+l10: { a: l9, b: l9 }
+l11: { a: l10, b: l10 }
+l12: { a: l11, b: l11 }
+l13: { a: l12, b: l12 }
+l14: { a: l13, b: l13 }
+l15: { a: l14, b: l14 }
+l16: { a: l15, b: l15 }
+l17: { a: l16, b: l16 }
+l18: { a: l17, b: l17 }
+l19: { a: l18, b: l18 }
+l20: { a: l19, b: l19 }
+l21: { a: l20, b: l20 }
+l22: { a: l21, b: l21 }
+l23: { a: l22, b: l22 }
+l24: { a: l23, b: l23 }

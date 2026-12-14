@@ -1,0 +1,3 @@
+// An edit replaces what a malformed entry writes as it replaces any value, so the replacement has
+// no `y`, and reading it is ⊥, reported as `unknown-name` (SPEC §9, §12.2).
+x = { w: y }

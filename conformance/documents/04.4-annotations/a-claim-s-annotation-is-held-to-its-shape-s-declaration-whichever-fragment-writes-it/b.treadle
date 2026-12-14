@@ -1,0 +1,9 @@
+a: { @title: 1 }
+b: { size: 1 }
+c: { @title: 3 }
+d: { size: 1 }
+e: #badge & { @title: 5 }
+f: { badge: { @title: 6 }, badges: [ x: { @title: 7 } ] }
+g: { @title: 8 }
+h: { size: 1, @title: 9 }
+r: [ @title: 10 ]

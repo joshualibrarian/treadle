@@ -1,0 +1,5 @@
+// An item of a list a definition fixes is read in the container the definition is met into, whether
+// or not the claim writes the list (SPEC §3.5).
+#recipe:  { serves: #int, steps: [{ eggs: serves + 1 }] }
+pancakes: #recipe & { serves: 2 }
+waffles:  #recipe & { serves: 4, steps: [{}] }

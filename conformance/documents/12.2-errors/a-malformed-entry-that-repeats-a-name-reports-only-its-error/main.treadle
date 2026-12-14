@@ -1,0 +1,12 @@
+// A malformed entry reports its first error and no other: written where its name is declared
+// already, by an entry or by an earlier round, it is no second declaration of it, and the first
+// is kept; a comprehension whose template writes only malformed entries leaves its container empty,
+// `e` (SPEC §2.2, §7.2, §12.2).
+a: { b: 0 }
+a.b = 1
+c: 1
+c
+d: 2
+d 3
+e: { for i in [1, 2] { k: i 5 } }
+f: { k: 1, for i in [1] { k: i 5 } }

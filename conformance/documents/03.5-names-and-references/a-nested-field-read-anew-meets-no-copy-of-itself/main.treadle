@@ -1,0 +1,4 @@
+// A field nested in a definition's struct is read with what the claim writes beside it: size is 2,
+// not its default, so eggs is 4 (SPEC §3.4, §3.5).
+#batch:   { pan: { eggs: size * 2, size: *1 | 2 } }
+pancakes: #batch & { pan: { size: 2 } }

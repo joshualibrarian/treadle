@@ -1,0 +1,2 @@
+#tray: { lid?: { rack: 2 } }
+oven:  { shelf: 1 } & #tray

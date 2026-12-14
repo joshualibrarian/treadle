@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "cake.flour"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "cake.sugar"
+    },
+    {
+      "code": "conflict",
+      "path": "calzone.crust"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "calzone.serves"
+    },
+    {
+      "code": "conflict",
+      "path": "pizza.crust"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "pizza.serves"
+    }
+  ]
+}

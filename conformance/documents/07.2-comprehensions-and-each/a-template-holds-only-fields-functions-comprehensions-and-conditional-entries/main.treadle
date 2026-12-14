@@ -1,0 +1,7 @@
+// A template, a comprehension's or a conditional entry's, holds fields, functions, comprehensions
+// and conditional entries: an annotation, a key rule, a definition or a conditional requirement
+// there is an error (`syntax`), in a shape too (SPEC §7.2, §7.3).
+x:  { a: 1, if true { @name: "n" } }
+#s: { a?: #int, if true { _: #int } }
+y:  { for v in [1] { #d: v } }
+#t: { gift?: #bool, note?: #string, for v in [1] { ?gift: { note: #string } } }

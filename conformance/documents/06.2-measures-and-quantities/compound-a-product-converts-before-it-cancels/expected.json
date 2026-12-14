@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "value": "1/2",
+      "unit": "h²"
+    },
+    "b": {
+      "value": "1/2",
+      "unit": "km"
+    },
+    "c": {
+      "value": 1,
+      "unit": "km²"
+    }
+  },
+  "errors": []
+}

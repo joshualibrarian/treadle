@@ -1,0 +1,7 @@
+// A fault is said where its terms come together: `eb`'s `m = "y"` and the `"x"` that `#o`'s
+// requirement gives meet in `x` and again in `y`, so each field is a fault of its own (`conflict`
+// at `x.m` and at `y.m`), however each chain is grouped (SPEC §4.3, §9, §12.2).
+#o: { g?: #bool, m?: #string, ?g: { m: "x" } }
+eb: { m = "y" }
+x:  #o & ({ g: true } & eb)
+y:  #o & eb & { g: true }

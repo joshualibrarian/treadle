@@ -1,0 +1,11 @@
+{
+  "value": {
+    "x": {}
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#X.zz"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+// An `if`'s condition sees its own container's written fields, from every fragment and every
+// literal met into it, a definition's nested container too (SPEC §3.5).
+x:  { if on { f: 1 } }
+#s: { box: { lid: true } } & { box?: { if lid { size: 1 } } }
+#t: { box: { lid: true } }
+y:  #s & {}
+z:  #t & {}

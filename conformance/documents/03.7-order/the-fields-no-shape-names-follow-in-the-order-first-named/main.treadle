@@ -1,0 +1,5 @@
+// The fields no shape names follow those it names, in the order they were first named: the left
+// operand's, then the right's it does not name (SPEC §3.7).
+#p: { a?: _, b?: _, _: _ }
+x:  { z: 1 } & #p & { y: 2, a: 3 }
+w:  { z: 1 } & { y: 2, a: 3 } & #p

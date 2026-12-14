@@ -1,0 +1,3 @@
+// A host quantity's whole number is exact, as the suite's conventions say (SPEC §13).
+$wait: ~duration
+x:     0min + $wait

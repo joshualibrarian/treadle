@@ -1,0 +1,25 @@
+{
+  "value": {
+    "steps": {
+      "mix": 5
+    }
+  },
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "generated"
+    },
+    {
+      "code": "sequence-order",
+      "path": "left"
+    },
+    {
+      "code": "sequence-order",
+      "path": "right"
+    },
+    {
+      "code": "sequence-order",
+      "path": "written"
+    }
+  ]
+}

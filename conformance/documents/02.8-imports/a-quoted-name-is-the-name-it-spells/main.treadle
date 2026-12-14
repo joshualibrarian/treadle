@@ -1,0 +1,4 @@
+// The quoted form names the bundle its text spells, not the text with its quotes: this bundle is
+// named `house-style`, so this is a bundle importing itself (SPEC §2.8).
+use "house-style"
+x: 1

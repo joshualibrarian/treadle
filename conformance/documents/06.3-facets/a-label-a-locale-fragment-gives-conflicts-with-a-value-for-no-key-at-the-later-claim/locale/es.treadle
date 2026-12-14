@@ -1,0 +1,2 @@
+g: #label & { @name: "x" }
+h: #label & { @name: "y" }

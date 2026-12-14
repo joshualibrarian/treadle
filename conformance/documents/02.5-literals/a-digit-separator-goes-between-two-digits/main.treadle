@@ -1,0 +1,4 @@
+// A `_` in a number comes between two digits, so two together, or one before the point, are
+// refused (SPEC §2.5).
+a: 1__2
+b: 1_.5

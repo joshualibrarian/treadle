@@ -1,0 +1,4 @@
+// An `each`'s guard may read an oracle answered at a run, and the list then waits for the run
+// (SPEC §7.2, §10.4).
+$site: { n: #int }
+above: [each n in 1..6 if n > $site.n: n]

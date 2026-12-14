@@ -1,0 +1,11 @@
+// Arms a meet leaves equal are one arm, as written ones are, spelt as the first of them. Each arm
+// of `order` comes to `{ dish: "pancakes", serves: 4 }`; each of `bake` comes to
+// `{ minutes: 20, degrees: 180 }`, under the same key rule. A default on a merged arm stays with
+// it, and the arm keeps its own spelling, whichever side of the meet it is on: `rest` and `wait`
+// are 90s (SPEC §3.4).
+#timed:  { minutes?: #int, _: #int }
+#heated: { degrees?: #int, _: #int }
+order:   ({ dish: "pancakes", serves: 4 } | { dish: "pancakes" }) & { serves: 4 }
+bake:    (#timed | #heated) & { minutes: 20, degrees: 180 }
+rest:    (90s | *~duration) & 90_000ms
+wait:    90_000ms & (90s | 2min)

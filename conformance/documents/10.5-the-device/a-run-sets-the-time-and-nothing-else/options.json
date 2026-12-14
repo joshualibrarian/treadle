@@ -1,0 +1,21 @@
+{
+  "constants": {
+    "device": {
+      "zone": "Europe/Paris"
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "device": {
+          "now": 1767225600000,
+          "zone": "Asia/Tokyo"
+        }
+      },
+      "value": {
+        "zone": "Europe/Paris",
+        "t": 1767225600000
+      }
+    }
+  ]
+}

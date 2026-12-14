@@ -1,0 +1,14 @@
+{
+  "value": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true,
+    "e": {
+      "value": 10,
+      "unit": "dBx"
+    },
+    "f": true
+  },
+  "errors": []
+}

@@ -1,0 +1,3 @@
+// A demand left unanswered is reported once for each field (SPEC §12.2).
+#d: { a: #int, b: #int }
+x:  #d & {}

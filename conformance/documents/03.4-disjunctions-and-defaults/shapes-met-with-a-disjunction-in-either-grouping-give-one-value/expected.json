@@ -1,0 +1,13 @@
+{
+  "value": {
+    "x": {
+      "radius": 3,
+      "label": "hi"
+    },
+    "y": {
+      "radius": 3,
+      "label": "hi"
+    }
+  },
+  "errors": []
+}

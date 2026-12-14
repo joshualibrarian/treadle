@@ -1,0 +1,6 @@
+// What decides a container's fields reads where it is written: q's `if` and `for` read `a` where q
+// is written, as its `b` does, not in r, which q is met into, so the condition is false and `d` is
+// 1 (SPEC §3.5).
+a: 1
+q: { b: a, if a > 1 { c: a }, for i in [1] { d: a } }
+r: q & { a: 2 }

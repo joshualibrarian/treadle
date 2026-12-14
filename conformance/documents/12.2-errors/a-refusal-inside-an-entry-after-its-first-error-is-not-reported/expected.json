@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "bidi-control",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    }
+  ]
+}

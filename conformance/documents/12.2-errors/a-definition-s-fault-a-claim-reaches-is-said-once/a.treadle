@@ -1,0 +1,14 @@
+// A definition's own fault is said once, as the definition alone says it, whatever claim reaches
+// it: `#menu.main.serves` is refused, and `lunch`, made from `#menu`, says nothing more of it; the
+// requirement `#rack.b` refuses is said by the definition's path, however many claims meet it; and
+// `#tray.lid` conflicts across fragments, which `oven`'s operand read by itself, where the
+// fragments make `oven` ⊥, reaches and does not name (SPEC §4.3, §12.2).
+#recipe: { serves: #int, label: #string }
+#course: { main?: #recipe }
+#menu:   #course & { main: { serves: 1.5 } }
+lunch:   #menu & { main: { label: "Soup" } }
+#rack:   { b: { ?a: { c: {} }, a?: #rack } }
+y:       #rack & { b: 1 }
+z:       #rack & {}
+#tray:   { lid: null }
+oven:    [rack: 1]

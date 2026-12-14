@@ -1,0 +1,6 @@
+// A value that is ⊥ reports nothing further inside it: its first conflict explains the rest, so the
+// `+` reports its first operand alone. What reading each term of a field's operand finds is said,
+// so the struct that conflicts with `1` reports the name inside it that nothing binds
+// (`unknown-name`) (SPEC §12.2).
+x: 1 & { a: nosuch }
+y: nosuch1 + nosuch2

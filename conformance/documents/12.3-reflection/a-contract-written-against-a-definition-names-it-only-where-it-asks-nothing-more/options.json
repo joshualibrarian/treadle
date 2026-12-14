@@ -1,0 +1,8 @@
+{
+  "reflect": {
+    "contracts": [
+      "plain",
+      "site"
+    ]
+  }
+}

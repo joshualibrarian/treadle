@@ -1,0 +1,5 @@
+// The ternary's `?` at the end of a line dangles, an error (`syntax`): it does not continue onto
+// the next line (SPEC §2.6).
+c: true
+a: c ?
+b: 2

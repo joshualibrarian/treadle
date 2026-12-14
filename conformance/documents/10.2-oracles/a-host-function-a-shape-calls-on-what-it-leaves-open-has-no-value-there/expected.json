@@ -1,0 +1,12 @@
+{
+  "value": {
+    "small": {
+      "qty": 3,
+      "total": 30
+    },
+    "large": {
+      "qty": 3
+    }
+  },
+  "errors": []
+}

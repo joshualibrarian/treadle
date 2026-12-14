@@ -1,0 +1,2 @@
+// A year is four digits, or a sign and six: a longer one is ⊥ (`instant-syntax`) (SPEC §8.3).
+a: instant`+300000000-01-01T00:00:00Z`

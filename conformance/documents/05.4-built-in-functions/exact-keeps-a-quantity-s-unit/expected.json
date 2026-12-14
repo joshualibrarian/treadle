@@ -1,0 +1,13 @@
+{
+  "value": {
+    "power": {
+      "value": "5/2",
+      "unit": "W"
+    },
+    "meets": {
+      "value": "5/2",
+      "unit": "W"
+    }
+  },
+  "errors": []
+}

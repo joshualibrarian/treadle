@@ -1,0 +1,24 @@
+{
+  "constants": {
+    "site": {
+      "db": {
+        "host": "db.local"
+      }
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "db": {
+            "port": 5432
+          }
+        }
+      },
+      "value": {
+        "host": "db.local",
+        "port": 5432
+      }
+    }
+  ]
+}

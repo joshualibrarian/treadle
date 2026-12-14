@@ -1,0 +1,11 @@
+// A container a shape's literal gives, which no arm of the key rule that claims it admits,
+// is refused once, at the claim's field, as the arms judge it: given as data or held in an
+// optional slot alike, and said no more where a claim made from that claim reaches it (SPEC §3.4,
+// §4.2, §12.2).
+#step:    { note?: #string, pattern`[a-z]+`: (#step | #int) }
+#recipe:  #step & { method: { stir: "x" } }
+#extra:   #step & { garnish?: { stir: "x" } }
+pancakes: #recipe & {}
+crepes:   #extra & {}
+brunch:   pancakes & { note: "warm" }
+supper:   crepes & { note: "warm" }

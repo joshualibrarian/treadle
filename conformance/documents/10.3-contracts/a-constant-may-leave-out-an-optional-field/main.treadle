@@ -1,0 +1,3 @@
+// A field a contract marks `?` is one the host need not answer (SPEC §10.3).
+$site: { name: #string, port?: #int }
+url:   $site.name

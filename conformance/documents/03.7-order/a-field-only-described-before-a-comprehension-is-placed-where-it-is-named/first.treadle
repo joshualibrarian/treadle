@@ -1,0 +1,6 @@
+// Braces that only describe a field fix no place for it, and a comprehension's fields take the
+// comprehension's own place: `jar` is first named in `third`, so it follows `rice` and `oats`,
+// which the comprehensions in `first` and `second` generate (SPEC §3.7, §7.2).
+jar:   { @name: "Jar" }
+flour: 1
+for grain in ["rice"] { (grain): 2 }

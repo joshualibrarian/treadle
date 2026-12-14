@@ -1,0 +1,3 @@
+// A field written in a definition is changed by composing the definition, never by an edit
+// (SPEC §9).
+#recipe: { serves: #int }

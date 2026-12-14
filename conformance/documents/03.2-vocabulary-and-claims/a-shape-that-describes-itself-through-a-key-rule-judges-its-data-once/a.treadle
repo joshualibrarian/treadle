@@ -1,0 +1,7 @@
+// A shape that describes itself through a key rule is the value being built: the rule judges the
+// data a shape gives the claim once, and where it meets that data again inside what it made, the
+// claim holds what it made as a shape, which answers nothing through itself, so that field is
+// missing (`missing-required`); the conflict the data holds is said once (SPEC §3.2, §4.2, §12.1).
+#R: { n: 12 }
+#S: { a: #R }
+#T: { a: #R }

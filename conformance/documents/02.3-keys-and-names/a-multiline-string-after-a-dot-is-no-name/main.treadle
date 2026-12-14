@@ -1,0 +1,6 @@
+// A quoted name after a dot is written in `"…"`: a multiline string there is an error (`syntax`)
+// (SPEC §2.3).
+m: { b: 1 }
+a: m."""
+  b
+  """

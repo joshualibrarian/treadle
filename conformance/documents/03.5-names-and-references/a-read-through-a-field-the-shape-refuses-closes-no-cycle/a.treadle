@@ -1,0 +1,3 @@
+// A field the shape refuses is ⊥ (`field-not-allowed`), and what reads it is ⊥ with no error of
+// its own, so no cycle closes through it; the shape's `gift` is ⊥ (`unknown-name`) (SPEC §3.5, §4.2).
+#order: { note?: gift }

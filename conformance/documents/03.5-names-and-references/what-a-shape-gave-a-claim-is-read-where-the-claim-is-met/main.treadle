@@ -1,0 +1,5 @@
+// What a claim writes is read where the claim is written, and what a shape gave it is the shape's:
+// a claim made from a shape, met into another, has the shape's field read there (SPEC §3.5).
+#d: { k?: #int, v?: k * 2 }
+x:  #d & {}
+z:  x & { k: 5 }

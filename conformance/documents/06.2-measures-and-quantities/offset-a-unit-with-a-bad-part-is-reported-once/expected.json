@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~t.°X"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~t.°Y"
+    }
+  ]
+}

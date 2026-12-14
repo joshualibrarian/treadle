@@ -1,0 +1,14 @@
+// What two disjunctions of shapes come to, or a disjunction and the shapes a chain composes with it,
+// is each pair of arms composed: `square` selects the square with a label, and `badge` and `c` the
+// square, to which their shapes give a required `radius`, so each lacks it (`missing-required`)
+// (SPEC §3.4, §4.3).
+#circle:   { radius: #int }
+#square:   { side: #int }
+#labelled: { label: #string }
+#shape:    #circle | #square
+#one:      (#circle | #square) & (#labelled | #square)
+#badge:    #shape & { radius: 1..9, label?: #string }
+#c:        (#shape & { label?: #string }) & { radius: 1..9 }
+square:    #one & { side: 1, label: "x" }
+badge:     #badge & { side: 1 }
+c:         #c & { side: 1 }

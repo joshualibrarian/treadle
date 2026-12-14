@@ -1,0 +1,12 @@
+{
+  "value": {
+    "a": false,
+    "b": true,
+    "c": true,
+    "d": true,
+    "e": false,
+    "f": false,
+    "g": true
+  },
+  "errors": []
+}

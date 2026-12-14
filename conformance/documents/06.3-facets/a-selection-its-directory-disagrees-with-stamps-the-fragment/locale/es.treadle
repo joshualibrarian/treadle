@@ -1,0 +1,4 @@
+// A fragment whose selection its directory disagrees with is stamped by its selection, so `g` is
+// written for `fr`, as `main` reads it (SPEC §6.3).
+~locale: "fr"
+g:       "bonjour"

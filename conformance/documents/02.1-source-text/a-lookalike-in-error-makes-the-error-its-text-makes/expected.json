@@ -1,0 +1,23 @@
+{
+  "value": {
+    "n": 5
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "a"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "c"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "d"
+    }
+  ]
+}

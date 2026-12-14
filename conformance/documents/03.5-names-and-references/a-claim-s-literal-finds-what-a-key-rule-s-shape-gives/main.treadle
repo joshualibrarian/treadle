@@ -1,0 +1,5 @@
+// A claim's literal finds its names in the container as the bundle has it, and a field a key rule
+// admits holds the rule's shape: `a`'s `note` reads the `kind` `#item` gives it (SPEC §3.5, §4.2).
+#item: { kind: "box", note?: #string }
+#m:    { _: #item }
+x:     #m & { a: { note: kind } }

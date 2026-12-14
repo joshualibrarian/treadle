@@ -1,0 +1,3 @@
+// A demand is judged at the end of the load, so another fragment may answer it (SPEC §4.3).
+#recipe:  { name: #text, serves: #int }
+pancakes: #recipe & { serves: 4 }

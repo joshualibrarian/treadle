@@ -1,0 +1,3 @@
+// When every unit cancels, the result is a plain number (SPEC §6.2).
+a: 90km / 30km
+b: 1h / 30min

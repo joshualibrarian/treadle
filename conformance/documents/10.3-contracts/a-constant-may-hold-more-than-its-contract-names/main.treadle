@@ -1,0 +1,4 @@
+// The structs a contract writes are not closed: a host may answer more fields than they name
+// (SPEC §10.3).
+$site: { name: #string }
+url:   $site.name

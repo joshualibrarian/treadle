@@ -1,0 +1,4 @@
+// Units cancel by dimension, across measures: a litre over a cubic centimetre, and a hertz times a
+// second, are plain numbers (SPEC §6.2).
+a: 1l / 1cm³
+b: 1Hz * 1s

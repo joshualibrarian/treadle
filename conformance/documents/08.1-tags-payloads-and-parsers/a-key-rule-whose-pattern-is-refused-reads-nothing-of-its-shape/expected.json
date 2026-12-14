@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "pattern-syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "pattern-syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "pattern-syntax",
+      "fragment": "main"
+    }
+  ]
+}

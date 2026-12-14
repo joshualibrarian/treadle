@@ -1,0 +1,12 @@
+// A conditional requirement's shape is met into the container it arms in, and its names are found
+// there, as the bundle has it: `from` is the order's own, and `paper`, read in the wrapping it
+// gives, the wrapping's. A value it writes is supplied (SPEC §3.5, §4.3, §12.1).
+#order: {
+  gift?:     #bool
+  from?:     #string
+  label?:    #string
+  wrapping?: { paper?: #string, tag?: #string, lining?: #string }
+  ?gift:     { label: from, wrapping: { tag: from, lining: paper } }
+}
+ada:   #order & { gift: true, from: "Ada", wrapping: { paper: "gold" } }
+plain: #order & { from: "Ada", wrapping: { paper: "gold" } }

@@ -1,0 +1,5 @@
+// A read by a key that is a constraint has no value in a shape, and is read anew where the shape
+// meets a claim, which gives the key (SPEC §3.5).
+items:  { sword: { damage: 7 }, bow: { damage: 4 } }
+#unit:  { weapon: #string, damage: items[weapon].damage }
+knight: #unit & { weapon: "sword" }

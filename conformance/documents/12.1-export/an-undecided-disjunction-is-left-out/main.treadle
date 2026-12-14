@@ -1,0 +1,5 @@
+// A claim's disjunction no default decides is ⊥ (`undecided`, SPEC §3.4): its field is left out,
+// as a field that is ⊥ is, and so is a struct it leaves empty (SPEC §12.1).
+theme:  "light" | "dark"
+editor: { wrap: true | false }
+port:   8080

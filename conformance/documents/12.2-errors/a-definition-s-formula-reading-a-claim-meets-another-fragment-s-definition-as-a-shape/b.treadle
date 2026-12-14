@@ -1,0 +1,2 @@
+#tray: { rows: 2 }
+#dish: { cups?: #int, rows: cups }

@@ -1,0 +1,5 @@
+// A definition's fields are required in a sequence as in a struct, and an empty sequence answers
+// none of its entries' demands (SPEC §4.3).
+#d: [ a: #int, b: #int ]
+x:  #d & [ b: 1 ]
+y:  #d & []

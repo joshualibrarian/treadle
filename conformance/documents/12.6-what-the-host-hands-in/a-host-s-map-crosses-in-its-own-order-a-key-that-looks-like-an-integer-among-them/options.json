@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "sizes": {
+      "small": 1,
+      "10": 2,
+      "large": 3
+    }
+  }
+}

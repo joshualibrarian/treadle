@@ -1,0 +1,5 @@
+// A claim that met a closed shape is closed in every later meet: `mid & { b: 2 }` refuses `b`
+// (SPEC §4.2).
+#l:  { a: #int }
+mid: #l & { a: 1 }
+x:   mid & { b: 2 }

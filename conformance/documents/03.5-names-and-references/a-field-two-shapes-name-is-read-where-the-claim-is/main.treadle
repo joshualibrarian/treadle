@@ -1,0 +1,5 @@
+// A field two composed shapes both name is read in the claim: the `label` `#labelled` computes
+// reads the `wrapping` the claim gives (SPEC §3.5).
+#base:     { wrapping?: #string, label?: #string }
+#labelled: #base & { label?: "in ${wrapping}" }
+x:         #labelled & { wrapping: "box" }

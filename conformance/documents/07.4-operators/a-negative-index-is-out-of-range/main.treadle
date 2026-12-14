@@ -1,0 +1,4 @@
+// A list's positions count from 0: a position before 0 is ⊥ (`out-of-range`), never counted from
+// the end (SPEC §7.4).
+xs: [10, 20, 30]
+a:  xs[-1]

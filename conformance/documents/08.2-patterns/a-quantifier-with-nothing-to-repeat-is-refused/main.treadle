@@ -1,0 +1,2 @@
+// A quantifier with nothing before it to repeat is ⊥ (`pattern-syntax`) (SPEC §8.2).
+x: pattern`*a`

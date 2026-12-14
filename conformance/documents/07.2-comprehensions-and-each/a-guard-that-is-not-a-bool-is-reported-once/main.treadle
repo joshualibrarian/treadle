@@ -1,0 +1,3 @@
+// A guard that is not a `#bool` is ⊥ (`type-mismatch`), reported once however many rounds read it
+// (SPEC §7.2, §12.2).
+s: { for n in 1..5 if n { ("k${n}"): n } }

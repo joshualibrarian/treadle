@@ -1,0 +1,39 @@
+{
+  "value": {
+    "crate": {}
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#box.seal"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#cup.size"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "#loop"
+    },
+    {
+      "code": "conflict",
+      "path": "#none"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#pan.k"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "#tin.lid"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "cake.serves"
+    },
+    {
+      "code": "unknown-name",
+      "path": "stove"
+    }
+  ]
+}

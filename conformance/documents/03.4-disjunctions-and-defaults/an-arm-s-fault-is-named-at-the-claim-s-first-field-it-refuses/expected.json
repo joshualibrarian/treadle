@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "order"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "rows"
+    }
+  ]
+}

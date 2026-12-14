@@ -1,0 +1,7 @@
+// A unit follows its number directly or after spaces on its line, and a space or a line end ends
+// it (SPEC §2.5).
+a: 90 km/h
+b: 5 kg
+c: 12 m²
+d: 5
+km: 3

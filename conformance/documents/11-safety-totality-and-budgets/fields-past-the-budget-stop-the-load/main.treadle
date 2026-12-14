@@ -1,0 +1,3 @@
+// Every field a load creates counts toward `fields`, generated ones included: past it, the load
+// stops, naming no fragment (SPEC §11).
+a: { for i in 0..2000 { ("k${i}"): i } }

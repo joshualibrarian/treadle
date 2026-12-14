@@ -1,0 +1,6 @@
+// A point on a scale is not multiplied, divided, or made part of a compound unit: each is ⊥
+// (`unit-mismatch`) (SPEC §6.2).
+a: 20°C * 2
+b: 2 * 20°C
+c: 20°C / 2
+d: 1°C/s

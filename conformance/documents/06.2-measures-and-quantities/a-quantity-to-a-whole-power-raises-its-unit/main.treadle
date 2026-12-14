@@ -1,0 +1,7 @@
+// A quantity to a whole power raises its unit too; to the power zero it is a plain number
+// (SPEC §6.2).
+side: 3m
+a:    side²
+b:    (2km/h)^2
+c:    (1s)⁻¹
+d:    (3m)^0

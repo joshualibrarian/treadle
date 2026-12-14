@@ -1,0 +1,3 @@
+// An annotation's value is a claim, even in a definition, so fragments that each add to one
+// co-author it (SPEC §4.4).
+#recipe: { @name: { en: "Recipe" }, serves?: #int }

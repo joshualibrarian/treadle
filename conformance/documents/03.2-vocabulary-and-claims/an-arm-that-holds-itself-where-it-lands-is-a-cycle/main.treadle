@@ -1,0 +1,6 @@
+// A claim is finite: an arm whose field meets the disjunction it is an arm of holds itself wherever
+// it lands, so the field is ⊥ (`reference-cycle`), said once whatever reads it first, and the
+// disjunction holding it is ⊥ too; the rest of the bundle loads (SPEC §3.2, §3.4, §12.2).
+kept: "yes"
+z:    y & { v: 1 }
+y:    { v: 1, gift: y & { q: v } } | { w: 1 }

@@ -1,0 +1,2 @@
+// `each` gives a list its items, so anywhere else it is an error (`syntax`) (SPEC §7.2).
+x: each n in 1..3: n

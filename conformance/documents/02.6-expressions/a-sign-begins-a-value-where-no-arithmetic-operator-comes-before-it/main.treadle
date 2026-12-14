@@ -1,0 +1,12 @@
+// A sign begins a value where neither `..` nor an arithmetic operator comes right before it, and a
+// bracketed negative is an operand like any other (SPEC §2.6).
+a: -3
+b: [-1, 2]
+c: (-3)
+d: 40 + (-3)
+e: 10^(-3)
+f: 10⁻³
+g: -5 & -9..(-1)
+h: (2/3)^(-2)
+i: 3 < -1
+j: true ? -1 : 1

@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 5
+        }
+      },
+      "value": {
+        "x": 3,
+        "c": {
+          "n": 3
+        }
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 2
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "c.n"
+        },
+        {
+          "code": "out-of-range",
+          "path": "x"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "#s.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "#t.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "#u.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "#v.a"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+mine = { main: { size: 6 } }
+twice: mine.main.scaled(2)

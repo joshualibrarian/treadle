@@ -1,0 +1,3 @@
+// A host answers the device's zone itself, in a constant, and the implementation answers the rest
+// (SPEC §10.5).
+zone: $device.zone

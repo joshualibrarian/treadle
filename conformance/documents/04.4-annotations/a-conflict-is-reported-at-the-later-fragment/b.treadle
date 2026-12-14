@@ -1,0 +1,2 @@
+#r: { @name: { full: "Dish" } }
+x:  { @name: { full: "B" }, k: 1 }

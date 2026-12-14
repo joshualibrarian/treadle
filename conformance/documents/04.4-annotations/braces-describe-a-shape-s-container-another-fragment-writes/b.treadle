@@ -1,0 +1,4 @@
+#d:    { g: #label & { @name: "y" } }
+badge: #label & { @name: "second" }
+pin:   { @name: "second" }
+lid:   { @name: "Mine" }

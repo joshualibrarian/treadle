@@ -1,0 +1,4 @@
+// An annotation's value is a claim, in a contract as in a definition: `?` there marks nothing
+// (SPEC §4.3, §4.4, §10.3).
+$site: { @about: { note?: "where the host serves" }, port: #int }
+here:  $site

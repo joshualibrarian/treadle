@@ -1,0 +1,4 @@
+// Two strings that differ only in how their characters are composed are different values
+// (`conflict`), told apart by the first code point where they differ (SPEC §3.3).
+a: "e\u{301}" & "\u{e9}"
+b: "\u{2126}" & "\u{3a9}"

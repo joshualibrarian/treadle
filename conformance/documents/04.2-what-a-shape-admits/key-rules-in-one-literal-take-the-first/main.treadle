@@ -1,0 +1,4 @@
+// Among the key rules one literal writes, a field takes the first whose test its name passes
+// (SPEC §4.2).
+#k: { pattern`a.*`: #int, _: #string }
+x:  #k & { ab: 1, zz: "z" }

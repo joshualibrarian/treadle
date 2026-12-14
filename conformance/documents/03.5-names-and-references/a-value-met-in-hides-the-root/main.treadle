@@ -1,0 +1,5 @@
+// A value met into a field is in the claim literal's scope, and hides a root name: `k` is 3
+// (SPEC §3.5).
+k:    100
+base: { k: 3 }
+x:    base & { a: k + 1 }

@@ -1,0 +1,27 @@
+{
+  "constants": {
+    "pantry": {
+      "item": [
+        {
+          "with": [
+            "flour"
+          ],
+          "answer": {
+            "qty": 1
+          }
+        }
+      ],
+      "shelf": [
+        {
+          "with": [
+            1
+          ],
+          "answer": [
+            "oats",
+            "rice"
+          ]
+        }
+      ]
+    }
+  }
+}

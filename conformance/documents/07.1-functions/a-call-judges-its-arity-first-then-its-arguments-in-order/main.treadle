@@ -1,0 +1,11 @@
+// Every call is judged in one order, a document's function and a contract's alike: its arity first,
+// reading no argument where the number is wrong (`arity`), and then its arguments in order, the
+// first that is ⊥ making the call ⊥ with nothing more said (SPEC §7.1, §10.3).
+f(p, q): p + q
+$fx:     { rate(from, to): #number }
+a:       f(nope1)
+b:       $fx.rate(nope2)
+c:       f(1, nope3, nope4)
+d:       $fx.rate(1, nope5, nope6)
+e:       f(nope7, nope8)
+g:       $fx.rate(nope9, nope10)

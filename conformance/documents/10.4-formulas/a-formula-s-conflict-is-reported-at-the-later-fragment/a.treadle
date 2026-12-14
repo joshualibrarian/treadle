@@ -1,0 +1,5 @@
+// A formula and a value another fragment writes for its field are one formula, met at the run:
+// a run that answers another value makes the field ⊥ there (`conflict`), reported at the later
+// fragment (SPEC §10.4, §12.2).
+$site: { mode: #string }
+x:     $site.mode

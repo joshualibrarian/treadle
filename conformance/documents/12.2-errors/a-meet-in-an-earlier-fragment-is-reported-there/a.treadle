@@ -1,0 +1,3 @@
+// The meet is in the earlier fragment and the value it refuses in the later one: the meet
+// introduced the conflict (SPEC §12.2).
+d: v & #int

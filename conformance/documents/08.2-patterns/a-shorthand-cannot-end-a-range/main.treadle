@@ -1,0 +1,4 @@
+// A range's ends are single characters, so a shorthand ends none: each is ⊥ (`pattern-syntax`)
+// (SPEC §8.2).
+x: pattern`[0-\d]`
+y: pattern`[a-\d]`

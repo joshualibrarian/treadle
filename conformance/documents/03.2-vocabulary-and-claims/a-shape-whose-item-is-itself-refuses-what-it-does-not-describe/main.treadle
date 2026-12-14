@@ -1,0 +1,6 @@
+// A shape may describe itself through a list's item, as through a field, and what meets it is
+// judged as by any shape: a value of the wrong kind at any depth is ⊥ (`conflict`), reported once
+// (SPEC §3.2, §3.3, §12.2).
+#nest: [#nest]
+x:     #nest & [1]      // conflict: 1 is no list
+y:     #nest & [["a"]]  // conflict: "a" is no list

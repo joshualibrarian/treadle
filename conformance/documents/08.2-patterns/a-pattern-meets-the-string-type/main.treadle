@@ -1,0 +1,3 @@
+// A pattern met with `#string` is the pattern, a constraint a string must meet (SPEC §8.2, §3.3).
+#recipe:  { code: pattern`[a-z]+` & #string }
+pancakes: #recipe & { code: "ab" }

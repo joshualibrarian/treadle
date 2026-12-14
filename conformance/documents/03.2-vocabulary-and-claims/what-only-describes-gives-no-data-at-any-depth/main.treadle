@@ -1,0 +1,28 @@
+// A definition only describes where it gives a claim no data at any depth: a constraint, an
+// optional field with no value, a list's tail, a function, a container it gives only once a field
+// nothing fills is filled, or arms and fields of these. `p`, `l`, `f`, `o`, `c` and `h` wait and
+// export nothing, and `f`'s function is still called. `e`, `d`, `v` and `s` name definitions that
+// give data — a container written empty, a default, a value an optional field fixes, a container
+// holding one — and are claims; and `pe`, met with `{}`, is a claim too (SPEC §3.2, §12.1).
+#prefs: { theme?: #string }
+#list:  [...#string]
+#fn:    { twice(n): n * 2, k?: #int }
+#or:    { a: #int } | { b: #string }
+#deep:  { inner: { k: #int } }
+#half:  { inner: { k: #int, unit: "g" } }
+#empty: {}
+#dflt:  { size: *"m" | "s" }
+#value: { theme?: "dark" }
+#some:  { inner: { k?: #int, unit: "g" } }
+p:      #prefs
+l:      #list
+f:      #fn
+o:      #or
+c:      #deep
+h:      #half
+e:      #empty
+d:      #dflt
+v:      #value
+s:      #some
+pe:     #prefs & {}
+call:   f.twice(3)

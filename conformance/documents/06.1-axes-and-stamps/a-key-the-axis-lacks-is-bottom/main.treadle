@@ -1,0 +1,13 @@
+// A unit no measure declares is ⊥ (`unknown-unit`), a unit of another dimension ⊥ (`unit-mismatch`),
+// a key a facet lacks ⊥ (`unknown-axis`), as an axis no fragment declares is; two keys that differ
+// do not meet (`conflict`), and `~name._` refuses what is no key of the axis (`type-mismatch`)
+// (SPEC §6.1).
+~tone:   ["formal", "casual"]
+nope:    ~pressure.parsec
+length:  ~pressure.km
+tone:    ~tone.rude
+axis:    ~nowhere.x
+differ:  ~pressure.kPa & ~pressure.Pa
+other:   ~temperature."°F" & ~pressure._
+text:    "kPa" & ~pressure._
+amount:  5kPa & ~pressure._

@@ -1,0 +1,4 @@
+// A range open above whose bound waits for a run meets a value as any range does, at the run
+// (SPEC §5.3, §10.4).
+$site: { n: #int }
+a: 5 & $site.n..

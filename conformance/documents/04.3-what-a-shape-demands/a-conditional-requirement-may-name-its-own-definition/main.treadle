@@ -1,0 +1,13 @@
+// A conditional requirement may name the definition it is written in, as a field may: it holds at
+// every depth a claim reaches, and comes to no field deeper than the claim's, however deep the
+// claim goes (SPEC §3.2, §4.3).
+#step: { note?: #string, ?note: { then?: #step }, then?: #step }
+#task: { note?: #string, ?note: { then: #task }, then?: #task }
+#twin: ({ note?: #string, ?note: { then?: #twin }, then?: #twin } |
+  { note?: #string, ?note: { then?: #twin }, then?: #twin })
+plan: #step & { note: "mix" }
+prep: #step & { note: "mix", then: { note: "fry" } }
+work: #task & { note: "mix", then: { then: {} } }
+pair: #twin & { note: "mix" }
+half: { note: "e", then: { note: "f", then: { note: "g", then: { note: "h", then: {} } } } }
+deep: #task & { note: "a", then: { note: "b", then: { note: "c", then: { then: half } } } }

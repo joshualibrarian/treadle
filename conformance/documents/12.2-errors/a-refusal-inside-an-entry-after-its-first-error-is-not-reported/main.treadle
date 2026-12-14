@@ -1,0 +1,8 @@
+// Text after an entry's first error is not read, so a character refused in an entry nested inside
+// it is not reported either, whatever malforms the nested entry (SPEC §2.1, §12.2).
+a: ​ { q: { y: `raw` } }
+b: ​ [ 1, `raw` ]
+c: ​ { q: { y: "\q" } }
+d: ​ { q: { y: ＋1 } }
+e: ​ { q: { y z } }
+f:⁦ { q: { y: 1e5 } }

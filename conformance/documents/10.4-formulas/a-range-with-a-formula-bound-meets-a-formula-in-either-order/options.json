@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "low": 1,
+          "high": 5,
+          "n": 3
+        }
+      },
+      "value": {
+        "first": 3,
+        "second": 3
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "low": 4,
+          "high": 2,
+          "n": 3
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "first"
+        },
+        {
+          "code": "out-of-range",
+          "path": "second"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+// An axis or a contract marked `?` is one error (`syntax`) and declares nothing: the entries after
+// it are read, and what reads its name or its units finds nothing (SPEC §6.1, §10.3, §12.2).
+~size?: { box: 1, crate: 10 }
+$site?: { port: #int }
+a: 2box
+b: site.port
+c: 1

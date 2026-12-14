@@ -1,0 +1,4 @@
+// A field a contract function's body demands and gives no value is one the host's answer gives: an
+// answer without it fails the contract (`missing-required`) (SPEC §10.3).
+$pantry: { item(name): { qty: #int } }
+flour:   $pantry.item("flour")

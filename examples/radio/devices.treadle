@@ -1,0 +1,15 @@
+// Each narrows a tuner to what one device can do, by published figures that are approximate.
+
+/// An RTL-SDR dongle with the R820T2 tuner. librtlsdr takes rates in two bands.
+#rtlsdr: #tuner & {
+  centre: 24MHz..1766MHz
+  gain:   0dB..49.6dB
+  out:    { rate: 225_001Hz..300kHz | 900_001Hz..3200kHz }
+}
+
+/// A HackRF One, whose gain is three stages: up to 11, 40 and 62 dB.
+#hackrf: #tuner & {
+  centre: 1MHz..6GHz
+  gain:   0dB..113dB
+  out:    { rate: 2MHz..20MHz }
+}

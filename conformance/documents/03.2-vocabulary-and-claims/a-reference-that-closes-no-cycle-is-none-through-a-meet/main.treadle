@@ -1,0 +1,4 @@
+// A meet reads what it meets only as far as it needs, so a list item that reads its own list closes
+// no cycle, met with `_` or with another list (SPEC §3.2, §3.5).
+steps:  [1, steps[0] + 1] & _
+counts: [1, counts[0] + 1] & [1, 2]

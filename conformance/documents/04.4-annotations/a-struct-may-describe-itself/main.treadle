@@ -1,0 +1,2 @@
+// A struct may describe itself: an annotation among its fields is none of them (SPEC §2.4, §4.4).
+ingredients: { @name: { full: "Ingredients" }, eggs: 2 }

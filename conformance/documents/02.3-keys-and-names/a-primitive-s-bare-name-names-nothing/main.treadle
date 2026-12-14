@@ -1,0 +1,5 @@
+// A primitive's bare name is no type: unbound, it is ⊥ (`unknown-name`), as any name nothing
+// binds is (SPEC §2.3).
+a: int
+b: string
+c: instant

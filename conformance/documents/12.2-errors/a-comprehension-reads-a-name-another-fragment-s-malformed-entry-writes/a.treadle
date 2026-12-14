@@ -1,0 +1,4 @@
+// What decides an operand's fields reads the name another fragment's malformed entry writes as ⊥,
+// as any lookup does, so the comprehension generates nothing and reports nothing (SPEC §3.5,
+// §12.2).
+x: { y z }

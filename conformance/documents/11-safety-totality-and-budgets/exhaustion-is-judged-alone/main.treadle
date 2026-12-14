@@ -1,0 +1,4 @@
+// A load that exhausts a budget is judged by that error alone; others may accompany it
+// (SPEC §11).
+c: "x" & 1
+a: 2^5000

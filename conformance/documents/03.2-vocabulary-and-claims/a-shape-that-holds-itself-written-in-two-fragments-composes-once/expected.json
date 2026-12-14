@@ -1,0 +1,15 @@
+{
+  "value": {
+    "x": {
+      "next": {
+        "next": null
+      }
+    },
+    "y": {
+      "next": {
+        "next": {}
+      }
+    }
+  },
+  "errors": []
+}

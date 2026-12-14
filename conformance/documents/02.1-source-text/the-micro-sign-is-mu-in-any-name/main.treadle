@@ -1,0 +1,6 @@
+// The micro sign `µ` is the Greek `μ` in any name, a unit's included, bare or quoted (SPEC §2.1).
+a:  5µs == 5μs
+b:  5µs
+µx: 1
+c:  μx
+d:  { "µ": 2 }.μ

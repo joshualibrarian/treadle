@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#clash.@title"
+    },
+    {
+      "code": "conflict",
+      "path": "#clash.@title"
+    },
+    {
+      "code": "conflict",
+      "path": "mark"
+    },
+    {
+      "code": "conflict",
+      "path": "mark.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "pin"
+    },
+    {
+      "code": "conflict",
+      "path": "pin.@name"
+    }
+  ]
+}

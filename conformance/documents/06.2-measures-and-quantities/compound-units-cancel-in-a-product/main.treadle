@@ -1,0 +1,2 @@
+// Units multiply and divide: the hours in km/h × h cancel, leaving kilometres (SPEC §6.2).
+trip: 90km/h * 2h

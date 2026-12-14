@@ -1,0 +1,8 @@
+// What a key rule's shape or a conditional requirement's shape reads in the container it is met into
+// constrains what a claim says there: a claim that says otherwise is ⊥ (`conflict`), said where the
+// claim writes the field, whichever fragment writes what the shape reads (SPEC §3.5, §4.2, §4.3, §12.2).
+#recipe:  { serves?: #int, pattern`step.*`: { portions?: serves } }
+#order:   { gift?: #bool, from?: #string, label?: #string, ?gift: { label: from } }
+pancakes: #recipe & { serves: 4, step1: { portions: 2 } }
+first:    #order & { gift: true, from: "Ada" }
+second:   #order & { gift: true, label: "Grace" }

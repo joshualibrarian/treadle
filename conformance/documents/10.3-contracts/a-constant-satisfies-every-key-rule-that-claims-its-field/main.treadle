@@ -1,0 +1,4 @@
+// Where literals meet, a constant's field satisfies the key rule each gives it: `9` is an #int,
+// and outside the `1..5` the second literal's rule gives (SPEC §4.2, §10.3).
+$h: { _: #int } & { _: 1..5 }
+v:  $h.z

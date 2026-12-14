@@ -1,0 +1,13 @@
+// Two quantities that have no order between them have no meet: a comparison with no answer is ⊥
+// (`out-of-range`), whichever is on the left, in a struct's field, a list's item, or two
+// fragments' claims (SPEC §3.3, §6.2).
+~gn:   { db: 1 }
+~pw:   { wt: 1, dbw: { ref: 1wt, decade: 10db } }
+#lamp: { p: 1wt }
+a:     3091dbw & 1wt
+f:     3090.5dbw & 1.0wt
+e:     1wt & 3091dbw
+c:     { p: 3091dbw } & { p: 1wt }
+d:     #lamp & { p: 3091dbw }
+h:     [3091dbw] & [1wt]
+x:     3091dbw

@@ -1,0 +1,4 @@
+// A key rule whose pattern is refused is ⊥ (`pattern-refused`), reported once (SPEC §8.2, §12.2),
+// and admits nothing: a field only it could have admitted is ⊥ (`field-not-allowed`) (SPEC §4.2).
+#d: { pattern`(a*)*b`: #int }
+x:  #d & { ab: 1 }

@@ -1,0 +1,4 @@
+// A value given for no key of a facet conflicts with one a fragment of that facet gives, and is ⊥
+// (`conflict`): the message names the facet whose stamp made the struct (SPEC §6.3, §6.4).
+~lang:    ["en", "fr"]
+greeting: "hello"

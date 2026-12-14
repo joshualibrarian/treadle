@@ -1,0 +1,3 @@
+// The keys a listed facet's stamps place come in the order it lists them, though `hard` loads
+// before `normal` (SPEC §3.7).
+~difficulty: ["easy", "normal", "hard"]

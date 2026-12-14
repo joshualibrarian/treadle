@@ -1,0 +1,4 @@
+// A pattern written over lines is ⊥ (`pattern-syntax`) where its fault is, reported on the line
+// that holds it (SPEC §8.2, §12.2).
+p: pattern`ab
+c(d`

@@ -1,0 +1,7 @@
+// A list with an item that cannot cross is left out whole, never exported with a null in its place
+// (SPEC §12.1).
+a: [1, math.max]                 // a function
+b: [1 | 2, 3]                    // an undecided disjunction, ⊥ (undecided)
+c: [$device.now, 4]              // a formula
+d: { e: [[math.max], 5], f: 6 }  // a list left out is an item that cannot cross
+g: [7, 8]

@@ -1,0 +1,3 @@
+// An edit reaches any depth, written as nested structs: it replaces exactly its field, and its
+// siblings survive (SPEC §9).
+editor: { display: { scale: false, other: 1 } }

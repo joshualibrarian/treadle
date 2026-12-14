@@ -1,0 +1,18 @@
+// An operator, an interpolation, a meet or a condition refuses a container by its kind and decides
+// none of its fields, a container a chain written there makes included, so an `if` or a
+// comprehension that reads an oracle in it is not read, on either side, and nor is how its entries
+// are written: the refusal, `type-mismatch` or `conflict`, is its one error. A float a claim writes
+// beside a container in a chain is an operand of its field as the container is, and each is judged
+// by itself: the container decides its `if`, which reads an oracle (`type-mismatch`), on either side
+// (SPEC §7.3, §7.4, §10.4, §12.2).
+$site:   { port: #int, items?: [...#int] }
+#part:   { n: 1..5 }
+low:     { if $site.port > 1 { tls: true } } < 2.5
+text:    "${ { if $site.port > 1 { tls: true } } }"
+left:    { if $site.port > 1 { tls: true } } & 2.5
+right:   2.5 & { if $site.port > 1 { tls: true } }
+chain:   (#part & { n: 2 } & { for i in $site.items { ("f${i}"): 1 } }) - 1
+listed:  { for i in $site.items { ("f${i}"): 1 } } - 1
+guarded: { if { if $site.port > 1 { tls: true } } { a: 1 } }
+#half:   1 / { c = 1 }
+less:    { k?: 1 } < 1

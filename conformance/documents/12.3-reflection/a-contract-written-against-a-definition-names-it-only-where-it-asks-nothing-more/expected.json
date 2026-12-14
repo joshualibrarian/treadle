@@ -1,0 +1,18 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "contracts": {
+      "plain": {
+        "names": "#port"
+      },
+      "site": {
+        "kind": "struct",
+        "fields": {
+          "number": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+// Another fragment makes `order` ⊥, and the claim's own operand still reports what is wrong inside
+// it: a field its shape refuses, whose value reads itself, though another claim of the chain writes
+// the field too (SPEC §12.2).
+#order: { gift?: _ }
+order:  #order & { note: note }
+box:    { note: note } & { note: 1 } & #order

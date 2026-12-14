@@ -1,0 +1,9 @@
+{
+  "value": {
+    "greeting": {
+      "en": "hello",
+      "es": "buenas"
+    }
+  },
+  "errors": []
+}

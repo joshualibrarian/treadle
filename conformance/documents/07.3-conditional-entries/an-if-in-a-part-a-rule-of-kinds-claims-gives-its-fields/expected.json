@@ -1,0 +1,16 @@
+{
+  "value": {
+    "desk": {
+      "base": {
+        "count": 1,
+        "top": {
+          "kind": "panel",
+          "finish": "oak",
+          "oak": {},
+          "pine": {}
+        }
+      }
+    }
+  },
+  "errors": []
+}

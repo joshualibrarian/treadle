@@ -1,0 +1,4 @@
+// A field one literal names is claimed by the key rule another literal writes: the constant's `z`
+// is a `"s"`, which the first literal's `_: #int` refuses (SPEC §4.2, §10.3).
+$h: { _: #int } & { z: _ }
+v:  $h.z

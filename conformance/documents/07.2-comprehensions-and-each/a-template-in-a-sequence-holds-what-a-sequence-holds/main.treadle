@@ -1,0 +1,12 @@
+// A template that gives a sequence its entries holds what a sequence holds, so a function there is
+// refused as it is written directly in `[ ]`, a malformed entry of its name that a read says nothing
+// more of, and what no template holds is refused as a sequence's template's; a template that writes
+// only malformed entries leaves its container empty, a struct as a sequence (SPEC §2.4, §7.2, §12.2).
+a: [for k in ["x"] { f(y): y * 2, (k): 1 }]
+b: [k: 1, if true { f(y): y * 2 }]
+c: { for k in ["x"] { f(y): y * 2, (k): 1 } }
+d: c.f(3)
+e: [k: 1, if true { #d: 1 }]
+g: a.f(3)
+h: [for k in ["x"] { f(y): y * 2 }]
+i: { for k in ["x"] { f q } }

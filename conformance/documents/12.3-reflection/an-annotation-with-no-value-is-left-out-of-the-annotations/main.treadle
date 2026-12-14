@@ -1,0 +1,4 @@
+// Each annotation with a value reflects as that value; one with none, as a disjunction with no
+// default has, is left out, and where every one is, the definition has none (SPEC §4.4, §12.3).
+#tray:   { @size: 1 | 2, @label: "Tray" }
+#basket: { @size: 1 | 2 }

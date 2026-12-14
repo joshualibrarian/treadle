@@ -1,0 +1,5 @@
+// Two keys no shape declares and no claim writes together have no single order, ⊥
+// (`sequence-order`) at the fragment that adds the second of them, though a shape's entry another
+// fragment gives is ordered against both (SPEC §3.7, §12.2).
+#mixed: [ mix: 1, _: #int ]
+steps:  [ fry: 2 ]

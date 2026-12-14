@@ -1,0 +1,4 @@
+// An edit a shape's value conflicts with is said at the edit, which offers no `=`: it is one
+// already (SPEC §9, §12.2).
+#size: 12
+cups = 6

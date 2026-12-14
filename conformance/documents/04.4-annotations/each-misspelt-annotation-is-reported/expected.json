@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "#dessert.@name.fulll"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "#recipe.@name.fulll"
+    }
+  ]
+}

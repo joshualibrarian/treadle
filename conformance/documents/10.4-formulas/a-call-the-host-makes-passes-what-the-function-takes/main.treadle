@@ -1,0 +1,5 @@
+// A call the host makes passes as many arguments as the function takes, and calls a function:
+// another count is ⊥ (`arity`), and a call of what is no function ⊥ (`type-mismatch`), each an
+// error of the call, which names no fragment (SPEC §7.1, §10.4).
+twice(x): x * 2
+k: 3

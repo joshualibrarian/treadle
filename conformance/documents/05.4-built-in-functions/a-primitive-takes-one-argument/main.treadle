@@ -1,0 +1,3 @@
+// A primitive takes one argument, and a call with another number of them is ⊥ (`arity`)
+// (SPEC §5.4).
+a: math.ln(1, 2)

@@ -1,0 +1,4 @@
+// A comprehension iterates a range between two exact integers: one with an inexact bound is
+// ⊥ (`type-mismatch`), whether one bound is inexact or both (SPEC §7.2).
+a: { for i in 0..1.5 { ("k${i}"): i } }
+b: { for i in 0.0..2.0 { ("k${i}"): i } }

@@ -1,0 +1,4 @@
+// A value a call returns is the calling fragment's: what a shape refuses of it is reported at the
+// fragment that writes the call, not at the function's (SPEC §12.2).
+#order: { count: #int }
+half(n): n / 2.0

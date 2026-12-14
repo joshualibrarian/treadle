@@ -1,0 +1,6 @@
+// Arms with the same conditional requirement are one arm, and it keeps the demand: a claim that
+// gives `gift` and no message is missing one (SPEC §3.4, §4.3).
+#small: { size?: "s" | "m", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#large: { size?: "m" | "l", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#order: #small | #large
+mine:   #order & { size: "m", gift: true }

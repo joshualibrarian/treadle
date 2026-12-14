@@ -1,0 +1,3 @@
+// A `}` closes no list: the list's item is malformed, and so is the entry the list is in, which
+// never closes it (SPEC §12.2).
+q: [}

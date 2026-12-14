@@ -1,0 +1,3 @@
+// A float with no fraction indexes as the integer it equals (SPEC §7.4).
+xs: [10, 20, 30]
+a:  xs[1.0]

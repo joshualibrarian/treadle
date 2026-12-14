@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "scale": {
+            "by": 2
+          },
+          "items": [
+            3,
+            4
+          ],
+          "name": "Ada"
+        }
+      },
+      "errors": [
+        {
+          "code": "conflict",
+          "path": "alike[0]"
+        },
+        {
+          "code": "type-mismatch",
+          "path": "named[0]"
+        },
+        {
+          "code": "type-mismatch",
+          "path": "named[1]"
+        },
+        {
+          "code": "type-mismatch",
+          "path": "scaled[0]"
+        },
+        {
+          "code": "type-mismatch",
+          "path": "scaled[1]"
+        }
+      ]
+    }
+  ]
+}

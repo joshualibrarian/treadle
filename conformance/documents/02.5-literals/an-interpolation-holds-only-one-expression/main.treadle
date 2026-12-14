@@ -1,0 +1,4 @@
+// An interpolation holds one expression: what follows it inside `${…}` leaves the grammar, an error
+// (`syntax`), and the entry is malformed (SPEC §2.5, §12.2, Appendix A.1).
+a: 1
+b: "x${a b}y"

@@ -1,0 +1,7 @@
+// An operator that reads a constraint has no value in a shape wherever it is, a call's argument
+// and a range's bound included, and is read anew where the shape meets a claim (SPEC §3.5).
+twice(x): x * 2
+#tray:   { k: #int, next: twice(twice(k) + 1) }
+#filter: { rate: #int, cutoff: 0..rate / 2, floor: rate / 4..rate }
+tray:    #tray & { k: 1 }
+low:     #filter & { rate: 100, cutoff: 50, floor: 30 }

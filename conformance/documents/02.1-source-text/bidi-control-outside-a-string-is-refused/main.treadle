@@ -1,0 +1,6 @@
+// A bidirectional control is an error (`bidi-control`) in code and in a doc comment, and is text in
+// a string (SPEC §2.1).
+a: ‮1
+/// the step ⁦
+b: 2
+c: "‮text"

@@ -1,0 +1,3 @@
+// What braces declare of a field's annotations is read with the definition, so a name it reads
+// that nothing binds is ⊥ (`unknown-name`) (SPEC §4.4).
+#s: { x?: { @n?: #nope } & #int }

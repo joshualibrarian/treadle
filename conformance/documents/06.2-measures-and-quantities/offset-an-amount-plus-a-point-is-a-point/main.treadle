@@ -1,0 +1,2 @@
+// An amount plus a point is a point, in the point's unit (SPEC §6.2).
+a: 5K + 20°C

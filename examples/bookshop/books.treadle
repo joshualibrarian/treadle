@@ -1,0 +1,14 @@
+shelf: #catalogue & {
+  "9780000000017": {
+    title:   "A Field Guide to Moss"
+    authors: [{ name: "Ines Calder" }]
+    pages:   212
+  }
+  "9790000000025": {
+    title:   "Bread, Slowly"
+    authors: [{ name: "Tomas Rye", about: "Baker and teacher" }, { name: "Mei Lin", email: "mei@example.org" }]
+    pages:   340
+    format:  "hardback"
+    details: { series: "The Kitchen Shelf", "x-shelf": 12 }
+  }
+}

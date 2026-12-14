@@ -1,0 +1,7 @@
+// An optional container left out demands nothing; once given, its own fields are demanded, at
+// every depth (SPEC §4.3).
+#author: { name: #string, contact?: { email: #string, phone: #string } }
+#part:   { name: #string, sub?: #part }
+ada:     #author & { name: "Ada" }
+grace:   #author & { name: "Grace", contact: { email: "grace@example.org" } }
+outline: #part & { name: "a", sub: { sub: { name: "c" } } }

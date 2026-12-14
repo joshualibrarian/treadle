@@ -1,0 +1,13 @@
+// recipe.treadle
+/// What a recipe says: its fields are required unless marked `?`, and a field it does not name is refused.
+#recipe: {
+  name:        #text                             // one string, or one per language
+  serves:      #int & 1..12
+  ingredients: [ _: ~mass | ~volume | #number ]  // any names: weights, volumes, counts
+  prep:        ~duration                         // any spelling of a duration: 90s, 1h, 20min
+  cook:        ~duration
+  total:       prep + cook                       // each recipe's, from its own prep and cook
+
+  /// The ingredients for any number of guests: each amount, scaled from this recipe's own.
+  scaled(guests): [ for item, amount in ingredients { (item): amount * guests / serves } ]
+}

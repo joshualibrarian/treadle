@@ -1,0 +1,43 @@
+{
+  "value": {
+    "x": {
+      "a": 2
+    },
+    "w": {
+      "a": 2
+    },
+    "t": {
+      "c": 1
+    },
+    "k": 1,
+    "q": {
+      "a": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "q"
+    },
+    {
+      "code": "unknown-name",
+      "path": "r"
+    },
+    {
+      "code": "unknown-name",
+      "path": "t"
+    },
+    {
+      "code": "unknown-name",
+      "path": "u"
+    },
+    {
+      "code": "unknown-name",
+      "path": "w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    }
+  ]
+}

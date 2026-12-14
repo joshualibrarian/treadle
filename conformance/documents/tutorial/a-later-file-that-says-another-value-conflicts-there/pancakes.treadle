@@ -1,0 +1,14 @@
+// kitchen/pancakes.treadle — the tutorial's step 6: `party.treadle`, which loads after this file, says the pancakes serve 12, and is reported (SPEC §2.7, §12.2)
+pancakes: #recipe & {
+  name:        "Pancakes"
+  serves:      4
+  diet:        "vegetarian"
+  ingredients: [ flour: 200g, milk: 300ml, eggs: 2, sugar: 1tbsp, butter: 20g ]
+  steps: [
+    mix:  { text: "Whisk the flour, milk, eggs and sugar into a smooth batter." }
+    rest: { text: "Leave the batter to rest.", time: 30min }
+    fry:  { text: "Fry a ladleful at a time in a little butter.", time: 3min }
+  ]
+  prep: 10min
+  cook: 15min
+}

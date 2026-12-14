@@ -1,0 +1,6 @@
+// A struct or a sequence is read by key with an index, which reaches a key that is not a name
+// (SPEC §7.4).
+s: { "b c": 1 }
+a: s["b c"]
+q: [ mix: 5, fry: 15 ]
+b: q["fry"]

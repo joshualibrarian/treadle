@@ -1,0 +1,10 @@
+// A value written in a definition is vocabulary wherever it is written in an expression — a call's
+// argument, a literal a field is selected from, a list an item is indexed from — so each struct
+// here is closed (SPEC §3.2, §4.2).
+same(x): x
+#badge: {
+  passed:   same({ size: 12 })
+  selected: { face: { size: 12 } }.face
+  indexed:  [{ size: 12 }][0]
+}
+red: #badge & { passed: { colour: "red" }, selected: { colour: "red" }, indexed: { colour: "red" } }

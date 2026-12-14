@@ -1,0 +1,8 @@
+// An edit meets the shape the field wrote, every arm of it, not the arm its earlier value narrowed
+// it to, whether a definition names the disjunction or it is written inline: `logo` and `badge`
+// were circles, and the edit makes each a rectangle (SPEC §9, §3.4).
+#circle: { radius: #number }
+#rect:   { width: #number, height: #number }
+#shape:  #circle | #rect
+logo:    #shape & { radius: 3 }
+badge:   (#circle | #rect) & { radius: 3 }

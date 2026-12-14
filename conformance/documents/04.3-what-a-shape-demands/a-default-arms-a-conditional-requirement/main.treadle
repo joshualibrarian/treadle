@@ -1,0 +1,3 @@
+// A field a default fills is present, so a default arms a conditional requirement (SPEC §4.3).
+#o: { gift?: *false | true, message?: #string, ?gift: { message: #string } }
+x:  #o & {}

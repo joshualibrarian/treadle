@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "cake.box.size"
+    },
+    {
+      "code": "missing-required",
+      "path": "gift.box.size"
+    }
+  ]
+}

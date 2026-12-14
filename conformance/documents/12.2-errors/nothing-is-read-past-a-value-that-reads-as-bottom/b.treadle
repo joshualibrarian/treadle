@@ -1,0 +1,1 @@
+steps: [for i in [1] { rest: i }]

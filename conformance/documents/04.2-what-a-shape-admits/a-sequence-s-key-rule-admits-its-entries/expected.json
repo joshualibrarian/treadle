@@ -1,0 +1,11 @@
+{
+  "value": {
+    "cart": {
+      "items": {
+        "apples": 3,
+        "pears": 2
+      }
+    }
+  },
+  "errors": []
+}

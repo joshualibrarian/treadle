@@ -1,0 +1,26 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "sensor": {
+          "reading": 31.5
+        }
+      },
+      "value": {
+        "port": 8080,
+        "alert": true
+      }
+    },
+    {
+      "answers": {
+        "sensor": {
+          "reading": 20.5
+        }
+      },
+      "value": {
+        "port": 8080,
+        "alert": false
+      }
+    }
+  ]
+}

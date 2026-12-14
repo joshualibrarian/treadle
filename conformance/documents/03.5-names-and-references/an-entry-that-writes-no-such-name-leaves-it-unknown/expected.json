@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x.p"
+    }
+  ]
+}

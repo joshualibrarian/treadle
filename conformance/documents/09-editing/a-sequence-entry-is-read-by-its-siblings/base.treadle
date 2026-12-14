@@ -1,0 +1,2 @@
+// An edit of a sequence's entry is read by the entries beside it (SPEC §3.5, §9).
+steps: [ mix: 5, fry: mix + 10 ]

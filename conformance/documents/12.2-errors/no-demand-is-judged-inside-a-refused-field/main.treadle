@@ -1,0 +1,5 @@
+// A field its shape refuses is ⊥, and demands nothing: what its own shape requires inside it is not
+// said missing (SPEC §4.3, §12.2).
+#closed: {}
+#port:   { number: #int }
+x:       #closed & { k: #port & {} }

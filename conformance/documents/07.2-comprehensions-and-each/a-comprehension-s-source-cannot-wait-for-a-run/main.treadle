@@ -1,0 +1,4 @@
+// What a comprehension iterates, a range's bounds included, cannot wait for a run: a source that
+// reads an oracle answered at a run is ⊥ (`type-mismatch`) (SPEC §7.2).
+$site: { n: #int }
+x:     { for i in 1..$site.n { ("a${i}"): i } }

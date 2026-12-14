@@ -1,0 +1,4 @@
+// A meet a document writes is reported at the fragment that writes the meet, whichever fragment
+// wrote the value it refuses, the library's fragment included (SPEC §12.2).
+f(x): x * 1.0
+v: 2.5

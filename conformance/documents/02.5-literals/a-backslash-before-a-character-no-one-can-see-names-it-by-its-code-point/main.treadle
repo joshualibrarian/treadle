@@ -1,0 +1,5 @@
+// A `\` before a character no one can see, here U+202E, a right-to-left override, and U+200B, a
+// zero width space, is no escape, and the error writes that character by its code point
+// (`bad-escape`) (SPEC §2.5, §12.2).
+a: "x\‮y"
+b: "x\​y"

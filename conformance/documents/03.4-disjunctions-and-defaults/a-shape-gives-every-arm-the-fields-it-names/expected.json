@@ -1,0 +1,10 @@
+{
+  "value": {
+    "x": {
+      "kind": "circle",
+      "radius": 3,
+      "label": "c"
+    }
+  },
+  "errors": []
+}

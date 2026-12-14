@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "box.note"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "box.note"
+    },
+    {
+      "code": "unknown-name",
+      "path": "order"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "order.note"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "order.note"
+    }
+  ]
+}

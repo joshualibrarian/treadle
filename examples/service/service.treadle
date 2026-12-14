@@ -1,0 +1,32 @@
+@schema: { id: "example.service", version: 1 }
+
+~env: ["dev", "stage", "prod"]
+
+/// A share of the cluster's processors, in cores and thousandths of a core.
+~cpu: { millicore: 1, core: 1000millicore }
+
+/// What the cluster tells each service it runs. The host answers it, so the token is in no file.
+$cluster: { host: #string, port: #int & 1..65535, token: #string }
+
+/// A service the cluster runs, with its replicas in each environment.
+#service: {
+  name:     #string
+  image:    #string
+  port:     #int & 1..65535
+  replicas: { (~env): #int & 1..20 }
+  memory:   ~data & 64MiB..16GiB
+  cpu:      ~cpu & 50millicore..8core
+  health: {
+    path:     *"/healthz" | #string
+    interval: *10s | ~duration & 1s..5min
+    timeout:  *1s | ~duration & 100ms..interval
+  }
+  log: *"info" | "debug" | "warn" | "error"
+  url: "https://${$cluster.host}:${$cluster.port}/${name}"
+}
+
+/// A service that takes its work from a queue.
+#worker: #service & {
+  queue:       #string
+  concurrency: *4 | #int & 1..64
+}

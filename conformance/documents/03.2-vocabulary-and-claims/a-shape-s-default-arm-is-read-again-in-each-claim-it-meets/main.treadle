@@ -1,0 +1,5 @@
+// A shape is read again in each claim it meets, its arms too: `b` reads `c.d`, made by `c`'s own
+// reading of the default arm, so nothing holds itself (SPEC §3.2, §3.4, §3.5).
+#a: *{ n?: #int, d: n * 2 } | { z: 1 }
+b:  #a & { n: c.d }
+c:  #a & { n: 3 }

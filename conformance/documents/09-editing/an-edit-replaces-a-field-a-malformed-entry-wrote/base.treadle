@@ -1,0 +1,5 @@
+// An edit replaces a field a malformed entry wrote, as it replaces any ⊥: `scale` holds the edit's
+// `true`, and `label` the function the edit declares, which `named` calls (SPEC §9, §12.2).
+editor:   { display: { scale: on off, other: 1 } }
+pancakes: { serves: 4, label: "x" 5 }
+named:    pancakes.label("brunch")

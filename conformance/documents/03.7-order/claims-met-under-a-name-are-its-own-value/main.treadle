@@ -1,0 +1,6 @@
+// A value bound to a name is that name's own: two claims that each add a key the other lacks, met
+// with nothing that orders them, have no single order (`sequence-order`), and a shape that later
+// meets the name does not order them (SPEC §3.7).
+#steps: [ mix?: #int, fry?: #int, _: #int ]
+both:   [ fry: 2 ] & [ mix: 1 ]  // sequence-order
+t:      both & #steps            // ⊥, reported at `both`

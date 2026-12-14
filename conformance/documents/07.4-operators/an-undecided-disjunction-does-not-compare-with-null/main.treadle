@@ -1,0 +1,4 @@
+// A disjunction with no default has no value to compare, even with `null`, and even when an arm is
+// `null`: comparing it is ⊥ (`type-mismatch`) (SPEC §7.4, §3.4).
+x: (1 | 2) == null
+y: (null | 2) == null

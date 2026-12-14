@@ -1,0 +1,12 @@
+// An edit to `_` leaves the field without a value, so a shape's demand for it goes unanswered
+// (`missing-required`), reported at the edit with a note at the shape's field that demands it,
+// whether a claim wrote the field or only the shape did, and whether the edit is the field's or its
+// container's, which the shape beneath then demands of as of a claim, its default replaced too
+// (SPEC §9, §12.2).
+#tray:  { cups: #int }
+#pan:   { cups: *1 | 2 }
+bake:   { cups: 1 }
+fry:    #tray & {}
+boil:   #tray & { cups: 1 }
+stew:   #pan & {}
+rack:   #pan

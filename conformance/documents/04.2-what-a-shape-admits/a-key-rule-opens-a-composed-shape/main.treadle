@@ -1,0 +1,4 @@
+// A closed shape composed with `_: _` is open: the key rule admits every other field (SPEC §4.2).
+#info: { name: #string }
+#p:    #info & { _: _ }
+x:     #p & { name: "n", any: 1 }

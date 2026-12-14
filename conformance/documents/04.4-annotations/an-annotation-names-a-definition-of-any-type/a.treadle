@@ -1,0 +1,4 @@
+// A definition is described whatever its value: an enumeration's name is kept and met, so two
+// fragments that name it differently conflict, as two that name a struct do, and the name they
+// conflict on reflects as none (SPEC §4.4, §12.3).
+#colour: ("red" | "blue") & { @name: { full: "Colour" } }

@@ -1,0 +1,6 @@
+// A condition reads a disjunction's default: an `if`'s, a comprehension's guard and a ternary's
+// (SPEC §3.4).
+on:      *true | false
+entry:   { if on { z: 1 } }
+guarded: { for i in 1..2 if on { ("k${i}"): i } }
+chosen:  on ? "yes" : "no"

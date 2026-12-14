@@ -1,0 +1,4 @@
+// A formula and a struct another fragment writes for its field are one formula, met at the run,
+// where a number meets no struct (`conflict`) (SPEC §3.3, §10.4).
+$y:    #int
+count: $y + 1

@@ -1,0 +1,14 @@
+{
+  "value": {
+    "bake": {
+      "step": {
+        "oven": "hot",
+        "minutes": [
+          7
+        ]
+      }
+    },
+    "first": 7
+  },
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "value": {
+    "sauce": {
+      "heat": {
+        "note": "hot"
+      },
+      "spoons": 1
+    },
+    "taste": {
+      "note": "hot",
+      "k": 5
+    },
+    "dip": {
+      "heat": {
+        "level": 1
+      },
+      "spoons": 0
+    }
+  },
+  "errors": []
+}

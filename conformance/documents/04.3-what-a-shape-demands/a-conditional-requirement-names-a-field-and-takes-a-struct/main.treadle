@@ -1,0 +1,5 @@
+// A conditional requirement names the field whose presence arms it by an identifier, and takes a
+// struct of the fields it requires (SPEC §4.3, Appendix A.2).
+#a: { ?: { x: _ } }
+#b: { x?: #int, ?x: 1 }
+#c: { "a b"?: #int, ?"a b": { c?: 1 } }

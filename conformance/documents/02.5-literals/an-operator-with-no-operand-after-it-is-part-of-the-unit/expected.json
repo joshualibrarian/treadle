@@ -1,0 +1,25 @@
+{
+  "value": {
+    "a": {
+      "value": 45,
+      "unit": "%"
+    },
+    "b": {
+      "value": 80,
+      "unit": "%"
+    },
+    "c": {
+      "value": 40,
+      "unit": "%"
+    },
+    "d": {
+      "value": 50,
+      "unit": "%"
+    },
+    "e": {
+      "value": 40,
+      "unit": "%"
+    }
+  },
+  "errors": []
+}

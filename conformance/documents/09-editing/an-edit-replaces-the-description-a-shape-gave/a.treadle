@@ -1,0 +1,5 @@
+// What a shape says of a field is a claim's to edit, an annotation's value being a claim, so an
+// edit that replaces the struct replaces the name #d gave it, and its claim of `#label`, met with
+// `{}`, gives `g` its value, `{}`, with no name to meet (SPEC §3.2, §4.4, §9).
+#d: { g: #label & { @name: "x" } }
+x:  #d & {}

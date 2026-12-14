@@ -1,0 +1,3 @@
+// A definition written in two fragments is a definition in each: the second's literal closes as
+// the first's does, so a misspelt field is refused (SPEC §4.2, §2.7).
+#recipe: { title: #string }

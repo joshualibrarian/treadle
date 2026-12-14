@@ -1,0 +1,4 @@
+// A duration moves an instant when it is a whole number of milliseconds, however it is written:
+// `1h / 2` is the exact 1/2h, 1,800,000 ms (SPEC §8.3).
+x: instant`2026-01-01T00:00:00Z` + 1h / 2
+y: instant`2026-01-01T00:00:00Z` + 1h / 3

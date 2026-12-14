@@ -1,0 +1,7 @@
+// A shape's field that reads a name, and holds the definition it is written in met with more, is
+// read in the container a claim fills, and there alone, holding the definition as the shape has it
+// (SPEC §3.2, §3.5).
+#recipe:  { serves?: #int, half?: #recipe & { portions?: serves } }
+#batch:   { serves?: #int, parts?: [...#batch & { portions?: serves }] }
+pancakes: #recipe & { serves: 4, half: { serves: 2, portions: 2 } }
+crepes:   #batch & { serves: 6, parts: [{ serves: 3, parts: [], portions: 3 }] }

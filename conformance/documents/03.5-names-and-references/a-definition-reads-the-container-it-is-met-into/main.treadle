@@ -1,0 +1,4 @@
+// A definition's fields are read in the container it is met into, and in the definition itself a
+// field that reads what it leaves open has no value, and is no error (SPEC §3.5).
+#d: { k: #int, v: k * 2 }
+x:  #d & { k: 5 }

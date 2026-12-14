@@ -1,0 +1,8 @@
+// A chain split across fragments is one chain, in either order: no arm admits both `side` and
+// `colour`, so `logo` and `mark` are each ⊥ (`no-disjunct`), as the flat chain `flat` is
+// (SPEC §2.7, §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+logo:    (#circle | #square) & { side: 4 }
+mark:    { colour: "red" }
+flat:    (#circle | #square) & { side: 4 } & { colour: "red" }

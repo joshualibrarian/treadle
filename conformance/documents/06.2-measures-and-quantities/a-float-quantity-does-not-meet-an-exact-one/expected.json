@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a"
+    },
+    {
+      "code": "conflict",
+      "path": "b"
+    }
+  ]
+}

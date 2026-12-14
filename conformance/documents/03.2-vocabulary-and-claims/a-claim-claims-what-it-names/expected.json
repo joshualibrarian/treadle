@@ -1,0 +1,70 @@
+{
+  "value": {
+    "q": {
+      "x": 0,
+      "y": 0
+    },
+    "menu": [
+      {
+        "starter": {
+          "dish": "salad"
+        }
+      }
+    ],
+    "items": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "held": {
+      "bowl": {
+        "mix": {
+          "tool": "whisk",
+          "speed": 3
+        }
+      }
+    },
+    "named": {
+      "mix": {
+        "tool": "whisk",
+        "speed": 3
+      }
+    },
+    "given": {
+      "mix": {
+        "tool": "whisk",
+        "speed": 3
+      }
+    },
+    "curry": "medium",
+    "lunch": {
+      "starter": {
+        "dish": "salad",
+        "vegan": true
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "both"
+    },
+    {
+      "code": "undecided",
+      "path": "c"
+    },
+    {
+      "code": "missing-required",
+      "path": "menu[0].starter.vegan"
+    },
+    {
+      "code": "undecided",
+      "path": "z"
+    }
+  ]
+}

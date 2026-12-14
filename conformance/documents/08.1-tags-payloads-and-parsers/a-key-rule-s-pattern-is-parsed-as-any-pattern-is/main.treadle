@@ -1,0 +1,4 @@
+// A pattern is parsed as soon as its text is known, in a key rule as anywhere: a refused construct
+// is ⊥ (`pattern-refused`), and a malformed pattern ⊥ (`pattern-syntax`) (SPEC §8.1).
+#s: { pattern`(a*)*b`: #int }
+#t: { pattern`(`: #int }

@@ -1,0 +1,10 @@
+// A reserved name is an error (`reserved-name`) that makes its entry malformed: it binds nothing
+// and nothing in it is evaluated, and what reads only what it would have written says nothing more
+// (SPEC §2.3, §12.2).
+true:    1 / 0
+x:       { null: 1 / 0 }
+y:       x.a
+f(true): 1 / 0
+g:       f(2)
+n:       [for false in [1] { (""): 1 }]
+m:       n.a

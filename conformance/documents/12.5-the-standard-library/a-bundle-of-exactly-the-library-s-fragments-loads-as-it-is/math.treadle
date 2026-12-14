@@ -1,0 +1,19 @@
+// The standard library: math (SPEC Appendix B).
+
+/// The standard library's functions; `ln`, `log10`, `exp`, `exact`, `sum` and `fold` are built in (SPEC §5.4, §7.5).
+math: {
+  /// `x` without its sign, a number or a quantity.
+  abs(x): x < -x ? -x : x
+  /// The lesser of `a` and `b`.
+  min(a, b): a < b ? a : b
+  /// The greater of `a` and `b`.
+  max(a, b): a < b ? b : a
+  /// `x` held between `low` and `high`.
+  clamp(x, low, high): min(max(x, low), high)
+  /// The greatest whole number not above `x`; a float for a float.
+  floor(x): x % 1 == 0 ? x : (x < 0 ? x - (x % 1) - 1 : x - (x % 1))
+  /// The least whole number not below `x`; a float for a float.
+  ceil(x): -floor(-x)
+  /// `a / b` rounded down to a whole number.
+  floorDiv(a, b): floor(a / b)
+}

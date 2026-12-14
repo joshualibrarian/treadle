@@ -1,0 +1,5 @@
+// A range, a pattern and a disjunction of types a shape writes are constraints, and answer no
+// demand (SPEC §4.3).
+#d: { a: _, b: _, c: _ }
+#t: #d & { a: 0..9, b: pattern`[a-z]`, c: #int | #string }
+x:  #t & {}

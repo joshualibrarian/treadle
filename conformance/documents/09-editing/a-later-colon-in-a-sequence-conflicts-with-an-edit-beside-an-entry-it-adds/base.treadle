@@ -1,0 +1,4 @@
+// What comes after an edit in a sequence's entry meets the replacement, beside an entry its own
+// sequence adds: a later `:` that gives another value conflicts with it (SPEC §3.7, §9).
+#p: { x?: #int }
+s: [ b: #p & { x: 1 } ]

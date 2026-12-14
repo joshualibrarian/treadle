@@ -1,0 +1,4 @@
+// A field a shape computes that fails in a claim is named by the claim's path, and placed where the
+// shape writes it (SPEC §4.1, §12.2).
+#d: { k: #int, half: k / 2 & #int }
+c:  { d: #d & { k: 3 } }

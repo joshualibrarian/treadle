@@ -1,0 +1,27 @@
+{
+  "value": {
+    "x": 3
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "e"
+    }
+  ]
+}

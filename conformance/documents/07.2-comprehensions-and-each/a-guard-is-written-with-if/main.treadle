@@ -1,0 +1,2 @@
+// A comprehension's guard is written `if`, and any other word there is an error (`syntax`) (SPEC §7.2).
+x: { for v in [1] where true { a: v } }

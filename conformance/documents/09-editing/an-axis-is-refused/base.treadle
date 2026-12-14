@@ -1,0 +1,2 @@
+// An axis is never edited (SPEC §9).
+~tone: ["warm", "cool"]

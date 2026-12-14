@@ -1,0 +1,21 @@
+{
+  "constants": {
+    "site": {
+      "name": "Kitchen"
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "name": "Hall",
+          "port": 1
+        }
+      },
+      "value": {
+        "banner": "Welcome to Kitchen",
+        "port": 1
+      }
+    }
+  ]
+}

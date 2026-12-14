@@ -1,0 +1,15 @@
+// The recipe book, edited: the last fragment's `=` replaces the `cue` the book wrote, and every
+// step that reads it reads the replacement, while its `:` co-authors the batter's label (SPEC §9).
+id:  "pancakes"
+cue: "pan-hot"
+
+batter: #step & {
+  start: cue
+  makes: { cups: 2 }
+  label: { icon: "🥣" }
+}
+
+stack: #step & {
+  start: cue
+  makes: { count: 12 }
+}

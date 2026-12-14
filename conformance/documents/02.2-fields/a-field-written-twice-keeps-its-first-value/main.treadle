@@ -1,0 +1,5 @@
+// A field written twice in one struct is an error (`duplicate-name`) where it is written the second
+// time, and that entry binds nothing: the first `a` is kept, so `b` holds (SPEC §2.2).
+a: 1
+a: 2
+b: a & 1

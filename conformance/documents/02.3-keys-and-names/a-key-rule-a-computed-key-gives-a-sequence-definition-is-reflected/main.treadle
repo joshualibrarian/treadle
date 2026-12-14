@@ -1,0 +1,5 @@
+// A key rule a computed key gives is the definition's, in a sequence as in a struct, and reflection
+// gives it as a written rule (SPEC §2.3, §12.3).
+step:    pattern`step[0-9]`
+#method: [ (step): #int ]
+#recipe: { (step): #string }

@@ -1,0 +1,8 @@
+// A disjunction a definition's field composes with a shape is that composition wherever it is read,
+// an arm a claim tries included: the shape extends every arm, as anywhere, so the claim's field
+// meets the arms the composition leaves (SPEC §3.4).
+#heat:  { kind: "bake" } | { kind: "fry" }
+#plate: { kind: "serve" } | { kind: "cook", how: #heat & { note?: #string } }
+#step:  { kind: "mix" } | { kind: "rest", then: #step & { note?: #string } }
+dish:   #plate & { kind: "cook", how: { kind: "fry", note: "hot" } }
+plan:   #step & { kind: "rest", then: { kind: "rest", then: { kind: "mix", note: "fold" } } }

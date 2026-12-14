@@ -1,0 +1,3 @@
+// A sum reads its argument as a comprehension iterates it, so a sum of a range open at either end
+// is ⊥ (`type-mismatch`) (SPEC §7.2, §7.5).
+a: math.sum(1..)

@@ -1,0 +1,4 @@
+// A value of another kind than a range's bounds is ⊥ (`type-mismatch`), a quantity against instants
+// as a number is (SPEC §3.3, §5.3).
+#d: { t: instant`2026-01-01T00:00:00Z`..instant`2026-03-01T09:30:00Z` }
+c:  #d & { t: 90s }

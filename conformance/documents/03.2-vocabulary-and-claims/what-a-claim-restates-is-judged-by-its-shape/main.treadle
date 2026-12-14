@@ -1,0 +1,7 @@
+// A field the claim restates is the claim's met with the shape, which judges it where it is read:
+// `d` is ⊥ (`field-not-allowed`), left out of the export, and what reads it is ⊥ with no error of
+// its own (SPEC §3.2, §4.2).
+#s: { b: { c: 1 } }
+x:  #s & { b: {} }
+z:  x.b & { d: 2 }
+w:  z.d + 1

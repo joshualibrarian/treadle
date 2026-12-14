@@ -1,0 +1,4 @@
+// A run's answer for the device that is no struct holds no time, and fails `$device`: ⊥
+// (`type-mismatch`), reported at the contract, the standard library's `device` fragment (SPEC
+// §10.3, §10.5).
+x: $device.now

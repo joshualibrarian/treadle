@@ -1,0 +1,6 @@
+// A field named `true`, `false` or `null` is written quoted, and read as a member by its bare name
+// (SPEC §2.3).
+labels: { "true": "Yes", "false": "No", "null": "Unset" }
+yes:    labels.true
+no:     labels.false
+unset:  labels.null

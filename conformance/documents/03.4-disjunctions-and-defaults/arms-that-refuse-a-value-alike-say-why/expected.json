@@ -1,0 +1,53 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "a"
+    },
+    {
+      "code": "out-of-range",
+      "path": "b"
+    },
+    {
+      "code": "out-of-range",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e"
+    },
+    {
+      "code": "conflict",
+      "path": "f"
+    },
+    {
+      "code": "pattern-mismatch",
+      "path": "g"
+    },
+    {
+      "code": "out-of-range",
+      "path": "h"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "i"
+    },
+    {
+      "code": "conflict",
+      "path": "j"
+    },
+    {
+      "code": "conflict",
+      "path": "k"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "l"
+    }
+  ]
+}

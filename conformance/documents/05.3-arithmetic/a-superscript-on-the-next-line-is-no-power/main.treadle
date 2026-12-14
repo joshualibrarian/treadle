@@ -1,0 +1,5 @@
+// A power in superscript sits directly after its base: on the next line, inside parentheses, it is
+// an error (`syntax`), and no power (SPEC §5.3).
+x: 3
+a: (x
+  ²)

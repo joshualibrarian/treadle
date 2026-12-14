@@ -1,0 +1,4 @@
+// A key rule that names its own shape types what it admits at every depth: `intro.part.id` is
+// refused (SPEC §4.2).
+#section: { id?: #string, _: #section }
+p:        #section & { intro: { part: { id: 7 } } }

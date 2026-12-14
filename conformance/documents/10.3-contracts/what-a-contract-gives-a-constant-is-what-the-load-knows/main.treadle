@@ -1,0 +1,7 @@
+// A contract gives a constant what the load knows: `name` at load, while `max` and `start` read
+// `$fx.n`, so they wait, and a run answers them or the contract gives them there (SPEC §10.3).
+$fx:   { n: #int }
+$site: { max: 1..$fx.n, start: *$fx.n | #int, name: *"site" | #string }
+m:     $site.max
+s:     $site.start
+n:     $site.name

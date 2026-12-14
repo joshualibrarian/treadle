@@ -1,0 +1,6 @@
+// A claim selects the arm it satisfies as the arm reads in the container the two make: `#rect`
+// computes an area of 10 from this width, which 11 does not meet, so `#wide`, which leaves the area
+// to the claim, is the arm that survives (SPEC §3.4, §3.5).
+#rect: { width: #int, area: width * 2 }
+#wide: { width: #int, area?: #int }
+panel: (#rect | #wide) & { width: 5, area: 11 }

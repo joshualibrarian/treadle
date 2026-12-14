@@ -1,0 +1,5 @@
+// A demand a conditional requirement makes inside a field is reported, once, at the last fragment
+// in load order that writes the container it is missing from, not where the requirement is written:
+// `first`'s wrapping is written last in `z`, and `second`'s only in `a` (SPEC §4.3, §12.2).
+first:  #order & { gift: true, wrapping: {} }
+second: #order & { gift: true, wrapping: {} }

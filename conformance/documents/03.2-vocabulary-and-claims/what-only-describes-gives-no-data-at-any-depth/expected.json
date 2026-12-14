@@ -1,0 +1,19 @@
+{
+  "value": {
+    "e": {},
+    "d": {
+      "size": "m"
+    },
+    "v": {
+      "theme": "dark"
+    },
+    "s": {
+      "inner": {
+        "unit": "g"
+      }
+    },
+    "pe": {},
+    "call": 6
+  },
+  "errors": []
+}

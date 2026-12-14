@@ -1,0 +1,2 @@
+// A malformed list item is reported once, however much of it is malformed (SPEC §12.2).
+a: [1, (2 3), 4]

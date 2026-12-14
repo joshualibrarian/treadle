@@ -1,0 +1,6 @@
+// A function whose body reads an oracle makes each call of it a formula, evaluated at the run: a
+// whole number answered for an #int is exact, so the division is too (SPEC §7.1, §10.4).
+$order: { guests: #int }
+portion(n): ($order.guests * 3 + n) / 4
+first:  portion(1)
+gap:    portion(1) - portion(-3)

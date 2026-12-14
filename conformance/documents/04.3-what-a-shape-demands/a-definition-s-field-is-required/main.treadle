@@ -1,0 +1,6 @@
+// A definition's fields are required unless marked `?`, named or computed (SPEC §2.3, §4.3).
+k:  "b"
+#s: { a: #int }
+#t: { (k): #int, (k + "c")?: #int }
+x:  #s & {}
+y:  #t & {}

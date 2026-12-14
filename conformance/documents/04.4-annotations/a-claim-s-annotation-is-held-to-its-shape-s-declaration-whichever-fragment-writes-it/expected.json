@@ -1,0 +1,44 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "a.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "f.badge.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "f.badges.x.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "g.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "h.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "r.@title"
+    }
+  ]
+}

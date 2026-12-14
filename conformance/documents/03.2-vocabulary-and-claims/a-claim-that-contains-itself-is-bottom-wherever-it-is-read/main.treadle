@@ -1,0 +1,11 @@
+// A claim that contains itself is ⊥ on its whole ring: left out of the export, and read as ⊥ with
+// no error of its own, by a field read and by what iterates it alike, in a fragment loaded before
+// the ring's own and in one a facet stamps as in its own (SPEC §3.2, §6.3, §7.2, §12.2).
+x: { q: x, r: 1 }
+y: x.r + "s"
+keys:  [each key, value in x: key]
+count: math.sum([each key, value in x: 1])
+copy:  { for key, value in x { (key): value } }
+holds: { a: x, b: 2 }
+held:  [each key, value in holds: key]
+z: 2

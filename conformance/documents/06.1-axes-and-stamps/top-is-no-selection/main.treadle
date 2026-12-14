@@ -1,0 +1,4 @@
+// `_` is top, not a name: it yields no string, so an axis entry whose value it is neither declares
+// nor selects, and is an error (`bad-axis`), for a declared axis as for a new one (SPEC §6.1).
+~locale: _
+~mood:   _

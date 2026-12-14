@@ -1,0 +1,4 @@
+// A bounded quantifier compiles to copies of its body, so a count under `patternProgram` may
+// compile past it: `(abcdefgh){5000}` is ⊥ (`budget-pattern-program`) where it is written (SPEC
+// §8.2, §11).
+a: pattern`(abcdefgh){5000}`

@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#batch.serves"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#recipe.serves"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "finish"
+    }
+  ]
+}

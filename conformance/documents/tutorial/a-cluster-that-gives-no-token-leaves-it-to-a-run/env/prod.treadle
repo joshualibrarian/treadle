@@ -1,0 +1,2 @@
+// service/env/prod.treadle
+web: { replicas: 6 }

@@ -1,0 +1,4 @@
+// Sequence definitions in two fragments that each add an entry the other lacks have no single
+// order: the definition is ⊥ (`sequence-order`) at the later fragment, and a claim that meets it
+// says no order of its own is wrong (SPEC §3.7, §12.2).
+#steps: [ mix: 1 ]

@@ -1,0 +1,4 @@
+// A derived measure as a type refuses a quantity of another dimension: a distance is no speed, and
+// is ⊥ (`unit-mismatch`) (SPEC §6.2).
+#trip: { pace: ~speed }
+a:     #trip & { pace: 90km }

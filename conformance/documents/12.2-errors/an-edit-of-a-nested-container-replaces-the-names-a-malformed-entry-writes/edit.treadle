@@ -1,0 +1,3 @@
+// The edit replaces `x.s`, and with it the `y` base's malformed entry writes there (SPEC §9,
+// §12.2).
+x: { s = { w: y } }

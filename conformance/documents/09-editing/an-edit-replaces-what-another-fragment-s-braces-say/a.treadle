@@ -1,0 +1,3 @@
+// An annotation is edited as a field is: an edit in a later fragment replaces what an earlier
+// fragment's braces say of it, wherever the two meet (SPEC §9).
+#d: { g?: { @name: "x" } }

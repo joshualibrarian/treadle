@@ -1,0 +1,14 @@
+{
+  "constants": {
+    "shop": {
+      "pick": [
+        {
+          "with": [
+            3
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+// Across the fragments of a bundle, the first fragment to name a field fixes its place (SPEC §2.7,
+// §3.7).
+s: { b: 1 }

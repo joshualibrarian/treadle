@@ -1,0 +1,47 @@
+{
+  "value": {
+    "dinner": {
+      "starters": {
+        "soup": "leek",
+        "salad": "green"
+      }
+    },
+    "lunch": {
+      "starters": {
+        "soup": "leek",
+        "salad": "green"
+      }
+    },
+    "supper": {
+      "starters": {
+        "soup": "leek",
+        "salad": "green"
+      }
+    },
+    "tea": {
+      "starters": {
+        "soup": {
+          "leek": "yes"
+        }
+      }
+    },
+    "pancakes": {
+      "method": {
+        "mix": {
+          "note": "gently"
+        },
+        "fry": {
+          "note": "in a hot pan"
+        }
+      }
+    },
+    "waffles": {
+      "method": {
+        "mix": {
+          "note": "gently"
+        }
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,18 @@
+{
+  "value": {
+    "swap": {
+      "km": "mi",
+      "kg": "lb"
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "wrong.mm"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "wrong.parsec"
+    }
+  ]
+}

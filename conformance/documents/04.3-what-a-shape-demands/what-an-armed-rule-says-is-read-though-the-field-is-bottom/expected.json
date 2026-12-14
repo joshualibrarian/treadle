@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#order.wrapping"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#order.wrapping.lining"
+    }
+  ]
+}

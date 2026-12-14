@@ -1,0 +1,4 @@
+// A container a shape fixes crosses with what it fixes; what it only describes stays behind
+// (SPEC §12.1).
+#d: { c: { a: 1, s?: [ _: #int ], t?: { _: #int }, l?: [...#int] } }
+x:  #d & {}  // { c: { a: 1 } }

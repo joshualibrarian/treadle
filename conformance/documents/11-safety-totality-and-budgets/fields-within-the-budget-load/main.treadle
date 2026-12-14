@@ -1,0 +1,3 @@
+// `fields` bounds the fields a document creates: `a` and its 150 generated fields load under 151,
+// and the standard library's own fields are not the document's (SPEC §11).
+a: { for i in 0..149 { ("k${i}"): i } }

@@ -1,0 +1,3 @@
+// Each addition of a sum is `+`'s, so a quantity and a bare number do not add: the sum is
+// ⊥ (`unit-mismatch`) (SPEC §7.4, §7.5).
+x: math.sum([5min, 3])

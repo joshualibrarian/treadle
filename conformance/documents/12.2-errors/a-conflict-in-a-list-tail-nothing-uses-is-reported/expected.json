@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#recipe.steps[…].minutes"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#recipe.tags[…]"
+    }
+  ]
+}

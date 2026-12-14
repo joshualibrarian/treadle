@@ -1,0 +1,5 @@
+// A claim that names a shape holding data claims it, at any depth, and answers what it demands:
+// `menu[0].diet` takes `vegan`'s default and leaves `name` missing (`missing-required`), as
+// `#diet & {}` would (SPEC §3.2, §4.3).
+#diet: { name: #string, vegan: *false | #bool }
+menu:  [{ diet: #diet }]

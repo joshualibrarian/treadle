@@ -1,0 +1,4 @@
+// A field a later fragment adds to a claim is checked against the claim's shape, and refused at
+// that fragment (SPEC §4.2, §12.2).
+#t: { a: #int }
+x:  #t & { a: 1 }

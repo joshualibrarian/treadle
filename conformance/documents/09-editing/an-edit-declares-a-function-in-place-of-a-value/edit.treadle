@@ -1,0 +1,1 @@
+pancakes: { label(meal) = "Pancakes for ${meal}, ${serves} a batch" }

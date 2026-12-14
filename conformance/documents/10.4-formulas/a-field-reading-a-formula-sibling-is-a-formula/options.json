@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "meter": {
+          "now": 41
+        }
+      },
+      "value": {
+        "d": {
+          "live": 41,
+          "soon": 42,
+          "fixed": 5
+        },
+        "called": 2
+      }
+    }
+  ]
+}

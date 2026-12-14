@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#button.@label.full"
+    },
+    {
+      "code": "conflict",
+      "path": "#panel.@hint"
+    },
+    {
+      "code": "conflict",
+      "path": "heading.@label.full"
+    }
+  ]
+}

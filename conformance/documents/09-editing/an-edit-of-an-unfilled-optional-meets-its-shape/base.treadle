@@ -1,0 +1,2 @@
+#d:    { opacity?: #number & 0..1 }
+layer: #d & {}

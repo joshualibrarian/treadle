@@ -1,0 +1,3 @@
+// Equal arms are one arm, and exact numbers are equal only exactly: `2^53 + 1` and `2^53` stay two
+// arms (SPEC §3.4, §5.3).
+a: (9007199254740993 | 9007199254740992) & 9007199254740993

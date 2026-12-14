@@ -1,0 +1,3 @@
+// a's braces describe the struct `x` holds, and b's edit replaces that struct, so c's name meets
+// no other (SPEC §4.4, §9).
+x: { k: 1 } & { @name: "a" }

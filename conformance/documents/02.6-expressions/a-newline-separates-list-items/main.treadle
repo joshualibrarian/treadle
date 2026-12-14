@@ -1,0 +1,5 @@
+// Inside `[ ]` a newline separates items, as a comma does (SPEC §2.6).
+offsets: [
+  10
+  -5
+]

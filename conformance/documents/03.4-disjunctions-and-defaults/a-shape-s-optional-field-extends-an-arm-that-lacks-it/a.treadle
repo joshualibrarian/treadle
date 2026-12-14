@@ -1,0 +1,17 @@
+// A shape composed with a disjunction composes with each arm, which admits every field either
+// names, however the chain is grouped: `#rim`'s optional `size` extends `#lid` as it does `#tin`,
+// and the claim `{}` selects `#lid`, whose `colour` has a default, `#tin` dropping for the demands it
+// leaves unanswered, flat, through a reference and across fragments alike. `#flour`'s `amount`
+// composes with each arm of `#amount`, and `pantry` takes the data the one arm that answers every
+// demand gives it, `{ count: 1, unit: "cup" }`, the weight and volume arms dropping (SPEC §3.3, §3.4).
+#lid:    { colour: *"red" | "blue" }
+#tin:    { seal: _, colour: #int, size: #int }
+#rim:    { size?: 1 | 2 }
+flat:    (#tin | #lid) & #rim & {}
+held:    #rim & {}
+named:   (#tin | #lid) & held
+split:   #tin | #lid
+#amount: { weight: #int } | { count: #int, unit: #string } | { volume: #int }
+#item:   { name?: #string, amount?: #amount }
+#flour:  #item & { amount?: { count?: 1, unit?: "cup" } }
+pantry:  #flour & { name: "flour" }

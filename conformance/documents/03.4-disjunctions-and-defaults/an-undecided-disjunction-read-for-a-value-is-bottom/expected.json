@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "d"
+    },
+    {
+      "code": "undecided",
+      "path": "narrowed"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "next"
+    },
+    {
+      "code": "unknown-name",
+      "path": "read"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "sum"
+    }
+  ]
+}

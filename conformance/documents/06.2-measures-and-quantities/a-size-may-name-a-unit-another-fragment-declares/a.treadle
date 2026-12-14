@@ -1,0 +1,3 @@
+// A unit may be sized by any unit the bundle declares, in any fragment and in any order
+// (SPEC §6.2).
+~pace: { lps: 1lap/s }

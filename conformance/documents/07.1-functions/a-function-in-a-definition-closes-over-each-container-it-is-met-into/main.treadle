@@ -1,0 +1,7 @@
+// A function declared in a definition closes over each container the definition is met into
+// (SPEC §7.1).
+#d: { k: #int, f(x): x + k }
+p:  #d & { k: 2 }
+q:  #d & { k: 5 }
+a:  p.f(1)
+b:  q.f(1)

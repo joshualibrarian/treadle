@@ -1,0 +1,17 @@
+// What a claim says of a field is held to what the field's shapes declare of it: braces a shape
+// writes for the field, a definition the field's value is written against, and those a definition
+// composes, a type or any other constraint, however the claim reaches the field — written, met with
+// a shape, or handed on from a claim that met one (SPEC §4.4).
+#s:    { x?: { @unit?: #string } & #int }
+#len:  { @unit?: #string } & #int
+#len2: #len
+#r:    { @unit?: #string } & 1..10
+#r2:   #r
+#t:    { x?: #len }
+c:     #s & { x: { @unit: 3 } & 5 }
+d:     { x: { @unit: 3 } & #len & 5 }
+a:     #s & { x: 5 }
+b:     a & { x: { @unit: 3 } & 5 }
+t:     #t & { x: { @unit: 3 } & 5 }
+e:     { x: { @unit: 3 } & #len2 & 5 }
+r:     { x: { @unit: 3 } & #r2 & 5 }

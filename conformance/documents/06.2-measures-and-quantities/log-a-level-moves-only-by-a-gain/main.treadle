@@ -1,0 +1,4 @@
+// A level moves only by a gain: adding a quantity of its own measure, or of another dimension, is ⊥
+// (`unit-mismatch`) (SPEC §6.2).
+a: 30dBm + 1mW
+b: 30dBm + 1s

@@ -1,0 +1,15 @@
+{
+  "value": {
+    "a": {
+      "value": 90,
+      "unit": "°"
+    },
+    "b": true,
+    "c": {
+      "value": 100,
+      "unit": "°C"
+    },
+    "x°": 1
+  },
+  "errors": []
+}

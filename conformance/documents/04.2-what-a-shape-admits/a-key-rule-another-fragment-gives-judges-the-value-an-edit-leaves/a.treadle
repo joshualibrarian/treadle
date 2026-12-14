@@ -1,0 +1,8 @@
+// A key rule judges the value the claim holds in the field after its edit, across fragments as in
+// one, whichever fragment's definition carries the rule: `colour = "red"` replaces the `90s` a
+// shape gives, and the rule the other fragment's definition carries admits "red", not what it
+// replaced (SPEC §4.2, §9).
+#lid: { _: "red" }
+lid:  #lid & {}
+#box: { colour: 90s }
+box:  #box & {}

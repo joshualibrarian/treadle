@@ -1,0 +1,7 @@
+// A document reads only what a contract names, of a function's answer too: its body names `qty` and
+// not `brand`, so reading `brand` is ⊥ at load (`unknown-name`), whether the host answered at load
+// or waits for a run (SPEC §10.3).
+$pantry: { item(name): { qty: #int } }
+$stall:  { item(name): { qty: #int } }
+flour:   $pantry.item("flour").brand
+eggs:    $stall.item("eggs").brand

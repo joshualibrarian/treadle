@@ -1,0 +1,4 @@
+// A reference `#a` reads the definition `#a`, never a field written `"#a"`: with no such definition,
+// it reads nothing (SPEC §2.3).
+"#a": { b: 1 }
+z:    { b: 1 } & #a

@@ -1,0 +1,1 @@
+card: { @schema: { id: "example.card", version: 1 }, text: "hi" }

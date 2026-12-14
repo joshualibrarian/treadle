@@ -1,0 +1,6 @@
+// A field a definition leaves ⊥, read through a claim that meets it, is ⊥ with no error of its own
+// (SPEC §3.5, §12.2).
+#tray: { size: { width: 1 & 2 } }
+oven:  #tray & {}
+width: oven.size.width
+also:  (#tray & {}).size.width

@@ -1,0 +1,3 @@
+// A key is normalized to NFC, so "café" written precomposed and decomposed is one field
+// (SPEC §2.1).
+"café": 1

@@ -1,0 +1,5 @@
+// A comprehension whose variable is an error generates nothing, so its source is not iterated
+// (SPEC §2.3, §7.2).
+n: [for true in 0..5 { (""): true }]
+m: [for k, k in "" {}]
+g: { for true in 1..100000000 { ("v${true}"): true } }

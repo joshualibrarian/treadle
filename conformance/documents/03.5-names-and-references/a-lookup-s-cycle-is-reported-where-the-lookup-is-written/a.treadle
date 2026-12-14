@@ -1,0 +1,3 @@
+// Looking up `p` decides the `if` that could give it, whose condition is that lookup: the lookup is
+// ⊥ (`reference-cycle`), reported in the fragment that writes it (SPEC §3.5, §12.2).
+x: { p: 1 }

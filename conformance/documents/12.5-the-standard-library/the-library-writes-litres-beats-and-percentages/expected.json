@@ -1,0 +1,23 @@
+{
+  "value": {
+    "a": {
+      "value": 1,
+      "unit": "L"
+    },
+    "b": {
+      "value": 2,
+      "unit": "hL"
+    },
+    "c": true,
+    "d": {
+      "value": 75,
+      "unit": "pct"
+    }
+  },
+  "errors": [
+    {
+      "code": "unit-mismatch",
+      "path": "e"
+    }
+  ]
+}

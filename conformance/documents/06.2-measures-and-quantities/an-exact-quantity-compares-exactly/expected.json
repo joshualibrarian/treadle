@@ -1,0 +1,11 @@
+{
+  "value": {
+    "a": true,
+    "b": false,
+    "c": {
+      "value": 18,
+      "unit": "min"
+    }
+  },
+  "errors": []
+}

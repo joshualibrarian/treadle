@@ -1,0 +1,4 @@
+// Lists meet by position, so a claim's list is not extended by a later fragment's longer one,
+// whatever tail a shape gives it (SPEC §2.4, §3.3).
+#p: { steps: [...#int] }
+x:  #p & { steps: [1] }

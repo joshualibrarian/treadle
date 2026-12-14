@@ -1,0 +1,4 @@
+// An arm of a disjunction is a value, never an edit: `{ a = 2 }` meets `{ a: 1 }` as `{ a: 2 }`
+// does, and drops, so the other arm is taken, its fields after those `{ a: 1 }` names (SPEC §3.4,
+// §3.7, §9).
+x: { a: 1 } & ({ a = 2 } | { b: 1 })

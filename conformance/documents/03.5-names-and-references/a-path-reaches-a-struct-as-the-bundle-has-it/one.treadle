@@ -1,0 +1,2 @@
+// A path reaches the struct as the bundle has it, not as this fragment wrote it (SPEC §3.5).
+p: { b: p.a + 1 }

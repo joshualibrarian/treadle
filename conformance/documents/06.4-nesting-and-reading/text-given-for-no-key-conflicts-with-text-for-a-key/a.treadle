@@ -1,0 +1,3 @@
+// Text given for no key of a facet is every key's text, so it conflicts with text a locale
+// fragment gives for one key (SPEC §6.4).
+greeting: "Hello"

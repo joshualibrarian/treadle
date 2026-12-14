@@ -1,0 +1,28 @@
+{
+  "value": {
+    "logo": {
+      "side": 4
+    },
+    "circle": {
+      "radius": 2,
+      "label": "c"
+    },
+    "square": {
+      "side": 2,
+      "label": "s"
+    },
+    "sized": {
+      "side": 2,
+      "radius": 3
+    },
+    "round": {
+      "radius": 3
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "far"
+    }
+  ]
+}

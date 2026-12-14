@@ -1,0 +1,21 @@
+{
+  "value": {
+    "z": {
+      "label": "c",
+      "colour": "red"
+    },
+    "x": {
+      "label": "a"
+    },
+    "y": {
+      "face": {
+        "label": "b"
+      }
+    },
+    "w": {
+      "value": 90,
+      "unit": "s"
+    }
+  },
+  "errors": []
+}

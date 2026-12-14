@@ -1,0 +1,10 @@
+// A claim's field takes the data its shapes give, and the definitions it names are among its
+// shapes: an arm the default marks that leaves a demand unanswered drops before the default decides,
+// so `bake.step` and a read of it take the arm that answers (SPEC §3.2, §3.4).
+#time:   { oven?: #string, minutes?: (#int | [...#int]) }
+#step:   (#time & { rest?: #int } | { after: #time, turns?: #int })
+#recipe: { step?: #step }
+#quick:  { oven: "hot", minutes: [7] }
+#slow:   { oven: "low", minutes: [19] }
+bake:    #recipe & { step: (*#quick | #slow) }
+first:   bake.step.minutes[0]

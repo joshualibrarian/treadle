@@ -1,0 +1,5 @@
+// Braces holding only annotations declare no field, and so demand none: `garnish` is ⊥
+// (`unknown-name`) where `#dish` writes it, and the claim that meets the shape is missing nothing
+// (SPEC §4.4).
+#dish: { garnish: { @note: "on top" } }
+soup:  #dish & {}

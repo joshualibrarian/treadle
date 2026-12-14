@@ -1,0 +1,9 @@
+// Every #int is a #rational, and a #float is neither; #number admits all three (SPEC §5.1).
+a: 5 & #int         // holds
+b: 5 & #rational    // holds
+c: 1/3 & #rational  // holds
+d: 0.5 & #float     // holds
+e: 1/3 & #number    // holds
+f: 1/3 & #int       // type-mismatch
+g: 5 & #float       // type-mismatch
+h: 0.5 & #rational  // type-mismatch

@@ -1,0 +1,23 @@
+// An edit over a field whose shapes share no value, or whose shape's own value is ⊥, is ⊥, and says
+// nothing of its own: the shapes' own error is said once, where they meet, as without the edit —
+// between two definitions met in one chain, inside one definition, through a name nothing declares,
+// and between two fragments' declarations of one — at a fragment's root as one level down, and a ⊥
+// field demands nothing, replaced whole or by `= _` (SPEC §9, §12.2).
+#count: { serves: #int }
+#tag:   { serves: #string }
+#cup:   { size: #string & #int }
+#pan:   { k: #absent }
+#tin:   { lid: { seal?: "wax" } }
+#box:   { seal: nope }
+cake:   #count & #tag & { serves= 4 }
+mug:    #cup & { size= 5 }
+pot:    #pan & { k= 4 }
+jar:    #tin & { lid= "cork" }
+crate:  #box
+bin:    #box & { seal = _ }
+#loop:  #ring
+#ring:  #loop
+#none:  1 & 2
+stove:  #absent
+kettle: #ring
+grill:  #none

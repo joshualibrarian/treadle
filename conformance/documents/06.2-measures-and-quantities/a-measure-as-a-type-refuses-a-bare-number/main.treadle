@@ -1,0 +1,4 @@
+// A bare number is dimensionless: against a measure as a type, it is ⊥ (`unit-mismatch`)
+// (SPEC §6.2).
+#step: { time: ~duration }
+mix:   #step & { time: 5 }

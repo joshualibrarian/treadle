@@ -1,0 +1,3 @@
+// A field that reads the claim it is a field of, while that claim is built, makes the claim hold
+// itself: one cycle, said at the field that holds it, `y.gift` (SPEC §3.2, §3.5, §12.2).
+y: { v: 1, gift: y & { q: v } }

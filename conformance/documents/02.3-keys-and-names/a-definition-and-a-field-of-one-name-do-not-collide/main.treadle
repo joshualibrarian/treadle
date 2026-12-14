@@ -1,0 +1,3 @@
+// A definition and a field of one name live in different namespaces, and never collide (SPEC §2.3).
+#author: { name: #string }
+author:  #author & { name: "Ada" }

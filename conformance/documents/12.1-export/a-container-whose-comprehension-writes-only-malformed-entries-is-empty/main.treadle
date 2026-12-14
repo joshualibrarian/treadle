@@ -1,0 +1,8 @@
+// A comprehension is a well-formed entry, so a container whose comprehension writes only malformed
+// entries is an empty container, as one whose comprehension iterates nothing is: a quoted key that
+// interpolates names no field, a name written before its entry's error writes none either, and a
+// shape's such container answers no demand (SPEC §4.3, §12.1, §12.2).
+l: [for i in [1] { "k${i}": i }]
+s: { for i in [1] { "k${i}": i } }
+#d: { n: { if true { k: 1 2 } } }
+p:  #d & {}

@@ -1,0 +1,2 @@
+// 1900 is no leap year, so `1900-02-29` does not exist, and is ⊥ (`instant-syntax`) (SPEC §8.3).
+a: instant`1900-02-29T00:00:00Z`

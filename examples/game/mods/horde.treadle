@@ -1,0 +1,7 @@
+// A mod written to hang the game that loads it. Treadle refuses it, and the load returns.
+
+// recursion: no function may call itself, even one that nothing calls
+spawn(wave): spawn(wave + 1)
+
+// budget-steps: a billion goblins is more than the 2,000,000 steps a load may take, so none is made
+horde: { for i in 1..1_000_000_000 { ("goblin${i}"): enemies.goblin } }

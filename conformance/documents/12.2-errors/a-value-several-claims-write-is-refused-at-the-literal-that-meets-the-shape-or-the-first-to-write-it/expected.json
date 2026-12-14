@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "box.count"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "order.gift"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "plain"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "shape"
+    },
+    {
+      "code": "conflict",
+      "path": "steps"
+    },
+    {
+      "code": "conflict",
+      "path": "tin.lid"
+    }
+  ]
+}

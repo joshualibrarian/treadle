@@ -1,0 +1,15 @@
+// A list whose tail is ⊥ is ⊥ as its tail is, and reports nothing more where another value meets
+// it, another list, a scalar or a struct too: the tail's own error is the one said, at the tail —
+// in one chain and across fragments, where the tail holds the list itself, and in an arm — and
+// what meets it is ⊥; a definition it is reflects as unknown (SPEC §3.2, §3.4, §12.2, §12.3).
+#mixed: ([...#int] & [...#string]) & [mix: 1]
+#split: [...#int] & [...#string]
+#ring:  [...#ring] & [...#int]
+#two:   ([...#int] & [...#string]) & [1, 2]
+#lone:  [...#int] & [...#string]
+#arm:   (([...#int] & [...#string]) | 5) & 5
+x:      #lone & []
+y:      #arm
+#shelf: { c: [...#Nope] }
+z:      #shelf & { c: 4 }
+w:      #shelf & { c: { a: 4 } }

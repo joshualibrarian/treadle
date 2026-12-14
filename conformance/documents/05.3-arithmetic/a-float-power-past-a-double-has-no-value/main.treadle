@@ -1,0 +1,3 @@
+// A float power too large for a double is ⊥ (`out-of-range`), as any float result past a double is
+// (SPEC §5.3).
+a: 2.0^1024

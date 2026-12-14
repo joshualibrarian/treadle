@@ -1,0 +1,6 @@
+// A range a definition writes, whose bound a run makes cross the other, admits nothing, and is ⊥
+// (`out-of-range`) as the definition wrote it, said at the definition's field alone; a value a range
+// that holds refuses is the claim's (SPEC §5.3, §10.4, §12.2).
+$site: { n: #int }
+#p:    { n: 0..$site.n }
+c:     #p & { n: 9 }

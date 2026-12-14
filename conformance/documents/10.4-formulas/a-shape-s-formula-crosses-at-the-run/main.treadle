@@ -1,0 +1,5 @@
+// A value a shape fixes and no claim restates crosses as the claim's own, a formula included: at
+// the run it is the answer (SPEC §10.4, §12.1).
+$site: { n: #int }
+#d:    { v: $site.n }
+x:     #d & {}

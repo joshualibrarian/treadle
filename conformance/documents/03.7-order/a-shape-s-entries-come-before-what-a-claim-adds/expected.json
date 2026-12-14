@@ -1,0 +1,33 @@
+{
+  "value": {
+    "t": {
+      "mix": 1,
+      "fry": 3
+    },
+    "u": {
+      "host": "localhost",
+      "theme": "dark"
+    },
+    "v": {
+      "mix": 5,
+      "rest": 10,
+      "fry": 3,
+      "serve": 1
+    },
+    "w": {
+      "mix": 1,
+      "fry": 3
+    },
+    "x": {
+      "rest": 3,
+      "mix": 1,
+      "fry": 2
+    },
+    "y": {
+      "rest": 3,
+      "mix": 1,
+      "fry": 2
+    }
+  },
+  "errors": []
+}

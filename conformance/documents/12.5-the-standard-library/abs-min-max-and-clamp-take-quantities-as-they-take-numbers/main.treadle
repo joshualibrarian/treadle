@@ -1,0 +1,9 @@
+// `math.abs`, `math.min`, `math.max` and `math.clamp` take quantities as they take numbers, and keep
+// what they are given, its exactness and its unit (SPEC §12.5, Appendix B).
+a: math.abs(-3)
+b: math.abs(-1/2)
+c: math.abs(-3m)
+d: math.min(3m, 250cm)
+e: math.max(1/2, 0.25)
+f: math.clamp(15, 0, 10)
+g: math.clamp(90s, 1min, 2min)

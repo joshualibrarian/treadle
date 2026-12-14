@@ -1,0 +1,6 @@
+// A claim is checked against every shape it meets, together: a key one closed sequence shape does
+// not name, another's key rule admits, wherever the shapes are in the chain (SPEC §3.3, §4.2).
+#named: [ mix?: #int, fry?: #int ]
+#any:   [ _: #int ]
+a:      #named & [ mix: 1, rest: 2 ] & #any  // [ mix: 1, rest: 2 ]
+b:      [ mix: 1, rest: 2 ] & #named & #any  // [ mix: 1, rest: 2 ]

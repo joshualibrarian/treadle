@@ -1,0 +1,3 @@
+// What a comprehension or an `if` gives a claim is the claim's, said at its own literal where a shape
+// another fragment writes refuses it, as a field written there is (SPEC §12.2).
+y: #S & { if true { n: 1 } }

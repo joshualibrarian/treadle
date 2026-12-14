@@ -1,0 +1,6 @@
+// The directory selects `~size`'s key `icon`, so `label: "💾"` reads as `label: { icon: "💾" }`, beside the `full` and `abbrev` the locale files write; written in no locale, each icon serves every language.
+toolbar: [
+  save:    { label: "💾" }
+  share:   { label: "📤" }
+  discard: { label: "🗑" }
+]

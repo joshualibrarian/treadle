@@ -1,0 +1,15 @@
+{
+  "value": {
+    "own": 1
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// A shape may describe itself through its arms, and comparing arms to merge them reads nothing that
+// is being built: arms written alike that name their own definition are one arm, and arms that name
+// it beside a difference, inside an arm of their own, or as a list's tail are compared without a
+// cycle — and met, each describes itself at every depth (SPEC §3.2, §3.4).
+#step:  { note?: #string, then?: #step } | { note?: #string, then?: #step }
+#shape: { next?: #shape | null, kind: "circle" } | { next?: #shape | null, kind: "square" }
+#chain: { next?: #chain | null } | { next?: #chain | null }
+#menu:  { course?: #dish } | { course?: #dish }
+#dish:  { menu?: #menu } | { menu?: #menu }
+#tree:  #int | [...#tree] | [...#tree]
+#side:  { sides?: [#string, ...#side] } | { sides?: [#string, ...#side] }
+plan:   #step & { note: "mix", then: { note: "fry" } }
+logo:   #shape & { kind: "circle", next: { kind: "square", next: null } }
+links:  #chain & { next: { next: null } }
+dinner: #menu & { course: { menu: {} } }
+stack:  #tree & [1, [2, [3]]]
+meal:   #side & { sides: ["rice", { sides: ["peas", {}] }] }

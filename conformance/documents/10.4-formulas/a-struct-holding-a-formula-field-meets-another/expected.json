@@ -1,0 +1,12 @@
+{
+  "value": {
+    "node": {
+      "tag": "x"
+    },
+    "both": {
+      "tag": "x",
+      "extra": 1
+    }
+  },
+  "errors": []
+}

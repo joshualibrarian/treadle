@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "oven": {
+          "ready": [
+            {
+              "with": [
+                {
+                  "dish": "bread",
+                  "trays": 2
+                },
+                1767225600000
+              ],
+              "answer": 1767227400000
+            },
+            {
+              "with": [
+                {
+                  "dish": "stew",
+                  "trays": 1
+                },
+                1767225600000
+              ],
+              "answer": null
+            }
+          ]
+        }
+      },
+      "value": {
+        "bread": 1767227400000,
+        "stew": null
+      }
+    }
+  ]
+}

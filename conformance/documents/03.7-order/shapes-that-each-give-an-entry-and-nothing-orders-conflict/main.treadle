@@ -1,0 +1,8 @@
+// Two shapes that each give an entry, which no shape and no claim of the chain orders, have no
+// single order, and are ⊥ (`sequence-order`) (SPEC §3.7).
+#mixed:  [ mix: 1, _: #int ]
+#fried:  [ fry: 2, _: #int ]
+#rested: [ rest: 3, _: #int ]
+#served: [ serve: 4, _: #int ]
+t:       #mixed & #fried                 // sequence-order
+u:       #rested & #served & [ mix: 1 ]  // sequence-order

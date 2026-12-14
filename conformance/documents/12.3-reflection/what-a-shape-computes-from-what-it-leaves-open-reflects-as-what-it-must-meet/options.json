@@ -1,0 +1,9 @@
+{
+  "reflect": {
+    "definitions": [
+      "#shape",
+      "#sized",
+      "#twice"
+    ]
+  }
+}

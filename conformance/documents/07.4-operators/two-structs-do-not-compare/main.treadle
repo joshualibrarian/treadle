@@ -1,0 +1,3 @@
+// Two structs do not compare, even alike: `{ p: 1 } == { p: 1 }` is ⊥ (`type-mismatch`)
+// (SPEC §7.4).
+a: { p: 1 } == { p: 1 }

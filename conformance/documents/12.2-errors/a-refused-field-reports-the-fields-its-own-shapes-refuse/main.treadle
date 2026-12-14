@@ -1,0 +1,5 @@
+// A field a closed shape refuses is read as any operand is: what its own shapes refuse is said too
+// (SPEC §12.2).
+#empty: {}
+#lid:   { colour?: "red" }
+pan:    #empty & { lid: #lid & { size: 2 } }

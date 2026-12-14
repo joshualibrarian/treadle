@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "$site.m"
+    },
+    {
+      "code": "unknown-name",
+      "path": "b"
+    }
+  ]
+}

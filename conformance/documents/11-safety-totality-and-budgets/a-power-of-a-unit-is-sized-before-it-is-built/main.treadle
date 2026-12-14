@@ -1,0 +1,4 @@
+// A unit raised to a power has its size to that power, and a comparison in the base units sizes it
+// against `numberBits` before building it: 3^2500 to the 4,000th is far past it (SPEC §5.3, §11).
+~big: { uu: 1, vv: 3^2500 }
+x:    (1vv)^4000 == (1uu)^4000

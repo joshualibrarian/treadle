@@ -1,0 +1,6 @@
+// A struct, a sequence or a list a claim writes answers its field's demand, even empty, and
+// whatever its fields or items hold (SPEC §4.3).
+#oven:  { settings: { fan?: #bool }, racks: [ _: #int ] }
+baking: #oven & { settings: {}, racks: [] }
+#tray:  { items: _, notes: _ }
+laid:   #tray & { items: [1, #int], notes: { a: 1, b: #int } }

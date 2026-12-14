@@ -1,0 +1,12 @@
+// A definition, a function or a conditional requirement is not an entry of a sequence, and is an
+// error (`syntax`) there. A function is a malformed entry of its name, so it writes that field ⊥:
+// a read of it says nothing more, an iteration gives its key, no closed shape refuses it and no
+// order is fixed by it (SPEC §2.2, §2.4, §12.2).
+s:      [ a: 1, #d: 2 ]
+t:      [ a: 1, f(x): x ]
+#u:     [ gift?: #bool, note?: #string, ?gift: { note: #string } ]
+read:   t.f(3)
+keys:   [each k, v in t: k]
+#v:     [ k: #int, g(x): x ]
+closed: #v & [ k: 1, g: 2 ]
+met:    t & [ f: 3 ]

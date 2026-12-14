@@ -1,0 +1,3 @@
+// An edit whose replacement is ⊥ makes the field ⊥ and hides what it replaced: the struct `c`
+// writes meets no list, and only the edit's own error is said (`unknown-name`) (SPEC §9, §12.2).
+site: [13]

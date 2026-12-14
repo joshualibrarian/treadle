@@ -1,0 +1,42 @@
+{
+  "value": {
+    "claimed": {
+      "steps": [
+        {
+          "minutes": 1,
+          "note": "mix",
+          "seconds": 60
+        }
+      ],
+      "first": {
+        "minutes": 2,
+        "note": "fry",
+        "seconds": 120
+      }
+    },
+    "shaped": {
+      "steps": [
+        {
+          "minutes": 1,
+          "note": "mix",
+          "seconds": 60
+        }
+      ],
+      "first": {
+        "minutes": 2,
+        "note": "fry",
+        "seconds": 120
+      }
+    },
+    "split": {
+      "steps": [
+        {
+          "minutes": 3,
+          "note": "rest",
+          "seconds": 180
+        }
+      ]
+    }
+  },
+  "errors": []
+}

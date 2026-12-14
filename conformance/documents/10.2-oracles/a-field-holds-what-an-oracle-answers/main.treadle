@@ -1,0 +1,4 @@
+// What an oracle answers is part of the document's value, and of its export, where a field holds it
+// (SPEC §10.2).
+version: $version
+next:    version + 1

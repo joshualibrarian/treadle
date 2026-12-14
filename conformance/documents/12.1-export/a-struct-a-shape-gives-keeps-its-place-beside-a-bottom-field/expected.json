@@ -1,0 +1,25 @@
+{
+  "value": {
+    "z": {
+      "b": {}
+    },
+    "x": {
+      "next": {}
+    },
+    "y": {
+      "next": {
+        "b": 1
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#rack.b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#tray.b.b"
+    }
+  ]
+}

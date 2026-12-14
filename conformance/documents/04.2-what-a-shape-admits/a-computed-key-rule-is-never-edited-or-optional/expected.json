@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#d"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#e"
+    }
+  ]
+}

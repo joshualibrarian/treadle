@@ -1,0 +1,10 @@
+// The replacement's own shapes give it what they give anywhere, though a shape beneath the edit
+// holds the same key rule: `#kit` gives `bookcase` #shelf before the edit, and the edit's own
+// #shelf gives `frame` #assembly's rule, its default `*#assembly` among it, so `frame` is an
+// assembly (SPEC §3.4, §9).
+#assembly: { pattern`[a-z]+`: #piece }
+#part:     { pattern`[a-z]+`: { name?: _ } }
+#piece:    *#assembly | #part
+#shelf:    #assembly & { frame: { legs: {} } }
+#kit:      { _: #shelf }
+kit:       #kit & {}

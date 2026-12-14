@@ -1,0 +1,3 @@
+// A bundle another uses, read alone: its `@schema` is its own (SPEC §2.8, §12.4).
+@schema: { id: "c.d", version: 1 }
+serves: 4

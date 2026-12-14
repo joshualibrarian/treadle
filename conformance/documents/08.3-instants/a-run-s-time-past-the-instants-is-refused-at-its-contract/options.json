@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "device": {
+          "now": 8640000000000001
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$device.now"
+        }
+      ]
+    }
+  ]
+}

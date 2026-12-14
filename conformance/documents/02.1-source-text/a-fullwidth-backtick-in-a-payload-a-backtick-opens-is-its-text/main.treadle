@@ -1,0 +1,3 @@
+// Inside a payload a backtick opens, a fullwidth backtick is the payload's own text: no lookalike
+// applies there, and the payload closes at the backtick (SPEC §2.1, §8.2).
+mark: "a｀b" & pattern`a｀b`

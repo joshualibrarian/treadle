@@ -1,0 +1,3 @@
+// An annotation is edited as a field is, even in a definition (SPEC §9).
+#r: { @name: { full: "Recipe" }, a: #int }
+x:  #r & { a: 1 }

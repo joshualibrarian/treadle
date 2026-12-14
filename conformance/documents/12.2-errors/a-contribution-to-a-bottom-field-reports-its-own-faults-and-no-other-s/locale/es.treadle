@@ -1,0 +1,2 @@
+keyed: x["k"] / 2
+shelf: { #pan: { cups: rows, rows: cups } }

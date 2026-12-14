@@ -1,0 +1,7 @@
+// The shapes a claim meets declare its annotations together, as one chain of `&` composes them,
+// whichever fragment names each shape (SPEC §3.3, §4.4).
+#titled:  { @title?: #string, size?: _ }
+#counted: { @title?: #int, size?: _ }
+a: #titled & { size: 1 } & #counted
+b: #titled & { size: 1 }
+c: { size: 1 }

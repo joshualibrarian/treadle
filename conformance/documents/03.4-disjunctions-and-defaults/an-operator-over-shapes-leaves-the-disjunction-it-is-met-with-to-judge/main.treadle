@@ -1,0 +1,10 @@
+// Inside a shape, an operator over a constraint or an undecided disjunction has no value and is no
+// error, so the disjunction it is met with still judges every claim (SPEC §3.4, §3.5).
+#circle: { radius: #int }
+#square: { side: #int }
+#rect:   { width: #int }
+#shape:  !(#circle | #square) & (#circle | #rect)
+#sized:  #int * 2 & (#circle | #rect)
+b:       #shape & { side: 2 }
+c:       #sized & { side: 2 }
+d:       #shape & { radius: 1 }

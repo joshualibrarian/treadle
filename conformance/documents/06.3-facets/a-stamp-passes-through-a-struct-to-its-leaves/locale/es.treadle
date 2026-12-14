@@ -1,0 +1,3 @@
+// A struct is structure: the stamp passes through it to its fields, and only a leaf becomes
+// `{ key: value }` (SPEC §6.3).
+label: { full: "Plancha" }

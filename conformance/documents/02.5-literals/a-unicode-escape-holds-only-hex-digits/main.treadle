@@ -1,0 +1,10 @@
+// `\u{…}` holds one to six hex digits naming a code point up to 10FFFF, and `\uXXXX` exactly four:
+// anything else is an error (`bad-escape`) (SPEC §2.5).
+a: "\u{+41}"
+b: "\u{}"
+c: "\u{1234567}"
+d: "\u{110000}"
+e: "\u+041"
+f: "\u12"
+g: "\u{０}"
+h: "\u{-1}"

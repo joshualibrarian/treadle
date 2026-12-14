@@ -1,0 +1,9 @@
+// A conflict between what two shapes give is the meet's that brings them together, reported where
+// that meet is written, whichever fragment wrote the shapes: two meets of the same two shapes
+// report one each, and each field is its own place (SPEC §12.2).
+#thin:     { crust: "thin", serves: #int }
+#thick:    { crust: "thick", serves: #string }
+#measured: { flour: #int, sugar: #int }
+#guessed:  { flour: "a cup", sugar: "a cup" }
+pizza:     #thin & #thick  // conflict at crust, type-mismatch at serves
+calzone:   #thin & #thick  // the same two, at another meet

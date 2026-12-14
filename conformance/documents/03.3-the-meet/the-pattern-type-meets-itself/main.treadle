@@ -1,0 +1,5 @@
+// A type met with itself is itself, `#pattern` too: two shapes that each type a field `#pattern`
+// compose, and a pattern given for it is data (SPEC §3.3, §8.2).
+#slug:  { rule: #pattern }
+#named: { rule: #pattern }
+id:     #slug & #named & { rule: pattern`[a-z]+` }

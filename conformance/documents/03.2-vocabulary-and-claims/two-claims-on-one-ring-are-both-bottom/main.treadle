@@ -1,0 +1,12 @@
+// Two claims that each hold the other contain themselves: every claim on the ring is ⊥, one met with
+// itself too, one that holds itself met with a shape, and one that holds itself in an annotation of
+// both its literals, and each ring is said once (`reference-cycle`) (SPEC §3.2, §3.3, §12.2).
+#r: { q?: _ }
+x: { q: y, a: 1 }
+y: { r: x, b: 2 }
+v: ({ q: w, a: 1 }) & ({ q: w, a: 1 })
+w: { r: v, b: 2 }
+u: ({ q: u }) & (#r & { q: u })
+t: ({ @n: t, a: 1 }) & ({ @n: t, a: 1 })
+s: t.a
+z: 3

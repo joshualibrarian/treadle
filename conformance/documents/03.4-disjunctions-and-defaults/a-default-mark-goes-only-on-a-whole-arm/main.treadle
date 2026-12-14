@@ -1,0 +1,13 @@
+// A `*` is written on a whole arm of a disjunction, and on nothing else: outside any disjunction, on
+// part of an arm or of a sum, in a list, an argument or a negation, or on an operand before an
+// operator that binds less tightly, each is an error (`syntax`), once per entry (SPEC §3.4).
+bare:     *1
+part:     *1 & #int | 2
+sum:      *1 + 1 | 2
+item:     [*1]
+f(x):     x
+argument: f(*1)
+negated:  -*1
+compared: n + *2 == 3
+raised:   n ^ *2 + 3
+lowered:  -*2 + 3

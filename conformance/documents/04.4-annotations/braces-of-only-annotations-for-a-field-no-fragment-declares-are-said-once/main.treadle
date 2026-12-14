@@ -1,0 +1,10 @@
+// Braces of only annotations for a field no fragment declares describe nothing (`unknown-name`),
+// and declare nothing a closed shape could refuse, so nothing more is said, whether the shape names
+// no field, a key rule admits every key, or a conditional requirement guards its other fields
+// (SPEC §4.2, §4.3, §4.4).
+#tray: {}
+#rack: { _: 1..9 }
+#box:  { lid?: #string, size?: #int, ?lid: { size: _ } }
+a:     #tray & { lid: { @note: "glass" } }
+b:     #rack & { k: { @name: "N" } }
+c:     #box & { wrap: { @name: "W" } }

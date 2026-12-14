@@ -1,0 +1,12 @@
+// What the load evaluates is judged at load: a value that is ⊥ before, or beside, its reading of an
+// oracle, on either side of it, is ⊥ at load (`unknown-name`, `out-of-range`), and so is a call
+// whose argument is ⊥ though the function reads an oracle; no formula fails at every run
+// (SPEC §7.1, §10.4).
+$site: { n: #int }
+w:     true ? nope : $site.n
+v:     [nope, $site.n][0]
+x:     nope + $site.n
+b:     $site.n + nope
+t:     [1][5] + $site.n
+f:     plus(nope)
+plus(x): x + $site.n

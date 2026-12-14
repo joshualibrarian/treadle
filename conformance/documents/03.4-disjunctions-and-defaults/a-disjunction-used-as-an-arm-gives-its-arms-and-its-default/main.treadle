@@ -1,0 +1,12 @@
+// A disjunction used as an arm of another contributes its arms, and its default marks the arm it
+// marked: `size` is *"m" | "s" | "l" | "xl", whichever side `#size` is on, and takes "m"; so
+// does `mine`, a claim of a shape whose field is written so. A meet that leaves a disjunction
+// contributes its arms too: `*1 | #one` is one arm, the 1 written and the 1 `#one` gives, marked,
+// and each arm of `count` meets it and leaves it, so `count` takes 1 (SPEC §3.4).
+#size:  *"m" | "s" | "l"
+#shirt: { size: #size | "xl" }
+#one:   1
+size:   #size | "xl"
+bigger: "xl" | #size
+mine:   #shirt & {}
+count:  (#one | #int) & (*1 | #one)

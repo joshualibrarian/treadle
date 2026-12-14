@@ -1,0 +1,2 @@
+// Matching is by code point, and case is never folded: `[a-z]+` does not match `"ABC"` (SPEC §8.2).
+a: "ABC" & pattern`[a-z]+`

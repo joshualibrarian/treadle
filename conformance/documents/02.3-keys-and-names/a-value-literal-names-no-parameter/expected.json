@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reserved-name",
+      "fragment": "main"
+    },
+    {
+      "code": "reserved-name",
+      "fragment": "main"
+    }
+  ]
+}

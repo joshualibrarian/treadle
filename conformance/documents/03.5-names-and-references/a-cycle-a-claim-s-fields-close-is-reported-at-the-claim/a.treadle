@@ -1,0 +1,7 @@
+// A cycle a claim's own fields close is the claim's (`reference-cycle`), said as what is wrong in
+// its operand that needs itself, whichever fragment brings the definition it meets, earlier or
+// later: two claims, two cycles, each at its own claim (SPEC §3.5, §12.2).
+#pair: { c: _, d: _ }
+k:     1
+a:     { c: d + k, d: c }
+b:     #pair

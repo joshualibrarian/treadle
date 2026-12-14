@@ -1,0 +1,4 @@
+// Where the field is ⊥ by a conflict between fragments, what decides an operand's fields, and what
+// it generates, read the operand itself: `a` is its 1, so `q` is generated, and judged (SPEC §3.5,
+// §12.2).
+x: { a: 1, if a > 0 { q: a + "s" } }

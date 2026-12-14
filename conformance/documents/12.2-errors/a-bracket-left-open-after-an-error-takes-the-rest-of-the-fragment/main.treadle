@@ -1,0 +1,5 @@
+// Reading resumes after the next separator at a malformed entry's own depth, or at the bracket that
+// closes that depth. A bracket opened after the entry's error and never closed leaves neither, so
+// the rest of the fragment is the entry's, and nothing in it is read or reported (SPEC §12.2).
+a: [ 1 2 [    // syntax: two items with no separator, and the list is never closed
+b: 3

@@ -1,0 +1,4 @@
+// A pattern given to a field typed `#pattern` is data, and exported as its payload text (SPEC §8.2,
+// §12.1).
+#s: { p: #pattern }
+v:  #s & { p: pattern`a+` }

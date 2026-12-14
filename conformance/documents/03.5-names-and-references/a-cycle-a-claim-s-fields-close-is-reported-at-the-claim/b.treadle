@@ -1,0 +1,2 @@
+a: #pair
+b: { c: d * k, d: c }

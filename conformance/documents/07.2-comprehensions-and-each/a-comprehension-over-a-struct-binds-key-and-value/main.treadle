@@ -1,0 +1,3 @@
+// Over a struct, a comprehension's two variables are each field's name and its value (SPEC §7.2).
+s: { a: 1, b: 2 }
+d: { for k, v in s { (k): v * 10 } }

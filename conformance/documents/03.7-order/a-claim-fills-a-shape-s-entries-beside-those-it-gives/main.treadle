@@ -1,0 +1,7 @@
+// The order a shape declares holds the values it gives and the entries a claim fills, so a claim
+// that fills only what the shape declares meets it, here or in a later fragment, and the entries
+// are in the shape's order (SPEC §3.7).
+#server: [ host: #string, port?: *80 | #int ]
+#plan:   [ mix: #int, rest?: #int, serve: "plate" ]
+s:       #server & [ host: "example.org" ]  // [ host: "example.org", port: 80 ]
+p:       #plan & [ mix: 1 ]                 // and `more` fills `rest`

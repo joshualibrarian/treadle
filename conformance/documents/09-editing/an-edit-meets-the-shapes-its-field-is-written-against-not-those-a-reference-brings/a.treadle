@@ -1,0 +1,7 @@
+// An edit meets the shapes its field's own value is written against, not those of a value it
+// reads: `copy` reads `original`, written against `#recipe`, and its edit replaces it whole, while
+// `pancakes`, written against `#recipe` itself, still refuses "many" (SPEC §9).
+#recipe:  { serves: #int }
+original: #recipe & { serves: 4 }
+copy:     original
+pancakes: #recipe & { serves: 2 }

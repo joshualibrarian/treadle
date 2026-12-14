@@ -1,0 +1,4 @@
+// Each entry of a measure that is no unit is an error (`bad-axis`) and declares nothing; the
+// measure is declared with its other units (SPEC §6.2).
+~tally: { u: 1, #d: 2, @n: "x", k: 2u }
+x:      3u + 1k

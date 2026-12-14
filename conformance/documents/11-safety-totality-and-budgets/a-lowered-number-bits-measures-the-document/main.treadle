@@ -1,0 +1,5 @@
+// A host may lower `numberBits` for its documents: 64 bits hold a 63-bit literal, a float of any
+// size and a unit's power of 63 (SPEC §11).
+a: 9223372036854775807
+b: 2.0^100
+c: (1m)^63

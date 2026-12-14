@@ -1,0 +1,4 @@
+// A label a locale fragment gives is stamped `~locale`, so a value given for no `~locale` key
+// conflicts with it as with text for one key, said at the later of the two claims, whichever it is
+// (SPEC §6.3, §12.2).
+g: "hi"

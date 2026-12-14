@@ -1,0 +1,3 @@
+// A list tail belongs to shapes: written in a claim, it is an error (`vocabulary-in-claim`)
+// (SPEC §4.2).
+x: [1, ...#int]

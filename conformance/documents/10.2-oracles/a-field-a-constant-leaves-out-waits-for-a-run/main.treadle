@@ -1,0 +1,5 @@
+// A field the contract requires and the constant leaves out waits for a run: what reads it is a
+// formula, and what reads the rest is known at load (SPEC §10.2).
+$site:  { name: #string, port: #int }
+banner: "Welcome to ${$site.name}"
+url:    "http://${$site.name}:${$site.port}/"

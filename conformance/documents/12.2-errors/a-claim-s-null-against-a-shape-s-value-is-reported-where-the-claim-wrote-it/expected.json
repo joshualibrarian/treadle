@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "bake.lined"
+    },
+    {
+      "code": "conflict",
+      "path": "fry"
+    },
+    {
+      "code": "conflict",
+      "path": "pie"
+    },
+    {
+      "code": "conflict",
+      "path": "stew.lined"
+    }
+  ]
+}

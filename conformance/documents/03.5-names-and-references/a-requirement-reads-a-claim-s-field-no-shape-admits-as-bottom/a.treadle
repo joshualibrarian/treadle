@@ -1,0 +1,4 @@
+// A conditional requirement's shape reads a claim's field its shape refuses as ⊥, saying nothing
+// more, so `label` takes no value from `from`; `from` is said refused, and the requirement's read
+// of it is said where it is written (SPEC §3.5, §4.2, §4.3).
+first: { label: "Grace" }

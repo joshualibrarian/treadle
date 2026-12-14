@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "l[0].b"
+    }
+  ]
+}

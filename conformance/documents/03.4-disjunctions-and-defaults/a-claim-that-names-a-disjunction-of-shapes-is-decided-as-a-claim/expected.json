@@ -1,0 +1,21 @@
+{
+  "value": {
+    "m": {
+      "t": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "b1"
+    },
+    {
+      "code": "undecided",
+      "path": "b2"
+    },
+    {
+      "code": "undecided",
+      "path": "m.s"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+// A list a definition writes may hold the definition, as a struct one writes may: a claim of
+// such a shape holds no ring of claims, since a shape gives nothing through itself, and the
+// field the shape holds itself in is missing (`missing-required`) (SPEC §3.2, §4.3).
+#r: [#r]
+#s: { c: #r }
+y:  #s & {}
+#c: { n: #c }
+z:  #c & {}

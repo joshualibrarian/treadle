@@ -1,0 +1,3 @@
+// A level in a logarithmic unit is `ref × 10^(L / n)`: 12,330dBm is 10^1,233 milliwatts, a number
+// of 4,096 bits, which `numberBits` holds (SPEC §6.2, §11).
+x: 12_330dBm > 1W

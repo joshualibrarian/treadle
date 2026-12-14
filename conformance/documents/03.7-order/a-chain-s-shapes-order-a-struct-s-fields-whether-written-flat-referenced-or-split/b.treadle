@@ -1,0 +1,2 @@
+split: #wrap & { sealed: true, size: 3 }
+oven:  #oven & { heat: 2 }

@@ -1,0 +1,13 @@
+{
+  "value": {
+    "serves": 4,
+    "pancakes": {
+      "portions": 2,
+      "serves": 2
+    },
+    "waffles": {
+      "portions": 4
+    }
+  },
+  "errors": []
+}

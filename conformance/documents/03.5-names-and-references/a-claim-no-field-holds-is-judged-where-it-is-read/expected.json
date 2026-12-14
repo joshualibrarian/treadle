@@ -1,0 +1,157 @@
+{
+  "value": {
+    "call": "Ada",
+    "named": "Ada",
+    "keys": {
+      "name": "Ada"
+    },
+    "items": [
+      "Ada"
+    ],
+    "total": 1,
+    "folded": 1,
+    "counted": 1,
+    "aged": "Ada",
+    "byKey": "Ada",
+    "keyAged": "Ada",
+    "passed": "Ada",
+    "member": "Ada",
+    "item": "Ada",
+    "each": [
+      "Ada"
+    ],
+    "cond": {
+      "ok": true
+    },
+    "src": {
+      "name": "Ada",
+      "nmae": "x"
+    },
+    "plain": {
+      "a": 1,
+      "b": 2
+    },
+    "bare": {
+      "name": "Ada"
+    },
+    "byName": "Ada",
+    "eachName": [
+      "name"
+    ],
+    "forName": {
+      "name": "Ada"
+    },
+    "sumName": 1,
+    "ageName": "Ada"
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "ageName.age"
+    },
+    {
+      "code": "missing-required",
+      "path": "aged.age"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "byKey.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "byName.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "call.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "cond.nmae"
+    },
+    {
+      "code": "missing-required",
+      "path": "counted.age"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "each.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "eachName.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "folded.b"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "forName.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "item.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "items.nmae"
+    },
+    {
+      "code": "missing-required",
+      "path": "keyAged.age"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "keys.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "member.nmae"
+    },
+    {
+      "code": "missing-required",
+      "path": "missing.age"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "named.nmae"
+    },
+    {
+      "code": "missing-required",
+      "path": "p.k"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "passed.nmae"
+    },
+    {
+      "code": "missing-required",
+      "path": "q.k"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "read.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "sumName.b"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "total.b"
+    },
+    {
+      "code": "missing-required",
+      "path": "w.k"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.k"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.k"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "value": {
+    "chosen": "dark",
+    "page": {}
+  },
+  "errors": [
+    {
+      "code": "ambiguous-default",
+      "path": "#ui.theme"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "port"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "theme"
+    }
+  ]
+}

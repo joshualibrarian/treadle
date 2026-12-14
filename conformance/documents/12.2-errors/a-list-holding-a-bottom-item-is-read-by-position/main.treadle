@@ -1,0 +1,6 @@
+// Each item of a list is its own place: one that is ⊥ leaves the list a list, read by position, so
+// the first item is 1, and a position past the end is ⊥, reported as `out-of-range` (SPEC §7.4,
+// §12.2).
+xs: [1, 1 / 0, 3]
+y:  xs[0] & 1
+z:  xs[5]

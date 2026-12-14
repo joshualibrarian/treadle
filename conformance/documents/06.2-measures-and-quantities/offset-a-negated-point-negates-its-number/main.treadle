@@ -1,0 +1,3 @@
+// A point negated is the point whose number is negated: −40 is where Celsius and Fahrenheit meet
+// (SPEC §6.2).
+a: -40°C & -40°F

@@ -1,0 +1,2 @@
+// `q` is generated in a's operand of `x`.
+x: { p: 1, if true { q: 1 } }

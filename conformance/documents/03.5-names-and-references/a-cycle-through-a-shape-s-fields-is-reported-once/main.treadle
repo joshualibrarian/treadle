@@ -1,0 +1,7 @@
+// A cycle is ⊥ (`reference-cycle`), reported once: read in the claim, `#rect`'s `a` and `b` read
+// each other, and the cycle is the shape's; `#square` meets two literals alike, whose fields close
+// one cycle (SPEC §3.5, §12.2).
+#rect:   { width: _, a: b, b: a }
+#square: ({ a: b, b: a }) & ({ a: b, b: a })
+c:       { width: 3 }
+x:       #rect & c

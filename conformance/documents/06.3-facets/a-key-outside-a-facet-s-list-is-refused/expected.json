@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unknown-axis",
+      "path": "~env"
+    },
+    {
+      "code": "unknown-axis",
+      "path": "~env"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+// A guard decides which fields exist, so it cannot wait for a run: one that reads an oracle
+// answered at a run is ⊥ (`type-mismatch`) (SPEC §7.3, §10.4).
+$site: { n: #int }
+x:     { for i in [1, 2] if i < $site.n { ("a${i}"): i } }

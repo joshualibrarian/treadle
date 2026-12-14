@@ -1,0 +1,4 @@
+// A variation selector directly after a character of a name is part of it: `❤️` is one name,
+// and not the name `❤` (SPEC §2.1).
+❤️: 1
+❤: 2

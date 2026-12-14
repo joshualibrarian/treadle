@@ -1,0 +1,8 @@
+// A key rule, computed or written with a pattern, is never edited and never optional: a computed
+// key that yields a pattern makes one, written `(k): T`, and a pattern written as a key is one,
+// written `` pattern`…`: T ``, in a struct and in a sequence (SPEC §4.2).
+#d: { (pattern`a.*`) = #int }
+#e: { (pattern`a.*`)?: #int }
+#f: { pattern`a.*`?: #int }
+#g: [pattern`a.*` = #int]
+#h: [!pattern`a.*`?: #int]

@@ -1,0 +1,5 @@
+// An operator at the end of a line dangles, an error (`syntax`): it continues nothing, and takes
+// the line after it with it, a closer that closes nothing included (SPEC §2.6, §12.2).
+a: c +
+b: 2)
+c: 3

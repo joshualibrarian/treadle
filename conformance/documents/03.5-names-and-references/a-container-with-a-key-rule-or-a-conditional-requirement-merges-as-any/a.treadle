@@ -1,0 +1,6 @@
+// A container whose shape has a key rule or a conditional requirement is searched as the bundle
+// has it, as any container is (SPEC §3.5).
+#tally: { _: #int }
+tally:  #tally & { eggs: milk + 1 }
+#order: { count?: #int, total?: #int, ?count: { total: #int } }
+order:  #order & { total: count + 1 }

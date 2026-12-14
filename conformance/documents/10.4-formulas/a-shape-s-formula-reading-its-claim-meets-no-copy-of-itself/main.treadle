@@ -1,0 +1,5 @@
+// A shape's formula that reads the claim it is met into is read anew in the claim, and meets no
+// copy of itself: `m` is one formula, answered at the run (SPEC §3.5, §10.4).
+$site: { n: #int }
+#e:    { n: #int, m: n + $site.n }
+y:     #e & { n: 1 }

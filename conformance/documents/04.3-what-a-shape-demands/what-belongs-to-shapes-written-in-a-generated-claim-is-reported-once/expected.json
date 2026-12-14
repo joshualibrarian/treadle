@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "vocabulary-in-claim",
+      "path": "x.k1"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "x.k1"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "x.k1.gift"
+    }
+  ]
+}

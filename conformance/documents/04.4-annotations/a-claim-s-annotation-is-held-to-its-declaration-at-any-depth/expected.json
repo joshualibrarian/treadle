@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "c.badge.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "r.@title"
+    }
+  ]
+}

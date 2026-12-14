@@ -1,0 +1,5 @@
+bake: #tray & { cups = _ }
+fry:  { cups = _ }
+boil = _
+stew = _
+rack = _

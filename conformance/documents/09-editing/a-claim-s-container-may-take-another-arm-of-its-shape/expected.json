@@ -1,0 +1,12 @@
+{
+  "value": {
+    "pancakes": {
+      "name": "pancakes",
+      "from": {
+        "garden": "back",
+        "row": 2
+      }
+    }
+  },
+  "errors": []
+}

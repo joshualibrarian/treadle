@@ -1,0 +1,25 @@
+// A meet that refuses a claim's container by a shape's or a constraint's kind reads none of its
+// fields, so the refusal is its one error. What refuses it may be a definition holding a list, a
+// sequence or a type, `null`, or a range, one whose bound waits for a run included, wherever the
+// meet is written, or a disjunction every arm of which refuses it so, `#bool` among them. A
+// condition, a source or a comprehension in the container is never decided either, one reading an
+// oracle included. A float a claim writes is an operand as the container is, each judged by itself,
+// so `f`'s container decides its condition, which reads an oracle (`type-mismatch`) (SPEC §3.3,
+// §3.4, §7.4, §10.4, §12.2).
+$site:  { n: #int, items: [...#int] }
+#list:  []
+#count: #int
+#none:  null
+#small: 1 | 2
+#badge: { v: #string }
+#keys:  [ pattern`[a-c]`: _ ]
+a: #list & { first: nope }
+b: { second: nope } & #count
+c: #none & { third: nope }
+d: { if $site.n > 1 { many: true } } & 1..5
+e: ({ for v in $site.items { ("f${v}"): 1 } } & 0..$site.n) == 1
+f: ({ if $site.n > 1 { side: 1 } } & 2.5) ? "a" : "b"
+g: { fourth: nope } & #small
+h: { inner: { v: 90s } & #badge } & #small
+i: { fifth: fifth } & #bool
+j: #keys & { a: [for i in [1, 2] { b: i }] }

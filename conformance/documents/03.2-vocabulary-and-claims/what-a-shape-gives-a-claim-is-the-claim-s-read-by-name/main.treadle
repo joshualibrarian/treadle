@@ -1,0 +1,4 @@
+// What a shape gives a claim is the claim's however it is read, by name in the claim too
+// (SPEC §3.2, §3.5).
+#s: { a: [1, 2], b: { c: 1 }, _: _ }
+x:  #s & { y: a, z: b }

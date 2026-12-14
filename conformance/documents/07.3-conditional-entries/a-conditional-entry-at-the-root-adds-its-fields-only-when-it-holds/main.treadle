@@ -1,0 +1,5 @@
+// A conditional entry's fields exist when its condition holds, and not otherwise, at the root as
+// anywhere (SPEC §7.3).
+secure: true
+if secure { tls: { on: true } }
+if !secure { plain: true }

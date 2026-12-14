@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "crate.lid"
+    },
+    {
+      "code": "conflict",
+      "path": "rack.side"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "skillet"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "wok"
+    }
+  ]
+}

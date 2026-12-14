@@ -1,0 +1,13 @@
+{
+  "value": {
+    "title": {
+      "en": "Pancakes"
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-axis",
+      "path": "~lang"
+    }
+  ]
+}

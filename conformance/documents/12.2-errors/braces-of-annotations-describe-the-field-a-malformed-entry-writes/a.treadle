@@ -1,0 +1,3 @@
+// The malformed entry (`syntax`) writes `title`, ⊥, so `b`'s braces describe a field a fragment
+// writes, and nothing more is reported (SPEC §4.4, §12.2).
+title

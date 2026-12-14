@@ -1,0 +1,5 @@
+// A unit whose size is refused is declared, as ⊥ (`bad-axis`), and a quantity in it is that ⊥: said
+// once, at the size, and the fields that hold it are left out (SPEC §6.2, §12.2).
+~tally: { u: 1, bad: "far" }
+x: 3bad
+y: 4bad

@@ -1,0 +1,22 @@
+{
+  "value": {
+    "flat": {
+      "colour": "red"
+    },
+    "held": {},
+    "named": {
+      "colour": "red"
+    },
+    "split": {
+      "colour": "red"
+    },
+    "pantry": {
+      "name": "flour",
+      "amount": {
+        "count": 1,
+        "unit": "cup"
+      }
+    }
+  },
+  "errors": []
+}

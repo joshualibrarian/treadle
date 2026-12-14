@@ -1,0 +1,6 @@
+// An index reads only the item it selects, whatever made the list: the item that reads an oracle
+// is never read, so `y` and `z` are known at load (SPEC §7.4, §10.4).
+$site: { n: #int }
+g(n): [$site.n, n]
+y:     g(2)[1]
+z:     (true ? [$site.n, 2] : [])[1]

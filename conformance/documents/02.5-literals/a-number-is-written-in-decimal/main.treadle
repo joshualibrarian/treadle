@@ -1,0 +1,7 @@
+// `0x`, `0b` before a binary digit and `0o` before an octal digit begin another base, an error
+// (`syntax`): treadle's numbers are decimal (SPEC §2.5).
+a: 0b101
+b: 0o17
+c: 0xs
+d: 0x
+e: 0xFF

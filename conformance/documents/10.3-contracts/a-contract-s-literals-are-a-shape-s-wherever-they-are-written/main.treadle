@@ -1,0 +1,6 @@
+// A contract's literals are a shape's wherever they are in it — a default's arm, a ternary's
+// arm — so `?` there releases a demand, as in a definition (SPEC §4.3, §10.3).
+$site: *{ theme?: #string } | #string
+$shop: true ? { port?: #int } : { port: #int }
+here:  $site
+there: $shop

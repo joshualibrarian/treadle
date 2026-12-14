@@ -1,0 +1,6 @@
+// An edit in a shape is malformed (`syntax`): it writes its field ⊥, as a malformed entry does, so
+// the field of that name a claim writes is no field the shape refuses, and a read of it is ⊥ with
+// no error of its own (SPEC §9, §12.2).
+#panel: { inner = { width: #int }, colour?: #string }
+door:   #panel & { inner: { depth: 1 }, colour: "red" }
+depth:  door.inner.depth

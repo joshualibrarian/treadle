@@ -1,0 +1,2 @@
+// A boolean is not a number: `true == 1` is ⊥ (`type-mismatch`), not false (SPEC §7.4).
+a: true == 1

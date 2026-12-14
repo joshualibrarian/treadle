@@ -1,0 +1,13 @@
+{
+  "value": {
+    "dish": {
+      "name": "Pancakes",
+      "serves": 6,
+      "note": "serves 6",
+      "title": {
+        "es": "para 6"
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,4 @@
+// Where a field is ⊥ by a conflict between fragments, each operand reads itself, and what malformed
+// entries write in its container in any fragment: `y` is ⊥, reported only where it is written (SPEC
+// §12.2).
+x: { y z, v: 1 }

@@ -1,0 +1,21 @@
+{
+  "value": {
+    "serves": 4,
+    "pancakes": {
+      "name": "Pancakes"
+    },
+    "crepes": {
+      "name": "Crêpes"
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "crepes.flour"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "pancakes.flour"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "dice": {
+          "roll": [
+            {
+              "with": [
+                6
+              ],
+              "answer": 7
+            },
+            {
+              "with": [
+                20
+              ],
+              "answer": 7
+            }
+          ]
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$dice.roll"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// A definition that is another's name for it, `#dish: #recipe`, reflects nothing in its place: a
+// contract that names `#recipe` reflects as `#recipe` (SPEC §10.3, §12.3).
+#dish:   #recipe
+#recipe: { name: #string }
+$menu:   #recipe

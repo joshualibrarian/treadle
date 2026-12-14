@@ -1,0 +1,8 @@
+// The meet is idempotent and commutative. Where both sides mark a default and the two meet, the
+// default is where they meet, so a default that meets every arm marks no arm but its own: this
+// disjunction met with its equal is itself, defaulting to `{ n: 1 }` (SPEC §3.3, §3.4).
+size: ({ n: 1, m: 2 } | *{ n: 1 }) & ({ n: 1, m: 2 } | *{ n: 1 })
+// `1` and `_` meet at `1`, in either order, and `#int` and `1` at `1`.
+left:  (*1 | _) & (1 | *_)
+right: (1 | *_) & (*1 | _)
+typed: (*#int | #string) & (*1 | "a")

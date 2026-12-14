@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "f"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "g"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "h"
+    }
+  ]
+}

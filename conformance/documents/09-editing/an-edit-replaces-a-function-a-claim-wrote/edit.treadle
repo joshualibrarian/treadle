@@ -1,0 +1,2 @@
+pancakes: { batches(guests) = math.ceil(guests / serves) }
+dice:     { hi = lo + 1 }

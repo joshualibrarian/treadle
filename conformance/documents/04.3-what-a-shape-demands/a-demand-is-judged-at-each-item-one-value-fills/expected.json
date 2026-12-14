@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x[0].message"
+    },
+    {
+      "code": "missing-required",
+      "path": "x[1].message"
+    },
+    {
+      "code": "missing-required",
+      "path": "y[0].message"
+    },
+    {
+      "code": "missing-required",
+      "path": "y[1].message"
+    },
+    {
+      "code": "missing-required",
+      "path": "z[0].message"
+    },
+    {
+      "code": "missing-required",
+      "path": "z[1].message"
+    }
+  ]
+}

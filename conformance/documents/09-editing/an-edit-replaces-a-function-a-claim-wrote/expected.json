@@ -1,0 +1,14 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 4
+    },
+    "needed": 3,
+    "dice": {
+      "lo": 5,
+      "hi": 6
+    },
+    "roll": 6
+  },
+  "errors": []
+}

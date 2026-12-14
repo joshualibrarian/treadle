@@ -1,0 +1,5 @@
+// A malformed entry writes its field ⊥, which no shape judges: the key rule a later definition
+// composes in says nothing of `wait`, in the definition or in a claim (SPEC §4.2, §12.2).
+#flags: { wait: 1 2 }
+#sized: #flags & { !pattern`x.*`: #string }
+c:      #sized & { wait: false }

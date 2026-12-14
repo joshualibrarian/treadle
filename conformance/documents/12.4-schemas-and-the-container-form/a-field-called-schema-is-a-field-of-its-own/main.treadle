@@ -1,0 +1,4 @@
+// The `@schema` marker is an annotation, so it takes no name away from the document: a field
+// called `schema` beside it is a field of its own, and crosses on export (SPEC §4.4, §12.4).
+@schema: { id: "example.recipe", version: 1 }
+schema:  { table: "recipes", columns: ["title", "serves"] }

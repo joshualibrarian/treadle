@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "x.n"
+    }
+  ]
+}

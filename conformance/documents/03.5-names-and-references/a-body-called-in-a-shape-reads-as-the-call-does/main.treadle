@@ -1,0 +1,5 @@
+// A call is judged where it is written: called inside a shape, where its argument is a constraint,
+// the body has no value and is no error; called in a claim, it has one (SPEC §3.5).
+f(n): n * 2
+#a: { w: #int, v: f(w) }
+x:  #a & { w: 5 }

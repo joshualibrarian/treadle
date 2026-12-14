@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "c"
+    },
+    {
+      "code": "out-of-range",
+      "path": "d"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "f"
+    }
+  ]
+}

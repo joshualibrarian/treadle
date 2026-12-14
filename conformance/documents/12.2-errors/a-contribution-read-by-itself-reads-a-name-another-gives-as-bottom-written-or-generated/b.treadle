@@ -1,0 +1,4 @@
+batter: { serves: 4 }
+dough:  { for i in [2] { cups: i } }
+recipe: { for name in ["portions"] { (name): 8 } }
+pantry: { bread: flour * 2 }

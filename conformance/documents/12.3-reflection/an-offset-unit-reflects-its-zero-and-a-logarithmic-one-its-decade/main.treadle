@@ -1,0 +1,4 @@
+// An offset unit reflects its step and its zero, and a logarithmic unit its reference and its
+// decade, which converting each needs (SPEC §6.2, §12.3).
+boil: 100°C
+sent: 30dBm

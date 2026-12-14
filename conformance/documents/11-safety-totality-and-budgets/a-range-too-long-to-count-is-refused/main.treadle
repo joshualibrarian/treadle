@@ -1,0 +1,2 @@
+// A range past what any count can reach is refused by `steps`, never wrapped (SPEC §11).
+x: { for i in 0..100000000000000000000000 {} }

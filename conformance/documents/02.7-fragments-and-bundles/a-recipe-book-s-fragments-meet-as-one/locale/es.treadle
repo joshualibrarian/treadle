@@ -1,0 +1,8 @@
+// A locale file: its directory names the facet, so every leaf it states is stated in Spanish.
+// A translator adds a locale by adding one file.
+toppings: {
+  items: [
+    syrup: { label: { full: "Jarabe" } }
+    lemon: { label: { abbrev: "Li" } }
+  ]
+}

@@ -1,0 +1,6 @@
+// A space other than the space, the tab, NBSP and the ideographic space is an error
+// (`unexpected-character`) (SPEC §2.1).
+a: 1
+b: 2
+c:3
+d:4

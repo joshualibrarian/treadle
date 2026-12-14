@@ -1,0 +1,7 @@
+// A document reads only what a contract names, whatever the host answers: the constant has `nmae`,
+// and reading it, directly or through a meet, is ⊥ (`unknown-name`); a field the meet's own literal
+// writes is the document's, and is read (SPEC §10.3).
+$site: { name: #string }
+x:     $site.nmae
+y:     ($site & {}).nmae
+own:   ($site & { extra: 1 }).extra

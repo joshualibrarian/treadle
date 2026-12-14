@@ -1,0 +1,7 @@
+{
+  "value": {
+    "a": "costs ${5}",
+    "b": "costs 5"
+  },
+  "errors": []
+}

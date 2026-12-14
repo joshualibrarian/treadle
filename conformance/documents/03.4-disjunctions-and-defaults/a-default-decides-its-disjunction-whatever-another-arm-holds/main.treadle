@@ -1,0 +1,3 @@
+// A default decides a claim's disjunction, so nothing in an arm it leaves is left to decide: the
+// `1 | 2` the other arm holds is never undecided (SPEC §3.4).
+x: *{ a: 1 } | { a: 1 | 2 }

@@ -1,0 +1,3 @@
+// A claim is finite, whichever arm holds it: a disjunction whose arms each hold their own field is
+// ⊥ (`reference-cycle`) at each (SPEC §3.2, §3.4).
+x: { a: x } | { b: x }

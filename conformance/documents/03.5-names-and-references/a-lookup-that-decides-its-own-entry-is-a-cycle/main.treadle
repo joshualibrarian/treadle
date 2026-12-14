@@ -1,0 +1,5 @@
+// Looking up `y` decides the `if` that could generate it, whose condition reads `x`, which reads
+// `y`: a cycle (`reference-cycle`), reported once, in a literal standing alone as in one met with a
+// claim (SPEC §3.5).
+p: { x: y, if x == 1 { y: 1 } }
+q: { x: y, if x == 1 { y: 1 } } & {}

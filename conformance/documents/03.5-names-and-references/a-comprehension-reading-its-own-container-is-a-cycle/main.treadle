@@ -1,0 +1,3 @@
+// A comprehension's source that needs the container the comprehension generates into is ⊥
+// (`reference-cycle`): deciding q's fields needs q (SPEC §3.5).
+q: { a: 1, for k, v in q { ("${k}2"): v } }

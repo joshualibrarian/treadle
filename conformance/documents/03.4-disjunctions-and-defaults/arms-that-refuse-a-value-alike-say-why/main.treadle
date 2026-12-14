@@ -1,0 +1,21 @@
+// Where no arm of a disjunction survives, the meet says what its arms agree on, at the meet that
+// left none: each choice of an arm of each disjunction there is refused by each term of its arms
+// that refuses the value, and a code every choice gives is the meet's. So each arm of
+// `#number & 0.25..2` refuses 3 by its range (`out-of-range`), though `#float` refuses it too,
+// however the chain is written or grouped; no arm of `#number` is a string's type
+// (`type-mismatch`); each arm of `"s" | "m"` refuses "xl" as another value (`conflict`), and each
+// choice of `(1 | 2) & (3 | 4)` too; and of two patterns, each refuses a string neither matches
+// (`pattern-mismatch`). Choices refused for different reasons are ⊥ (`no-disjunct`) (SPEC §3.4).
+#scale: #number & 0.25..2
+a: #number & 0.25..2 & 3
+b: 3 & #number & 0.25..2
+c: #scale & 3
+d: #number & "x"
+e: (#int | #string) & true
+f: ("s" | "m") & "xl"
+g: (pattern`[a-z]+` | pattern`[0-9]+`) & "A-"
+h: (#int & 1..5 | #int & 10..20) & 7
+i: (#int | "auto") & 3.5
+j: (1 | 2) & (3 | 4)
+k: (0 | 1 | 2) & (1 | 2 | 3) & (2 | 3 | 4) & (3 | 4 | 5)
+l: (1 | 5..9) & (3 | 4)

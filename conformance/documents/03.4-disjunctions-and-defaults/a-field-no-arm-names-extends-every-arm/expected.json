@@ -1,0 +1,14 @@
+{
+  "value": {
+    "c": {
+      "kind": "circle",
+      "r": 2,
+      "label": "round"
+    },
+    "s": {
+      "kind": "square",
+      "side": 3
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,6 @@
+// A formula is met with whatever else its field's chain writes — another formula, even one
+// written alike, or a value — in another fragment or within one, and they are met at the run,
+// where the values that disagree are ⊥ (`conflict`); one field read twice, however the read is
+// written, is one formula, which meets itself and is itself (SPEC §10.4, §12.2).
+$site: { mode: #string }
+x:     $site.mode

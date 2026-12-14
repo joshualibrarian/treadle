@@ -1,0 +1,3 @@
+// An optional field a shape fixes to a value is supplied, at any depth (SPEC §4.3, §12.1).
+#recipe:  { course?: "main", yield?: { unit?: "cups", amount?: #int } }
+pancakes: #recipe & { yield: { amount: 3 } }

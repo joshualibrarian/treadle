@@ -1,0 +1,3 @@
+// An answer that fails its contract is the host's failure, reported at the contract's fragment
+// (SPEC §10.3, §12.2).
+url: "${$site.name}:${$site.port}"

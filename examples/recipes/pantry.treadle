@@ -1,0 +1,3 @@
+/// Everything the book cooks with, by the key a recipe uses; each locale file says what it is called.
+#pantry: { _: #text }
+pantry:  #pantry & {}

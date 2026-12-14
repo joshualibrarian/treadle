@@ -1,0 +1,10 @@
+// What a call of a contract's function passes is read at load, beside the oracle the call waits
+// for: an argument that is ⊥ makes the call ⊥ there, and so does one that cannot cross to the host
+// as data (`type-mismatch`), whatever the host would answer; `h` crosses (SPEC §10.3, §10.4).
+$fx: { f(x): #number }
+a:   $fx.f(nope)
+b:   $fx.f(1 + "x")
+c:   $fx.f(#int)
+d:   $fx.f(1 | 2)
+e:   $fx.f([1, math.max])
+h:   $fx.f([1, 2])

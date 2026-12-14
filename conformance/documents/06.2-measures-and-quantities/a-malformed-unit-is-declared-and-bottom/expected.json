@@ -1,0 +1,18 @@
+{
+  "value": {
+    "z": {
+      "value": 4,
+      "unit": "pc"
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

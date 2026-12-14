@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "constraint"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "types"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "value"
+    }
+  ]
+}

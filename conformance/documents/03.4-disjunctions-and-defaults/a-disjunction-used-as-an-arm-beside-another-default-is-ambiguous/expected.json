@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "ambiguous-default",
+      "path": "a"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "b"
+    },
+    {
+      "code": "ambiguous-default",
+      "path": "c"
+    }
+  ]
+}

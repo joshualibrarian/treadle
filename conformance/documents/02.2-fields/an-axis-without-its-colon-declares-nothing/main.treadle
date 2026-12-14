@@ -1,0 +1,5 @@
+// A struct after an axis's name needs its colon, as after any key: the entry is malformed
+// (`syntax`) and declares nothing, so its units are unknown where they are used (`unknown-unit`)
+// (SPEC §2.2, §6.2, §12.2).
+~stride { pace: 1 }
+a: 3pace

@@ -1,0 +1,25 @@
+{
+  "value": {
+    "a": {
+      "value": 33,
+      "unit": "dBm"
+    },
+    "b": {
+      "value": 3,
+      "unit": "dB"
+    },
+    "c": {
+      "value": 0,
+      "unit": "dB"
+    },
+    "d": {
+      "value": 6,
+      "unit": "dB"
+    },
+    "e": {
+      "value": 0,
+      "unit": "dBm"
+    }
+  },
+  "errors": []
+}

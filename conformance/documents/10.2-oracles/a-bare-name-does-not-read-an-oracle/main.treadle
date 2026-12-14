@@ -1,0 +1,4 @@
+// A bare name is the document's: `site` finds no oracle, though the host hands `site` over, and only
+// `$site` reads it (SPEC §3.5, §10.2).
+$site: { port: #int }
+p:     site.port

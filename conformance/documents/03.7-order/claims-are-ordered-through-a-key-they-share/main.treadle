@@ -1,0 +1,7 @@
+// Orders compose: two claims that share a key and each add another are ordered through it, each
+// placing its own key against the shared one, and a third claim that writes neither pair changes
+// nothing; where both put their own key on the same side of the shared one, nothing orders the two
+// (`sequence-order`) (SPEC §3.7).
+t: [ mix: 1, rest: 3 ] & [ rest: 3, fry: 2 ]
+u: [ mix: 1, rest: 3 ] & [ rest: 3, fry: 2 ] & [ rest: 3 ]
+v: [ mix: 1, rest: 3 ] & [ fry: 2, rest: 3 ]                // sequence-order

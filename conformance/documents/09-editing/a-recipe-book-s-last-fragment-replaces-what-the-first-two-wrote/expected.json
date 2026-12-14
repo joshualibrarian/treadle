@@ -1,0 +1,25 @@
+{
+  "value": {
+    "id": "pancakes",
+    "cue": "oven-hot",
+    "batter": {
+      "start": "oven-hot",
+      "makes": {
+        "cups": 2
+      },
+      "label": {
+        "full": {
+          "es": "Masa"
+        },
+        "icon": "🥣"
+      }
+    },
+    "stack": {
+      "start": "oven-hot",
+      "makes": {
+        "count": 12
+      }
+    }
+  },
+  "errors": []
+}

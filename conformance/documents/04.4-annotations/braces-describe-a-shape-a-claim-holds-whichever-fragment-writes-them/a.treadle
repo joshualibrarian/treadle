@@ -1,0 +1,9 @@
+// Braces holding only annotations describe the container a claim's field comes to hold, in any
+// order of the fragments that write it, as in one chain of `&`: written before the shape or after
+// it, after a claim, or in one expression, so a fragment that describes it differently conflicts
+// (SPEC §3.3, §4.4).
+#p: { x?: _ }
+q: { e: { @k: 1 } }
+r: { e: #p }
+s: { e: { x: 1 } }
+t: { e: #p & { @k: 1 } } & { e: { x: 1 } }

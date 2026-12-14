@@ -1,0 +1,5 @@
+// A malformed list item reports its first error and no other, and nothing read of it is evaluated:
+// the names inside are never looked up (SPEC §12.2).
+s: [1, a: 1]
+t: [ zzz 5, 1 ]
+u: [ #d: 2, nope ]

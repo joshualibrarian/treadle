@@ -1,0 +1,5 @@
+// A fragment that opens with a brace, past its doc comments, is told to drop the braces around
+// it; a brace further down is no pasted object (SPEC §12.2).
+/// doc
+
+{ a: 1 }

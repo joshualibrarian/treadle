@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "annotations": {
+      "#recipe": {
+        "name": {
+          "full": {
+            "es": "Receta",
+            "fr": "Recette"
+          }
+        }
+      },
+      "#dish": {
+        "title": {
+          "en": "Dish"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+// A shape written after an edit meets its replacement as any later operand does: `count`'s 13 is
+// no #cell (`conflict`), the right operand's value named first (SPEC §9, §12.2).
+#cell: { next: #cell }

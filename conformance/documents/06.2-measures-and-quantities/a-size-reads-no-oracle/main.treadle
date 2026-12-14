@@ -1,0 +1,4 @@
+// A unit's size reads units and definitions, and no oracle: `$site.n` is ⊥ (`unknown-name`) there,
+// though a contract declares `$site` (SPEC §6.2).
+$site: { n: #int }
+~m:    { u: 1, v: $site.n }

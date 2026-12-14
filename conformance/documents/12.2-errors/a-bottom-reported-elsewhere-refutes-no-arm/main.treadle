@@ -1,0 +1,5 @@
+// Only a conflict an arm's own meet introduces refutes the arm: `#lid`'s `size` is ⊥ where `#lid` is
+// written, so the arm that meets it is not refuted, and the disjunction is ⊥ where it is read with
+// nothing more reported, the one `conflict` being inside `#lid` (SPEC §3.4, §12.2).
+#lid: { size?: (1 & {}) }
+pot:  (#lid | []) & { size: 1 }

@@ -1,0 +1,11 @@
+// A claim read by name is what its own chain comes to, read where it is written: `plate` is the
+// square, so the `colour` `stamp` adds is ⊥ (`field-not-allowed`); and `held`, which no arm admits,
+// is ⊥ (`no-disjunct`), so `mark`, which reads it, is ⊥ with nothing more said (SPEC §3.4, §3.5,
+// §12.2).
+#circle: { radius: #int }
+#square: { side: #int }
+#lab:    { label?: #string }
+plate:   (#circle | #square) & { side: 4 }
+stamp:   plate & { colour: "red" }
+held:    (#circle | #square) & { side: 1, label: "a" }
+mark:    #lab & held

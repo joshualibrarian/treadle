@@ -1,0 +1,5 @@
+// A condition in a claim met with a shape reads the field the shape gives, in an arm of a
+// disjunction as in a field's value: `servings` is 12, which is no condition (`type-mismatch`)
+// (SPEC §3.5, §7.3).
+#recipe: { servings: 12 }
+dinner:  #recipe & { if servings { side: "salad" } } | null

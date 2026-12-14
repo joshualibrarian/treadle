@@ -1,0 +1,4 @@
+// A sequence holds no definition, so the `#` is its entry's first error, found before the `?` or
+// the `=` a definition never takes (SPEC §2.4, §12.2).
+x: [a: 2, #d?: 1]
+y: [a: 2, #d = 1]

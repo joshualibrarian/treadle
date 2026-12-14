@@ -1,0 +1,7 @@
+// What a shape requires and a claim lacks is missing beside a field that is ⊥, whether its shape
+// names that field or a key rule admits it: `name` and `xk` are mistyped, and `age` and `y` are
+// missing (SPEC §12.2).
+#r: { name: #string, age: #int }
+x:  #r & { name: 1 }
+#b: { y: #string, _: #string }
+v:  #b & { xk: 1 }

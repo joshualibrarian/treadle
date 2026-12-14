@@ -1,0 +1,4 @@
+// Each field of an answer is checked against its own part of the contract only when that field is
+// read: `when` is no instant, and nothing reads it (SPEC §10.3).
+$site: { n: #int, when?: #instant }
+x:     $site.n

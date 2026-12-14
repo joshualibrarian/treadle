@@ -1,0 +1,3 @@
+// Quantities in one unit subtract with no conversion, so a float size uses none and the difference
+// stays exact: it meets the exact -500rad (SPEC §6.2).
+x: (1000rad - 1500rad) & -500rad

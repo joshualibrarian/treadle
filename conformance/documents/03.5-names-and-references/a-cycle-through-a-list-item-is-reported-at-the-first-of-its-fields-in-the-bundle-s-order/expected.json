@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "a[0]"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "q[0]"
+    }
+  ]
+}

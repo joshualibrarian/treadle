@@ -1,0 +1,2 @@
+// A unit that no measure declares is ⊥ (`unknown-unit`) (SPEC §6.2).
+a: 5zz

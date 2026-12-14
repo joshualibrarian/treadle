@@ -1,0 +1,11 @@
+// A developer's own edits; its name sorts after every other file's, so it loads last: `=` replaces what an earlier file said, and `:` picks what a shape left to its default.
+web: {
+  image = "localhost:5000/web:dev"
+  port =  8081
+  log:    "debug"
+}
+
+worker: {
+  image =      "localhost:5000/worker:dev"
+  concurrency: 1
+}

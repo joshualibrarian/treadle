@@ -1,0 +1,9 @@
+// A meet that reads a claim containing itself is ⊥ with no error of its own, whether it comes before
+// the ring in field order, after it, or in a later fragment, and whether the ring runs through a
+// field or a list; each ring is said once (`reference-cycle`) (SPEC §3.2, §12.2).
+x: a & { v: 1 }
+a: { q: a }
+b: { q: b }
+y: b & { v: 1 }
+c: { e: [c] }
+z: 1

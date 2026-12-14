@@ -1,0 +1,6 @@
+// An edit's replacement meets the shapes the value it replaces is written against composed, as a
+// chain's shapes compose before its claims meet them: `{ a: 1, b: 2 }` is the first arm of `#shape`
+// composed with `#sized` (SPEC §3.3, §3.4, §9).
+#shape: ({ a: #int } | { c: #int })
+#sized: { b: #int }
+last:   #shape & #sized & { a: 1, b: 2 }

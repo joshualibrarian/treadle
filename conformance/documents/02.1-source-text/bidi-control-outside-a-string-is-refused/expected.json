@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "bidi-control",
+      "fragment": "main"
+    },
+    {
+      "code": "bidi-control",
+      "fragment": "main"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// Composing two shapes admits the fields of both: `#author` admits the `name` of `#info`
+// (SPEC §3.3).
+#info:   { name: #string }
+#author: #info & { email?: #string }
+a:       #author & { name: "Ada", email: "ada@example.org" }

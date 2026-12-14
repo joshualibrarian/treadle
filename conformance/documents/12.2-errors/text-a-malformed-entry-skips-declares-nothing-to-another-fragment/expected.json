@@ -1,0 +1,53 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "bidi-control",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "n.q.w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "p.s"
+    },
+    {
+      "code": "unknown-name",
+      "path": "r.s"
+    },
+    {
+      "code": "unknown-name",
+      "path": "u.q.w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "v.q.w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x.w"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+// A contract reads definitions, axes and oracles, and never a claim: where a definition it names
+// reads a claim, the read is refused for the contract (`unknown-name`), said where the definition
+// writes it, beside a note at the contract; the definition's own value reads the claim, so `x`
+// holds (SPEC §10.3, §12.2).
+#window: { n: 1..limit }
+#scaled: 1..limit
+#log:    math.ln
+limit:   10
+x:       #window & { n: 3 }

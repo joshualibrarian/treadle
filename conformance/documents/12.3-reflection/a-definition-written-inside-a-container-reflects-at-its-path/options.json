@@ -1,0 +1,11 @@
+{
+  "reflect": {
+    "definitions": [
+      "#o",
+      "#o.#i",
+      "y.#i",
+      "menu.#course",
+      "menu.#meal"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "value": {
+    "b": {
+      "gift": true
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a.gift"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c.gift"
+    },
+    {
+      "code": "conflict",
+      "path": "d.b"
+    },
+    {
+      "code": "conflict",
+      "path": "e.b"
+    },
+    {
+      "code": "conflict",
+      "path": "f.b"
+    }
+  ]
+}

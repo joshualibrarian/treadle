@@ -1,0 +1,4 @@
+// A measure written in a shape is the shape's: two fragments' definitions that disagree are said in
+// the later fragment, whichever writes the measure (SPEC §6.2, §12.2).
+#tray:  { width: ~length }
+#plate: { width: 3 }

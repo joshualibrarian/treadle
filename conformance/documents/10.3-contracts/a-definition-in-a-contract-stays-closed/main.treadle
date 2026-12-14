@@ -1,0 +1,5 @@
+// A contract's own structs are open, but a definition it refers to keeps its closedness
+// (SPEC §10.3).
+#point: { x: #int, y: #int }
+$geo:   { origin: #point }
+d:      $geo.origin.x

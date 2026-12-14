@@ -1,0 +1,6 @@
+// A unit's size reads `#count` without the claims, and the bundle reads it with them: one name at
+// one place is one fault, reported once, though the two readings see different names around it
+// (SPEC §6.2, §12.2).
+total:  1
+#count: tota
+~items: { one: 1, dozen: #count }

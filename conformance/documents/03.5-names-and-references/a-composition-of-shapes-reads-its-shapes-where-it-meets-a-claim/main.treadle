@@ -1,0 +1,5 @@
+// A composition of shapes carries its shapes' fields, read where it meets a claim: in `#e`, `k` is
+// 5 but `#e` is no claim, so `v` has no value there; met with one, it does (SPEC §3.5).
+#d: { k: #int, v: k * 2 }
+#e: #d & { k: 5 }
+z:  #e & {}

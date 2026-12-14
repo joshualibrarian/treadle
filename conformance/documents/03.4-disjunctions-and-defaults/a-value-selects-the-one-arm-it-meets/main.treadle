@@ -1,0 +1,2 @@
+// A value that meets one arm of a disjunction alone selects it, and is that value (SPEC §3.4).
+n: -6 & (#number | "max" | "min")

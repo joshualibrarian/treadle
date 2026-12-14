@@ -1,0 +1,3 @@
+// Each locale fragment writes a sequence's annotation in its own language, and the entries stay
+// where they are (SPEC §4.4).
+steps: [ mix: 1, fry: 2 ]

@@ -1,0 +1,12 @@
+// A measure every unit of which is in error is still declared, as its own dimension, and reflects
+// with no units: a quantity, a range of quantities or a measure of another dimension does not meet
+// it (`unit-mismatch`), and a later declaration of its name is a duplicate (SPEC §2.2, §6.2,
+// §12.3).
+~heat:  { blaze: -1 }
+~stack: { crate: nothing }
+~pace:  { brisk?: 1 }
+~pace:  { amble: 1 }
+x:      ~heat & 3s
+y:      ~heat & 1s..2s
+z:      ~stack & ~length
+w:      3amble

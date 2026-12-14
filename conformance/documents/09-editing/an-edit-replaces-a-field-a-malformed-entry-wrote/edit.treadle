@@ -1,0 +1,2 @@
+editor:   { display: { scale = true } }
+pancakes: { label(meal) = "${meal} for ${serves}" }

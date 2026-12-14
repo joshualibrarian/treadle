@@ -1,0 +1,1 @@
+﻿a: 1 & 2  // A byte-order mark at the start takes no column (SPEC §2.1).

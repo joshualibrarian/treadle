@@ -1,0 +1,8 @@
+// A choice of arms is the chain it spells: the `#A` an arm brings composes with the `#A` and `#Z`
+// outside the disjunctions, before or after them, so `{ z: 1 }` and `#A & { a: 1 }` are admitted by
+// `#A & #Z`, and `x` and `y` are that choice, their fields in the order their shapes compose (SPEC
+// §3.3, §3.4, §3.7).
+#A: { a: #int }
+#Z: { z: #int }
+x:  ({ z: 1 } | { w: 1 }) & ((#A & { a: 1 }) | { q: 1 }) & #A & #Z
+y:  #Z & ({ z: 1 } | { w: 1 }) & ((#A & { a: 1 }) | { q: 1 }) & #A

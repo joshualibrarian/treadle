@@ -1,0 +1,10 @@
+// A message names a field in a list's item by the item's index, and one in a list's tail, which
+// every further item meets, by `[…]` (SPEC §12.2).
+#step:    { minutes: #int }
+#plan:    { steps: [...#step] }
+plan:     #plan & { steps: [{ minutes: 0 }, { minutes: "ten" }] }
+#first:   [{ minutes: 1 }, ...#step]
+quick:    #first & [{ minutes: 9 }, { minutes: 2 }]
+#ints:    [...#int]
+#strings: [...#string]
+#mixed:   #ints & #strings

@@ -1,0 +1,24 @@
+// A field a claim leaves missing is ⊥ wherever it is read, and `missing-required` is its one error:
+// beside it, in what the claim writes, a condition included, and read from outside — by name or by
+// key, in arithmetic, a comparison or text, through a call of the claim's function, and through a
+// field the claim's shape reads it as, whatever the claim writes there (SPEC §3.5).
+#d: {
+  k:    #int
+  v:    k * 2
+  big?: #bool
+  w?:   #int
+  f(n): n * k
+}
+x:      #d & { w: k + 1, if k > 1 { big: true } }
+plus:   x.k + 1
+twice:  x.v + 1
+keyed:  x["k"] / 2
+said:   "k is ${x.k}"
+choice: x.k == 1 ? "one" : "other"
+called: x.f(3)
+#copy:  { v: a, a: #string }
+#later: { c: #int, k?: c, j: 13 }
+#tray:  { c?: b, b: { a: #int } }
+copied: { v: "t" } & #copy
+later:  { k: 90s } & #later
+tray:   #tray & { c: { a: 1.5 } }

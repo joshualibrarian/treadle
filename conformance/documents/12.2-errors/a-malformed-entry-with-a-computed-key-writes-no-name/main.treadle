@@ -1,0 +1,4 @@
+// A malformed entry with a computed key writes no name, so a guard beside it reads its container's
+// fields with nothing left to decide (SPEC §12.2).
+order: { count: 1, key: "extra", if order.count > 0 { (key​): 2 } }
+side: { count: 1, key: "extra", if side.count > 0 { (key) 2 } }

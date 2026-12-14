@@ -1,0 +1,2 @@
+// An escape the pattern grammar does not have, as `\b`, is ⊥ (`pattern-refused`) (SPEC §8.2).
+x: pattern`\bword`

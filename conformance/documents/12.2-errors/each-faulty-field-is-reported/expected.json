@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "x.m"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x.n"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.m"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.o"
+    }
+  ]
+}

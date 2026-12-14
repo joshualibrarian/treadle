@@ -1,0 +1,4 @@
+// A `!pattern` key rule admits only the names its pattern does not match: any other field is
+// refused (SPEC §4.2).
+#p: { !pattern`_.*`: #string }
+x:  #p & { a: "s", _hidden: "no" }

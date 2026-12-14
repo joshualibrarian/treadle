@@ -1,0 +1,3 @@
+// A doc comment, `///`, attaches to the entry after it, which loads as any other (SPEC §2.1).
+/// how many it serves
+serves: 1

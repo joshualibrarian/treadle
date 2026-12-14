@@ -1,0 +1,4 @@
+// A container is searched as the bundle has it, every shape met into it: two literals of one chain
+// that each read a name a shape gives find it (SPEC §3.5).
+#pan:    { size: 24, _: _ }
+crepe:   #pan & { rim: size } & { rim: size }

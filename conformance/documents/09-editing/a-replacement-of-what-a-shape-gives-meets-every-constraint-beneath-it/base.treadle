@@ -1,0 +1,13 @@
+// An edit of what a shape gives meets every constraint beneath it, however many definitions down,
+// even where a datum the constraint refuses made the field ⊥; a shape after an edit whose field is
+// ⊥ by its own error leaves the field ⊥, saying nothing more (SPEC §9, §12.2).
+#v:   { n: #int & 1..100 }
+#c:   #v & { n: #int & 1..50 }
+#d:   #c & { n: 3 }
+x:    #d & {}
+#cup: { holds: #int & 100..500 }
+#mug: #cup & { holds: 300.0 }
+mine: #mug
+#pot: { b?: 1.5 } & { b: #int }
+y:    #pot & { b = "s" }
+#lid: { a: missing }

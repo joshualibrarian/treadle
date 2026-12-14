@@ -1,0 +1,7 @@
+// A list shape that holds itself, composed with itself in one meet or across fragments, or with `_`,
+// is the value being built and no cycle: each loads, and `stack` is checked against `#stack` at every
+// depth (SPEC §3.2, §3.3).
+#nest:  ([#nest]) & ([#nest])
+#inner: ([#inner]) & _
+#outer: _ & [#outer]
+#stack: [...#stack]

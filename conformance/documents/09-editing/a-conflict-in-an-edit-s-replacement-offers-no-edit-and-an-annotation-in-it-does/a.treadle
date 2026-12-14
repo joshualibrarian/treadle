@@ -1,0 +1,11 @@
+// A conflict inside an edit's replacement is offered no `=`, however the field in it is written:
+// both values that conflict are the replacement's own. An annotation outlives an edit, so one the
+// replacement writes against the annotation the edit leaves in place is offered `=`, at the root
+// and in a container alike (SPEC §4.4, §9).
+#order: { gift?: #bool, label?: #string, ?gift: { label: "Thanks" } }
+#tin:   { size: 1 }
+first:  #order & { gift: true }
+second: #tin
+third:  { inner: #tin }
+mark:   1 & { @name: "x" }
+box:    { mark: 1 & { @name: "x" } }

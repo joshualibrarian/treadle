@@ -1,0 +1,5 @@
+// A field a constant leaves out waits for a run at any depth: `db.host` is known at load, and a run
+// answers `db.port` (SPEC §10.2).
+$site: { db: { host: #string, port: #int } }
+host:  $site.db.host
+port:  $site.db.port

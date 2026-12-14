@@ -1,0 +1,3 @@
+// The malformed item is ⊥ with one error, and whatever reads it — the meet with a's list —
+// is ⊥ with no error of its own (SPEC §12.2).
+xs: [1 = 5]

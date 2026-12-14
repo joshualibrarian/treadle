@@ -1,0 +1,3 @@
+// A fragment's name is normalized to NFC as a key is: a directory written decomposed selects its
+// key (SPEC §2.1, §2.7).
+~f: ["café"]

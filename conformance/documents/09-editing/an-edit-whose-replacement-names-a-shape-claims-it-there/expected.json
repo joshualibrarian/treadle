@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.lid.lid"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.lid.lid"
+    },
+    {
+      "code": "conflict",
+      "path": "y.rack"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.lid.lid"
+    }
+  ]
+}

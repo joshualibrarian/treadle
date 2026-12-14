@@ -1,0 +1,3 @@
+// A pattern matches whole strings, so `^` and `$` anchor nothing, and are ⊥ (`pattern-refused`)
+// (SPEC §8.2).
+a: pattern`^a`

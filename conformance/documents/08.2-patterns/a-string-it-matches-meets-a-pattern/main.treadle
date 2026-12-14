@@ -1,0 +1,2 @@
+// A pattern constrains strings: met with one it matches, it is that string (SPEC §8.2).
+code: "abc" & pattern`[a-z]+`

@@ -1,0 +1,4 @@
+// A range open at one end refuses a value beyond the bound it writes: `-1 & 0..` is ⊥
+// (`out-of-range`) (SPEC §5.3).
+a: -1 & 0..
+b: 11 & ..10

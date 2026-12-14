@@ -1,0 +1,18 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 3,
+      "cups": 6
+    },
+    "bowl": {
+      "amount": 13,
+      "cups": 13
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#mix.amount"
+    }
+  ]
+}

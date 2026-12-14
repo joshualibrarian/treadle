@@ -1,0 +1,6 @@
+// A disjunction with its own field as an arm needs its own value, whichever arm it is, and whether
+// that arm is the default or not: a cycle (SPEC §3.5).
+c: 1 | 2 | c
+x: 1 | *x
+y: *y | 1
+a: a | *[1]

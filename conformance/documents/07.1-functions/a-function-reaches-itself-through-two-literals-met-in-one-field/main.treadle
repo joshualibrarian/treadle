@@ -1,0 +1,4 @@
+// Two literals met in one field are one container (SPEC §3.5): `mix` calls the `stir` the other
+// literal declares, which calls `mix` back, an error (`recursion`) though nothing calls either
+// (SPEC §7.1).
+pan: { mix(n): stir(n) } & { stir(n): mix(n) }

@@ -1,0 +1,2 @@
+// A comprehension's template writes claims, so `?` there releases nothing (SPEC §4.3, §7.2).
+for i in 1..1 { a?: #int }

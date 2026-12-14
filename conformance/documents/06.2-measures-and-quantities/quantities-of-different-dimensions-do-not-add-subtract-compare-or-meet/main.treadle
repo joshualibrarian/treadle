@@ -1,0 +1,8 @@
+// Quantities of different dimensions, or a quantity and a bare number, which is dimensionless, do
+// not add, subtract, compare or meet: each is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 1h + 1m
+b: 90km/h + 1km
+c: 5km - 2
+d: 1m/s < 1m
+e: 1m == 1
+f: 1km & 1kg

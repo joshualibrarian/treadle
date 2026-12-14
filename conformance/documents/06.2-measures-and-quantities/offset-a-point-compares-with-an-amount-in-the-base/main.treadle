@@ -1,0 +1,2 @@
+// An amount in the base unit counts from the base's zero, so it compares with a point (SPEC §6.2).
+a: 20°C < 300K

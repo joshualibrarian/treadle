@@ -1,0 +1,9 @@
+{
+  "value": {
+    "a": {
+      "name": "Ada",
+      "email": "ada@example.org"
+    }
+  },
+  "errors": []
+}

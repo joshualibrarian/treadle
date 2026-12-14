@@ -1,0 +1,5 @@
+// A contract gives what the host's answer lacks, and no answer the host does not give: with no
+// answer for `$site`, its default answers nothing, and a run that leaves it unanswered reads it as ⊥
+// (`unknown-name`) (SPEC §10.2, §10.3).
+$site: { port: *80 | #int }
+p:     $site.port

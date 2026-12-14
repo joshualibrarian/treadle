@@ -1,0 +1,20 @@
+{
+  "value": {
+    "plate": {
+      "side": 4
+    },
+    "stamp": {
+      "side": 4
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "held"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "stamp.colour"
+    }
+  ]
+}

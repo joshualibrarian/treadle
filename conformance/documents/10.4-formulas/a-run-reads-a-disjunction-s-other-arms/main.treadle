@@ -1,0 +1,8 @@
+// A run reads every arm of a disjunction it reads, not its default alone: an oracle the run did not
+// answer, or an answer its contract refuses, in another arm is said (SPEC §10.4, §12.2).
+$site: { n: #int }
+$fx:   { f(x): #int }
+$fy:   { g(x): #string }
+#p:    { n: 1..5 }
+y:     (*($site.n) | #p & { n: $fx.f($site.n) }) + 1
+z:     (*($site.n) | #p & { n: $fy.g($site.n) }) + 1

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "y.c"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.n"
+    }
+  ]
+}

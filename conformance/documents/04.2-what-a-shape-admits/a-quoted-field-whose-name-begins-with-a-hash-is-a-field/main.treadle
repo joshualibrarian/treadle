@@ -1,0 +1,4 @@
+// A quoted key names its field, `"#id"` as any other, and a closed shape tells it among the fields
+// it admits (SPEC §2.3, §4.2).
+#tag:   { "#id": #int, label?: #string }
+badge:  #tag & { "#id": 1, colour: "red" }

@@ -1,0 +1,39 @@
+{
+  "value": {
+    "k": "es"
+  },
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~locale"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~locale"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~locale"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~locale"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~locale"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~mood"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~tone"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~tone"
+    }
+  ]
+}

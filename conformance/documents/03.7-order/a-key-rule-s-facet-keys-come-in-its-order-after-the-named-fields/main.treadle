@@ -1,0 +1,5 @@
+// The keys a key rule `(~f)` admits come in the order the facet lists them, after the fields the
+// shape names and before the rest (SPEC §3.7).
+~difficulty: ["easy", "normal", "hard"]
+#lives:      { name: #string, (~difficulty): #int, _: #int }
+x:           #lives & { extra: 9, hard: 3, easy: 7, name: "lives" }

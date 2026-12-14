@@ -1,0 +1,6 @@
+// A quantity two fragments write in a sequence's entry keeps the first one's unit, beside an entry
+// a later sequence adds, as in `s`, and in a field of an entry a shape gives, as in `t` (SPEC
+// §2.7, §3.3, §6.2).
+#p: { x?: ~duration }
+s: [ b: 90s ]
+t: [ b: #p & { x: 90s } ]

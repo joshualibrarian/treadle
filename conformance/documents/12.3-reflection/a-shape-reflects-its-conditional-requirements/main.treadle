@@ -1,0 +1,11 @@
+// A shape reflects each conditional requirement: the field that arms it, and the fields it then
+// requires, which `addr`, optional in it, is not (SPEC §4.3, §12.3).
+#order: {
+  gift?:     #bool
+  message?:  #string
+  wrapping?: "paper" | "box"
+  addr?:     #string
+  ?gift:     { message: #string, wrapping: _, addr?: #string }
+}
+
+plain: #order & {}

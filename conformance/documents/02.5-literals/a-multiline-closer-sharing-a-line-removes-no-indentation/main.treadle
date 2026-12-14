@@ -1,0 +1,4 @@
+// A closing `"""` that shares a line with text removes no indentation (SPEC §2.5).
+a: """
+  x
+  y"""

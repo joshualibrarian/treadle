@@ -1,0 +1,4 @@
+// ASCII punctuation the grammar does not use, `'`, `;` and `\`, may be part of a name (SPEC §2.1).
+don't: true
+a;b: 1
+a\b: 2

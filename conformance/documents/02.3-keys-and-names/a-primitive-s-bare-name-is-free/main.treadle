@@ -1,0 +1,5 @@
+// A type is named with its sigil, so a primitive's bare name binds nothing of the language's: a
+// document may bind it as an ordinary field (SPEC §2.3).
+int:    1
+string: "s"
+y:      int

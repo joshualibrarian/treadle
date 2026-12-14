@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#badge.@tone"
+    },
+    {
+      "code": "conflict",
+      "path": "#badge.@tone"
+    },
+    {
+      "code": "conflict",
+      "path": "#button.@label.full"
+    },
+    {
+      "code": "conflict",
+      "path": "#button.@label.full"
+    }
+  ]
+}

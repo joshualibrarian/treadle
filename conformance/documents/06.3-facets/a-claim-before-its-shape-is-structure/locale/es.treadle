@@ -1,0 +1,3 @@
+// A meet of a struct written in place and a `#reference` is structure whichever operand comes
+// first, and its leaves are stamped (SPEC §6.3).
+s: { label: { full: "Plancha" } } & #step

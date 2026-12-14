@@ -1,0 +1,8 @@
+// Where no arm of a claim's disjunction survives the field's shapes (`no-disjunct`), the field is ⊥,
+// and a struct a claim writes beside the disjunction is read by itself, conformed to those shapes:
+// what they refuse is said (`field-not-allowed`), and no demand, as a ⊥ field demands nothing
+// (SPEC §3.4, §12.2).
+#ia:   { a?: #int }
+#site: { port: #int }
+x:     #ia & ({ a: 1 } | { a: 2 }) & { t: 1 }
+site:  { q: 1 } | { r: 1 }

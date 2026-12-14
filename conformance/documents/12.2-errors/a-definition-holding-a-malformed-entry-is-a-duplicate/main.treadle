@@ -1,0 +1,4 @@
+// A definition whose value holds a malformed entry is not itself malformed, and is a duplicate as
+// any entry is (SPEC §2.2, §12.2).
+#c: {}
+#c: { ] }

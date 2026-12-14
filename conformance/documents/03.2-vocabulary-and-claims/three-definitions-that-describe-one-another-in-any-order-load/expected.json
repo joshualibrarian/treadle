@@ -1,0 +1,12 @@
+{
+  "value": {
+    "tree": {
+      "sub": {
+        "sub": {},
+        "label": "b"
+      },
+      "label": "a"
+    }
+  },
+  "errors": []
+}

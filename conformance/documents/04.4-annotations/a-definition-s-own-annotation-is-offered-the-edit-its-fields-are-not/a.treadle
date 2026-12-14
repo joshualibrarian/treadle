@@ -1,0 +1,6 @@
+// A definition's own annotation is a claim, which an edit replaces, so two fragments that name it
+// differently conflict and are offered the edit, beside a field or alone; what describes the
+// definition's fields is shape, and is offered none (SPEC §4.4, §9).
+#B: { a: 1, @label: "x" }
+#C: { @label: "x" }
+#D: { a: 1 & { @label: "x" } }

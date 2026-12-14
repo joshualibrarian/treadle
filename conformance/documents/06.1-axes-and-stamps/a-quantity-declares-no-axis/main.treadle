@@ -1,0 +1,5 @@
+// An axis entry whose value is a quantity, or anything else that is no struct, list, pattern or
+// string literal, declares nothing (`bad-axis`), units it writes read as any quantity's do
+// (SPEC §6.1).
+~c: 2h
+~d: 2h > 3min

@@ -1,0 +1,4 @@
+// A document may declare its own logarithmic unit: a reference, and the gain of one tenfold
+// (SPEC §6.2).
+~proportion: { part: 1, ppm: 1part / 1_000_000, dBpart: { ref: 1part, decade: 10dB } }
+a:      -60dBpart & 1ppm

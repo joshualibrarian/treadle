@@ -1,0 +1,6 @@
+// A quoted name after a dot is read as a bare name is: a field the value lacks is
+// ⊥ (`unknown-name`), a list's included (SPEC §7.4).
+m: { "b-c": 1 }
+l: [1]
+a: m."b-x"
+b: l."x-y"

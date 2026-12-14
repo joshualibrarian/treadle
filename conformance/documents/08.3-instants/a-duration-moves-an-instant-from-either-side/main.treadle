@@ -1,0 +1,2 @@
+// A duration moves an instant written on either side of `+` (SPEC §8.3).
+a: 90min + instant`2000-01-01T00:00:00Z`

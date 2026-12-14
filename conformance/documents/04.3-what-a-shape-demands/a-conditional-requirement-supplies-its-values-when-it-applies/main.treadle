@@ -1,0 +1,5 @@
+// A value written in a conditional requirement is supplied when, and only when, the rule applies
+// (SPEC §4.3).
+#o: { gift?: #bool, wrapping?: #string, ?gift: { wrapping: "paper" } }
+x:  #o & { gift: true }
+y:  #o & {}

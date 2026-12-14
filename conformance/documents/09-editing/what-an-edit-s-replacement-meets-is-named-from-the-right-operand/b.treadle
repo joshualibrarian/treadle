@@ -1,0 +1,1 @@
+#board: #cell & { count?: 13 }

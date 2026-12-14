@@ -1,0 +1,14 @@
+{
+  "value": {
+    "logo": {
+      "radius": 2
+    },
+    "badge": {
+      "side": 3
+    },
+    "icon": {
+      "side": 4
+    }
+  },
+  "errors": []
+}

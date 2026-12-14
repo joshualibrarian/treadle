@@ -1,0 +1,4 @@
+// A claim that holds itself in a field a shape declares contains itself, and is ⊥
+// (`reference-cycle`) (SPEC §3.2).
+#r: { q: _ }
+x:  #r & { q: x }

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "#swap.left"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "shelf.#pan.cups"
+    }
+  ]
+}

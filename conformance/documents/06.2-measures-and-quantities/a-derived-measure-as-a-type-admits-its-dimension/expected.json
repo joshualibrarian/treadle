@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "pace": {
+        "value": 90,
+        "unit": "km/h"
+      }
+    },
+    "b": {
+      "pace": {
+        "value": 25,
+        "unit": "mph"
+      }
+    }
+  },
+  "errors": []
+}

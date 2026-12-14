@@ -1,0 +1,5 @@
+// `_` as a parameter or a comprehension's variable binds nothing: `_` in the body is top
+// (SPEC §2.3).
+f(_, x): _ & x
+a: f(1, 2)
+b: { for _, v in [7] { c: _ & v } }

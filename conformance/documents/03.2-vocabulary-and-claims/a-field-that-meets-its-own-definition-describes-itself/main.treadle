@@ -1,0 +1,13 @@
+// A shape's field, item or tail may hold its own definition met with more — `{}`, another shape —
+// in arms written alike or apart: it is read where a claim fills it, and only there (SPEC §3.2).
+#step: ({ note?: #string, then?: #step & { time?: #int } } |
+  { note?: #string, then?: #step & { time?: #int }, done?: true })
+#layer: { inner?: #layer & {}, size?: 2 } | { inner?: #layer & {}, size?: 1 }
+#tree:  { leaf: #int } | { left: #tree & {}, right?: #tree & { note?: #string } }
+#menu:  { course?: #string, more?: [...#menu & { note?: #string }] }
+#plate: { name?: #string, sides?: [#plate & { note?: #string }, #plate & { note?: #string }] }
+plan:   #step & { note: "mix", done: true, then: { note: "fry", time: 5, done: true } }
+cake:   #layer & { size: 1, inner: { size: 2 } }
+tree:   #tree & { left: { leaf: 1 }, right: { left: { leaf: 2 }, note: "deep" } }
+menu:   #menu & { course: "soup", more: [{ course: "bread", note: "warm" }, { more: [] }] }
+plate:  #plate & { name: "main", sides: [{ name: "rice" }, { sides: [{}, { name: "peas" }] }] }

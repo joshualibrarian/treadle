@@ -1,0 +1,6 @@
+// An optional field a constant leaves out waits for a run only where its contract gives it a value
+// that reads one: `start` waits, and `opt`, which a range constrains, is absent (SPEC §10.2, §10.3).
+$fx:   { n: #int }
+$site: { opt?: 1..$fx.n, start?: *$fx.n | #int }
+o:     $site.opt
+s:     $site.start

@@ -1,0 +1,6 @@
+// A generator whose source is ⊥ could give any name its computed key yields, so a name read beside
+// it is ⊥, with no error of its own, at the root as in a container (SPEC §7.2, §12.2).
+for i in pantry { (i): 1 }
+total:  count
+serves: 4
+c:      { for i in pantry { (i): 1 }, total: count, serves: 4 }

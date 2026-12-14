@@ -1,0 +1,43 @@
+{
+  "value": {
+    "k": "nmae"
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "c"
+    },
+    {
+      "code": "unknown-name",
+      "path": "d"
+    },
+    {
+      "code": "unknown-name",
+      "path": "e"
+    },
+    {
+      "code": "unknown-name",
+      "path": "h"
+    },
+    {
+      "code": "unknown-name",
+      "path": "l"
+    },
+    {
+      "code": "unknown-name",
+      "path": "n"
+    },
+    {
+      "code": "unknown-name",
+      "path": "p"
+    }
+  ]
+}

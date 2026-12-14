@@ -1,0 +1,10 @@
+{
+  "value": {
+    "a": {
+      "value": 1,
+      "unit": "l"
+    },
+    "b": true
+  },
+  "errors": []
+}

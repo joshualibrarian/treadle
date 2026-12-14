@@ -1,0 +1,4 @@
+// A character refused between a definition's `{` and its first entry, here U+E000, a private-use
+// character, malforms that entry, which reports nothing more: not the edit a shape refuses, nor its
+// name written again (SPEC §9, §12.2).
+#t: { a = 2, a?: #int }

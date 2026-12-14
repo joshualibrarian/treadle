@@ -1,0 +1,21 @@
+// A malformed arm makes its disjunction ⊥ where it is read, and the claim met with it reports
+// nothing more: an arm that is a malformed entry, one that holds a malformed entry written in it
+// or in a definition it names, and one met with a claim whose malformed entry writes a field an
+// arm names, which each arm then holds; a malformed entry in what an arm requires excuses its own
+// demand and no other, so `z` takes its default (SPEC §12.2).
+#circle
+#square: { e: #int, label: #string }
+x: (#circle | #square) & { label: "" }
+#o: { e: #int, f: e q } | { e: #int, f: _ }
+y: #o & { e: 3 }
+#c: { r: #int, l?: #string }
+#s: { d: #int, l?: , e: 1 }
+w: (#c | #s) & { l: "a" }
+#large: { gift?: #bool, message?: #string, ?gift: { message: 1 2 } }
+z: (#large | *3) + 1
+#shape: { a: #int, b?: #int } | { c: #int, b?: #int }
+m: #shape & { a q, b: 2 }
+#small: { size?: "s" | "m", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#big:   { size?: "m" | "l", gift?: #bool, message?: #string, ?gift: { message: #string } }
+#order: #small | #big
+mine:   #order & { size: "m", gift q }

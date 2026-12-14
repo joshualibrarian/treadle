@@ -1,0 +1,4 @@
+// An instant moves by whole milliseconds exactly, so the span between two instants carries one
+// to the other, the last instant treadle holds included (SPEC §8.3).
+last: instant`-271821-04-20T00:00:00.001Z` + 17279999999999999ms
+same: last == instant`+275760-09-13T00:00:00Z`

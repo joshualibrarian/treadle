@@ -1,0 +1,19 @@
+{
+  "budgets": {
+    "steps": 50000
+  },
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 1
+        }
+      },
+      "errors": [
+        {
+          "code": "budget-steps"
+        }
+      ]
+    }
+  ]
+}

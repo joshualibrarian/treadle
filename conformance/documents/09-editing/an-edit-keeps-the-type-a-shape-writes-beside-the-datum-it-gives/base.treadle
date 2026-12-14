@@ -1,0 +1,5 @@
+// An edit replaces the string a shape gives and keeps the type written beside it: `size = 5` is
+// not a #string (`type-mismatch`), and `size = "l"` is "l" (SPEC §9).
+#s: { size: #string & "m" }
+x:  #s & {}
+y:  #s & {}

@@ -1,0 +1,12 @@
+// Loads after the base: each `=` replaces what the base said, and what is computed from it follows.
+items: {
+  bow: { cooldown = 1250ms }
+}
+
+units: {
+  knight: { cost = 140, health = 260 }
+}
+
+enemies: {
+  troll: { health: { hard = 600 } }
+}

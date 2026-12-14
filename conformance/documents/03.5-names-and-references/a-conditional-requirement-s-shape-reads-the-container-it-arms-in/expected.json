@@ -1,0 +1,21 @@
+{
+  "value": {
+    "ada": {
+      "gift": true,
+      "from": "Ada",
+      "label": "Ada",
+      "wrapping": {
+        "paper": "gold",
+        "tag": "Ada",
+        "lining": "gold"
+      }
+    },
+    "plain": {
+      "from": "Ada",
+      "wrapping": {
+        "paper": "gold"
+      }
+    }
+  },
+  "errors": []
+}

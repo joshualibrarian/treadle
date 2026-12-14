@@ -1,0 +1,12 @@
+{
+  "value": {
+    "whole": "1/2",
+    "fraction": 0.5,
+    "exponent": 0.5,
+    "wait": {
+      "value": 0.5,
+      "unit": "s"
+    }
+  },
+  "errors": []
+}

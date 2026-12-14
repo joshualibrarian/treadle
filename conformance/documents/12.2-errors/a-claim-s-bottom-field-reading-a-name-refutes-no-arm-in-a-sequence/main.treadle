@@ -1,0 +1,5 @@
+// Only a conflict an arm's own meet introduces refutes the arm, in a sequence's entry too: the
+// en-US note's ⊥ is its own, so #text's struct arm is not refuted for it, and the `unit-mismatch`
+// is reported where it is written, alone (SPEC §3.4, §12.2).
+#step:  { note: #text }
+recipe: { oven: 200°C, steps: [ bake: #step ] }

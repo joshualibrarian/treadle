@@ -1,0 +1,6 @@
+// A host's call of a function that is ⊥, or of a value that is, is ⊥ with no error of its own: what
+// makes each ⊥ is said at load (`recursion`, `type-mismatch`) (SPEC §7.1, §10.4, §12.2).
+f(x): f(x)
+g(x): h(x)
+h(x): g(x)
+k: 1 + "x"

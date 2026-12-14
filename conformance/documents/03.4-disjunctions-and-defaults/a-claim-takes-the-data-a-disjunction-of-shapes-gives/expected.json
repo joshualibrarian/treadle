@@ -1,0 +1,27 @@
+{
+  "value": {
+    "x": {
+      "m": {
+        "file": "f"
+      }
+    },
+    "d": {
+      "step": {
+        "photos": [
+          {
+            "file": "g"
+          }
+        ]
+      }
+    },
+    "t": {
+      "color": {
+        "lighten": {
+          "name": "h"
+        },
+        "by": 0.4
+      }
+    }
+  },
+  "errors": []
+}

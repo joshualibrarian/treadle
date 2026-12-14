@@ -1,0 +1,5 @@
+// In a struct a shape judges, the fields the shape names come first, in its order, and the others
+// follow in the order the claim names them, whichever side of `&` the shape is on (SPEC §3.7).
+#p:         { a?: #int, b?: #int, _: _ }
+shapeFirst: #p & { z: 3, b: 2, a: 1 }
+claimFirst: { z: 3, b: 2, a: 1 } & #p

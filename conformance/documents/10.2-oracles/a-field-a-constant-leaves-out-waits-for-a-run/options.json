@@ -1,0 +1,20 @@
+{
+  "constants": {
+    "site": {
+      "name": "Kitchen"
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "port": 8080
+        }
+      },
+      "value": {
+        "banner": "Welcome to Kitchen",
+        "url": "http://Kitchen:8080/"
+      }
+    }
+  ]
+}

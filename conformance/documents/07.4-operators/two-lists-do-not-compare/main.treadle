@@ -1,0 +1,2 @@
+// Two lists do not compare: `[1] != [1]` is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: [1] != [1]

@@ -1,0 +1,6 @@
+// A key rule types a field where the claim meets the shape whose rule it is, the rule's shape on
+// that side of the meet, so the field's order is the operands': the earlier claim's names, then the
+// shape's, then the later claim's (SPEC §3.7, §4.2).
+#step:    { mix: #string, tool: "whisk", minutes?: #int }
+#method:  { _: #step }
+pancakes: { batter: { mix: "eggs" } } & #method & { batter: { minutes: 5 } }

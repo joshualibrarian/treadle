@@ -1,0 +1,12 @@
+// An operator that reads a constraint has no value inside a shape, and is ⊥ (`type-mismatch`) in a
+// claim, as where a claim calls a shape's function that reads an optional field the claim leaves
+// unfilled, whether the shape gives the claim that field's container or the claim writes it: a
+// body reads in the role of its call (SPEC §3.5, §7.1).
+x:     #int + 1
+#part: { size?: #int, scaled(n): size * n }
+#kit:  { main: #part }
+mine:  #kit & {}
+twice: mine.main.scaled(2)
+#lamp: { watts?: #int, doubled(n): watts * n }
+hall:  #lamp & {}
+bright: hall.doubled(2)

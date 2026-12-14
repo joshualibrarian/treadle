@@ -1,0 +1,4 @@
+// A comprehension iterates a sequence in its order (SPEC §7.2): the order the meet gives it, not
+// the order its literals were read in (SPEC §3.7).
+#steps: [ mix?: #int, fry?: #int ]
+t:      [ for k, v in (#steps & [ fry: 2 ] & [ mix: 1 ]) { (k): v * 10 } ]  // [ mix: 10, fry: 20 ]

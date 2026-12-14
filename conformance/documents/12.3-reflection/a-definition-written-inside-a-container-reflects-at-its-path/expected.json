@@ -1,0 +1,48 @@
+{
+  "value": {
+    "x": {
+      "a": 5
+    },
+    "y": {
+      "a": 5
+    },
+    "menu": {
+      "soup": {
+        "name": "Soup"
+      }
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#o": {
+        "kind": "struct",
+        "fields": {
+          "a": "optional"
+        },
+        "closed": true
+      },
+      "#o.#i": {
+        "kind": "range"
+      },
+      "y.#i": {
+        "kind": "range"
+      },
+      "menu.#course": {
+        "kind": "struct",
+        "fields": {
+          "name": "required",
+          "serves": "optional"
+        },
+        "closed": true
+      },
+      "menu.#meal": {
+        "kind": "struct",
+        "fields": {
+          "main": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

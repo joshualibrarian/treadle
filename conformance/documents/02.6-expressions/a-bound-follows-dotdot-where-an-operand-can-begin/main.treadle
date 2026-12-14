@@ -1,0 +1,5 @@
+// A bound follows `..` where the token after it can begin an operand: `..(-1)` admits every value up
+// to -1, and `0.. | "none"` is a range open above or a string (SPEC §2.6).
+a: -3 & ..(-1)
+b: (0.. | "none") & "none"
+c: 4 & (0.. | "none")

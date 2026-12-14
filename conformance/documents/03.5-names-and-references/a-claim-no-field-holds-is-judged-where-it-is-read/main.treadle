@@ -1,0 +1,47 @@
+// A claim that no field holds is judged where it is read — by a member or a key, a comprehension,
+// an `each`, `math.sum` or `math.fold`, passed to a function, read through a literal's member, held
+// in a list item or iterated, read in a condition, whether it writes its literal, meets a claim by
+// reference or a function's body builds it — each read by itself, one made from a composed
+// definition too: a field its shapes refuse is said where the claim writes it, under the field that
+// reads it, and the field it leaves missing at the read, though the definition's own formula reads
+// it first; a read of that formula names the field it finds missing (SPEC §3.5, §12.2).
+#d:       { k: #int, v: k * 2 }
+#twice:   ({ k: #int }) & ({ k: #int })
+#info:    { name: #string }
+#person:  { name: #string, age: #int }
+#count:   { a: #int }
+fresh(n): #d & {}
+again(n): #twice & {}
+built(n): #info & { name: n, nmae: n }
+add(a, b): a + b
+first(p): p.name
+y:        (#d & {}).k + 1
+z:        fresh(1).k * 2
+w:        (#d & {}).v + 1
+p:        (#twice & {}).k + 1
+q:        again(1).k * 2
+call:     built("Ada").name
+named:    (#info & { name: "Ada", nmae: "x" }).name
+read:     (#info & { name: "Ada", nmae: "x" }).nmae
+keys:     { for k, v in #info & { name: "Ada", nmae: "Ada" } { (k): v } }
+items:    [each v in #info & { name: "Ada", nmae: "x" }: v]
+total:    math.sum(#count & { a: 1, b: 2 })
+folded:   math.fold(#count & { a: 1, b: 2 }, 0, add)
+counted:  math.sum([each k, v in #person & { name: "Ada" }: 1])
+aged:     (#person & { name: "Ada" }).name
+missing:  (#person & { name: "Ada" }).age
+byKey:    (#info & { name: "Ada", nmae: "x" })["name"]
+keyAged:  (#person & { name: "Ada" })["name"]
+passed:   first(#info & { name: "Ada", nmae: "x" })
+member:   { a: #info & { name: "Ada", nmae: "x" } }.a.name
+item:     [#info & { name: "Ada", nmae: "x" }][0].name
+each:     [each v in [#info & { name: "Ada", nmae: "x" }]: v.name]
+cond:     { if (#info & { name: "Ada", nmae: "x" }).name == "Ada" { ok: true } }
+src:      { name: "Ada", nmae: "x" }
+plain:    { a: 1, b: 2 }
+bare:     { name: "Ada" }
+byName:   (#info & src).name
+eachName: [each k, v in #info & src: k]
+forName:  { for k, v in #info & src { (k): v } }
+sumName:  math.sum(#count & plain)
+ageName:  (#person & bare).name

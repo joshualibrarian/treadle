@@ -1,0 +1,4 @@
+// A struct whose only fields a shape added, and the claim never filled, is data: it appears as {}
+// (SPEC §12.1).
+#s: { a?: #int }
+x:  #s & {}

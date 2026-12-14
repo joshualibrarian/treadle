@@ -1,0 +1,4 @@
+// A written empty struct met with a shape that requires a field must have it (SPEC §4.3).
+#a: { c: {} }
+#b: { c: { n: #int } }
+x:  #a & #b & {}  // missing-required: c

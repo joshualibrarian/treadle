@@ -1,0 +1,3 @@
+// An arm that is ⊥ makes its disjunction ⊥, so the meet that reads it reports the arm's own error
+// and nothing of its own (SPEC §3.4, §12.2).
+n: 6 & (r | "")

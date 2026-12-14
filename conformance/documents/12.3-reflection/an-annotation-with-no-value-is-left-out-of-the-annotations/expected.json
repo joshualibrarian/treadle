@@ -1,0 +1,12 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "annotations": {
+      "#tray": {
+        "label": "Tray"
+      },
+      "#basket": null
+    }
+  }
+}

@@ -1,0 +1,6 @@
+// What a shape would give only through itself answers no demand, so an arm that needs it drops:
+// `#C`'s first arm gets `b` only through `#C` again, and `z` is the other arm's `{}` (SPEC §3.4,
+// §4.3, §12.1).
+#A: { a: #C }
+#C: { b: #A } | {}
+z:  #C & {}

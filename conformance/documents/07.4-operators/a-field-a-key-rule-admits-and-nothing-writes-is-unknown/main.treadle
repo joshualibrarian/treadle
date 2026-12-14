@@ -1,0 +1,7 @@
+// A key rule admits a name and gives its struct no field: a read of a name the rule admits and
+// nothing writes is ⊥ (`unknown-name`), by a key or after a dot alike (SPEC §4.2, §7.4).
+~env: ["dev", "prod"]
+#s:   { r: { (~env): #int }, q: { pattern`d.*`: #int } }
+s:    #s & { r: { dev: 1 }, q: { dev: 1 } }
+x:    s.r["prod"]
+y:    s.q.prod

@@ -1,0 +1,5 @@
+// `each` gives a list an item for each element, in order, where it is written among the list's
+// items (SPEC §7.2).
+squares: [each n in 1..5: n²]
+framed:  [0, each n in 1..3: n * 10, 99]
+nested:  [each i in 1..3: [each j in 1..i: j]]

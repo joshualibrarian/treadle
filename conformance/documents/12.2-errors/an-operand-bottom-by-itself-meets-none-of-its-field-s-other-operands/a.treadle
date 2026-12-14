@@ -1,0 +1,12 @@
+// An operand ⊥ by itself says its own fault and meets none of its field's other operands, and only
+// those before it meet: `a` is `#B` against `true` (`conflict`), and nothing of the 3; `b` is ⊥ by
+// its own meet, its arms refusing 3 for different reasons (`no-disjunct`), while `e`, one operand,
+// meets its claims first, 3 against 4 (`conflict`); `c` is 2.5 against a measure (`unit-mismatch`);
+// and `d` is a float against a range of instants (`type-mismatch`), and nothing of the 10 before it
+// (SPEC §3.3, §3.4, §12.2).
+#B: {}
+a:  #B & true
+b:  (1 | 5..9) & 3
+c:  2.5 & ~duration
+d:  10
+e:  (1 | 5..9) & 3 & 4

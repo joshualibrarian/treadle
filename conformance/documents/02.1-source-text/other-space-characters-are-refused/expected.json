@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    }
+  ]
+}

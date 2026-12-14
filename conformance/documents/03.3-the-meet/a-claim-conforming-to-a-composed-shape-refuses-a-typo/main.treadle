@@ -1,0 +1,5 @@
+// A claim conforms to a composed shape: a field neither shape names is a typo, ⊥
+// (`field-not-allowed`) (SPEC §3.3, §4.2).
+#info:   { name: #string }
+#author: #info & { email?: #string }
+a:       #author & { name: "Ada", emial: "ada@example.org" }

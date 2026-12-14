@@ -1,0 +1,6 @@
+// Where both literals of `a & b` generate fields, the fields come in `a`'s order, what it generates
+// among them, then the fields `b` names that `a` does not, what it generates among them, in `b`'s
+// order, in one chain of `&` and across fragments alike (SPEC §3.7).
+x: { r: 1, if true { h: 1 } } & { r: 1, if true { g: 1 } }
+y: { r: 1, if true { h: 1 } } & { s: 1, r: 1, if true { g: 1 }, t: 1 }
+z: { r: 1, if true { h: 1 } }

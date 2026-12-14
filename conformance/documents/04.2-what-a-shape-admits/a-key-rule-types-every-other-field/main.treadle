@@ -1,0 +1,4 @@
+// The key rule `_: T` types every field the shape does not name: `b: "no"` is not an `#int`
+// (SPEC §4.2).
+#p: { _: #int }
+x:  #p & { a: 1, b: "no" }

@@ -1,0 +1,3 @@
+// A file's stem alone selects no facet: `es.treadle` is a fragment named `es`, not a Spanish one
+// (SPEC §6.3).
+greeting: "hola"

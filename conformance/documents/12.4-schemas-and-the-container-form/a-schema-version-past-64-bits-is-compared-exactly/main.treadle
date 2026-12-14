@@ -1,0 +1,2 @@
+// A schema's version is compared exactly, as the meet compares it: 2^64 + 1 is not 1 (SPEC §12.4).
+@schema: { id: "example.recipe", version: 18446744073709551617 }

@@ -1,0 +1,2 @@
+// An amount minus a point is ⊥ (`unit-mismatch`) (SPEC §6.2).
+a: 5K - 20°C

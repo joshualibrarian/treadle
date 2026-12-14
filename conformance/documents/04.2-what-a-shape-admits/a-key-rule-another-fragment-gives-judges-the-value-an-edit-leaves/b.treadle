@@ -1,0 +1,4 @@
+#lid: { colour: 90s }
+lid:  { colour = "red" }
+#box: { _: "red" }
+box:  { colour = "red" }

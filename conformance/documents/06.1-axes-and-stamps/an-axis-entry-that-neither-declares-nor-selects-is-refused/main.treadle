@@ -1,0 +1,6 @@
+// An axis entry whose value is neither a declaration nor a string literal is an error (`bad-axis`),
+// and not a second declaration of its axis, for a declared axis as for a new one (SPEC §6.1).
+~locale: true
+~mood:   ["a", "b"]
+~mood:   1 + 1
+~weight: 5

@@ -1,0 +1,4 @@
+// An annotation is about the sequence it is written in, first, last or among its entries, and is
+// never one of them (SPEC §2.4, §4.4).
+first: [ @name: { full: "Steps" }, mix: 1, fry: 2 ]
+last:  [ mix: 1, @name: { full: "Steps" } ]

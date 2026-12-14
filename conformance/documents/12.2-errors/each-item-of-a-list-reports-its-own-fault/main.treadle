@@ -1,0 +1,2 @@
+// Each item of a list is its own place: two items that are ⊥ are reported once each (SPEC §12.2).
+z: [nosuch, nothere]

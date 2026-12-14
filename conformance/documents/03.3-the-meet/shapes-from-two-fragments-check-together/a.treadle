@@ -1,0 +1,5 @@
+// A claim met with a shape in one fragment and another shape in a second is checked against both
+// together (SPEC §3.3).
+#titled: { title: #string }
+#signed: { author: #string }
+note:    { title: "Pancakes", author: "Ada" } & #titled

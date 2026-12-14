@@ -1,0 +1,6 @@
+// An edit replaces whatever value the field held before it, a ⊥ too: what comes after meets the
+// replacement, and what is wrong inside the replacement is said there (SPEC §9).
+#site: { port: #int }
+port:  nope
+site:  nope
+host:  nope

@@ -1,0 +1,5 @@
+// A shape that fixes a field one arm names refines a disjunction to that arm, and a claim conforms
+// to it (SPEC §3.4).
+#a:  { k: "x", v?: #int } | { k: "y", w?: #int }
+#ax: #a & { k: "x" }
+v:   #ax & { v: 1 }

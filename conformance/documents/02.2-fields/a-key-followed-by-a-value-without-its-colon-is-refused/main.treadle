@@ -1,0 +1,3 @@
+// A key followed by a value without its colon is an error (`syntax`) (SPEC §2.2).
+a: 1
+b c

@@ -1,0 +1,10 @@
+// A shape reflects its annotations, as values, and its fields' doc comments, which export leaves
+// behind (SPEC §2.1, §4.4, §12.3).
+#recipe: {
+  @name:    { full: "Recipe" }
+  @summary: "A dish, and how to make it"
+  /// How many people one batch feeds.
+  serves: #int
+}
+
+pancakes: #recipe & { serves: 4 }

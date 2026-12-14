@@ -1,0 +1,3 @@
+// A bare number is dimensionless: it does not meet a quantity, and `5 & 5m` is ⊥ (`unit-mismatch`)
+// (SPEC §6.2).
+a: 5 & 5m

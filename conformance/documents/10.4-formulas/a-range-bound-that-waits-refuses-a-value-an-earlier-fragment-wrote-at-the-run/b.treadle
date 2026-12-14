@@ -1,0 +1,4 @@
+// A range whose bound waits for a run judges a value an earlier fragment wrote as a shape's
+// constraint does: the run's error names the fragment that wrote the value (SPEC §10.4, §12.2).
+$site: { n: #int }
+x:     0..$site.n

@@ -1,0 +1,7 @@
+// Where no arm of a chain's disjunction admits its claims, the field is ⊥ (`no-disjunct`) and has no
+// fields, so nothing is said of what two of its claims write for `seal` together, while a conflict
+// inside one claim is said where that claim writes it (`conflict`) (SPEC §3.4, §12.2).
+#lid: { size?: { depth: 1 } }
+#tin: { seal: null, size: 2m }
+pot:  { seal: true, size: 3 } & { seal: 3 } & (#lid | #tin)
+can:  { seal: true & 3, size: 3 } & (#lid | #tin)

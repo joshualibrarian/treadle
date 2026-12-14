@@ -1,0 +1,7 @@
+// A unit written as a struct holds plain fields: an edit `ref =` or an optional `step?` among them
+// is an error (`bad-axis`), reported once for the unit and alone, and a quantity in the unit says
+// nothing of its own (SPEC §6.2).
+~loudness: { sone: 1, phon: { ref = 1sone, decade: 10dB } }
+~warmth:   { kelvin: 1, mark: { step?: 2, zero: 0 } }
+tone:      3phon
+oven:      3mark

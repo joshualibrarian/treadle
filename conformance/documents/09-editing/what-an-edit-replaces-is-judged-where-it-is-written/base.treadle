@@ -1,0 +1,10 @@
+// What an edit replaces is read, and judged where it is written, whatever its replacement meets: a
+// ring or a name nothing declares inside it is said there, and where both it and the replacement
+// are refused, each is said (SPEC §9, §12.2).
+#d:     { s: 0..0 }
+c:      #d & { s: "" }
+#shelf: { _: 1..5 }
+rack:   { v: v } & #shelf
+tray:   { v: nope } & #shelf
+#lid:   { seal?: #string }
+jar:    #lid & { seal: { wax: 2 } }

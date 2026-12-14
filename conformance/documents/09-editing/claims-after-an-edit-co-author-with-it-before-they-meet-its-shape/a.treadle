@@ -1,0 +1,5 @@
+// The claims after an edit, the edit's replacement among them, meet the field's shapes as any
+// chain's claims do, co-authoring before they conform: `x.size`'s first conflict is the later
+// fragment's "s" against the edit's "l" (`conflict`) (SPEC §3.3, §9, §12.2).
+#d: { size: "m" | "s", n?: #int }
+x:  #d & { n: 1 }

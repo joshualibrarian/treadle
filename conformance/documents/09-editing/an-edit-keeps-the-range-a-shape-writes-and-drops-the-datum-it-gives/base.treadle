@@ -1,0 +1,6 @@
+// An edit replaces the data the shapes before it give and keeps what they constrain, however the
+// shape's field writes the two: `n = 11` replaces the 4 and meets 1..10 (`out-of-range`), and
+// `n = 7` is 7 (SPEC §9).
+#s: { n: 1..10 & 4 }
+x:  #s & {}
+y:  #s & {}

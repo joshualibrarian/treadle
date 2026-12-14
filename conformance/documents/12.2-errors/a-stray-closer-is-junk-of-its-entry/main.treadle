@@ -1,0 +1,3 @@
+// A closer that closes no bracket is junk of the entry it is in, read past to the entry's end,
+// so the `if` after it is part of the malformed entry and not evaluated (SPEC §12.2).
+n: {]if 0{}}

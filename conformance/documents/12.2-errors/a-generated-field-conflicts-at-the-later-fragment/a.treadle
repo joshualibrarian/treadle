@@ -1,0 +1,4 @@
+// The conflict (`conflict`) between a written field and one another fragment generates names the
+// later fragment, whichever wrote which (SPEC §12.2).
+x: { x1: 9 }
+y: { for n in 1..2 { ("y${n}"): n } }

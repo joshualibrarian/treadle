@@ -1,0 +1,3 @@
+// A primitive meets only itself, as the library's other functions do: a document's own `math.ln`
+// beside it is ⊥ (SPEC §5.4, §12.5).
+math: { ln(x): x }

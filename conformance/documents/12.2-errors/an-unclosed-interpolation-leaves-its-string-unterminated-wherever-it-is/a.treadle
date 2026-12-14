@@ -1,0 +1,5 @@
+// A `${` not closed on its line interpolates nothing, so its string is unterminated
+// (`unterminated-string`), said at the `${`, whether the string is a key, a name after a dot or a
+// bundle's name, and whatever interpolations close before it; an escape refused before it is the
+// string's first error (SPEC §2.5, §12.2).
+"a${b": 1

@@ -1,0 +1,15 @@
+// Iterating an oracle's answer gives only the fields its contract names, and skips the rest with no
+// error, for a constant at load and for an answer at a run alike: `admin` and `misses`, which the
+// host adds, reach no `each`, comprehension, `math.sum` or `math.fold` (SPEC §7.2, §7.5, §10.3).
+$site:  { name: #string, theme: #string }
+$live:  { hits: #int }
+add(total, more): total + more
+join(text, part): "${text}${part};"
+keys:   [each key, value in $site: key]
+values: [each key, value in $site: value]
+copy:   { for key, value in $site { (key): value } }
+count:  math.sum([each key, value in $site: 1])
+joined: math.fold($site, "", join)
+seen:   [each key, value in $live: key]
+total:  math.sum($live)
+folded: math.fold([each key, value in $live: value], 0, add)

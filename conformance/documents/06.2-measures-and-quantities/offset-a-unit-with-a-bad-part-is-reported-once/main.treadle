@@ -1,0 +1,3 @@
+// An offset unit with a part of the wrong kind, or a step that is not positive, is an error
+// (`bad-axis`), reported once for the unit (SPEC §6.2).
+~t: { Kx: 1, "°X": { step: -1, zero: 0 }, "°Y": { step: "a", zero: 0 } }

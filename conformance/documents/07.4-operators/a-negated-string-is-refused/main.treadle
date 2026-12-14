@@ -1,0 +1,2 @@
+// `-` negates a number: a string has no negation, and `-"x"` is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: -"x"

@@ -1,0 +1,17 @@
+{
+  "value": {
+    "first": {
+      "gift": true
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#order.label"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "first.from"
+    }
+  ]
+}

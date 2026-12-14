@@ -1,0 +1,6 @@
+// A definition a claim names that only describes answers no demand, as a type does: `ev.at`, which
+// `#event` requires, holds `#time` and is missing (`missing-required`), as `ev.n` holding `#int` is
+// (SPEC §3.2, §4.3).
+#time:  { hour: #int & 0..23, minute: #int & 0..59 }
+#event: { at: _, n: _ }
+ev:     #event & { at: #time, n: #int }

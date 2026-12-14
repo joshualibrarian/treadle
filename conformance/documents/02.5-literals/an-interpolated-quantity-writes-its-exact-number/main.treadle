@@ -1,0 +1,3 @@
+// Interpolation writes a quantity's exact number in its canonical form, then its unit (SPEC §2.5).
+a: "${30min + 1h}"
+b: "${1h + 30min}"

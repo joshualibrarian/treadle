@@ -1,0 +1,18 @@
+// A malformed entry writes its field as ⊥ and fixes no place for it: a well-formed entry of its
+// name is where it is written, and a field a comprehension or an `if` generates under its name
+// is where its generator is, and so does each generated after it, at the root and inside a
+// container alike (SPEC §3.7, §12.2).
+b "two"
+x: 1
+b: 3
+a q
+c: 1
+for k in ["a"] { (k): 2 }
+y: { a q, c: 1, for k in ["a"] { (k): 2 } }
+w: {
+  z: 0
+  a: 1 2
+  if true { a: 1 }
+  if true { b: 2 }
+  c: 3
+}

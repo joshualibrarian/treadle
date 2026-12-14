@@ -1,0 +1,4 @@
+// A list has one tail, and it is the list's last element: an item after it, or a second tail, is an
+// error (`syntax`) (SPEC §2.4, Appendix A.2).
+#a: [...#int, 3]
+#b: [...#int, ...#int]

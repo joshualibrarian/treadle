@@ -1,0 +1,2 @@
+// `?` on a claim releases nothing, at the root as anywhere (SPEC §4.3).
+gift?: true

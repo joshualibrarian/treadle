@@ -1,0 +1,13 @@
+// A disjunction's default is taken when it is read into, used as a key, or used as a unit's size
+// (SPEC §3.4).
+~stack: { box: 1, crate: 10box | *12box }
+size:   *{ w: 3 } | { w: 4 }
+w:      size.w
+xs:     *[5, 6] | [7]
+first:  xs[0]
+prices: { m: 10, l: 20 }
+pick:   *"m" | "l"
+price:  prices[pick]
+k:      "a" | *"b"
+keyed:  { (k): 1 }
+crates: 1crate & 12box

@@ -1,0 +1,5 @@
+// A range of quantities compares in the base, as comparison does: a compound unit or a point on
+// another scale is judged by its value there (SPEC §6.2).
+a: 25m/s & 0km/h..100km/h  // holds
+b: 50°F & 0°C..100°C       // holds
+c: 30m/s & 0km/h..100km/h  // out-of-range

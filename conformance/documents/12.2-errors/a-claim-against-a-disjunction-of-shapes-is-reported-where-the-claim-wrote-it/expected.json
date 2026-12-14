@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "badge"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "logo"
+    }
+  ]
+}

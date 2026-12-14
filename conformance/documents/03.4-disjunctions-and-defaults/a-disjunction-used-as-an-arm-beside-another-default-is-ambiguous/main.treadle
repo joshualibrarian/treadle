@@ -1,0 +1,8 @@
+// A disjunction used as an arm brings its default, so beside a `*` on another arm, or beside
+// another disjunction's default, the whole marks two defaults: each of `a`, `b` and `c` is an error
+// (`ambiguous-default`), reported where it is written (SPEC §3.4).
+#size: *"m" | "s" | "l"
+#big:  *"xl" | "xxl"
+a:     *"xl" | #size
+b:     #size | *"xl"
+c:     #size | #big

@@ -1,0 +1,8 @@
+// A claim that names a disjunction of shapes with a default arm is a claim's disjunction, so export
+// takes its default, as it does any claim's: `z` is `{}` and `v` is `{ c: {} }` (SPEC §3.2, §3.4,
+// §12.1).
+#e:   *{} | { a: 1 }
+#g:   *{ c: {} } | { b?: 1 }
+z:    #e
+v:    #g
+kept: 1

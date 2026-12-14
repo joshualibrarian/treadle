@@ -1,0 +1,8 @@
+// A claim's disjunction that still has more than one arm and no default when the whole bundle has
+// loaded is ⊥ (`undecided`), said once at its field: nothing narrows `port`. Both arms of `#link`
+// admit `x` and give it the same data, which leaves nothing to choose: `x` is that data. `size` is
+// decided by another fragment (SPEC §3.4).
+#link: #text | { url: #string }
+port:  80 | 443
+x:     #link & { url: "https://a" }
+size:  "s" | "m"

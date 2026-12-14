@@ -1,0 +1,6 @@
+// A facet's key rule is one of its literal's key rules, and the first a name passes decides: formal
+// passes pattern`f.*` first, so it is an #int, casual is a #string by (~tone), and other a #bool by _
+// (SPEC §4.2, §6.3).
+~tone:    ["formal", "casual"]
+#weights: { pattern`f.*`: #int, (~tone): #string, _: #bool }
+w:        #weights & { formal: 1, casual: "Hi", other: true }

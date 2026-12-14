@@ -1,0 +1,6 @@
+// A field that reads a sibling which is a formula is a formula too, and so is a member that reads
+// that field from outside (SPEC §10.4).
+$meter: { now: #int }
+next(n): n + 1
+d:      { live: $meter.now, soon: next(live), fixed: 5 }
+called: d.soon % 4

@@ -1,0 +1,4 @@
+// An `each`'s variable is found before the container around it, so it hides a function of its name
+// there (SPEC §3.5, §7.2).
+f(x): x + 1
+squares: [each f in 1..3: f * f]

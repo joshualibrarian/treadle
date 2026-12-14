@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~w.p"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~x.a"
+    }
+  ]
+}

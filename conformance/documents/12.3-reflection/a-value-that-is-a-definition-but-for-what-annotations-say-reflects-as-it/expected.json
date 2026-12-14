@@ -1,0 +1,39 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#name": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "all",
+            "parts": [
+              {
+                "names": "#tag"
+              },
+              {
+                "kind": "struct",
+                "fields": {
+                  "abbrev": "optional"
+                },
+                "closed": false
+              }
+            ]
+          },
+          {
+            "kind": "struct",
+            "fields": {
+              "full": "required",
+              "abbrev": "optional"
+            },
+            "closed": true
+          },
+          {
+            "kind": "scalar"
+          }
+        ]
+      }
+    }
+  }
+}

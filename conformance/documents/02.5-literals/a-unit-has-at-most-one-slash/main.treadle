@@ -1,0 +1,4 @@
+// A unit has at most one slash: a second makes its entry malformed (`syntax`), and what reads it
+// says nothing more (SPEC §2.5, §12.2).
+a: 1m/s/s
+b: a

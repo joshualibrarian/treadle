@@ -1,0 +1,3 @@
+// An optional mark is followed by its colon: `x?` written alone is an error (`syntax`), as a key
+// written alone is (SPEC §2.2, §4.3).
+#a: { x? }

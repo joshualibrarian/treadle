@@ -1,0 +1,4 @@
+// A meet compares exact values, never rounded: the double nearest 0.0013 is not exactly a
+// thousandth of the double nearest 1.3, in either order (SPEC §6.2).
+a: 0.0013W & 1.3mW
+b: 1.3mW & 0.0013W

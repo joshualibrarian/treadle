@@ -1,0 +1,7 @@
+// An operand read by itself, its field made ⊥ by another, reads a name another operand binds as ⊥,
+// with no error of its own, whether that one writes the name, generates it or could give it by a
+// computed key, and whichever is written first (SPEC §3.5, §7.2, §12.2).
+batter: { eggs: serves }
+dough:  { flour: cups }
+recipe: { half: portions / 2 }
+pantry: { flour: 2 }

@@ -1,0 +1,3 @@
+// A key is an identifier, a string in double quotes or a computed key; a multiline string is no
+// key (SPEC §2.3).
+"""a""": 1

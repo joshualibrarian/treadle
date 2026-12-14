@@ -1,0 +1,9 @@
+// A shape supplies nothing through itself: a value it gives whose own giving returns to that shape
+// stays behind, at any depth, a list holding one included, while what a claim writes crosses, and
+// what it gives crosses there (SPEC §3.2, §12.1).
+#note:   { text?: *"" | #string, reply?: #note & {} }
+#thread: { title?: *"untitled" | #string, notes?: [#thread & {}] }
+blank:   #note & {}
+answer:  #note & { reply: { text: "thanks" } }
+pair:    [#note & {}, #note & { text: "hi" }]
+topic:   #thread & {}

@@ -1,0 +1,7 @@
+// Where a lookalike is in error, the error is the one its text makes, and its message names the
+// lookalike (SPEC §2.1, §12.2).
+n: 5
+a: n＋1
+b: 5−3
+c: “hi”
+d: 20ºC

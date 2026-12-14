@@ -1,0 +1,1 @@
+steps: [ mix: 5, rest: fry * 2, fry: 15 ]

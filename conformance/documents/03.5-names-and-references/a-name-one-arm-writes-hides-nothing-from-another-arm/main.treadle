@@ -1,0 +1,4 @@
+// Each arm of a claim's disjunction makes a container of its own: the `b` one arm writes is not in
+// the other, whose `e` finds the root's (SPEC §3.5).
+b: 2
+x: *{ e: b } | { b: 1 }

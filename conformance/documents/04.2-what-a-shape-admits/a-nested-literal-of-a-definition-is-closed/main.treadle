@@ -1,0 +1,4 @@
+// A struct literal nested in a definition is closed whatever its outer literal is: under one that
+// is open, `extra` is admitted, and `z` is not (SPEC §4.2).
+#p: { _: _, inner: { q: #int } }
+x:  #p & { extra: 1, inner: { z: 1 } }

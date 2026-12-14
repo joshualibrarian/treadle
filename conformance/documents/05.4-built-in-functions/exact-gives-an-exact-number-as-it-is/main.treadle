@@ -1,0 +1,4 @@
+// `math.exact` gives an exact argument as itself (SPEC §5.4).
+three: math.exact(3)
+third: math.exact(1/3)
+large: math.exact(2^100)

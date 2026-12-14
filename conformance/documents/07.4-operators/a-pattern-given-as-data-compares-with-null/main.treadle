@@ -1,0 +1,6 @@
+// A pattern given as data is a value, so it compares with `null`, as any value may (SPEC §7.4, §8.2).
+#rule: { match?: #pattern }
+named: #rule & { match: pattern`[a-z]+` }
+blank: #rule & {}
+a:     named.match == null ? "none" : "some"
+b:     named.match != null

@@ -1,0 +1,4 @@
+// A logarithmic unit is `{ ref, decade }` and nothing more, and its reference is in a linear unit,
+// not a point's (SPEC §6.2).
+~share: { part: 1, odd: { ref: 1part, decade: 10dB, x: 1 } }
+~chill: { K2: 1, C2: { step: 1, zero: 1 }, low: { ref: 1C2, decade: 10dB } }

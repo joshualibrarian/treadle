@@ -1,0 +1,15 @@
+// Each arm of a chain's disjunction is composed with the chain's other shapes before the chain's
+// claims are judged, however the chain is grouped: `#tin` drops by its `lid`, which meets none of
+// `#oven`'s, though no claim names `lid`, and so it does by the `lid?: 1` `#lidded` gives, while
+// `#tray`, composed with each, admits the claims and gives what it fixes, flat, in any order,
+// through a reference and across fragments alike (SPEC §3.3, §3.4).
+#tray:   { heat: #number & 1..5, rack?: { level?: 1 } }
+#tin:    { rack?: _, heat: #int, lid: null }
+#oven:   { heat: 2, lid?: 1 | 2 }
+#lidded: { lid?: 1 }
+flat:    (#tin | #tray) & #oven & { heat: 2 }
+flat2:   #oven & (#tin | #tray) & { heat: 2 }
+held:    #oven & { heat: 2 }
+named:   (#tin | #tray) & held
+split:   #tin | #tray
+pan:     #tin | #tray

@@ -1,0 +1,3 @@
+// A declaration of a scalar annotation checks a composing definition's value, though another
+// fragment gives the declaring definition one (SPEC §4.4).
+#recipe: { @summary?: #string, name: #text }

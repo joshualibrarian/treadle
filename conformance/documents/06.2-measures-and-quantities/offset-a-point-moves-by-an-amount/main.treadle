@@ -1,0 +1,3 @@
+// A point plus or minus an amount is a point, in the point's unit (SPEC §6.2).
+a: 70°F - 5K
+b: 20°C + 5K

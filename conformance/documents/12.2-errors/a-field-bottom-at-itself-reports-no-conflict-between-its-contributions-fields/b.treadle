@@ -1,0 +1,5 @@
+oven:  { cups: 14 }
+#tray: { cups: 14 }
+bake:  { cups: "t" }
+@schema: { version: 1 }
+#lid:  { @note: { size: 1 } }

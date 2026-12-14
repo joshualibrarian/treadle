@@ -1,0 +1,17 @@
+{
+  "value": {
+    "small": {
+      "eggs": 3,
+      "flour": 4
+    },
+    "first": {
+      "eggs": 3,
+      "flour": 6
+    },
+    "second": {
+      "eggs": 3,
+      "flour": 6
+    }
+  },
+  "errors": []
+}

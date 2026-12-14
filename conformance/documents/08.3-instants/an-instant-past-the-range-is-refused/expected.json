@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "computed"
+    },
+    {
+      "code": "out-of-range",
+      "path": "far"
+    },
+    {
+      "code": "out-of-range",
+      "path": "written"
+    }
+  ]
+}

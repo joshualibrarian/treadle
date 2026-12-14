@@ -1,0 +1,8 @@
+// Arms with the same key rule are one arm, so a claim that leaves every arm in place meets one
+// container. A rule's shape is compared without being read: a literal type by what it is, and a
+// definition by which one it is, the one being built included, which names itself through the rule
+// (SPEC §3.4).
+#labels: { _: #string } | { _: #string }
+#menu:   { _: #menu } | { _: #menu }
+labels:  #labels & {}
+menu:    #menu & { file: { open: {}, save: {} }, help: {} }

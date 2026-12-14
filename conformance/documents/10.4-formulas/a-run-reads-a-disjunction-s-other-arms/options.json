@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        }
+      },
+      "value": {},
+      "errors": [
+        {
+          "code": "unknown-name",
+          "path": "y.n"
+        },
+        {
+          "code": "unknown-name",
+          "path": "z.n"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        },
+        "fy": {
+          "g": [
+            {
+              "with": [
+                3
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      },
+      "value": {},
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "$fy.g"
+        },
+        {
+          "code": "unknown-name",
+          "path": "y.n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// A line that does not begin with the closing delimiter's indentation is kept whole (SPEC §2.5).
+a: """
+    x
+  y
+    """

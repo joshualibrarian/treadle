@@ -1,0 +1,5 @@
+// A claim's operand that the shape it meets refuses by its kind is not read, in either order of the
+// chain: the refusal is its one error, and nothing inside it is reported (SPEC §7.4, §12.2).
+#box:   { size: #int }
+first:  #box & { size: { w: 1 & 2 } }
+second: { size: { w: 3 & 4 } } & #box

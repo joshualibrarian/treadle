@@ -1,0 +1,4 @@
+// A claim met in by reference is not read anew: `serves` is looked up in `base`, which has none,
+// whatever `base` is met into elsewhere (SPEC §3.5).
+base:     { portions: serves }
+pancakes: base

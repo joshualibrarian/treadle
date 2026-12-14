@@ -1,0 +1,4 @@
+// A comprehension's source in a definition is read where it is written, and an operator there that
+// reads a constraint has no value, as anywhere in a shape: the list holds one item, and no error
+// (SPEC §3.5, §7.2).
+#d: { k: #int, m: [ for i in [k + 1] { x: i } ] }

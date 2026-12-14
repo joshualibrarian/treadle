@@ -1,0 +1,3 @@
+// A file deeper than one directory is named by the directory that holds it: `locale/es`
+// (SPEC §2.7).
+greeting: "hola"

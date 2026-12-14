@@ -1,0 +1,12 @@
+// A value a shape gives crosses where its giving ends, though a shape it is met with describes
+// itself: a field that only describes gives nothing, so what `#box` holds in `inside` comes to no
+// shape again, at any depth, in a claim's field or a shape's, and in any fragment; a value whose
+// giving comes to its shape again stays behind (SPEC §3.2, §12.1).
+#box:   { size?: _, inside?: #box }
+#v:     #box & { inside: { size: 3 } }
+#crate: { packed: #box & { size: 22, inside: { size: 3, inside: { size: 1 } } }, spare?: #v & { size: 4 }, note?: _ }
+#ring:  { size?: _, inside?: #ring & {} }
+a:      #v & { size: 22 }
+b:      #crate & { note: 1 }
+c:      #v
+d:      #ring & { size: 5 }

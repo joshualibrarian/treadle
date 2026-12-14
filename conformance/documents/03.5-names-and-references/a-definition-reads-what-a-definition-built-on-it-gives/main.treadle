@@ -1,0 +1,5 @@
+// A definition's field reads the container it is met into, which here takes its value from a
+// definition built on it: `noun` is "cup" (SPEC §3.5).
+#tag: { noun: #string, text: "a ${noun}" }
+#cup: #tag & { noun: "cup" }
+x:    #cup & {}

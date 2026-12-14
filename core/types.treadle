@@ -1,0 +1,25 @@
+// The standard library: types and the standard facets (SPEC Appendix B).
+
+/// The type of a condition (SPEC §7.3).
+#bool: true | false
+
+/// Any number, exact or a float (SPEC §5.1).
+#number: #int | #rational | #float
+
+/// One string, or one per locale.
+#text: #string | { (#localeTag): #string }
+
+/// A picture: a drawing, its SVG markup written inline; bytes stored by their content hash, with their media type; or a file beside the bundle.
+#image: { drawing: #string } | { hash: #string, mime: #string } | { file: #string }
+
+/// A label at three sizes, each optional, its icon text or a picture; which a reader sees is the host's choice (SPEC §6.4).
+#label: { full?: #text, abbrev?: #text, icon?: #text | #image }
+
+/// A BCP 47 language tag — language, script, region and variants — in its canonical case, so `en-us` is refused rather than read as a second English.
+#localeTag: pattern`[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?(-([a-z0-9]{5,8}|[0-9][a-z0-9]{3}))*`
+
+/// A value's sizes; declared first, so it nests outside `~locale` (SPEC §6.4).
+~size: ["full", "abbrev", "icon"]
+
+/// A value's locales, by their tags.
+~locale: #localeTag

@@ -1,0 +1,17 @@
+// A ring of claims that runs through an edit's own value is said once, at the field or item of the
+// edit's value on the ring, whether the edit writes that field or a shape it meets gives it, at the
+// field that closes it where the shape's own fields alone hold it, and every claim on the ring is ⊥
+// (SPEC §3.2, §9, §12.2).
+x:     { q: y }
+y:     { r: x }
+#node: { next: link }
+link:  #node & {}
+z:     1
+l:     [ { q: m } ]
+m:     { r: l }
+n:     [ { q: o } ]
+o:     { r: n }
+p:     [ { q: s } ]
+s:     { r: p }
+#crate: { lid: { seal: crate } }
+crate:  1

@@ -1,0 +1,33 @@
+{
+  "value": {
+    "pancake": {
+      "name": "Pancake",
+      "serves": 4
+    },
+    "copy": {
+      "name": "Pancake",
+      "serves": 4
+    },
+    "keys": [
+      "name",
+      "serves"
+    ],
+    "counted": 2,
+    "tally": {
+      "a": 1,
+      "b": 2
+    },
+    "total": 3,
+    "folded": 3
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "pancake.srves"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "tally.c"
+    }
+  ]
+}

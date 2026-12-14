@@ -1,0 +1,12 @@
+{
+  "reflect": {
+    "annotations": [
+      "#given",
+      "#plain",
+      "#sized",
+      "#named",
+      "#typed",
+      "#clash"
+    ]
+  }
+}

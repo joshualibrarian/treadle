@@ -1,0 +1,6 @@
+// A shape extends the arms of a disjunction by the fields none of them names, and such a field
+// drops no arm: what it reads wrong is its own error, reported where it is written
+// (SPEC §3.4, §12.2).
+#circle: { radius: #int }
+#square: { side: #int }
+#shape:  (#circle | #square) & { label?: titel }

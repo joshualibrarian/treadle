@@ -1,0 +1,6 @@
+// Written empty, a struct stays the empty value when a shape adds only optional fields to it: a
+// step with no note (SPEC §4.3).
+#step:   { note?: #string }
+#recipe: { steps?: [...#step] }
+#plain:  #recipe & { steps: [{}] }
+x:       #plain & {}  // { steps: [{}] }

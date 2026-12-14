@@ -1,0 +1,4 @@
+// A malformed entry writes the field its key names, as ⊥: `name` is written, so the `syntax` error
+// is the entry's one error (SPEC §12.2).
+#recipe: { name: #string, serves: #int }
+pancakes: #recipe & { name "Pancakes", serves: 4 }

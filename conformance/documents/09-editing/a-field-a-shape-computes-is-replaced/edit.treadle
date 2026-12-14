@@ -1,0 +1,4 @@
+x:   { a = 7 }
+y:   { v = 5 }
+bin: { seal = 3 }
+den = { width: 3, plan: {} }

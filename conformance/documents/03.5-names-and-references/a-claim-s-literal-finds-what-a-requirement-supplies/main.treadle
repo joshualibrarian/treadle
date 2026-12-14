@@ -1,0 +1,5 @@
+// A claim's literal finds what a conditional requirement supplies its container: the `finish` the
+// paper a gift asks for gives (SPEC §3.5, §4.3).
+#paper: { colour: #string, finish: "matte", note?: #string }
+#order: { gift?: #bool, wrapping?: _, ?gift: { wrapping: #paper } }
+x:      #order & { gift: true, wrapping: { colour: "red", note: finish } }

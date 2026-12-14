@@ -1,0 +1,3 @@
+// A leading `.name` is reserved, and found at its `.`: before a tagged literal it reaches that is
+// not closed, it is the entry's one error (SPEC §2.6, §12.2).
+a: .x`

@@ -1,0 +1,7 @@
+// After a number, a character the grammar does not read there begins a unit, as `$`, `#`, `'`
+// and an operator at the end of a line do. Which units exist is the measures' to say (SPEC §2.5,
+// §6.2).
+a: 5$
+b: 5#
+c: 5'
+d: 1 +

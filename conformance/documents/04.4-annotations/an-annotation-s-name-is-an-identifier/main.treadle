@@ -1,0 +1,5 @@
+// An annotation's name is an identifier: a quoted or a computed one is an error (`syntax`), whatever
+// it spells (SPEC §4.4, Appendix A.2).
+@"n": 1
+@("n"): 1
+@"n b": 1

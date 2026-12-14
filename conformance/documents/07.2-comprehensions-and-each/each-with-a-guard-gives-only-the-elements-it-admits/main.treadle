@@ -1,0 +1,3 @@
+// A guard gives an item only for the elements it admits (SPEC §7.2).
+steps: [ mix: 5, rest: 10, fry: 15 ]
+names: [each k, v in steps if v > 5: k]

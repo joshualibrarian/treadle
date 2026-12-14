@@ -1,0 +1,9 @@
+// A shape reflects each field it declares and whether it demands it, since what a shape admits and
+// what it demands are independent (SPEC §4.2, §4.3, §12.3).
+#recipe: {
+  name:   #string
+  serves: #int & 1..12
+  notes?: #string
+}
+
+pancakes: #recipe & { name: "Pancakes", serves: 4 }

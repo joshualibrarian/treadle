@@ -1,0 +1,5 @@
+// A field's fragments are one chain: a disjunction of shapes one fragment writes acts with a shape
+// another meets as it does written in one chain, and the arm that composes is the field's (SPEC
+// §2.7, §3.4).
+#rack: { b: [2] }
+x:     #rack | "t"

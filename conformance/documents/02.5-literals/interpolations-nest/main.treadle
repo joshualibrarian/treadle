@@ -1,0 +1,4 @@
+// An interpolation holds an expression, which may hold a string that interpolates in turn
+// (SPEC §2.5).
+a: 1
+t: "x ${a >= 0 ? "pos ${a}" : "neg"}"

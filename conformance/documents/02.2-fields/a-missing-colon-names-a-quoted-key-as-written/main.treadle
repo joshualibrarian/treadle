@@ -1,0 +1,2 @@
+// A key with no `:` after it is named as it is written, quoted where it was quoted (SPEC §2.2).
+x: { "a b" 1 }

@@ -1,0 +1,4 @@
+// A backwards range a comprehension iterates is empty, even when reading its bound builds a
+// container that runs a comprehension of its own (SPEC §7.2).
+steps:  { for i in recipe.serves..0 { ("s${i}"): i } }
+recipe: { serves: 3, for s in ["mix"] { first: s } }

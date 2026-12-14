@@ -1,0 +1,5 @@
+// `%` on exact numbers is exact, a rational's included, and takes the sign of the left operand:
+// `x % 1` is the fractional part of `x` (SPEC §5.3).
+a: 7/2 % 1
+b: -7/2 % 1
+c: 7/3 % 1

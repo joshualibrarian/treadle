@@ -1,0 +1,13 @@
+{
+  "value": {
+    "serves": 4,
+    "half": 2,
+    "eggs": 6,
+    "flour": {
+      "value": 200,
+      "unit": "g"
+    },
+    "title": "Pancakes"
+  },
+  "errors": []
+}

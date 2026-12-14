@@ -1,0 +1,21 @@
+{
+  "value": {
+    "order": {
+      "dish": "pancakes",
+      "serves": 4
+    },
+    "bake": {
+      "minutes": 20,
+      "degrees": 180
+    },
+    "rest": {
+      "value": 90,
+      "unit": "s"
+    },
+    "wait": {
+      "value": 90,
+      "unit": "s"
+    }
+  },
+  "errors": []
+}

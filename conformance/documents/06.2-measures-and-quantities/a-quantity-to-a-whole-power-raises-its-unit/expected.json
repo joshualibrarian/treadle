@@ -1,0 +1,22 @@
+{
+  "value": {
+    "side": {
+      "value": 3,
+      "unit": "m"
+    },
+    "a": {
+      "value": 9,
+      "unit": "m²"
+    },
+    "b": {
+      "value": 4,
+      "unit": "km²/h²"
+    },
+    "c": {
+      "value": 1,
+      "unit": "s⁻¹"
+    },
+    "d": 1
+  },
+  "errors": []
+}

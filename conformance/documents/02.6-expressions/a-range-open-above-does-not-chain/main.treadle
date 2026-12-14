@@ -1,0 +1,2 @@
+// A range open above does not chain either: `0.. ..5` is an error (`syntax`) (SPEC §2.6).
+a: 0.. ..5

@@ -1,0 +1,7 @@
+// An edit a facet's fragment writes lands under the stamp's key, at any depth, so writing `=` would
+// not replace a value given for no key: the field is ⊥ (`conflict`), and its error offers no edit,
+// a function's as a field's, and as where the facet's fragment writes `:` (SPEC §6.3, §9).
+greeting: 1
+farewell: { full: 1 }
+eggs(n):  "${n} eggs"
+flour(n): "${n} cups"

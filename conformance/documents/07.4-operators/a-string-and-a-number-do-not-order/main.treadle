@@ -1,0 +1,2 @@
+// `<` orders two values of one kind: a string against a number is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: "a" < 1

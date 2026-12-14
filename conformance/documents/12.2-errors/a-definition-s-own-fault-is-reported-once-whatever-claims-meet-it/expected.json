@@ -1,0 +1,51 @@
+{
+  "value": {
+    "oven": {},
+    "rack": {
+      "shelf": {
+        "pan": {}
+      }
+    },
+    "tea": {},
+    "box": {},
+    "lid": {
+      "v": {}
+    },
+    "grip": {
+      "b": {
+        "k": "s"
+      }
+    },
+    "label": {}
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#cover.b"
+    },
+    {
+      "code": "conflict",
+      "path": "#crate.b.size"
+    },
+    {
+      "code": "conflict",
+      "path": "#cup.size"
+    },
+    {
+      "code": "conflict",
+      "path": "#hand.b.k"
+    },
+    {
+      "code": "conflict",
+      "path": "#reel.n.n"
+    },
+    {
+      "code": "conflict",
+      "path": "#tag.c"
+    },
+    {
+      "code": "conflict",
+      "path": "#tray.lined"
+    }
+  ]
+}

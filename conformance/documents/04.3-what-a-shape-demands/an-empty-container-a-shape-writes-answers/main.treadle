@@ -1,0 +1,7 @@
+// A list, a struct or a sequence a shape writes empty is the empty value, and answers its field's
+// demand; where a sequence is, `[]` is the empty sequence (SPEC §4.3).
+#pantry:  { jars: [], shelf: {} }
+#rack:    { rows?: [ _: #int ] }
+#stocked: #rack & { rows: [] }
+kitchen:  #pantry & {}
+oven:     #stocked & {}

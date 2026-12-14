@@ -1,0 +1,4 @@
+// U+200C ZWNJ and U+200D ZWJ are invisible characters, which are treadle's own, so neither is
+// part of an identifier: each is ⊥ (`unexpected-character`) (SPEC §2.1).
+a‌: 1
+b‍: 2

@@ -1,0 +1,24 @@
+{
+  "value": {
+    "square": {
+      "side": 1,
+      "label": "x"
+    },
+    "badge": {
+      "side": 1
+    },
+    "c": {
+      "side": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "badge.radius"
+    },
+    {
+      "code": "missing-required",
+      "path": "c.radius"
+    }
+  ]
+}

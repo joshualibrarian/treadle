@@ -1,0 +1,17 @@
+// Arms whose key rules give equal shapes are one arm, as arms whose rules give one number are: a
+// quantity, a negative one, a range of them, a list, a struct, a list's tail and a disjunction are
+// compared as written, so a claim that leaves both arms in place meets one container (SPEC §3.4).
+#rests:  { _: 90s } | { _: 90s }
+#gaps:   { _: -90s } | { _: -90s }
+#spans:  { _: 1min..5min } | { _: 1min..5min }
+#pairs:  { _: [1, 2] } | { _: [1, 2] }
+#lids:   { _: { size: 1 } } | { _: { size: 1 } }
+#counts: { _: [...#int] } | { _: [...#int] }
+#marks:  { _: *"s" | "t" } | { _: *"s" | "t" }
+rests:   #rests & { mix: 90s }
+gaps:    #gaps & { lag: -90s }
+spans:   #spans & {}
+pairs:   #pairs & { a: [1, 2] }
+lids:    #lids & { a: { size: 1 } }
+counts:  #counts & { a: [3] }
+marks:   #marks & { a: "t" }

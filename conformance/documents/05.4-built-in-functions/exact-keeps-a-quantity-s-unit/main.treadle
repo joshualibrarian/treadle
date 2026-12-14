@@ -1,0 +1,3 @@
+// A quantity `math.exact` makes exact keeps its unit (SPEC §5.4).
+power: math.exact(2.5W)
+meets: math.exact(2.5W) & 5/2 * 1W

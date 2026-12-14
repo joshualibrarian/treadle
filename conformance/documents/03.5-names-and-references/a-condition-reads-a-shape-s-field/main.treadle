@@ -1,0 +1,3 @@
+// What decides a container's fields sees a shape's fields as the container has them (SPEC §3.5).
+#d: { on: true, v?: #int }
+x:  #d & { if on { v: 1 } }

@@ -1,0 +1,4 @@
+// A key rule's shape is checked as the rest of its shape is, a rule inside it too, though no
+// field uses either (SPEC §4.2, §12.2).
+#p: { pattern`a.*`: { pattern`b.*`: nope } }
+#q: { _: [ _: nope ] }

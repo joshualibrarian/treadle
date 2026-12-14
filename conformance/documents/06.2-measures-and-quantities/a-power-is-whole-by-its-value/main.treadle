@@ -1,0 +1,3 @@
+// A power is whole by its value: a quantity to the power 2.0 is squared, its number a float
+// (SPEC §6.2).
+a: (3m)^2.0

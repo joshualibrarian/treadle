@@ -1,0 +1,3 @@
+// A sequence's annotation is edited as a field is, in brackets that hold only the edit and describe
+// the sequence they are met into (SPEC §2.4, §4.4, §9).
+steps: [ @name: { full: "Steps" }, mix: 5 ]

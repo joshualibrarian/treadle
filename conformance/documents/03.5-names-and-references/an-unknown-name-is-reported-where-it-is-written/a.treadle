@@ -1,0 +1,3 @@
+// A name no container has is ⊥ (`unknown-name`), reported at the fragment that wrote it, though
+// another fragment adds to its container (SPEC §3.5, §12.2).
+pancakes: { portions: srves }

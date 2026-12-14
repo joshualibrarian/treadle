@@ -1,0 +1,7 @@
+// A list's item is a container as a field's value is: the literals met in one item, in it or in
+// lists met by position, are one container, and a shape's item is read in each item it is met into
+// (SPEC §3.5).
+l:  [{ a: 1 } & { b: a }]
+xs: [{ a: 1 }] & [{ b: a + 1 }]
+#d: [{ k: #int, v: k * 2 }]
+ys: #d & [{ k: 5 }]

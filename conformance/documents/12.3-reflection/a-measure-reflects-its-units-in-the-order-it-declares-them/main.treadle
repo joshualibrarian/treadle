@@ -1,0 +1,6 @@
+// A measure reflects its units in the order it declares them, a unit sized by a later one
+// included, and names its base apart (SPEC §6.2, §12.3).
+~stack: {
+  crate: 12box
+  box:   1
+}

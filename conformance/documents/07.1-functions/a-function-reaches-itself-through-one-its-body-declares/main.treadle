@@ -1,0 +1,4 @@
+// A call of a function a literal in the body declares reaches what that function calls by name:
+// `scale` reaches itself through `double` and `portion`, an error (`recursion`) (SPEC §7.1).
+scale(n):   { double(m): portion(m * 2), batch: double(n) }
+portion(n): scale(n)

@@ -1,0 +1,3 @@
+// A host that hands the device's time over at load fixes it for the load: what reads it is known
+// at load (SPEC §10.5).
+t: $device.now + 1min

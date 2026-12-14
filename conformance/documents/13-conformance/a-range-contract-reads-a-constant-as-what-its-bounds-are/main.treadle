@@ -1,0 +1,8 @@
+// The suite's conventions read the contract: a range of instants admits an instant and no
+// number, and a range of quantities its quantities and no struct, however the contract is written,
+// as one literal or as two met (SPEC §13).
+$s: { t: instant`2026-01-01T00:00:00Z`..instant`2027-01-01T00:00:00Z`, d: 0s..1h }
+$w: ({ d: 0s..1h }) & ({ d: 0s..1h })
+a:  $s.t
+b:  $s.d
+c:  $w.d

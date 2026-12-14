@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "b"
+    },
+    {
+      "code": "unit-mismatch",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d"
+    },
+    {
+      "code": "conflict",
+      "path": "e"
+    }
+  ]
+}

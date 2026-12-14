@@ -1,0 +1,4 @@
+// A value a shape gives is the claim's to edit at any depth, and the rest of the container it is in
+// is kept (SPEC §9).
+#d: { a: { b: 1, c: 2 } }
+x:  #d & {}

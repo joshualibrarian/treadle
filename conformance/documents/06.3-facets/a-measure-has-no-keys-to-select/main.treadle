@@ -1,0 +1,4 @@
+// A fragment selects a key of a facet: a measure's units are no keys it can select, and selecting
+// one is an error (`unknown-axis`) (SPEC §6.3).
+~duration: "s"
+a:         1

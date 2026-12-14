@@ -1,0 +1,11 @@
+{
+  "value": {
+    "first": 7,
+    "weekend": [
+      5,
+      6
+    ],
+    "hours": 24
+  },
+  "errors": []
+}

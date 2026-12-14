@@ -1,0 +1,5 @@
+// A value that reads an oracle answered only at a run is a formula, and the load's export leaves it
+// out (SPEC §10.4, §12.1).
+$weather: { temperature: #float }
+feels:    $weather.temperature * 2
+fixed:    1

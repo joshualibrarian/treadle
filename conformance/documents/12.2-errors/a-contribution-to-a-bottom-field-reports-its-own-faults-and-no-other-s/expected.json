@@ -1,0 +1,119 @@
+{
+  "value": {
+    "shelf": {}
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "syntax",
+      "fragment": "a"
+    },
+    {
+      "code": "pattern-syntax",
+      "fragment": "b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#B.c"
+    },
+    {
+      "code": "sequence-order",
+      "path": "#R"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#keys"
+    },
+    {
+      "code": "conflict",
+      "path": "#menu"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#menu"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "bake"
+    },
+    {
+      "code": "unknown-name",
+      "path": "bake"
+    },
+    {
+      "code": "unknown-name",
+      "path": "bake.rows"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "count"
+    },
+    {
+      "code": "unknown-name",
+      "path": "keyed"
+    },
+    {
+      "code": "unknown-name",
+      "path": "keyed"
+    },
+    {
+      "code": "conflict",
+      "path": "p"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "p.x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "q"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "q.a.a.b"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "shelf.#pan.cups"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "size"
+    },
+    {
+      "code": "unknown-name",
+      "path": "tray"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "tray.v"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "tray.v"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "w.k"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "w.n"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "w.n"
+    },
+    {
+      "code": "conflict",
+      "path": "z"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "z.k"
+    }
+  ]
+}

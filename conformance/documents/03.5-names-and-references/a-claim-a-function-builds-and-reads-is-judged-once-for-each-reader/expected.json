@@ -1,0 +1,23 @@
+{
+  "value": {
+    "a": "Ada",
+    "b": "Ada",
+    "c": {
+      "first": "Cy"
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "a.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "b.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "c.first.nmae"
+    }
+  ]
+}

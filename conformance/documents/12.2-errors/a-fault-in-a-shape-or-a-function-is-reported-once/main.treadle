@@ -1,0 +1,8 @@
+// One fault is one error, however many containers or calls evaluate it: a definition met into two
+// claims, and a function called twice (SPEC §12.2).
+#d: { a: nosuch }
+x:  #d & {}
+y:  #d & {}
+f(n): nothere
+a:  f(1)
+b:  f(2)

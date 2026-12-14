@@ -1,0 +1,32 @@
+{
+  "constants": {
+    "site": {
+      "max": 3
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "n": 2
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$site.max"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "fx": {
+          "n": 5
+        }
+      },
+      "value": {
+        "m": 3
+      }
+    }
+  ]
+}

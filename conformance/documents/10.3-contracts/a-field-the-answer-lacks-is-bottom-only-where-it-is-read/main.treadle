@@ -1,0 +1,8 @@
+// A field a run's answer lacks is ⊥ (`missing-required`), reported at the contract, and only where
+// it is read: `auth` reads it and is ⊥, `url` reads a port outside the contract's range
+// (`out-of-range`) and is ⊥, and `host` reads the answer's other field and is kept (SPEC §10.3,
+// §3.5).
+$cluster: { host: #string, port: #int & 1..10, token: #string }
+url:      "https://${$cluster.host}:${$cluster.port}/"
+auth:     "Bearer ${$cluster.token}"
+host:     $cluster.host

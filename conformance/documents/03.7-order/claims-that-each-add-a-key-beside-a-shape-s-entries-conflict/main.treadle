@@ -1,0 +1,4 @@
+// A shape's entries come first, and two claims that each add a key the shape does not declare and
+// the other lacks have no single order: the field is ⊥ (`sequence-order`) (SPEC §3.7).
+#steps: [ mix: 1, _: #int ]
+t:      #steps & [ fry: 3 ] & [ serve: 1 ]

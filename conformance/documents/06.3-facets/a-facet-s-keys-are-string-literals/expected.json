@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~f"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~g"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~shade"
+    },
+    {
+      "code": "bad-axis",
+      "path": "~tone"
+    }
+  ]
+}

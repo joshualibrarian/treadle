@@ -1,0 +1,4 @@
+// Each place is its own: a fault each of two literals writes in an annotation is said at each, as
+// one in a field is (SPEC §4.4, §12.2).
+#button: { @label: { full: 1 & 2 } } & { @label: { full: 1 & 2 } }
+#badge:  { @tone: 1 & 2 } & { @tone: 1 & 2 }

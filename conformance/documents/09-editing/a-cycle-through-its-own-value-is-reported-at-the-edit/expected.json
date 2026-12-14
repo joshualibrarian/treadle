@@ -1,0 +1,25 @@
+{
+  "value": {
+    "y": {
+      "b": "t"
+    }
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "count"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "fry.rows"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "y"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "y.b"
+    }
+  ]
+}

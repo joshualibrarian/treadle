@@ -1,0 +1,5 @@
+// A `\r` before a line's `\n` is not part of a multiline string's text (SPEC §2.5).
+a: """
+  x
+  y
+  """

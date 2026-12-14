@@ -1,0 +1,3 @@
+// The replacement writes no `a`, so this condition's `a` is unknown, as `b: a` would be: an
+// operand's conditions read the operand itself only where the field is ⊥ (SPEC §9, §12.2).
+x: { a: 1, if a > 0 { c: 1 } }

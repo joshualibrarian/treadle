@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "first.cups"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "shelf.#pan.cups"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "stack.cups"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "tray.#pan.cups"
+    }
+  ]
+}

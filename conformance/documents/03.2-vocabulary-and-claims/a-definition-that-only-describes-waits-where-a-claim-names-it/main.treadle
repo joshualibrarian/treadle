@@ -1,0 +1,13 @@
+// A definition that gives a claim no data only describes, and where a claim names it, it is
+// held as a type is: `at` and `asked.value` wait, unanswered, as `n` does, and export nothing.
+// Data met with it, `{}` included, makes it a claim, which answers what it demands:
+// `answered.value` is a time, `partly` leaves `minute` missing, and `claimed` both
+// (`missing-required`) (SPEC §3.2, §4.3).
+#time:     { hour: #int & 0..23, minute: #int & 0..59 }
+#question: { name?: #string, value?: _ }
+n:         #int
+at:        #time
+asked:     #question & { name: "When?", value: #time }
+answered:  asked & { value: { hour: 7, minute: 30 } }
+partly:    #time & { hour: 7 }
+claimed:   #time & {}

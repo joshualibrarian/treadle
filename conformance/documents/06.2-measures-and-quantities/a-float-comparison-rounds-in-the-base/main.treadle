@@ -1,0 +1,7 @@
+// Where either side is a float, quantities compare as doubles, each value rounded once in the base:
+// 0.3 km and 300.0 m round to one double of metres, while 0.0013 W and 1.3 mW round to two
+// neighbouring doubles in power's base, g·m²/ms³, a millionth of a watt (SPEC §6.2).
+a: 0.3km == 300.0m
+b: 300.0m == 0.3km
+c: 0.0013W == 1.3mW
+d: 1.3mW == 0.0013W

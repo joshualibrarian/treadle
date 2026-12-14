@@ -1,0 +1,3 @@
+// `?` belongs to shapes: an annotation marked optional in a claim is an error
+// (`vocabulary-in-claim`), as an optional field there is (SPEC §4.3, §4.4).
+x: { @name?: { full: "X" }, a: 1 }

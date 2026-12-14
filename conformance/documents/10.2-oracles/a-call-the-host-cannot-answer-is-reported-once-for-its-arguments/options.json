@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "rate": []
+        }
+      },
+      "errors": [
+        {
+          "code": "host-failure",
+          "path": "$fx.rate"
+        }
+      ]
+    }
+  ]
+}

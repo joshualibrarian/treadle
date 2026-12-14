@@ -1,0 +1,5 @@
+// `use B (a, b)` is reserved for importing part of a bundle, however B is written: it parses, and
+// each is one error (`syntax`) (SPEC §2.8).
+use foo (bar)
+use "house-style" (palette)
+x: 1

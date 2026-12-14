@@ -1,0 +1,4 @@
+// A disjunction is no axis's value, whatever its default: `~tally` declares no measure (`bad-axis`),
+// so no measure declares `qq` (`unknown-unit`) (SPEC §6.1, §6.2).
+~tally: *{ qq: 1 } | { rr: 1 }
+x:      2qq

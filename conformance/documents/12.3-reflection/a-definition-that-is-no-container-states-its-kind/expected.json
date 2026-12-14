@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#reach": {
+        "kind": "measure"
+      },
+      "#serves": {
+        "kind": "range"
+      },
+      "#size": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "literal"
+          },
+          {
+            "kind": "literal"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "errors": [
+    {
+      "code": "schema-mismatch"
+    },
+    {
+      "code": "conflict",
+      "path": "@schema.version"
+    }
+  ]
+}

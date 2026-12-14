@@ -1,0 +1,7 @@
+// A label's icon is text or a picture: a drawing, its SVG markup written inline; bytes stored by their hash, with their media type; or a
+// file beside the bundle. A picture in none of the three forms is no icon (SPEC §6.4, Appendix B).
+cup:     #label & { full: "Cup", icon: "☕" }
+drawn:   #label & { full: "Cup", icon: { drawing: "<svg viewBox=\"0 0 8 8\"><circle cx=\"4\" cy=\"4\" r=\"3\"/></svg>" } }
+stored:  #label & { full: "Cup", icon: { hash: "sha256-9f2c41", mime: "image/png" } }
+beside:  #label & { full: "Cup", icon: { file: "cup.png" } }
+half:    #label & { full: "Cup", icon: { hash: "sha256-9f2c41" } }

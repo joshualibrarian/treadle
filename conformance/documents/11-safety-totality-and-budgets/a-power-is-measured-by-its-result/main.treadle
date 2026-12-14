@@ -1,0 +1,5 @@
+// A power is measured by its result: 2^4095 has 4,096 bits, which `numberBits` allows, and a power
+// of one is small however large its exponent (SPEC §5.3, §11).
+a: 2^4095 > 0
+b: 1^100000
+c: (-1)^100001

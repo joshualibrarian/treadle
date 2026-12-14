@@ -1,0 +1,17 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "$dice.roll"
+    },
+    {
+      "code": "conflict",
+      "path": "$fx.f"
+    },
+    {
+      "code": "conflict",
+      "path": "$shop.f"
+    }
+  ]
+}

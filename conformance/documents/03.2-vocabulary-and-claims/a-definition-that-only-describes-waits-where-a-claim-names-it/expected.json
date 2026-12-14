@@ -1,0 +1,32 @@
+{
+  "value": {
+    "asked": {
+      "name": "When?"
+    },
+    "answered": {
+      "name": "When?",
+      "value": {
+        "hour": 7,
+        "minute": 30
+      }
+    },
+    "partly": {
+      "hour": 7
+    },
+    "claimed": {}
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "claimed.hour"
+    },
+    {
+      "code": "missing-required",
+      "path": "claimed.minute"
+    },
+    {
+      "code": "missing-required",
+      "path": "partly.minute"
+    }
+  ]
+}

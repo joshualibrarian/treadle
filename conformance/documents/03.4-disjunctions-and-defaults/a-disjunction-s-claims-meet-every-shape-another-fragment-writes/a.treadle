@@ -1,0 +1,10 @@
+// A field's operands are one chain, whichever fragments write them: a disjunction's claims meet
+// every shape the field's fragments write, composed, so `{ a: 1 }`, which #A and #B together admit,
+// survives, and `{ k: 3 }`, which neither admits, drops, in any order of the fragments
+// (SPEC §2.7, §3.3, §3.4).
+#A: { a?: #int }
+#B: { b?: #int }
+x:  ({ a: 1 } | { k: 3 }) & #B
+y:  #A
+z:  { a: 1 } | { k: 3 }
+w:  #A

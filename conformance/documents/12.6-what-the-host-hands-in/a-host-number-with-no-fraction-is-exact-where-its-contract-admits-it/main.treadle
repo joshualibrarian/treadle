@@ -1,0 +1,7 @@
+// A host number that cannot say whether it is exact is exact where it has no fraction and its
+// contract admits an exact number, or no contract names it, and a float where it has a fraction
+// (SPEC §12.6).
+$site: { port: #number, ratio: #number }
+half:  $site.port / 2   // 81/2
+third: $site.ratio / 2  // 0.25
+loose: $raw.n / 2       // 81/2

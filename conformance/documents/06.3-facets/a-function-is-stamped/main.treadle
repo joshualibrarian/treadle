@@ -1,0 +1,3 @@
+basket:  { count: 6 }
+spanish: basket.eggs.es(2)
+english: basket.eggs.en(1)

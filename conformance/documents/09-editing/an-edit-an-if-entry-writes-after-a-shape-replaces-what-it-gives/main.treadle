@@ -1,0 +1,5 @@
+// An edit an `if` entry writes is a step of its field's chain where its literal is: written after
+// `#mug`, it replaces the "white" the shape gives, in one chain and across fragments alike (SPEC §7.3, §9).
+#mug: { colour: "white" }
+x:    #mug & { if true { colour = "blue" } }
+y:    #mug

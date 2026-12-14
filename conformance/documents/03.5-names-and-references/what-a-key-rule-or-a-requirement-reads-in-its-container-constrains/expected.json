@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "first.label"
+    },
+    {
+      "code": "conflict",
+      "path": "pancakes.step1.portions"
+    },
+    {
+      "code": "conflict",
+      "path": "second.label"
+    }
+  ]
+}

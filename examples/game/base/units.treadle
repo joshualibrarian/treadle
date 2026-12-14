@@ -1,0 +1,5 @@
+units: {
+  soldier: { cost: 50, health: 100, armour: 2, training: 5s, weapon: items.sword }
+  archer:  { cost: 70, health: 60, training: 6s, weapon: items.bow }
+  knight:  { cost: 120, health: 220, armour: 5, training: 12s, weapon: items.spear }
+}

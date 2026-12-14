@@ -1,0 +1,4 @@
+// Each part of a host's answer is checked against its part of the contract when it is read, a
+// list's item included; the failure is reported at the contract (SPEC §10.3).
+$site: { xs: [...#int] }
+a:     $site.xs[1]

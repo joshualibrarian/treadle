@@ -1,0 +1,6 @@
+// A struct a shape gives meets a claim's list by its kind (`conflict`), though a function in the
+// struct reads a field the claim leaves missing: what a function reads computes no part of the
+// struct (SPEC §3.3, §3.5).
+#scale: { factor: #int }
+#pan:   { a: #scale & { f(n): n * b }, b: [1..12] }
+z:      #pan & { a: [] }

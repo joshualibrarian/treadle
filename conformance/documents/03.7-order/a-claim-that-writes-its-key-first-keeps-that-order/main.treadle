@@ -1,0 +1,5 @@
+// A shape's entries come first only where nothing orders them: a claim that writes a key of its own
+// before the shape's entry it fills keeps that order, and what the shape computes is where the
+// shape declares it, after that entry (SPEC §3.7).
+#timed: [ mix: #int, rest: mix * 2, _: #int ]
+t:      #timed & [ prep: 1, mix: 5 ]  // [ prep: 1, mix: 5, rest: 10 ]

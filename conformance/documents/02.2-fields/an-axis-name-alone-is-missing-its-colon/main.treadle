@@ -1,0 +1,3 @@
+// An axis is written `~name: value`: its name alone at the end of a fragment is an error (`syntax`)
+// that names the missing colon (SPEC §2.2, §6.1).
+~env

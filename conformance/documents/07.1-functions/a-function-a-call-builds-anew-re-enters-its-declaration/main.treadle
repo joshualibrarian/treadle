@@ -1,0 +1,4 @@
+// A function is its declaration in whichever container it is read, so `f` read from the struct its
+// own call builds re-enters it (`recursion`) (SPEC §7.1).
+make(n): { f(x): make(x).f(x) }
+r: make(1).f(1)

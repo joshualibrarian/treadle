@@ -1,0 +1,4 @@
+// A field its claim's shapes refuse is ⊥ where it is read, said where it is written; read in its
+// own value, it is its own, so `b` reading `r.b` closes a cycle (SPEC §3.5, §12.2).
+#rack: { a?: [...#int] }
+r:     #rack & { b: r.b }

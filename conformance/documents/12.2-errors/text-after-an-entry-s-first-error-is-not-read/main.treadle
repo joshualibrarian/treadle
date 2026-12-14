@@ -1,0 +1,5 @@
+// Text after an entry's first error is not read: an entry inside it reports nothing, and a bracket
+// it leaves open takes the rest of its container (SPEC §12.2).
+a: #?{ b: 1 2 }
+c: (1
+d: 1 2

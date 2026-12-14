@@ -1,0 +1,4 @@
+// An edit of a function the library's `math` gives reads the `math` it lands in, as an edit of any
+// field reads its container: `min` is the library's, and nothing more is said (SPEC §9, §12.5).
+math: { max = min }
+x:    math.max(1, 2)

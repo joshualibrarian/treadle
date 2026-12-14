@@ -1,0 +1,10 @@
+// A recursion through many functions is reported by naming the first few it goes through and the
+// one that calls back (SPEC §7.1, §12.2).
+a(x): b(x)
+b(x): c(x)
+c(x): d(x)
+d(x): e(x)
+e(x): f(x)
+f(x): g(x)
+g(x): h(x)
+h(x): a(x)

@@ -1,0 +1,3 @@
+// A struct the export empties keeps its place in a list, as {}: a list's positions are its meaning
+// (SPEC §12.1).
+l: [{ f(x): x * 2 }, { a: 1 }]

@@ -1,0 +1,11 @@
+// A fault is reported at the field whose own value it makes ⊥, though a field that reads it comes
+// first: `muffins.oven`, which `note` reads, and `first.next`, which `second` meets through
+// `first` (SPEC §12.2).
+#node:   { next?: #node }
+first:   #node & { next: 2 }
+second:  first & {}
+#baked: { note: #string, oven: 140°C..240°C }
+muffins: #baked & {
+  oven: 500°C
+  note: "Bake at ${oven}"
+}

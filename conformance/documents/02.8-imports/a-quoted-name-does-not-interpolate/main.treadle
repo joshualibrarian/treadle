@@ -1,0 +1,4 @@
+// A bundle is resolved before anything is evaluated, so its name cannot be built from a value:
+// the quoted form is a key string, and does not interpolate (SPEC §2.8, §2.3).
+use "house-${style}"
+style: "plain"

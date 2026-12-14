@@ -1,0 +1,4 @@
+// A struct that is a list item runs what it generates, as a field's struct does (SPEC §7.2, §7.3).
+x: [{ if true { a: 1 } }]
+y: [{ b: 2, if true { a: 1 } }]
+z: [{ for i in [1] { c: i } }]

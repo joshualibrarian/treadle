@@ -1,0 +1,8 @@
+{
+  "constants": {
+    "wait": {
+      "value": 90,
+      "unit": "s"
+    }
+  }
+}

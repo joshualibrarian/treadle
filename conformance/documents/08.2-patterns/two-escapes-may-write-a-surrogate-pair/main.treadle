@@ -1,0 +1,3 @@
+// In a pattern, as in a string, two `\uXXXX` escapes write a surrogate pair: one code point
+// (SPEC §8.2).
+x: pattern`\uD83D\uDE00` & "😀"

@@ -1,0 +1,10 @@
+{
+  "value": {
+    "label": {
+      "es": "bodega"
+    },
+    "north": 4,
+    "bottles": 12
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+// Two constraints on quantities of different dimensions share no value (`unit-mismatch`): the
+// message names each, a range as the range it is, the later operand first (SPEC §6.2).
+k: 1m..5m & 2s..3s
+j: 0s..5s & ~length
+i: ~length & 0s..5s

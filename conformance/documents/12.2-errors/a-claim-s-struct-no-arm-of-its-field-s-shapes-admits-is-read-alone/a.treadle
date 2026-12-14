@@ -1,0 +1,9 @@
+// Where the field is ⊥, a struct a claim writes for it that no arm of the field's shapes admits is
+// read alone, and nothing those arms refuse in it is said: `x` reports only that no arm survives
+// (`no-disjunct`); and a struct the field's shapes refuse by its kind is not read, so `site`, whose
+// `1 | 2` refuses a struct, says nothing of `prot` (SPEC §3.4, §7.4, §12.2).
+#ia:   { a?: #int }
+#sa:   { a?: #string }
+#site: { port: #int }
+x:     { label: "l" } & (#ia | #sa) & ({ a: 1 } | { b: "s" })
+site:  1 | 2

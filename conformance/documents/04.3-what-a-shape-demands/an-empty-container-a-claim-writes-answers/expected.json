@@ -1,0 +1,14 @@
+{
+  "value": {
+    "baking": {
+      "settings": {},
+      "racks": {}
+    },
+    "laid": {
+      "notes": {
+        "a": 1
+      }
+    }
+  },
+  "errors": []
+}

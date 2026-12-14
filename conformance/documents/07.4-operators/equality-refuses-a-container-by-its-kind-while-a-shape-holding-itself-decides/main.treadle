@@ -1,0 +1,5 @@
+// `==` refuses a container by its kind and reads none of it, so an `if` in a shape that holds itself
+// says only that, however the fields of what the shape is met into are decided, and wherever
+// another fragment writes more of the shape (SPEC §3.5, §7.4).
+#node: { next: #node & { last?: #bool }, if next == 1 { next: 1 } }
+#tree: { next: #tree & { last?: #bool }, if next == 1 { next: 1 } }

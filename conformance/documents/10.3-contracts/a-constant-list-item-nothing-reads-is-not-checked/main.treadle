@@ -1,0 +1,4 @@
+// Each item of a host's list is checked against its contract when it is read, so an item nothing
+// reads is never checked: `xs[1]` is not an `#int`, and no value reads it (SPEC §10.3).
+$site: { xs: [...#int] }
+a:     $site.xs[0]

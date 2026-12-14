@@ -1,0 +1,2 @@
+// Two literals met in one field are one container: `a` is found beside `b` (SPEC §3.5).
+p: { a: 1 } & { b: a + 1 }

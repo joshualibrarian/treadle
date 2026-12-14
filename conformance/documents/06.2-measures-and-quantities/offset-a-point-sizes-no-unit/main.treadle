@@ -1,0 +1,2 @@
+// A point is a place on a scale, not an amount, so it sizes no unit (SPEC §6.2).
+~odd: { x: 2°C }

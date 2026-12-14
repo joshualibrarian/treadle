@@ -1,0 +1,2 @@
+// A message quotes a name holding a backtick in a fence longer than any run of backticks in it (SPEC §2.3).
+y: { "q`r${1}": 1 }."q`r${1}"

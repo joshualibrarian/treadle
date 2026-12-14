@@ -1,0 +1,3 @@
+// In a value position, `~name` must name an axis some fragment declares: `~nowhere` is ⊥
+// (`unknown-axis`) (SPEC §6.2).
+a: ~nowhere

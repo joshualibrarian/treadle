@@ -1,0 +1,3 @@
+// A key written alone is an error (`syntax`): treadle has no flag shorthand (SPEC §2.2).
+flag
+b: 1

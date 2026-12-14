@@ -1,0 +1,6 @@
+// `^` groups to the right, and binds tighter than a prefix `-`, as a power in superscript does
+// (SPEC §2.6, §5.3).
+a: 2^3^2   // 512
+b: -2^2    // -4
+c: (-2)^2  // 4
+d: -2²     // -4

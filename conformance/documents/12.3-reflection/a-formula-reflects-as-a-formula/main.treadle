@@ -1,0 +1,4 @@
+// A definition whose value reads an oracle answered at a run is a formula, and reflects as one
+// (SPEC §10.4, §12.3).
+$site: { n: #int }
+#next: $site.n + 1

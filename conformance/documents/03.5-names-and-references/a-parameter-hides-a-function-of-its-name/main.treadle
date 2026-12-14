@@ -1,0 +1,5 @@
+// A parameter hides a function of its name inside the body, so reading it calls nothing
+// (SPEC §3.5, §7.1).
+g(x): x
+h(g): g + 1
+y: h(2)

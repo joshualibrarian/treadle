@@ -1,0 +1,3 @@
+// A facet's cell that a locale fragment gives is read by path from another fragment: `title.es`
+// is the Spanish cell the bundle has (SPEC §3.5, §6.3).
+card: { title: { en: "Hello" }, spanish: title.es }

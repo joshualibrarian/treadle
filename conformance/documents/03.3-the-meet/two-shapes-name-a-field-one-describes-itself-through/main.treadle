@@ -1,0 +1,14 @@
+// Two shapes composed may both name a field through which one of them describes itself: the field
+// is met where it is read, holds both shapes at every depth, and a claim of any depth keeps every
+// field it writes (SPEC §3.2, §3.3).
+#step:  { note?: #string, then?: #step } & { then?: { time?: #int } }
+#base:  { note?: #string, then?: #base }
+#task:  { note?: #string, then?: #task } & #base
+#pair:  { note?: #string, both?: [#pair, #pair] }
+#twin:  { note?: #string, both?: [#twin, #twin] } & #pair
+#shape: { kind: "circle" } | { kind: "rect", inner?: #shape }
+#frame: ({ kind: "circle" } | { kind: "rect", inner?: #frame }) & #shape
+plan:   #step & { note: "mix", then: { note: "fry", time: 5, then: { note: "serve" } } }
+work:   #task & { note: "mix", then: { then: { note: "rest" } } }
+pair:   #twin & { note: "a", both: [{ note: "b" }, { both: [{}, { note: "c" }] }] }
+frame:  #frame & { kind: "rect", inner: { kind: "rect", inner: { kind: "circle" } } }

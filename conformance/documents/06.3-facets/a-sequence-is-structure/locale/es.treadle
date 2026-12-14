@@ -1,0 +1,3 @@
+// A sequence is structure, as a struct is: the stamp passes through to the leaves of its entries,
+// through a meet with a shape too (SPEC §6.3).
+steps: [ mix: { name: "mezclar" }, fry: #step & { name: "freír" } ]

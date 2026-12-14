@@ -1,0 +1,13 @@
+{
+  "value": {
+    "x": {
+      "n": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x.size"
+    }
+  ]
+}

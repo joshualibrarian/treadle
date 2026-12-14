@@ -1,0 +1,3 @@
+// Interpolations nested and unclosed are one malformed entry, which reports its first error: the
+// string that is not closed (SPEC §12.2).
+t: "${"${"}

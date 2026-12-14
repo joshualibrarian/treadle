@@ -1,0 +1,4 @@
+// Reading a field a struct does not have, as a member or by key, is ⊥ (`unknown-name`) (SPEC §7.4).
+s: { a: 1 }
+b: s.z
+c: s["z"]

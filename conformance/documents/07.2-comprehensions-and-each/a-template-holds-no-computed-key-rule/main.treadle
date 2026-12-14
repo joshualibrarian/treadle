@@ -1,0 +1,3 @@
+// A computed key that yields a pattern makes a key rule, and a template holds no key rule: in one,
+// it is ⊥ (`type-mismatch`) (SPEC §7.2).
+#d: { for k, v in { a: 1 } { (pattern`x.*`): #int } }

@@ -1,0 +1,5 @@
+// A declared annotation is checked on every definition that composes the declaring one, however
+// many steps away (SPEC §4.4).
+#d: { @name?: { full: #string } }
+#e: #d
+#f: #e & { @name: { full: 1 } }

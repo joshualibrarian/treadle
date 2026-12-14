@@ -1,0 +1,3 @@
+// A fragment may select the key its directory selects: the two say one thing (SPEC §6.3).
+~locale:  "fr"
+greeting: "salut"

@@ -1,0 +1,5 @@
+// A level is a point: it is not subtracted from a gain, made part of a compound unit, or raised to
+// a power (SPEC §6.2).
+a: 3dB - 30dBm
+b: 1dBm/s
+c: (30dBm)^2

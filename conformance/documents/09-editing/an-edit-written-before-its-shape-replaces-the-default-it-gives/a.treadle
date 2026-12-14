@@ -1,0 +1,3 @@
+// An edit written before the shape whose default it replaces replaces the earlier fragment's
+// value too, as one written after it does (SPEC §9).
+mug: { holds: 250 }

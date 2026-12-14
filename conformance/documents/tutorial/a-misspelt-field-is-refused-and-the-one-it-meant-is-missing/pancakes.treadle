@@ -1,0 +1,13 @@
+// kitchen/pancakes.treadle — the tutorial's step 2, with `serves` misspelt: the shape refuses `srves` where it is written, and finds `serves` missing (SPEC §4.2, §4.3)
+pancakes: #recipe & {
+  name:        "Pancakes"
+  srves:      4
+  ingredients: [ flour: 200, milk: 300, eggs: 2, sugar: 1, butter: 20 ]
+  steps: [
+    mix:  { text: "Whisk the flour, milk, eggs and sugar into a smooth batter." }
+    rest: { text: "Leave the batter to rest.", time: 30 }
+    fry:  { text: "Fry a ladleful at a time in a little butter.", time: 3 }
+  ]
+  prep: 10
+  cook: 15
+}

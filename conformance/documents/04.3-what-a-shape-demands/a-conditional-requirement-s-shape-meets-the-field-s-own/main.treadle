@@ -1,0 +1,12 @@
+// A conditional requirement's shape is met with the field it names when the rule applies, and the
+// field's value is checked against both shapes together: what either admits, the field holds, and
+// what the requirement adds is required only while the rule applies (SPEC §3.3, §4.3).
+#order: {
+  gift?:     #bool
+  wrapping?: { paper?: #string }
+  ?gift:     { wrapping: { ribbon?: #string } }
+}
+plain:  #order & { gift: true, wrapping: { paper: "gold" } }
+both:   #order & { gift: true, wrapping: { paper: "gold", ribbon: "red" } }
+ribbon: #order & { gift: true, wrapping: { ribbon: "red" } }
+none:   #order & {}

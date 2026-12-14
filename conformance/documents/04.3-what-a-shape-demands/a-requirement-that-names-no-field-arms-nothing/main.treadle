@@ -1,0 +1,4 @@
+// A conditional requirement naming a field its shape does not declare is ⊥ where it is written
+// (`unknown-name`), and arms nothing: no claim is held to what it requires (SPEC §4.3).
+#b: { count?: #int, ?kind: { count: _ } }
+x:  #b & { kind: 1 }

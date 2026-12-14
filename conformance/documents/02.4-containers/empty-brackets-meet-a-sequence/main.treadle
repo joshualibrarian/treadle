@@ -1,0 +1,4 @@
+// `[]` is empty: where it meets a sequence, it is an empty sequence rather than a list (SPEC §2.4).
+#s: [ _: #int ]
+x:  #s & []
+y:  [ a: 1 ] & []

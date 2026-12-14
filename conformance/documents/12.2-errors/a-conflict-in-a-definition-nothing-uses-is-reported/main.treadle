@@ -1,0 +1,3 @@
+// A load checks everything it was given: a shape nothing writes against yet is checked, and its
+// conflict reported (SPEC §12.2).
+#box: { size: #int & 7 & 9 }

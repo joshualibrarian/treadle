@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "x.a"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 4
+    },
+    "gift": {
+      "count": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unexpected-character",
+      "fragment": "main"
+    },
+    {
+      "code": "conflict",
+      "path": "pan.size"
+    },
+    {
+      "code": "missing-required",
+      "path": "pancakes.name"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "bake.label"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "fry.label"
+    }
+  ]
+}

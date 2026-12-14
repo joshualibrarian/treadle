@@ -1,0 +1,5 @@
+// The superscripts of powers are treadle's own, so a name ends where one begins: `x²` is x
+// squared (SPEC §2.1, §2.5).
+x: 3
+y: x²
+z: x⁻¹

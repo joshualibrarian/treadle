@@ -1,0 +1,5 @@
+// Nothing is read past a value that reads as ⊥, which says nothing more: an operand whose
+// disjunction marks two defaults (`ambiguous-default`) leaves the other operand unread, and a read
+// of a sequence its order makes ⊥ (`sequence-order`) finds no field there (SPEC §3.4, §3.7, §12.2).
+x:     (*1 | *2) + nope
+steps: [mix: steps.n]

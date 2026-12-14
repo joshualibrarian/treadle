@@ -1,0 +1,2 @@
+#mug: { holds: *300 | #int }
+mug:  { holds = 400 } & #mug

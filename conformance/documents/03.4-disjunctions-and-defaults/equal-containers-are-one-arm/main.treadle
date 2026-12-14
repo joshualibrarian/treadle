@@ -1,0 +1,2 @@
+// Equal containers are one arm, so the disjunction is that container (SPEC §3.4).
+x: { a: 1 } | { a: 1 }

@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#d.g.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "badge.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "lid.@name"
+    },
+    {
+      "code": "conflict",
+      "path": "pin.@name"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// An `if`'s condition decides which fields its container has, so one that reads that container
+// needs it whole, and is ⊥ (`reference-cycle`) (SPEC §3.5).
+x: { p: 1, if x {} }

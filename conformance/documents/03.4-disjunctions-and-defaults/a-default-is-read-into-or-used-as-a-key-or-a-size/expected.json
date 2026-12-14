@@ -1,0 +1,28 @@
+{
+  "value": {
+    "size": {
+      "w": 3
+    },
+    "w": 3,
+    "xs": [
+      5,
+      6
+    ],
+    "first": 5,
+    "prices": {
+      "m": 10,
+      "l": 20
+    },
+    "pick": "m",
+    "price": 10,
+    "k": "b",
+    "keyed": {
+      "b": 1
+    },
+    "crates": {
+      "value": 1,
+      "unit": "crate"
+    }
+  },
+  "errors": []
+}

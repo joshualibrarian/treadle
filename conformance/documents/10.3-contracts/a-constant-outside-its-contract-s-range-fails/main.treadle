@@ -1,0 +1,7 @@
+// A constant is checked against its contract as a claim meets a shape: a port past `1..65535` is
+// ⊥ (`out-of-range`), and so is a constant another contract's range reads, which says nothing
+// more (SPEC §10.3).
+$site: { port: #int & 1..65535 }
+p:     $site.port
+$rack: { max: #int }
+$fx:   { n?: { k: #string & 1..$rack.max } }

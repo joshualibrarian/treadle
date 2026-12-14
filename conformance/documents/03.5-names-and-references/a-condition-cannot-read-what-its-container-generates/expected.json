@@ -1,0 +1,34 @@
+{
+  "value": {
+    "x": {
+      "g": true
+    },
+    "y": {
+      "g": true
+    },
+    "z": {
+      "k": true
+    },
+    "w": {
+      "k": true
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "w"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    },
+    {
+      "code": "unknown-name",
+      "path": "z"
+    }
+  ]
+}

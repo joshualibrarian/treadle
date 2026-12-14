@@ -1,0 +1,3 @@
+// A second's fraction has at most three digits, since an instant counts whole milliseconds: a
+// fourth is ⊥ (`instant-syntax`) (SPEC §8.3).
+a: instant`2000-01-01T00:00:00.123456Z`

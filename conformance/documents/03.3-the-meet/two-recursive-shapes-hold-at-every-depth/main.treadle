@@ -1,0 +1,8 @@
+// What two shapes that each describe themselves come to holds both of them at every depth
+// (SPEC §3.2, §3.3).
+#tree: { leaf: #string } | { kid: #tree, size: #int }
+#node: { leaf: "a" } | { kid: #node, size: 1..3 }
+#a:    { kid?: #a, v?: #int }
+#b:    { kid?: #b, v?: 1..3 }
+x:     #tree & #node & { kid: { kid: { leaf: "b" }, size: 2 }, size: 2, leaf: "c" }  // no-disjunct
+y:     #a & #b & { kid: { kid: { v: 7 } } }                                          // out-of-range

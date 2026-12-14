@@ -1,0 +1,7 @@
+// An edit whose replacement claims a shape replaces what the field's own shape computes there with
+// a claim of the shape, which answers what the shape demands: the `lid` each edit gives leaves its
+// own `lid` missing (`missing-required`), whatever error a sibling has (SPEC §3.2, §9, §12.2).
+#tray: { lid: rack, rack?: { size: #string } }
+x:     #tray & { rack: { size: "m" }, lid = #tray & {} }
+y:     #tray & { rack: "m" | null, lid = #tray & {} }
+z:     #tray & { rack: { size: "m" } }

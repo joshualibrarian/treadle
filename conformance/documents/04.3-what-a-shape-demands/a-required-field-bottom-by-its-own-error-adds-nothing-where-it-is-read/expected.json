@@ -1,0 +1,11 @@
+{
+  "value": {
+    "x": {}
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "x.v"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+// A claim's literal beside a disjunction finds its names in the container the surviving arm makes
+// there: `label` reads the `kind` the rectangle gives. Where no arm survives, the name the arms
+// give is ⊥ with no error of its own, and `y` says only that no arm admits it; a name no arm gives
+// is unknown there as anywhere (`unknown-name`) (SPEC §3.4, §3.5, §12.2).
+#rect:   { width: #int, height: #int, kind: "rect", label?: #string }
+#circle: { radius: #int, kind: "circle", label?: #string }
+x:       (#rect | #circle) & { width: 3, height: 2, label: kind }
+y:       (#rect | #circle) & { width: 3.0, height: 2, label: kind }
+z:       (#rect | #circle) & { width: 3.0, height: 2, label: shade }

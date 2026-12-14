@@ -1,0 +1,5 @@
+// Inside `[ ]` an item continues onto the next line only inside parentheses (SPEC §2.6).
+sum: [
+  (1 +
+    2)
+]

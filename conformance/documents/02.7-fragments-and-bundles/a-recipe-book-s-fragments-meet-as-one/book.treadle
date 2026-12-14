@@ -1,0 +1,39 @@
+// A recipe book as a bundle: its fragments, a locale directory among them, meet as one, and a run
+// answers its formulas (SPEC §2.7, §10.4).
+// A recipe book's page: structure, formulas, generated entries, a formula template.
+
+id:  "pancakes"
+cue: "pan-hot"
+
+/// The crowd rule reads the run's guest count, so it is a formula: it has no value at load.
+crowd: $run.guests > 6 && ($run.guests < 20 || $run.guests % 2 == 0)
+
+batter: #step & {
+  tag:   true
+  start: cue
+  makes: { cups: 2 }
+  label: { icon: "🥣" }
+}
+
+toppings: #step & {
+  tag:   true
+  start: cue
+  makes: { bowls: 3 }
+  items: [ for t in ["berries", "syrup", "lemon"] { (t): { tag: "topping" } } ]
+}
+
+stack: #step & {
+  tag:   true
+  start: cue
+  makes: { count: crowd ? 24 : 12 }
+}
+
+/// The method's order is the recipe. The rest's length is a formula through `crowd`.
+method: [
+  mix:  { tag: "method", minutes: 5 }
+  rest: { tag: "method", minutes: crowd ? 20 : atLeast(5) }
+  fry:  { tag: "method", minutes: 15 }
+]
+
+/// The heading: `id` at load, the guests at the run.
+heading: "${id} for ${$run.guests}"

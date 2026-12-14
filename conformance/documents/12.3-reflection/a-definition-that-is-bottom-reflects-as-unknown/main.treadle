@@ -1,0 +1,5 @@
+// A definition that is ⊥ reflects as no shape (`unknown`): a cycle, one through a computed key, and
+// a list whose items no value satisfies (SPEC §12.2, §12.3).
+#tree:   #tree
+#branch: { (#branch): #branch }
+#mixed:  [...#int] & [...#string]

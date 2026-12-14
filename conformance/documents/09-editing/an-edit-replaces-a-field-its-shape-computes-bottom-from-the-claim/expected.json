@@ -1,0 +1,17 @@
+{
+  "value": {
+    "cake": {
+      "servings": "four",
+      "eggs": 3
+    },
+    "pie": {
+      "servings": "two"
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "pie.eggs"
+    }
+  ]
+}

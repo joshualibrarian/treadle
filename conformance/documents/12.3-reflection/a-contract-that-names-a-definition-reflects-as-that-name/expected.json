@@ -1,0 +1,23 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "contracts": {
+      "oven": {
+        "names": "#reading"
+      },
+      "flag": {
+        "names": "#bool"
+      }
+    },
+    "definitions": {
+      "#reading": {
+        "kind": "struct",
+        "fields": {
+          "celsius": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

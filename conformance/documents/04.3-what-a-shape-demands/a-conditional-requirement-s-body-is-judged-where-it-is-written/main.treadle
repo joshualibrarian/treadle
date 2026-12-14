@@ -1,0 +1,5 @@
+// A conditional requirement's body is judged where it is written, armed or not, as a shape nothing
+// uses is: `#large` reads `#note`, which nothing binds, though no claim arms it, and `small` leaves
+// `gift` out (SPEC §4.3, §12.2).
+#large: { gift?: #bool, message?: #string, ?gift: { message: #note } }
+small:  #large & {}

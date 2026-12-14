@@ -1,0 +1,15 @@
+{
+  "value": {
+    "a": {
+      "kind": "square",
+      "side": 2,
+      "radius": 3
+    },
+    "b": {
+      "kind": "square",
+      "side": 2,
+      "radius": 3
+    }
+  },
+  "errors": []
+}

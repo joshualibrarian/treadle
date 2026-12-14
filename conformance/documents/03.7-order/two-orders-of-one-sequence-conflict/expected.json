@@ -1,0 +1,34 @@
+{
+  "value": {
+    "steps": {
+      "mix": 5,
+      "fry": 15
+    },
+    "scaled": {
+      "mix": 10,
+      "fry": 30
+    }
+  },
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "generated"
+    },
+    {
+      "code": "sequence-order",
+      "path": "left"
+    },
+    {
+      "code": "sequence-order",
+      "path": "reached"
+    },
+    {
+      "code": "sequence-order",
+      "path": "right"
+    },
+    {
+      "code": "sequence-order",
+      "path": "written"
+    }
+  ]
+}

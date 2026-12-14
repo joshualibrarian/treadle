@@ -1,0 +1,60 @@
+{
+  "value": {
+    "k": "a",
+    "x": {
+      "a": 1
+    },
+    "y": {
+      "a": 1
+    },
+    "p": {
+      "a": 2
+    },
+    "q": {
+      "a": 2
+    },
+    "r": {
+      "a": 2
+    },
+    "s": {
+      "a": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "#d.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "p.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "q.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "r.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "x.a"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "y.a"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#d": {
+        "kind": "struct",
+        "fields": {
+          "a": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

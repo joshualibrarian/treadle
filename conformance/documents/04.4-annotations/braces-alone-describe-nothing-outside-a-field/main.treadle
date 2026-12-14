@@ -1,0 +1,9 @@
+// Braces holding only annotations describe the field they are met into; where there is no field
+// to describe — a list's item, a disjunction's arm, a call's argument, an annotation's value — they
+// are ⊥ (SPEC §4.4).
+items: [{ @name: { full: "Item" } }]
+c:     1 | { @name: { full: "One" } }
+f(v): v
+y:     f({ @name: { full: "Arg" } })
+@x:    { @name: "c" }
+mark:  1 & { @label: { @name: "c" } }

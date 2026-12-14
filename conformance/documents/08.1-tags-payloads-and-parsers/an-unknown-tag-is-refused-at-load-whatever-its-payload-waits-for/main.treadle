@@ -1,0 +1,4 @@
+// A tag other than `pattern` and `instant` is ⊥ (`unknown-tag`) before its payload is read, so at
+// load even where the payload reads an oracle (SPEC §8.1, §10.4).
+$site: { name: #string }
+id:    uuid`${$site.name}`

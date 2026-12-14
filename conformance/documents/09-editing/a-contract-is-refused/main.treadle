@@ -1,0 +1,2 @@
+// A contract is a shape, so it is never replaced: `$site = …` is refused (SPEC §9).
+$site = { port: #int }

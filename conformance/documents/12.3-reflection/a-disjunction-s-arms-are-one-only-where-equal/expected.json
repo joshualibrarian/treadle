@@ -1,0 +1,53 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#same": {
+        "kind": "scalar"
+      },
+      "#described": {
+        "kind": "struct",
+        "fields": {
+          "n": "required"
+        },
+        "closed": true
+      },
+      "#numbers": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "literal"
+          },
+          {
+            "kind": "literal"
+          }
+        ]
+      },
+      "#optional": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "struct",
+            "fields": {
+              "a": "optional"
+            },
+            "closed": true
+          },
+          {
+            "kind": "struct",
+            "fields": {
+              "a": "required"
+            },
+            "closed": true
+          }
+        ]
+      }
+    },
+    "annotations": {
+      "#described": {
+        "label": "first"
+      }
+    }
+  }
+}

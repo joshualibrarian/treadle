@@ -1,0 +1,11 @@
+{
+  "value": {
+    "pancakes": {
+      "name": {
+        "en": "Pancakes"
+      },
+      "serves": 4
+    }
+  },
+  "errors": []
+}

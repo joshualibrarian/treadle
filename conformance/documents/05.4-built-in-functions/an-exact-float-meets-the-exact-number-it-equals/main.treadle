@@ -1,0 +1,5 @@
+// The meet does not cross the tower, and `math.exact` does: an exact float meets the exact number
+// it equals, and its floor is an `#int` (SPEC §5.4, Appendix B).
+one:      math.exact(1.0) & 1
+floor:    math.floor(math.exact(-2.5)) & #int
+portions: math.floorDiv(math.exact(900.0), 250) & #int

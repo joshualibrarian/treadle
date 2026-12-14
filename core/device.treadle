@@ -1,0 +1,22 @@
+// The standard library: the device (SPEC Appendix B).
+
+/// The contract of the one oracle every implementation answers itself (SPEC §10.5).
+$device: {
+  /// The time now.
+  now: #instant
+  /// The time zone it is set to, by its IANA name.
+  zone: #string
+  /// Its language and region, by their BCP 47 tag.
+  locale: #localeTag
+  /// Its region, and the conventions it keeps there.
+  region: {
+    /// Its region, by its ISO 3166 code or its UN M.49 number; "" where it names none.
+    code: "" | pattern`[A-Z]{2}|[0-9]{3}`
+    /// The day its week begins on, from 1 for Monday to 7 for Sunday.
+    firstDay: #int & 1..7
+    /// The days of its weekend, numbered as `firstDay`.
+    weekend: [...(#int & 1..7)]
+    /// Whether it tells the time of day in 12 hours or 24.
+    hours: 12 | 24
+  }
+}

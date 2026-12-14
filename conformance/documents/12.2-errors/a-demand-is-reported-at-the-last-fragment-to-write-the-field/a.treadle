@@ -1,0 +1,4 @@
+// A demand left unanswered is reported once, at the last fragment in load order that writes the
+// field, whether that fragment writes the claim, the shape, or both met in one place (SPEC §12.2).
+#d: { a: #int }
+z:  #d & {}

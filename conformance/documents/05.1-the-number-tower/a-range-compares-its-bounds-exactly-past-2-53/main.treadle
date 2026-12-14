@@ -1,0 +1,4 @@
+// A range's bounds are exact past 2^53: an integer at the bound is within it, and the one past the
+// bound is outside it, though as doubles the two are equal (SPEC §5.1, §5.3).
+a: 9007199254740993 & 0..9007199254740993
+b: 9007199254740993 & 0..9007199254740992

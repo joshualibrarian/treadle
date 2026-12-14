@@ -1,0 +1,38 @@
+{
+  "value": {
+    "a": {
+      "size": 22,
+      "inside": {
+        "size": 3
+      }
+    },
+    "b": {
+      "packed": {
+        "size": 22,
+        "inside": {
+          "size": 3,
+          "inside": {
+            "size": 1
+          }
+        }
+      },
+      "spare": {
+        "size": 4,
+        "inside": {
+          "size": 3
+        }
+      },
+      "note": 1
+    },
+    "c": {
+      "size": 22,
+      "inside": {
+        "size": 3
+      }
+    },
+    "d": {
+      "size": 5
+    }
+  },
+  "errors": []
+}

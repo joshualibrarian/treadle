@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "a"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "b"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "c"
+    }
+  ]
+}

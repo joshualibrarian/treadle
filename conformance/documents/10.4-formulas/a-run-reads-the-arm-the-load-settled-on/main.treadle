@@ -1,0 +1,7 @@
+// What the load settles on is what a run reads: of the arms the meet left, the circle never gets
+// its radius and drops when the load is whole, and the formula reads the tag (SPEC §3.4, §10.4).
+$site:   { n: #int }
+#circle: { radius: #int, label?: #string }
+#tag:    { label?: #string }
+x:       (#circle | #tag) & { label: "a" }
+y:       $site.n > 0 ? x.label : "none"

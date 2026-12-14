@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 5
+        }
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.m"
+        }
+      ]
+    }
+  ]
+}

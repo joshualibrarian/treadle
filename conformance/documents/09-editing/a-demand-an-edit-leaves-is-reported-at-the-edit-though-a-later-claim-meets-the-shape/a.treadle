@@ -1,0 +1,6 @@
+// The demand an edit leaves unanswered is said at the edit, though a later fragment's claim is
+// where the shape meets the field, or writes the container the edit replaces, or declares the shape
+// the edit names (SPEC §9, §12.2).
+#d: { g: #int }
+#e: { g: 2 }
+y:  #e

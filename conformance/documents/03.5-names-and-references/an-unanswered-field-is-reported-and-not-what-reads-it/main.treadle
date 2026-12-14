@@ -1,0 +1,19 @@
+// A claim that leaves a field unanswered reports that field missing, and not the fields that read
+// it, wherever the read is: an operator, a range's bound, an argument, a key, a call of the
+// shape's own function, or that function's body, since a call is judged where it is written
+// (SPEC §3.5).
+twice(x): x * 2
+items: { a: 1 }
+#d: {
+  k:    #int
+  v:    k * 2
+  cut:  0..k / 2
+  next: twice(k + 1)
+  scaled(n): n * 2
+  by:   scaled(k)
+  key:  #string
+  item: items[key]
+}
+#recipe:  { serves: #int, per(n): n * serves, flour: per(100) }
+x:        #d & {}
+pancakes: #recipe & {}

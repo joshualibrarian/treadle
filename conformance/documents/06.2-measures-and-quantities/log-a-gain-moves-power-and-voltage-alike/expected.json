@@ -1,0 +1,13 @@
+{
+  "value": {
+    "p": {
+      "value": 20,
+      "unit": "dBW"
+    },
+    "v": {
+      "value": 20,
+      "unit": "dBV"
+    }
+  },
+  "errors": []
+}

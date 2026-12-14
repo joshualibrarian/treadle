@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "both"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "lag"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "serves"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "since"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "until"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x"
+    }
+  ]
+}

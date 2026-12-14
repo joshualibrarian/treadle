@@ -1,0 +1,3 @@
+// A computed key that is ⊥ writes no field, and nothing of its entry's value is reported: the
+// key's `conflict` alone (SPEC §12.2).
+x: { (1 & 2): nope, kept: 1 }

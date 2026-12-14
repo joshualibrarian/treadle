@@ -1,0 +1,3 @@
+// Over a range, a comprehension's two variables are each integer's position, from 0, and the
+// integer, as over a list (SPEC §7.2).
+pairs: { for k, v in 2..4 { ("p${k}"): v } }

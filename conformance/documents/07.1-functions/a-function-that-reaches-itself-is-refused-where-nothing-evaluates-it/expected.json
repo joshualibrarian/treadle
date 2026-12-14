@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "recursion",
+      "path": "dish.fry"
+    },
+    {
+      "code": "recursion",
+      "path": "steps.bake"
+    },
+    {
+      "code": "recursion",
+      "path": "stir"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// Two ranges are compared exactly past 2^53: these share no value, and are ⊥ (`out-of-range`),
+// though as doubles their bounds touch (SPEC §5.1).
+x: 0..9007199254740992 & 9007199254740993..9007199254740995

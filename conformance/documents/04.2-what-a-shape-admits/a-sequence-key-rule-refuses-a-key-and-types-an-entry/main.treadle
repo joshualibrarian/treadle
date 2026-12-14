@@ -1,0 +1,6 @@
+// A key rule closes a sequence as it closes a struct: a key it does not match is refused, and an
+// entry it matches meets its shape (SPEC §4.2).
+#step:   { timed?: #bool }
+#recipe: { steps: [ pattern`[a-z]+`: #step ] }
+a:       #recipe & { steps: [ MIX: { timed: true } ] }
+b:       #recipe & { steps: [ mix: { tmied: true } ] }

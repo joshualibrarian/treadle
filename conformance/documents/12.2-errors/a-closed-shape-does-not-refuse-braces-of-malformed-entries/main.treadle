@@ -1,0 +1,4 @@
+// Braces whose every entry is malformed are ⊥ as such an entry's field is, and no shape judges the
+// field they write: a closed shape does not refuse it (SPEC §12.2).
+#order: {}
+x: #order & { d: { & } }

@@ -1,0 +1,39 @@
+{
+  "value": {
+    "flat": {
+      "heat": 2,
+      "rack": {
+        "level": 1
+      }
+    },
+    "flat2": {
+      "heat": 2,
+      "rack": {
+        "level": 1
+      }
+    },
+    "held": {
+      "heat": 2
+    },
+    "named": {
+      "heat": 2,
+      "rack": {
+        "level": 1
+      }
+    },
+    "split": {
+      "heat": 2,
+      "rack": {
+        "level": 1
+      }
+    },
+    "pan": {
+      "heat": 2,
+      "rack": {
+        "level": 1
+      },
+      "lid": 1
+    }
+  },
+  "errors": []
+}

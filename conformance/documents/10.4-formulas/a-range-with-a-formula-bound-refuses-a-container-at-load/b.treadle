@@ -1,0 +1,12 @@
+// A range with a formula for a bound refuses a value of another kind at load, whatever a run makes
+// its bound, named by whichever bound is written as a literal, and by none where neither is: the
+// struct a selecting fragment's stamp makes of `3` is no #number, selected by `~locale` or by the
+// fragment's directory (SPEC §3.3, §6.3, §10.4).
+$site:  { n: #int }
+$fx:    { now: #int, then: #instant, low: #int }
+x:      0..$site.n
+serves: 0..$site.n
+both:   $fx.low..$fx.now
+since:  instant`2020-01-01T00:00:00Z`..$fx.then
+until:  $fx.then..instant`2030-01-01T00:00:00Z`
+lag:    ($fx.low)..(-5m)

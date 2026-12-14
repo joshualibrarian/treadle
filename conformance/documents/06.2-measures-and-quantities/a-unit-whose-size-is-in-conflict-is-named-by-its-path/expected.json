@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "~heap.i"
+    },
+    {
+      "code": "conflict",
+      "path": "~pile.q.step"
+    },
+    {
+      "code": "conflict",
+      "path": "~tally.v"
+    }
+  ]
+}

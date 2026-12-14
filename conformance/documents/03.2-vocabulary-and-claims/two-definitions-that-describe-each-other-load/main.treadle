@@ -1,0 +1,9 @@
+// Two definitions that each describe their field by both of them, in either order, are finite
+// shapes, as one that describes itself is: the load takes no depth for them, and a claim nests
+// them as deep as it writes (SPEC §3.2, §3.3).
+#branch: { sub?: #branch & #leafy, label?: #string }
+#leafy:  { sub?: #branch & #leafy }
+#twig:   { sub?: #bud & #twig, label?: #string }
+#bud:    { sub?: #twig & #bud }
+tree:    #branch & { label: "a", sub: { label: "b", sub: {} } }
+shrub:   #twig & { label: "a", sub: { label: "b", sub: {} } }

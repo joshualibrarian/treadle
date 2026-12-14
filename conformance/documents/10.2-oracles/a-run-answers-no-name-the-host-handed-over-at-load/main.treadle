@@ -1,0 +1,4 @@
+// What the host hands over at load is no run's to answer: the run's `site.n` is not read, and the
+// call passes the constant's 1 (SPEC §10.2).
+$fx: { f(x): #int }
+x:   $fx.f($site.n)

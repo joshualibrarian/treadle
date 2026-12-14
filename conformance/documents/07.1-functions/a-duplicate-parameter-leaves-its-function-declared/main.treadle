@@ -1,0 +1,5 @@
+// A parameter named twice is an error (`duplicate-name`) that leaves its function declared: a call
+// with too few arguments is ⊥ (`arity`), and the body reads the later parameter (SPEC §7.1).
+g(a, a): a
+h: g(1)
+k: g(1, 2) & 2

@@ -1,0 +1,16 @@
+ride: {
+  legs:     [ out: 25km, back: 17000m ]
+  distance: legs.out + legs.back
+  moving:   1h + 45min
+  speed:    distance / moving
+  mph:      speed / 1mph * 1.0mph       // in a unit of your choosing, as a float: exactly, it is 62500/4191mph
+  climb:    1200ft
+  hilly:    climb > 300m
+  heart:    150 / 1min
+  steady:   heart < 3Hz
+  start:    41°F
+  finish:   12°C
+  warmer:   finish - start
+  power:    180W
+  work:     power * moving / 1kJ * 1kJ  // 315W·h, in kilojoules: exactly 1134kJ
+}

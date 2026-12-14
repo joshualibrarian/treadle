@@ -1,0 +1,18 @@
+{
+  "value": {
+    "copy": {},
+    "holds": {
+      "b": 2
+    },
+    "held": [
+      "b"
+    ],
+    "z": 2
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "x.q"
+    }
+  ]
+}

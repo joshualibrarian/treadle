@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "batter"
+    },
+    {
+      "code": "conflict",
+      "path": "dough"
+    },
+    {
+      "code": "conflict",
+      "path": "pantry"
+    },
+    {
+      "code": "conflict",
+      "path": "recipe"
+    }
+  ]
+}

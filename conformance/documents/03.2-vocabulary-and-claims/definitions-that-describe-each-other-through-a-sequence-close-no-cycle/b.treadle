@@ -1,0 +1,3 @@
+#recipe: { method?: #method }
+#method: []
+plain:   #recipe & {}

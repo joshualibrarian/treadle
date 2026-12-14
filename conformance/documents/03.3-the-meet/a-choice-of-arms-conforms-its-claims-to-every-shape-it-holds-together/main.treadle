@@ -1,0 +1,6 @@
+// Each choice of arms a chain's disjunctions make conforms its claims to every shape it holds
+// together, the shapes its arms bring among them: only `{ z: 1 }`, `#A & { a: 1 }` and `#Z & { z: 1 }`
+// are admitted by `#A & #Z`, and `x` is that choice (SPEC §3.3, §3.4).
+#A: { a: #int }
+#Z: { z: #int }
+x:  ({ z: 1 } | { w: 1 }) & ((#A & { a: 1 }) | { q: 1 }) & ((#Z & { z: 1 }) | { r: 1 }) & #A

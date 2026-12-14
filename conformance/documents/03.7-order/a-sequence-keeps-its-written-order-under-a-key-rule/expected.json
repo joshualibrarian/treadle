@@ -1,0 +1,18 @@
+{
+  "value": {
+    "pancakes": {
+      "steps": {
+        "rest": {
+          "minutes": 10
+        },
+        "mix": {
+          "minutes": 2
+        },
+        "fry": {
+          "minutes": 5
+        }
+      }
+    }
+  },
+  "errors": []
+}

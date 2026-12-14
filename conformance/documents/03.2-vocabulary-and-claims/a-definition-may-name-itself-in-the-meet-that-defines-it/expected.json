@@ -1,0 +1,17 @@
+{
+  "value": {
+    "a": {
+      "name": "root",
+      "kid": {
+        "name": "leaf",
+        "kid": {
+          "name": "deep"
+        }
+      }
+    },
+    "b": {
+      "name": "only"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,43 @@
+#recipe: {
+  name:        { @name: { full: "Receta" } }
+  serves:      { @name: { full: "Raciones" } }
+  diet:        { @name: { full: "Apta para" } }
+  ingredients: { @name: { full: "Ingredientes" } }
+  steps:       { @name: { full: "Elaboración" } }
+  prep:        { @name: { full: "Preparación" } }
+  cook:        { @name: { full: "Cocción" } }
+  total:       { @name: { full: "Tiempo total" } }
+}
+
+pantry: {
+  flour: "harina", milk: "leche", eggs: "huevos", sugar: "azúcar", butter: "mantequilla"
+  bakingPowder: "levadura química", oil: "aceite de girasol", blueberries: "arándanos"
+  tofu: "tofu firme", turmeric: "cúrcuma molida", spinach: "espinacas"
+}
+
+pancakes: {
+  name: "Tortitas"
+  steps: [
+    mix:  { text: "Bate la harina, la leche, los huevos y el azúcar hasta tener una masa lisa." }
+    rest: { text: "Deja reposar la masa." }
+    fry:  { text: "Fríe un cucharón cada vez en un poco de mantequilla." }
+  ]
+}
+
+scramble: {
+  name: "Revuelto de tofu"
+  steps: [
+    crumble: { text: "Desmenuza el tofu con los dedos." }
+    fry:     { text: "Fríelo en el aceite con la cúrcuma." }
+    wilt:    { text: "Añade las espinacas y remueve hasta que se ablanden." }
+  ]
+}
+
+muffins: {
+  name: "Magdalenas de arándanos"
+  steps: [
+    mix:  { text: "Mezcla los ingredientes húmedos con los secos y añade los arándanos." }
+    fill: { text: "Reparte la masa en un molde de doce huecos con cápsulas." }
+    bake: { text: "Hornea a ${oven} hasta que estén doradas." }
+  ]
+}

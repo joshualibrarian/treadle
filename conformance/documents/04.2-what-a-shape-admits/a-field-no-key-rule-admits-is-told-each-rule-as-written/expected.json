@@ -1,0 +1,18 @@
+{
+  "value": {
+    "x": {
+      "name": "a",
+      "nmae": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "x.zzz"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.Bad"
+    }
+  ]
+}

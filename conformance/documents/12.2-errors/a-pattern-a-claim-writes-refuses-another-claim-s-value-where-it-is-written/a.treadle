@@ -1,0 +1,4 @@
+// A pattern a claim writes refuses another claim's value as a shape does, whether or not the pattern
+// is given as data: what is no string is said where the value is written (SPEC §8.2, §12.2).
+power: 100W
+code:  42

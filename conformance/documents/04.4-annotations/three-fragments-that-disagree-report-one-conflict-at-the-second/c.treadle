@@ -1,0 +1,2 @@
+pancakes: { @name: { full: "Waffles" } }
+tea:      { @name: { full: "Chai" } }

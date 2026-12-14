@@ -1,0 +1,4 @@
+// A message writes a float in its canonical form: with its point, and never an exponent, however
+// large (SPEC §5.2, §12.2).
+big:   10000000000000000000000.0
+wrong: big & 1

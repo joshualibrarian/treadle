@@ -1,0 +1,4 @@
+// A sequence definition that a selecting fragment's entry makes hold itself is the value being
+// built: the load has a value, and the conflict it holds, `10min` against the `1` a comprehension
+// gives, is said once (`unit-mismatch`) (SPEC §3.2, §6.3).
+#R: [a: 10min, k?: [for i in [1] { a: i }]]

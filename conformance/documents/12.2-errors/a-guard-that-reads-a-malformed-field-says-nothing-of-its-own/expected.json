@@ -1,0 +1,11 @@
+{
+  "value": {
+    "other": 3
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

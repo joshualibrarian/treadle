@@ -1,0 +1,27 @@
+{
+  "value": {
+    "z": true
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "conflict",
+      "path": "y"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "z"
+    }
+  ]
+}

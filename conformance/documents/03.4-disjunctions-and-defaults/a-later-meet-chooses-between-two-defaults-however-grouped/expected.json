@@ -1,0 +1,21 @@
+{
+  "value": {
+    "chain": 1,
+    "left": 1,
+    "right": 1,
+    "reversed": 1,
+    "ab": 1,
+    "bc": 1,
+    "ac": 1,
+    "three": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "errors": []
+}

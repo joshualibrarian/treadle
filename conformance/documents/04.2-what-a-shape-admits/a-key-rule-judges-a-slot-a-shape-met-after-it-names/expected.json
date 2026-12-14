@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "crepes.title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "pancakes.title"
+    }
+  ]
+}

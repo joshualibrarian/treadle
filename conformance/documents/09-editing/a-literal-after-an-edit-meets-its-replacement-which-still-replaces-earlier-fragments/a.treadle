@@ -1,0 +1,3 @@
+// A literal after an edit in its fragment meets the replacement, and the edit still replaces what
+// the earlier fragment wrote (SPEC §9).
+p: { a: 1 }

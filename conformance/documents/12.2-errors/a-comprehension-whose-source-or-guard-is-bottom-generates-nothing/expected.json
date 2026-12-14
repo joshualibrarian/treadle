@@ -1,0 +1,48 @@
+{
+  "value": {
+    "c": {
+      "a": 1
+    },
+    "g": {
+      "a": 1
+    },
+    "f": {
+      "b": 2
+    },
+    "q": {
+      "a": {
+        "first": true
+      },
+      "b": {}
+    },
+    "p": {
+      "a": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "c"
+    },
+    {
+      "code": "unknown-name",
+      "path": "e"
+    },
+    {
+      "code": "conflict",
+      "path": "f"
+    },
+    {
+      "code": "unknown-name",
+      "path": "g"
+    },
+    {
+      "code": "unknown-name",
+      "path": "l"
+    },
+    {
+      "code": "unknown-name",
+      "path": "p"
+    }
+  ]
+}

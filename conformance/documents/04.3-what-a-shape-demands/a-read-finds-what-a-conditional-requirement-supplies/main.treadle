@@ -1,0 +1,15 @@
+// A value a conditional requirement's shape writes is supplied when the rule applies, as a value a
+// shape fixes is, and a read during the load finds it: by a path, by a key, in a comprehension's
+// source, and by name in the container, as the bundle has it (SPEC §3.5, §4.3, §12.1).
+#order: {
+  gift?:     #bool
+  from?:     #string
+  wrapping?: #string
+  card?:     #string
+  note?:     #string
+  ?gift:     { wrapping: "paper", card: "from ${from}" }
+}
+present: #order & { gift: true, from: "Ada", note: "in ${wrapping}" }
+wrapped: present.wrapping
+card:    present["card"]
+copy:    { for k, v in present { (k): v } }

@@ -1,0 +1,5 @@
+// In a shape, a malformed entry demands nothing, and the claims the shape judges report nothing of
+// it, so the claim's `notes` is not refused; the demands the shape makes besides are reported, so
+// the claim owes `serves` (SPEC §12.2).
+#recipe:  { serves: #int, notes }
+pancakes: #recipe & { notes: "thin" }

@@ -1,0 +1,27 @@
+{
+  "value": {
+    "z": {
+      "a": {
+        "n": 12
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "y.a.a"
+    },
+    {
+      "code": "conflict",
+      "path": "y.a.n"
+    },
+    {
+      "code": "conflict",
+      "path": "y.n"
+    },
+    {
+      "code": "missing-required",
+      "path": "z.a.a"
+    }
+  ]
+}

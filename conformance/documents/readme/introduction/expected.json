@@ -1,0 +1,46 @@
+{
+  "value": {
+    "pancakes": {
+      "name": {
+        "en": "Pancakes",
+        "es": "Tortitas"
+      },
+      "serves": 4,
+      "ingredients": {
+        "flour": {
+          "value": 200,
+          "unit": "g"
+        },
+        "milk": {
+          "value": 300,
+          "unit": "ml"
+        },
+        "eggs": 2
+      },
+      "prep": {
+        "value": 10,
+        "unit": "min"
+      },
+      "cook": {
+        "value": 15,
+        "unit": "min"
+      },
+      "total": {
+        "value": 25,
+        "unit": "min"
+      }
+    },
+    "tonight": {
+      "flour": {
+        "value": 150,
+        "unit": "g"
+      },
+      "milk": {
+        "value": 225,
+        "unit": "ml"
+      },
+      "eggs": "3/2"
+    }
+  },
+  "errors": []
+}

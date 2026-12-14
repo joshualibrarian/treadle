@@ -1,0 +1,3 @@
+// A logarithmic unit's reference is a quantity of its own measure: one of another measure is an
+// error (`bad-axis`) (SPEC §6.2).
+~proportion: { part: 1, bad: { ref: 1s, decade: 10dB } }

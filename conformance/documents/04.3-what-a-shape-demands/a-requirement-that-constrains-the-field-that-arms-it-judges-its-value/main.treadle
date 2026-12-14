@@ -1,0 +1,14 @@
+// A conditional requirement is armed by its field as the claim writes it, and what its body gives
+// that field meets the claim's value, whether the field is optional or required and however the
+// claim is written: a conflict, a type the value is not, a value the field's shape does not take
+// (SPEC §4.3, §12.2).
+#order: { gift?: #bool, ?gift: { gift: true } }
+#note:  { gift?: #bool, ?gift: { gift: #string } }
+#size:  { ?b: { b: 1/2 }, b?: #string }
+a: #order & { gift: false }
+b: #order & { gift: true }
+c: #note & { gift: false }
+d: #size & { b: "s" }
+#tag:   { b: #string, ?b: { b: "s" } }
+e: #tag & { b: "t" }
+f = #tag & { b: "t" }

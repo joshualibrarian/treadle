@@ -1,0 +1,17 @@
+{
+  "value": {
+    "steps": {
+      "mix": {
+        "name": {
+          "es": "mezclar"
+        }
+      },
+      "fry": {
+        "name": {
+          "es": "freír"
+        }
+      }
+    }
+  },
+  "errors": []
+}

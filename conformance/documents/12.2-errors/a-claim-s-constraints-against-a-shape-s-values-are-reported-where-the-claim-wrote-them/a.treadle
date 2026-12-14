@@ -1,0 +1,6 @@
+// A claim's range, pattern, measure and disjunction that each refuse a value a shape gives are each
+// ⊥ (`out-of-range`, `pattern-mismatch`, `unit-mismatch`, `conflict`), said where the claim wrote
+// them, whichever fragment brings the shape, earlier or later (SPEC §12.2).
+#tray: { cups: 5, code: "42", rest: 5m, kind: "tin" }
+bake:  { cups: 1..3, code: pattern`[a-z]+`, rest: ~duration, kind: "pan" | "dish" }
+fry:   #tray

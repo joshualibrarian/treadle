@@ -1,0 +1,16 @@
+{
+  "value": {
+    "y": {
+      "a": "t"
+    },
+    "r": {
+      "a": "t"
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "y.k"
+    }
+  ]
+}

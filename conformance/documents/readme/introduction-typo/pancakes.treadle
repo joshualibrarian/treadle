@@ -1,0 +1,7 @@
+// pancakes.treadle
+pancakes: #recipe & {
+  srves:      4
+  ingredients: [ flour: 200g, milk: 300ml, eggs: 2 ]
+  prep:        10min
+  cook:        15min
+}

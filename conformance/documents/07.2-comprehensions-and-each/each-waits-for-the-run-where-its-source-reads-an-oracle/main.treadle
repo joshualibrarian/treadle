@@ -1,0 +1,4 @@
+// An `each` whose source reads an oracle answered at a run waits for the run: its items name nothing
+// the load must know (SPEC §7.2, §10.4).
+$site:   { n: #int }
+squares: [each n in 1..$site.n: n²]

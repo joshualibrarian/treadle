@@ -1,0 +1,17 @@
+// A disjunction that marks two defaults is an error (`ambiguous-default`), reported where it is
+// written and nowhere else. It keeps its arms and both marks, so a meet may choose one; a meet that
+// leaves both, or brings a third, a read of its default, and a demand its default answers each come
+// to that same ⊥, and say nothing more. Marks count by the arms they land on: in `port`, `#web` and
+// `#ports`' 8080 are one arm with the claim's marked 8080, and `#ports` marks its 443, a second
+// (SPEC §3.4, §12.2).
+#web:   8080
+#ports: 8080 | *443
+#ui:    { theme: *"light" | *"dark" }
+theme:  *"light" | *"dark" | "auto"
+port:   (*8080 | #web) | #ports               // the claim's 8080 and #ports' 443: both marked
+chosen: theme & "dark"                        // "dark": the meet chose
+both:   theme & ("light" | "dark")            // both marks survive
+third:  theme & ("light" | "dark" | *"auto")  // and a third beside them
+title:  "${theme} mode"                       // its default read
+bound:  port & (#web | 443)                   // both marks survive
+page:   #ui & {}                              // its default answers the demand

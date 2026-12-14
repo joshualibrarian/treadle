@@ -1,0 +1,8 @@
+// What a comprehension or a conditional entry in a definition's nested struct generates is read in
+// each claim the definition is met into, as the struct's written fields are (SPEC §3.5, §7.2, §7.3).
+#d: {
+  k: #int
+  m: { y: 1, for i in [1] { x: k + i } }
+  n: { if true { z: k } }
+}
+p: #d & { k: 2 }

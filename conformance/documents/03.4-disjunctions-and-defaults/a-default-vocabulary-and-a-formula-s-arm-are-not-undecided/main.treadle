@@ -1,0 +1,9 @@
+// A default decides a claim, and vocabulary and a formula's arm are not undecided: a shape may leave
+// its choices open, as `#size` and the `fit` of `#shirt` do, and a run decides `next`, where 12
+// drops by its range (SPEC §3.4, §10.4).
+$site:  { n: #int }
+#size:  "s" | "m" | "l"
+#shirt: { size: #size, fit?: "slim" | "loose" }
+mode:   *"light" | "dark"
+shirt:  #shirt & { size: "m" }
+next:   ($site.n | 1) & 1..9

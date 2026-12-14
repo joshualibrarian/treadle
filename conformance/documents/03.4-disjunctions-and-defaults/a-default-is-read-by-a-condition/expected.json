@@ -1,0 +1,14 @@
+{
+  "value": {
+    "on": true,
+    "entry": {
+      "z": 1
+    },
+    "guarded": {
+      "k1": 1,
+      "k2": 2
+    },
+    "chosen": "yes"
+  },
+  "errors": []
+}

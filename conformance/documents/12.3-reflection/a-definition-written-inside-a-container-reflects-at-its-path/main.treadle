@@ -1,0 +1,12 @@
+// A definition written inside a container reflects once, at the path it is written at: `#course`
+// in `menu` at `menu.#course`, and `#i` in `#o` at `#o.#i`, however many containers `#o` is met
+// into; one a container composes there is written there too, so `y`'s is at `y.#i` (SPEC §4.1,
+// §12.3).
+#o: { #i: 1..9, a?: #i }
+x:  #o & { a: 5 }
+y:  #o & { #i: 5..6, a: 5 }
+menu: {
+  #course: { name: #string, serves?: #number }
+  #meal:   { main: #course }
+  soup:    #course & { name: "Soup" }
+}

@@ -1,0 +1,4 @@
+// A sum whose argument reads an oracle answered at a run is a formula, as any call is (SPEC §7.5,
+// §10.4).
+$site: { n: #int }
+total: math.sum(1..$site.n)

@@ -1,0 +1,5 @@
+// A cycle of calls is said once, at its function declared first in load order, at that function's
+// call: `a` reaches the cycle through `c`, and `b` is declared before `c` (SPEC §7.1).
+a(n): c(n)
+b(n): c(n)
+c(n): b(n)

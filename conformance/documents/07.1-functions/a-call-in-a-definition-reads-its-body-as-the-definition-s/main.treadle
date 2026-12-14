@@ -1,0 +1,8 @@
+// A call is judged where it is written: called in a definition, a function's body is vocabulary, so
+// the struct it gives may mark a field optional, and admits no field it does not name
+// (SPEC §3.2, §7.1).
+styled(points): { size: points, weight?: #string }
+#badge: { face: styled(12) }
+plain:  #badge & {}
+bold:   #badge & { face: { weight: "bold" } }
+red:    #badge & { face: { colour: "red" } }

@@ -1,0 +1,8 @@
+{
+  "reflect": {
+    "annotations": [
+      "#recipe",
+      "#dish"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+// A slash between operands divides, after a name as after a number: treadle has no `/…/` literal
+// (SPEC §7.4, §8.1).
+a: 6
+b: 2
+x: a / b
+y: (a + b) / 2

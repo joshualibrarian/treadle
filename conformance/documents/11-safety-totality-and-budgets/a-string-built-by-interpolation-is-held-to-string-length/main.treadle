@@ -1,0 +1,4 @@
+// Interpolation builds strings as `+` does, and is held to `stringLength` the same way (SPEC §11).
+a0: "xxxx"
+a1: "${a0}${a0}"
+a2: "${a1}${a1}"

@@ -1,0 +1,4 @@
+// In a payload with no tag, as in a tagged one, the second `\` of `\\` escapes the backtick after
+// it, so the payload is never closed and takes the rest (SPEC §8.1).
+x: `a\\`
+y: 1

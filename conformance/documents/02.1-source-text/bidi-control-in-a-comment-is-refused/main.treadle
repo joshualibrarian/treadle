@@ -1,0 +1,4 @@
+// A bidirectional control character in a comment, as on the next line, is an error (`bidi-control`)
+// (SPEC §2.1).
+// a‮b
+x: 1

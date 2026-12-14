@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "a.lid"
+    },
+    {
+      "code": "unknown-name",
+      "path": "b.k"
+    },
+    {
+      "code": "unknown-name",
+      "path": "c.wrap"
+    }
+  ]
+}

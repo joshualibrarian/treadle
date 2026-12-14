@@ -1,0 +1,38 @@
+{
+  "value": {
+    "s": {
+      "a": 1
+    },
+    "t": {
+      "a": 1
+    },
+    "keys": [
+      "a",
+      "f"
+    ],
+    "closed": {
+      "k": 1
+    },
+    "met": {
+      "a": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

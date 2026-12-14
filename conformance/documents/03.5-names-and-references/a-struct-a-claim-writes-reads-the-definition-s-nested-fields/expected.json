@@ -1,0 +1,12 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 5,
+      "pan": {
+        "eggs": 6,
+        "butter": 60
+      }
+    }
+  },
+  "errors": []
+}

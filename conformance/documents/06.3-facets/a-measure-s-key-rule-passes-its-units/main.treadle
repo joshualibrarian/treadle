@@ -1,0 +1,6 @@
+// A measure written as a key rule's test passes the names that spell a unit of its dimension, as a
+// facet's passes its keys, so a map from units to units is checked against the measures
+// (SPEC §6.1, §6.3).
+#swap:  { (~length): ~length._, (~mass): ~mass._ }
+swap:   #swap & { km: ~length.mi, kg: ~mass.lb }
+wrong:  #swap & { mm: ~mass.oz, parsec: ~length.m }

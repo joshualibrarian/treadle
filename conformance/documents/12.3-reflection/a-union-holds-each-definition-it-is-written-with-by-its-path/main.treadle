@@ -1,0 +1,10 @@
+// A union holds each definition it is written with by its path, a union one among them, whose arms
+// it holds whole, the longest first: #rest's arms are a measure, #portion and #stage, and #wider's
+// are #rest and #bool; arms written out are a definition's only where it names them (SPEC §12.3).
+#portion: #number & 0..1
+#key:     #string
+#stage:   (#key | #instant | { at: #int })
+#rest:    (~duration | #portion | #stage)
+#wider:   (#rest | #bool)
+#size:    "s" | "m"
+#spelt:   ("s" | "m" | #int)

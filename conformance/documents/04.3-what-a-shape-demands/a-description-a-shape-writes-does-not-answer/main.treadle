@@ -1,0 +1,5 @@
+// What only describes answers nothing: optional fields, a key rule and a list that is only a tail
+// describe a value without providing one, so each field is missing (`missing-required`)
+// (SPEC §2.4, §4.3).
+#recipe:  { notes: { text?: #string }, sizes: { _: #int }, steps: [...#string] }
+pancakes: #recipe & {}

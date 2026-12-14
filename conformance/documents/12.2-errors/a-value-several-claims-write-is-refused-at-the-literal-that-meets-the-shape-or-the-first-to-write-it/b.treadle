@@ -1,0 +1,8 @@
+order: { gift: {} }
+#box:  { count: 1..5 }
+box:   #box & { count: 9 }
+#tin:  { lid: 4 }
+tin:   #tin & { lid: { k: "t" } }
+shape: { radius: 1 }
+plain: {}
+steps: [rest: 13]

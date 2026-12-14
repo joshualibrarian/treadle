@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "$fx.pick"
+    }
+  ]
+}

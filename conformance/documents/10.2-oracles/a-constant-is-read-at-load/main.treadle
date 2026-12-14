@@ -1,0 +1,3 @@
+// A constant answers at load, so what reads it is evaluated at load, not kept as a formula
+// (SPEC §10.2).
+p: $site.server.port + 1

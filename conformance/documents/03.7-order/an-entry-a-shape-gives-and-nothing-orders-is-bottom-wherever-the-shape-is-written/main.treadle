@@ -1,0 +1,9 @@
+// An entry a shape gives is ordered against the claim's entries wherever the shape is in the
+// chain, one field down as at the top, and a shape met earlier that only declares its key does not
+// order it: here no shape and no claim orders `mix` against `fry`, so each `steps` is ⊥
+// (`sequence-order`) (SPEC §3.7).
+#plan:  { steps?: [ fry?: #int, serve?: #int, _: #int ] }
+#cook:  { steps?: [ mix?: #int, serve?: #int, _: #int ] }
+#fried: { steps?: [ fry: 2, _: #int ] }
+t:      { steps: [ mix: 1 ] } & #plan & #cook & #fried
+u:      { steps: [ mix: 1 ] } & #fried & #plan & #cook

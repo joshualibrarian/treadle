@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "device": {
+      "region": {
+        "firstDay": 0
+      }
+    }
+  }
+}

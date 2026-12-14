@@ -1,0 +1,17 @@
+// A meet with a disjunction meets each arm, and an arm whose meet is ⊥ drops: a shape composes with
+// each arm, which admits every field either names. `#tagged` gives both arms a label, and `#sized`
+// both a radius, so its square admits one; `#round`, written as the arm it narrows, gives the
+// circle alone a range. A claim still selects its arm, each arm closed: `logo` is the square, and
+// no arm of `#round` admits `far` (`no-disjunct`) (SPEC §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#shape:  #circle | #square
+#tagged: #shape & { label?: #string }
+#sized:  #shape & { radius?: 1..9 }
+#round:  (#circle & { radius: 1..9 }) | #square
+logo:    #shape & { side: 4 }
+circle:  #tagged & { radius: 2, label: "c" }
+square:  #tagged & { side: 2, label: "s" }
+sized:   #sized & { side: 2, radius: 3 }
+round:   #round & { radius: 3 }
+far:     #round & { radius: 12 }

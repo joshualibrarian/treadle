@@ -1,0 +1,5 @@
+// Two fragments' definitions order their entries through an entry both declare: `prep` comes before
+// `rest` in one and `rest` before `serve` in the other, so `prep` comes before `serve`. A shape orders
+// the entries it declares, whatever they hold, though `rest` is ⊥ here and no key (`unknown-name`
+// alone) (SPEC §3.7).
+#steps: [ prep: "chop", rest: oven.temp ]

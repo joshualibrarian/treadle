@@ -1,0 +1,5 @@
+// A value written in a definition is vocabulary, an argument of a call too, and so is what the
+// call gives back: what each fragment says of `#recipe.title` describes the shape's field, and two
+// that differ conflict (SPEC §3.2, §4.4).
+same(x): x
+#recipe: { title: same({ @name: { full: "Title" }, text: #string }) }

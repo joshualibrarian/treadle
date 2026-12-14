@@ -1,0 +1,20 @@
+{
+  "value": {
+    "circle": {
+      "radius": 1,
+      "label": "x"
+    },
+    "square": {
+      "side": 1
+    },
+    "tagged": {
+      "side": 1,
+      "label": "x"
+    },
+    "both": {
+      "radius": 1,
+      "side": 1
+    }
+  },
+  "errors": []
+}

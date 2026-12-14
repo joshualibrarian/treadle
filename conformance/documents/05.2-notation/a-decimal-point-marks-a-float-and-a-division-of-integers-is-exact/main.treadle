@@ -1,0 +1,6 @@
+// The notation says whether a number is exact: a decimal point marks a float, though its value is
+// whole, and a division of integers is exact (SPEC §5.2).
+a: 2.0 & #float
+b: 2 & #int
+c: 6/3 & #int
+d: 1/3 & #rational

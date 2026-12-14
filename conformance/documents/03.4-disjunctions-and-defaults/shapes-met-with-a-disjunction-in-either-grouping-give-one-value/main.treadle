@@ -1,0 +1,10 @@
+// Shapes met with a disjunction compose with each arm in either grouping, so `#c` and `#badge` have
+// the same arms, and each claim selects the circle with a label, as with one shape naming both
+// fields (SPEC §3.3, §3.4).
+#circle: { radius: #int }
+#square: { side: #int }
+#shape:  #circle | #square
+#badge:  #shape & { radius: 1..9, label?: #string }
+#c:      (#shape & { label?: #string }) & { radius: 1..9 }
+x:       #c & { radius: 3, label: "hi" }
+y:       #badge & { radius: 3, label: "hi" }

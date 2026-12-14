@@ -1,0 +1,3 @@
+// A document reads only what a contract names, through the structs nested in it (SPEC §10.3).
+$site: { db: { host: #string } }
+port:  $site.db.port

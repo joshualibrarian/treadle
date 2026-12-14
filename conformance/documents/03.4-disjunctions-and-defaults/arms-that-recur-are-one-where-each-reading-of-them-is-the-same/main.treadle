@@ -1,0 +1,10 @@
+// Arms that recur are one where comparing them meets only pairs already being compared: every
+// reading of the two is the same, so the claims of shapes that hold each other through a
+// disjunction keep one arm, and load (SPEC §3.2, §3.4).
+#A: { a?: (#A | #B) & #B }
+#B: { a?: (#A | #B) & #A }
+#C: { a?: (#C | #D) }
+#D: { a?: (#C | #D) & #C & #D }
+x:  #A & { a: {} }
+y:  x.a
+z:  #C & { a: {} }

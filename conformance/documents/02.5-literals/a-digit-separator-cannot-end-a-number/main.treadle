@@ -1,0 +1,2 @@
+// A `_` in a number comes between two digits, so one that ends the number is refused (SPEC §2.5).
+a: 10_

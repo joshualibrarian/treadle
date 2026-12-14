@@ -1,0 +1,5 @@
+// A computed key must yield a string or a pattern: a number is an error (`type-mismatch`), and the
+// shape it was to name a key of admits nothing by it (`field-not-allowed`) (SPEC §2.3, §4.2).
+n:  42
+#s: { (n): #string }
+x:  #s & { en: "a" }

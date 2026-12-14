@@ -1,0 +1,5 @@
+// Each round makes a container of its own, and each refuses `bad`, which one literal writes: one
+// written field and one shape are one fault, said once, at the first container, in a fragment a
+// facet selects as in any other (SPEC §6.3, §12.2).
+#item: { a?: #int }
+x:     { for i in [1, 2, 3] { ("k${i}"): #item & { a: 1, bad: 2 } } }

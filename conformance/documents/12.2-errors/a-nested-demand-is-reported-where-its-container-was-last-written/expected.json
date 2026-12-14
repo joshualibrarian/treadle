@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "first.wrapping.paper"
+    },
+    {
+      "code": "missing-required",
+      "path": "second.wrapping.paper"
+    }
+  ]
+}

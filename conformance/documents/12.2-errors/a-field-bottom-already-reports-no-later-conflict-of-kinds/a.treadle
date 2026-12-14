@@ -1,0 +1,3 @@
+// A field ⊥ already reports no second conflict: the later fragments' list and struct conflict with
+// nothing said (SPEC §12.2).
+oven: nope

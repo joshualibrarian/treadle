@@ -1,0 +1,2 @@
+// A field beside an edited one reads the replacement (SPEC §9).
+pancakes: { serves: 4, portions: serves * 2 }

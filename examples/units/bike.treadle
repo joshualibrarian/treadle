@@ -1,0 +1,11 @@
+/// A tyre: how wide it is, and how hard it may be pumped.
+#tyre: {
+  width:    ~length & 20mm..60mm
+  pressure: ~pressure & 2bar..8bar
+}
+
+bike: {
+  front:  #tyre & { width: 28mm, pressure: 80psi }
+  rear:   #tyre & { width: 1.1in, pressure: 5.5bar }
+  harder: front.pressure > rear.pressure
+}

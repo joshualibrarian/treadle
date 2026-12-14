@@ -1,0 +1,4 @@
+// Two definitions that describe each other through a sequence close no cycle, though one fragment
+// meets the sequence with `[]`: the meet reads what it meets only as far as it needs, and a claim
+// of the other loads (SPEC §3.2, §3.3).
+#method: [ step: #recipe ]

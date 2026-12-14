@@ -1,0 +1,6 @@
+// Quantities of one dimension compare by value, whatever their units, compound or not (SPEC §6.2).
+a: 1h == 60min
+b: 1h < 90min
+c: 2h > 3min
+d: 1km/h < 1m/s
+e: 36km/h == 10m/s

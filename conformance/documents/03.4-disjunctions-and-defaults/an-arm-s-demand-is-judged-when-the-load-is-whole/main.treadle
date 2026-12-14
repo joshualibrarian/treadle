@@ -1,0 +1,7 @@
+// An arm's demand is judged when the load is whole: another fragment answers the circle's radius in
+// x, and the tag, which admits none, drops; in w the default never gets its radius, and drops, and
+// the tag is the value (SPEC §3.4, §4.3).
+#circle: { kind: "round", radius: #int, label?: #string }
+#tag:    { kind?: #string, label?: #string }
+x:       (#circle | #tag) & { label: "a" }
+w:       (*#circle | #tag) & { label: "b" }

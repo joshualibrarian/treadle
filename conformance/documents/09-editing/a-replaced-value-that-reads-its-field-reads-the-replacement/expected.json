@@ -1,0 +1,44 @@
+{
+  "value": {
+    "x": "s",
+    "pan": {
+      "a": {
+        "c": 4
+      }
+    },
+    "tin": {
+      "a": true
+    },
+    "cup": {
+      "a": {
+        "a": {}
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "jar"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "jar.b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "lid.a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "pan.a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "tin.b"
+    },
+    {
+      "code": "unknown-name",
+      "path": "x"
+    }
+  ]
+}

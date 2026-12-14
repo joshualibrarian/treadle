@@ -1,0 +1,3 @@
+// A unit's size may name a unit declared after it (SPEC §6.2).
+~stack: { crate: 12box, box: 1 }
+a:      2crate & 24box

@@ -1,0 +1,6 @@
+// A value a claim writes is refused where the claim writes it, against a shape another fragment
+// gives, though the value is one a meet the claim writes made, as a plain literal is (SPEC §12.2).
+#lid:   {}
+#count: { n: #int }
+tray:   { cover: #lid & {} }
+pan:    { n: {} & #rack }

@@ -1,0 +1,6 @@
+// A quoted name after a dot is a name, and does not interpolate, as a quoted key does not: a field
+// is read by a key built from a value with an index (SPEC §2.3, §7.4).
+m: { b1: 1 }
+i: 1
+a: m."b${i}"
+b: m["b${i}"]

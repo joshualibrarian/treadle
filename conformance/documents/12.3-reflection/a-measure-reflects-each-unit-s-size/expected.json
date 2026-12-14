@@ -1,0 +1,34 @@
+{
+  "value": {
+    "shelf": {
+      "value": 8,
+      "unit": "box"
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "axes": [
+      {
+        "axis": "stack",
+        "kind": "measure",
+        "dimension": {
+          "stack": 1
+        },
+        "derived": false,
+        "base": "box",
+        "units": [
+          {
+            "unit": "box",
+            "kind": "linear",
+            "size": 1
+          },
+          {
+            "unit": "crate",
+            "kind": "linear",
+            "size": 10
+          }
+        ]
+      }
+    ]
+  }
+}

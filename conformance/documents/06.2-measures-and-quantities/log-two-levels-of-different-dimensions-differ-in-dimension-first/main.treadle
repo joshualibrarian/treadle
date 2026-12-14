@@ -1,0 +1,4 @@
+// Two levels of different dimensions neither add nor subtract (`unit-mismatch`): the message says
+// their dimensions differ, before what two levels do (SPEC §6.2).
+y: 30dBm + 10dBV
+z: 30dBm - 10dBV

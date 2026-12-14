@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "pan"
+    },
+    {
+      "code": "conflict",
+      "path": "site"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "site.prot"
+    }
+  ]
+}

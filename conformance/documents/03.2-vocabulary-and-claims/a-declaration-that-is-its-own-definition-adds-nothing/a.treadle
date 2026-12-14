@@ -1,0 +1,7 @@
+// A declaration whose value is its own definition adds nothing to the others, in whichever fragment
+// it is written: `#tray` and `#bowl` are what their other declarations say, and `#cup` reports the
+// conflict between its two other declarations, and no cycle (SPEC §3.2, §12.2).
+#cup:  { size: "s" }
+#tray: { rows: 2 }
+pan:   #tray & {}
+#bowl: #bowl

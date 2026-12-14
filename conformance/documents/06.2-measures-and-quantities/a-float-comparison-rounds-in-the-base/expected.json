@@ -1,0 +1,9 @@
+{
+  "value": {
+    "a": true,
+    "b": true,
+    "c": false,
+    "d": false
+  },
+  "errors": []
+}

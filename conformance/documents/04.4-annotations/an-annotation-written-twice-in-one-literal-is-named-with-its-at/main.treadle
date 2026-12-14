@@ -1,0 +1,7 @@
+// An annotation written twice in one literal is an error (`duplicate-name`), named as it is
+// written, with its `@`, whatever the first one's value is: braces of only annotations describe
+// no field, and are an error of their own (SPEC §2.2, §4.4).
+#caption: { text: #string }
+#t:       { @name?: #caption, @name: { text: "x" } }
+@note:    { @name: "c" }
+@note:    { @name: "c" }

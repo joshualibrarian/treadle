@@ -1,0 +1,26 @@
+{
+  "value": {
+    "plain": {}
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#order": {
+        "kind": "struct",
+        "fields": {
+          "gift": "optional",
+          "message": "optional",
+          "wrapping": "optional",
+          "addr": "optional"
+        },
+        "closed": true,
+        "conditionals": {
+          "gift": [
+            "message",
+            "wrapping"
+          ]
+        }
+      }
+    }
+  }
+}

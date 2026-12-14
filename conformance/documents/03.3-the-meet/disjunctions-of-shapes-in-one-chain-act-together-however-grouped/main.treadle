@@ -1,0 +1,12 @@
+// The disjunctions of shapes one chain meets act together, through parentheses or a reference,
+// however grouped: each arm of one composes with each arm of the other, so `#x & #y` is `#a | #ab`,
+// and so is `#x & #y & #y`, and the claim selects `#ab`, the one arm that admits `b`, in each
+// (SPEC §3.3, §3.4).
+#a:    { a: #int }
+#b:    { b: #int }
+#ab:   { a: #int, b: #int }
+#x:    #a | #b
+#y:    #a | #ab
+#xy:   #x & #y
+left:  (#xy & #y) & { a: 1, b: 2 }
+right: (#x & (#y & #y)) & { a: 1, b: 2 }

@@ -1,0 +1,20 @@
+// A definition's own fault is said once, at the definition's own path, though a definition it names
+// brings it: the claims that meet it are ⊥ there with no error of their own, and a shape that holds
+// itself names the fault where the definition writes it, not through the composition it holds — so
+// is a fault a requirement its own data arms makes (SPEC §3.2, §4.3, §12.2).
+#tray:  { lined: #bool } & { lined: 1 }
+oven:   #tray & {}
+rack:   { shelf: { pan: #tray & {} } }
+#mug:   { size: 10min }
+#cup:   #mug & { size: #mug }
+#crate: { b: #mug & { size: #mug } }
+tea:    #cup & {}
+box:    #crate & {}
+#cover: { b?: #cover } & { b: true }
+lid:    { v: #cover & {} }
+#arm:   { k: #hand }
+#hand:  { b: #arm & { k: null } }
+grip:   { b: { k: "s" } }
+#reel:  { n?: #reel & { n?: 12 } }
+#tag:   { ?c: { c: "s" }, c: [1] }
+label:  #tag & {}

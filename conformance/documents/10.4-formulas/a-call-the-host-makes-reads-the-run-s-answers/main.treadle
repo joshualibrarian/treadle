@@ -1,0 +1,6 @@
+// A call the host makes reads the run's answers, as a formula does, and a formula that gives a
+// function is called as the function it gives (SPEC §10.4).
+$site: { n: #int }
+plus(x):  x + $site.n
+twice(x): x * 2
+pick:  $site.n > 0 ? twice : plus

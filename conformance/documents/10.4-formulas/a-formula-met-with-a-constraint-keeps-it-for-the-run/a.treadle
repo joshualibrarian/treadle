@@ -1,0 +1,5 @@
+// A formula met with a constraint in another fragment keeps it for the run: the load finds no
+// conflict, and a run whose value the constraint refuses is ⊥ (`conflict`), said where the
+// formula is written (SPEC §10.4, §12.2).
+$site: { mode: #string }
+x:     $site.mode

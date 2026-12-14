@@ -1,0 +1,5 @@
+// `%` takes quantities of one dimension and converts the right one into the left one's unit, as
+// `+` and `-` do (SPEC §6.2).
+a: 100s % 30s
+b: 7m % 2m
+c: 1h % 25min

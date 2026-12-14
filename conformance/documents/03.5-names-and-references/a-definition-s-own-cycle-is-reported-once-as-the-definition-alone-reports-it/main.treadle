@@ -1,0 +1,11 @@
+// A cycle among a definition's own fields is the definition's alone (`reference-cycle`): said once,
+// at its first field, whatever reads it first, a claim of it written before the definition, a field
+// that reads such a claim, or a claim of a definition written in a struct. A claim that answers one
+// of its fields reads its own value, and is no cycle (SPEC §3.5, §12.2).
+peek:  tray.right + 0
+tray:  #swap
+#swap: { left: right, right: left }
+x:     #swap & { left: 1 }
+y:     x.right + 0
+look:  shelf.pan.rows
+shelf: { #pan: { cups: rows, rows: cups }, pan: #pan & { cups: 1 } }

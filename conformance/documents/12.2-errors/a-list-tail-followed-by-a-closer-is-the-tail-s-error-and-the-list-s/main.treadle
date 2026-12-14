@@ -1,0 +1,4 @@
+// A list's tail is read where an item is, its own place: a closer of an enclosing bracket after it
+// is the tail's error, and the `]` the list then lacks is its entry's (SPEC §12.2).
+#recipe: { steps?: [...{ minutes: #int } }
+next: 1

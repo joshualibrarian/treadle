@@ -1,0 +1,2 @@
+// A range may run between two instants, and admits the instants between them (SPEC §8.3).
+a: instant`2026-06-01T00:00:00Z` & instant`2026-01-01T00:00:00Z`..instant`2027-01-01T00:00:00Z`

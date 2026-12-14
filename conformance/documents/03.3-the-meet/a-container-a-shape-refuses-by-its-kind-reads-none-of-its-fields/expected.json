@@ -1,0 +1,49 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b"
+    },
+    {
+      "code": "conflict",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e"
+    },
+    {
+      "code": "conflict",
+      "path": "f"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "f"
+    },
+    {
+      "code": "conflict",
+      "path": "g"
+    },
+    {
+      "code": "conflict",
+      "path": "h"
+    },
+    {
+      "code": "conflict",
+      "path": "i"
+    },
+    {
+      "code": "conflict",
+      "path": "j"
+    }
+  ]
+}

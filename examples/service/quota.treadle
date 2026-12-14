@@ -1,0 +1,10 @@
+/// How much memory each environment's namespace holds; each environment's file says its own.
+#quota: { (~env): ~data }
+quota:  #quota & {}
+
+/// What the services' replicas ask of each environment's namespace, which its quota must hold.
+reserved: {
+  for env, limit in quota {
+    (env): web.memory * web.replicas[env] + worker.memory * worker.replicas[env] & 0B..limit
+  }
+}

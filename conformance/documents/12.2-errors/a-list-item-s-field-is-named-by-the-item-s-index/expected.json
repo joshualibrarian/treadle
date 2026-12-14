@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#mixed[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "plan.steps[1].minutes"
+    },
+    {
+      "code": "conflict",
+      "path": "quick[0].minutes"
+    }
+  ]
+}

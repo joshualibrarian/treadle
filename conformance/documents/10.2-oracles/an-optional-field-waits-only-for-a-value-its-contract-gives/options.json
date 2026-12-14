@@ -1,0 +1,17 @@
+{
+  "constants": {
+    "site": {}
+  },
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "n": 5
+        }
+      },
+      "value": {
+        "s": 5
+      }
+    }
+  ]
+}

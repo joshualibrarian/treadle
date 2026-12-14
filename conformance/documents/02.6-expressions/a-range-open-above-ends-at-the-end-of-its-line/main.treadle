@@ -1,0 +1,5 @@
+// A `..` at the end of a line ends a range open above, and the next line is an entry of its own;
+// inside `( )`, a newline is whitespace, and the bound follows it (SPEC §2.6).
+a: 3 & 0..
+b: (0..
+  5) & 5

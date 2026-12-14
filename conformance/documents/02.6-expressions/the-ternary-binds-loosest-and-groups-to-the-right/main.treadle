@@ -1,0 +1,4 @@
+// The ternary binds loosest of all, and groups to the right (SPEC §2.6).
+a: true || false ? 1 : 2        // 1: (true || false) ? 1 : 2
+b: true ? false : true ? 2 : 3  // false: true ? false : (true ? 2 : 3)
+c: true ? 1 : 2 | *3            // 1: true ? 1 : (2 | *3)

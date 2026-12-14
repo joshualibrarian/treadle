@@ -1,0 +1,3 @@
+// A setting the host answers is held to `$device`: a first day of 0 is ⊥ (`out-of-range`), reported
+// at the contract, the standard library's `device` fragment (SPEC §10.3, §10.5).
+first: $device.region.firstDay

@@ -1,0 +1,4 @@
+// A malformed entry's field is ⊥ in its literal, and hides a function of its name outside, so a
+// call there is no call of that one: the outer `scale` does not call itself (SPEC §7.1, §12.2).
+scale(n): { scale(m) m * 2, batch: scale(n) }
+pancakes: scale(3)

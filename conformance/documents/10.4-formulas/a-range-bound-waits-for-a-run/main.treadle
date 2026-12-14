@@ -1,0 +1,7 @@
+// A range whose bound waits for a run is a formula, and what meets it is checked at the run, in a
+// claim or in a shape: `x` and `c.n` are 3 at a run that answers 5, and ⊥ (`out-of-range`) at one
+// that answers 2 (SPEC §5.3, §10.4).
+$site: { n: #int }
+#p:    { n: 0..$site.n }
+x:     3 & 0..$site.n
+c:     #p & { n: 3 }

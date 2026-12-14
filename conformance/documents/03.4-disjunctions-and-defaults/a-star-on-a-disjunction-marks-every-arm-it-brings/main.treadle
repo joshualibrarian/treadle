@@ -1,0 +1,6 @@
+// A `*` on an arm that is itself a disjunction marks every arm it brings, so two are marked, and it
+// is an error (`ambiguous-default`) as a disjunction written with two marks is, written in place or
+// through a reference (SPEC §3.4).
+#n: 1 | 2
+a:  *(1 | 2) | 3
+b:  *#n | 3

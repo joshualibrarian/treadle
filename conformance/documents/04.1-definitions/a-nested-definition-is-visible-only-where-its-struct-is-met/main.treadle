@@ -1,0 +1,8 @@
+// A definition written inside a struct is visible throughout the container that struct is met into,
+// and nowhere outside it: there its name is ⊥ (`unknown-name`), as any name nothing binds is
+// (SPEC §4.1).
+#o: { #i: 1..9, a?: #int }
+s:  { #d: 1..9 }
+x:  #o & { a: #i & 5 }
+y:  #i
+z:  { b: #d & 5 }

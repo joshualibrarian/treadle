@@ -1,0 +1,5 @@
+// A list with a malformed item, and braces of malformed entries alone, are ⊥ in a locale
+// fragment as anywhere: neither is stamped, so neither conflicts with main's lists (SPEC §6.3,
+// §12.2).
+steps: [ } ]
+notes: { a: }

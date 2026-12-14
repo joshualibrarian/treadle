@@ -1,0 +1,8 @@
+// A unit whose entry is malformed, or whose size is braces of only malformed entries, is still
+// declared, as ⊥: its own error is the one said, and a quantity of it is ⊥ with no error of its own
+// (SPEC §6.2, §12.2).
+~stack: { pc: 1, dz: 12 3 }
+~heat:  { u: 1, lu: { ref: ) } }
+x:      2dz
+y:      3lu
+z:      4pc

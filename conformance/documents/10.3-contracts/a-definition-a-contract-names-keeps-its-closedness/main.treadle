@@ -1,0 +1,8 @@
+// A definition a contract refers to keeps its own closedness: a closed one names only its fields, and
+// one with a `_` key rule admits every name (SPEC §10.3).
+#reading: { c: #float }
+#loose:   { c: #float, _: _ }
+$oven:    #reading
+$box:     #loose
+d:        $oven.d
+e:        $box.e

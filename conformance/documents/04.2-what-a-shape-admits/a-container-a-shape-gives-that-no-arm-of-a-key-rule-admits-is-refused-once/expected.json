@@ -1,0 +1,22 @@
+{
+  "value": {
+    "pancakes": {},
+    "crepes": {},
+    "brunch": {
+      "note": "warm"
+    },
+    "supper": {
+      "note": "warm"
+    }
+  },
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "crepes.garnish"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "pancakes.method"
+    }
+  ]
+}

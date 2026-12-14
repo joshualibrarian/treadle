@@ -1,0 +1,3 @@
+// A sequence's key rule admits entries of any key, each typed by the rule (SPEC §2.4, §4.2).
+#order: { items: [ _: #int ] }
+cart:   #order & { items: [ apples: 3, pears: 2 ] }

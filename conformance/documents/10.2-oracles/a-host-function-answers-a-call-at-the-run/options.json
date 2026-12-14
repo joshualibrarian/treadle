@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "rate": [
+            {
+              "with": [
+                "EUR",
+                "USD"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      },
+      "value": {
+        "total": 80
+      }
+    }
+  ]
+}

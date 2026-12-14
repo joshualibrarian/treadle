@@ -1,0 +1,8 @@
+// Every annotation a definition holds in a selecting fragment is stamped, however deep it is
+// written, a list's item and a ternary's arm alike, so the French annotations this fragment writes
+// meet the Spanish (SPEC §4.4, §6.3).
+#menu: {
+  soups: [{ @label: { fr: "soupe" }, kind: "soup" }]
+  side:  { @label: { fr: "pain" }, kind: "bread" }
+}
+order: #menu & { side: { kind: "bread" } }

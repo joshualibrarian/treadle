@@ -1,0 +1,3 @@
+// A string may not cross a line: one with no closing quote is an error (`unterminated-string`)
+// (SPEC §2.5).
+a: "abc

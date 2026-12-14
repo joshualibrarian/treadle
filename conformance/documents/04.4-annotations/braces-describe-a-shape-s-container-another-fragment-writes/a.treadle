@@ -1,0 +1,9 @@
+// Fragment `a`'s braces describe `g`, whose value fragment `b` writes as a container, `#label`: the
+// two names meet there, in a definition and in a claim alike, whichever fragment writes the
+// container, and so do braces met with a container a shape's field gives, which names itself
+// (SPEC §4.4).
+#d:    { g?: { @name: "x" } }
+#n:    { inner: { @name: "In", k?: 1 } }
+badge: { @name: "first" }
+pin:   #label & { @name: "first" }
+lid:   #n.inner

@@ -1,0 +1,5 @@
+// Two definitions, one built on the other, each give one of two fields that read each other; a claim
+// that meets the second closes the cycle, which is named by the claim's path (SPEC §3.5, §12.2).
+#base: { cups: rows, rows: _ }
+#tray: #base & { rows: cups }
+bake:  #tray & { cups: 1 }

@@ -1,0 +1,6 @@
+// A value that depends on itself through an oracle is ⊥ (`reference-cycle`) at load, reported once
+// per cycle (SPEC §3.5, §10.4).
+$s: { n: #int }
+a:  a + $s.n
+b:  c + $s.n
+c:  b + 1

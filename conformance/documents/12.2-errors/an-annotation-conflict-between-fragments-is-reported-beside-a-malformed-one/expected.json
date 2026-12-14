@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "c"
+    },
+    {
+      "code": "conflict",
+      "path": "p.@name.full"
+    }
+  ]
+}

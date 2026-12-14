@@ -1,0 +1,9 @@
+// Where a value is needed and there is no default, the reading is ⊥: arithmetic on it is ⊥
+// (`type-mismatch`), as on a disjunction narrowed to arms that exclude its default, and a field
+// read from one is ⊥ (`unknown-name`); and `d` and `narrowed`, claims left undecided, are each ⊥
+// (`undecided`) (SPEC §3.4).
+sum:      (1 | 2) + 1
+d:        { a: 1 } | { a: 2 }
+read:     d.a
+narrowed: (*1 | 2 | 3) & (2 | 3)
+next:     narrowed + 1

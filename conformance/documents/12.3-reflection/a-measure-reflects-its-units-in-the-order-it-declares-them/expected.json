@@ -1,0 +1,29 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "axes": [
+      {
+        "axis": "stack",
+        "kind": "measure",
+        "dimension": {
+          "stack": 1
+        },
+        "derived": false,
+        "base": "box",
+        "units": [
+          {
+            "unit": "crate",
+            "kind": "linear",
+            "size": 12
+          },
+          {
+            "unit": "box",
+            "kind": "linear",
+            "size": 1
+          }
+        ]
+      }
+    ]
+  }
+}

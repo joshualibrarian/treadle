@@ -1,0 +1,4 @@
+// Reading an ambiguous default is the same ⊥ (`ambiguous-default`), reported once, where the
+// disjunction is written: the operator that reads it reports nothing of its own (SPEC §3.4, §12.2).
+x: *1 | *2
+y: x + 1

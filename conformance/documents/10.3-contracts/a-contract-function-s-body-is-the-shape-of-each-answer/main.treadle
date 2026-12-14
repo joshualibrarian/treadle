@@ -1,0 +1,5 @@
+// A function in a contract declares one the host answers: its body is the shape of each answer, read
+// with its parameters bound to the call's arguments (SPEC §10.3).
+$dice: { roll(sides): 1..sides }
+d6:    $dice.roll(6)
+d20:   $dice.roll(20)

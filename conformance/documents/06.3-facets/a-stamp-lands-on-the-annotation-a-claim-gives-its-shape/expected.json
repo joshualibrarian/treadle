@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "g.@name"
+    }
+  ]
+}

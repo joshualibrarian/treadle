@@ -1,0 +1,3 @@
+// Another fragment's malformed entry makes `x` ⊥, and this fragment's operand, read by itself,
+// reads the field it gives: that is a cycle of its own, said (SPEC §3.5, §12.2).
+x: x.a

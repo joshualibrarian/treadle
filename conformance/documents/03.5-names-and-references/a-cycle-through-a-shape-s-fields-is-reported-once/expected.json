@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "#rect.a"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "#square.a"
+    }
+  ]
+}

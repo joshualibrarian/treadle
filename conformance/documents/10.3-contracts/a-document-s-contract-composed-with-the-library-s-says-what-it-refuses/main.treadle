@@ -1,0 +1,5 @@
+// A document's `$device` composes with the library's, and a run's answer outside the range it adds
+// is ⊥ (`out-of-range`), said at the document's contract, the part that refuses it (SPEC §3.3,
+// §10.3, §12.2).
+$device: { now: instant`2000-01-01T00:00:00Z`..instant`2001-01-01T00:00:00Z` }
+a:      $device.now

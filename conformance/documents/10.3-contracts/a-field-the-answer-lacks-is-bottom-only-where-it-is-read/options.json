@@ -1,0 +1,25 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "cluster": {
+          "host": "example.org",
+          "port": 40
+        }
+      },
+      "value": {
+        "host": "example.org"
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$cluster.port"
+        },
+        {
+          "code": "missing-required",
+          "path": "$cluster.token"
+        }
+      ]
+    }
+  ]
+}

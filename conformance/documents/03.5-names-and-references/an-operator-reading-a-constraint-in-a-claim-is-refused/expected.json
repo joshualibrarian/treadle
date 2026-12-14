@@ -1,0 +1,20 @@
+{
+  "value": {
+    "mine": {},
+    "hall": {}
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "bright"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "twice"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x"
+    }
+  ]
+}

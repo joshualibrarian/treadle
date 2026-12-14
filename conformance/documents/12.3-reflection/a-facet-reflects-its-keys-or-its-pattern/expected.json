@@ -1,0 +1,37 @@
+{
+  "value": {
+    "x": 1
+  },
+  "errors": [],
+  "reflect": {
+    "axes": [
+      {
+        "axis": "size",
+        "kind": "facet",
+        "keys": [
+          "full",
+          "abbrev",
+          "icon"
+        ]
+      },
+      {
+        "axis": "locale",
+        "kind": "facet",
+        "pattern": "[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?(-([a-z0-9]{5,8}|[0-9][a-z0-9]{3}))*"
+      },
+      {
+        "axis": "mood",
+        "kind": "facet",
+        "keys": [
+          "calm",
+          "loud"
+        ]
+      },
+      {
+        "axis": "badge",
+        "kind": "facet",
+        "pattern": "[a-z]{3}"
+      }
+    ]
+  }
+}

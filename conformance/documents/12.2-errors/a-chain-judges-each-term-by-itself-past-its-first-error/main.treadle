@@ -1,0 +1,8 @@
+// A chain of `&` meets its terms in order until a term or a meet makes it ⊥, though its first
+// operand holds an `if` the chain would decide, and each term past that is still judged by itself:
+// `#a` is said, and `#b` too (`unknown-name`). The chain's operands decide a sequence's order; where
+// none orders two keys, the sequence is ⊥ there (`sequence-order`), and `#steps`, which is declared
+// nowhere, is said too (SPEC §3.3, §3.7, §7.4, §12.2).
+x: { if true { t: 5 } } & (#a) & #b
+y: (#a) & #b & {}
+d: [ fry: 2 ] & [ mix: 1 ] & #steps

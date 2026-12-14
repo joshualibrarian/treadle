@@ -1,0 +1,3 @@
+// What an edit replaces is read, and judged where it is written, generated fields included (SPEC
+// §9, §12.2).
+x: { for v in 1..2.5 { ("v${v}"): v } }

@@ -1,0 +1,11 @@
+a: { k = {} }
+b: { k = { weight: 13 } }
+c: { items = [{}] }
+d: { items = [{ weight: 13 }] }
+e: { items = [{}] }
+f: { items = [{ weight: 13 }] }
+g = { k: {} }
+h = { x: { y: {} } }
+i: { inner = { k: {} } }
+j = { rows: [[{}]] }
+l: { rows = [[{ weight: 13 }]] }

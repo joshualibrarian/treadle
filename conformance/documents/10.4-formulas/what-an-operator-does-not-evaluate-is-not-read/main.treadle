@@ -1,0 +1,4 @@
+// What an operator does not evaluate is not read, so these are known at load (SPEC §10.4).
+$site: { n: #int }
+x:     true ? 1 : $site.n
+y:     false && $site.n > 1

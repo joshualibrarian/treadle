@@ -1,0 +1,4 @@
+// An interpolation is no text of its own: a byte-order mark at its start is an error
+// (`unexpected-character`), as anywhere but the very start of a source text (SPEC §2.1).
+x: 1
+y: "a${﻿x}b"

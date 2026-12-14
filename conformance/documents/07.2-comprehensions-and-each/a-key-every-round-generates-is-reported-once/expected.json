@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "x.k"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "y.k"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+// A value a definition gives is what each claim made from it says, and an edit of one claim
+// replaces it there: the definition and its other claims are unchanged (SPEC §9).
+#mug:  { colour: "white", holds?: #int }
+mine:  #mug & { holds: 300 }
+yours: #mug & {}

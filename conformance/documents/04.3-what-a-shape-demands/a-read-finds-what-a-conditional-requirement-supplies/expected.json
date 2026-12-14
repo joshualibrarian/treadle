@@ -1,0 +1,21 @@
+{
+  "value": {
+    "present": {
+      "gift": true,
+      "from": "Ada",
+      "wrapping": "paper",
+      "card": "from Ada",
+      "note": "in paper"
+    },
+    "wrapped": "paper",
+    "card": "from Ada",
+    "copy": {
+      "gift": true,
+      "from": "Ada",
+      "wrapping": "paper",
+      "card": "from Ada",
+      "note": "in paper"
+    }
+  },
+  "errors": []
+}

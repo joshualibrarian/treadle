@@ -1,0 +1,3 @@
+// Two sequences meet when one's keys are a subset of the other's, in the same order: the result
+// takes the larger one's order, here with `rest` between `mix` and `fry` (SPEC §3.7).
+steps: [ mix: 5, fry: mix + 10 ]

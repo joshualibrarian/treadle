@@ -1,0 +1,3 @@
+// `\u{` with no closing brace is an error (`bad-escape`), reported once (SPEC §2.5, §12.2).
+x: "\u{41"
+y: 1

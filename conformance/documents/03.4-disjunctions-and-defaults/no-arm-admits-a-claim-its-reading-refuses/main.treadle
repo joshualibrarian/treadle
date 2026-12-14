@@ -1,0 +1,6 @@
+// An arm whose fields, read in the container it makes with the claim, do not meet the claim's is
+// refused, an optional field's too: `#rect` computes an area of 10, and `#square` admits no width,
+// so no arm is left, and `panel` is ⊥ (`no-disjunct`) (SPEC §3.4, §3.5).
+#rect:   { width: #int, area?: width * 2 }
+#square: { side: #int }
+panel:   (#rect | #square) & { width: 5, area: 11 }

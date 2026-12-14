@@ -1,0 +1,7 @@
+// A key rule judges an edit of a field as it judges a claim, so its refusal (`conflict`) offers no
+// edit to write instead, and is said at the value that brings it, an edit's as a field's written
+// with `:` (SPEC §4.2, §9, §12.2).
+#tags: { _: "new" }
+box:   { colour: "red" } & #tags
+#counts: { _: #number }
+rack:    #counts & { c: {} & #counts, a= {} & #counts }

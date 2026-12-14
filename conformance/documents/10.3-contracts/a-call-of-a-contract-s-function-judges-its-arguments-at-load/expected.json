@@ -1,0 +1,25 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "$fx.f"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "$fx.f"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "$fx.f"
+    },
+    {
+      "code": "unknown-name",
+      "path": "a"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "b"
+    }
+  ]
+}

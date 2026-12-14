@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "vocabulary-in-claim",
+      "path": "r.a"
+    },
+    {
+      "code": "vocabulary-in-claim",
+      "path": "s"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "t"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "x"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "y"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+// A key rule belongs to shapes, as `?` does: in a claim it is an error (`vocabulary-in-claim`),
+// inside a field as at a fragment's root (SPEC §4.2).
+x: { _: #int, a: 1 }
+_: 1

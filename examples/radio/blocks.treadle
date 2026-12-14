@@ -1,0 +1,49 @@
+/// Where a receiver is heard: FM's band plan and de-emphasis differ from region to region.
+~region: ["europe", "americas"]
+
+/// What flows from one block to the next: the type of its samples, and how many arrive a second.
+#port: { samples: "complex" | "float", rate: ~frequency }
+
+/// A radio front end: it tunes to `centre` and streams out complex samples.
+#tuner: {
+  centre: ~frequency
+  gain:   ~gain
+  out:    #port & { samples: "complex" }
+}
+
+/// A block that keeps one of every `decimation` samples it is given.
+#decimator: {
+  in:         #port
+  out:        #port
+  decimation: in.rate / out.rate & #int
+}
+
+/// A channel filter: it passes what lies within `cutoff` of the centre frequency.
+#lowpass: #decimator & {
+  in:         { samples: "complex" }
+  out:        { samples: "complex" }
+  cutoff:     ~frequency & 0Hz..out.rate / 2
+  transition: ~frequency
+}
+
+/// Wideband FM: it recovers a station's audio, and undoes the treble boost it was sent with.
+#fmDemod: #decimator & {
+  in:         { samples: "complex" }
+  out:        { samples: "float" }
+  deviation:  *75kHz | ~frequency
+  deemphasis: ~duration | { (~region): ~duration }
+  gain:       in.rate / (deviation * (1turn / 1rad))  // 1turn / 1rad is 2π, as a float
+}
+
+/// Changes the rate by an exact ratio: its numerator interpolates, its denominator decimates.
+#resampler: {
+  in:    #port & { samples: "float" }
+  out:   #port & { samples: "float" }
+  ratio: out.rate / in.rate
+}
+
+/// An audio output, at one of the two rates it plays.
+#speaker: { in: #port & { samples: "float", rate: 44_100Hz | 48kHz } }
+
+/// Writes what it is given to the file at `path`.
+#wavFile: { in: #port & { samples: "float" }, path: #string }

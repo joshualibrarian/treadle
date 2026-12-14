@@ -1,0 +1,4 @@
+// A bundle's `@schema` is its own (SPEC §2.8, §12.4): this one writes none, so it has none to read, though the
+// bundle it uses says it is `c.d`.
+use b
+title: "Pancakes"

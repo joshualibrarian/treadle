@@ -1,0 +1,29 @@
+{
+  "value": {
+    "s": {
+      "id": "a",
+      "intro": {
+        "id": "b",
+        "more": {
+          "id": "c"
+        }
+      }
+    },
+    "t": {
+      "left": {
+        "leaf": {}
+      },
+      "right": {}
+    },
+    "p": {
+      "name": "Guide",
+      "intro": {
+        "id": "x",
+        "deeper": {
+          "name": "y"
+        }
+      }
+    }
+  },
+  "errors": []
+}

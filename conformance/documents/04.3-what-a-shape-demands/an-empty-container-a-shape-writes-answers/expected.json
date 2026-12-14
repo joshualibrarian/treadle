@@ -1,0 +1,12 @@
+{
+  "value": {
+    "kitchen": {
+      "jars": [],
+      "shelf": {}
+    },
+    "oven": {
+      "rows": {}
+    }
+  },
+  "errors": []
+}

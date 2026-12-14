@@ -1,0 +1,7 @@
+// A meet narrows a disjunction by dropping every arm the other side conflicts with, and an arm
+// that is a formula joins the value it meets, to be met at the run: neither arm drops at load, so
+// both fields wait for a run, where an arm the run's answer makes conflict drops as any arm does,
+// so each field is 1 whether the run answers 1 or 2 (SPEC §3.3, §3.4, §10.4).
+$site: { n: #int }
+v:     ($site.n | 1) & 1
+w:     (*$site.n | 1) & 1

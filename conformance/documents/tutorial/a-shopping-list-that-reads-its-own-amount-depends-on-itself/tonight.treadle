@@ -1,0 +1,7 @@
+// kitchen/tonight.treadle
+tonight: {
+  guests:  30
+  exact:   muffins.scaled(guests)
+  batches: muffins.batches(guests)
+  buy:     muffins.shopping(guests)
+}

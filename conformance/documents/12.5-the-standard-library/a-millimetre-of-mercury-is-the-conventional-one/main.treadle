@@ -1,0 +1,5 @@
+// The library's millimetre of mercury is the conventional one, exactly 133.322387415 Pa: a
+// conversion through it is exact (SPEC §6.2, Appendix B).
+a: 0Pa + 1mmHg
+b: 120mmHg == 159_986_864_898Pa / 10_000_000
+c: 120mmHg < 16kPa

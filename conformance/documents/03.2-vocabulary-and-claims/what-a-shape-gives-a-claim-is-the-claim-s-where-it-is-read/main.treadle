@@ -1,0 +1,6 @@
+// What a shape gives a claim, a value it fixes that the claim does not restate, is the claim's
+// wherever it is read: y and z are claims, and are exported (SPEC §3.2, §12.1).
+#s: { a: [1, 2], b: { c: 1 } }
+x:  #s & {}
+y:  x.a
+z:  x["b"]

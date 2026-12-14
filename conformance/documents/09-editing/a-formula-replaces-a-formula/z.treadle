@@ -1,0 +1,2 @@
+~locale: "en"
+t:       { h = "${$run.n} b" }

@@ -1,0 +1,4 @@
+// A list's tail stands for its further items, so it refutes an arm as an item would: the arm of
+// integers is gone, and the claim meets the other alone (SPEC §2.4, §3.4).
+#d: ([...#int] | [...#string]) & [...#string]
+x:  #d & ["a"]

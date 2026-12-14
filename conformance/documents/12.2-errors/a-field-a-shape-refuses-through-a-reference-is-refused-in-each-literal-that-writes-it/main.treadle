@@ -1,0 +1,6 @@
+// A field a closed shape refuses is refused in each literal that writes it, through a reference
+// too, each said where its claim is written: `x`'s own `a` at `x.a`, and the `a` of `z`, which `x`
+// reads, at `z.a` (`field-not-allowed`), beside the conflict between them (SPEC §4.2, §12.2).
+#S: { c: 1 }
+x:  z & { a: 1 }
+z:  #S & { a: 2 }

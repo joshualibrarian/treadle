@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#n"
+    },
+    {
+      "code": "unknown-name",
+      "path": "~k.q"
+    }
+  ]
+}

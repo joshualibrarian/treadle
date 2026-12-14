@@ -1,0 +1,9 @@
+{
+  "value": {
+    "hello": {
+      "formal": "Good day",
+      "casual": "Hi"
+    }
+  },
+  "errors": []
+}

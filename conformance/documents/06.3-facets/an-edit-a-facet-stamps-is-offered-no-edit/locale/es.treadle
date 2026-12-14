@@ -1,0 +1,4 @@
+greeting = "buenas"
+farewell:  { full = "adiós" }
+eggs(n) =  "${n} huevos"
+flour(n):  "${n} tazas"

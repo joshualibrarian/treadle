@@ -1,0 +1,11 @@
+{
+  "reflect": {
+    "contracts": [
+      "oven",
+      "flag"
+    ],
+    "definitions": [
+      "#reading"
+    ]
+  }
+}

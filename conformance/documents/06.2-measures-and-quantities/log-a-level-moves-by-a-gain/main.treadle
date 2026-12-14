@@ -1,0 +1,7 @@
+// A gain moves a level; the difference of two levels is a gain; a gain is an ordinary quantity
+// (SPEC §6.2).
+a: 30dBm + 3dB
+b: 30dBm - 27dBm
+c: 30dBm - 0dBW
+d: 3dB * 2
+e: -10dBm + 10dB

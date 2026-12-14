@@ -1,0 +1,5 @@
+// In a struct a shape judges, the fields the shape names come first, in its order, inside a list's
+// item as anywhere, whichever side of `&` the shape is on (SPEC §3.7).
+claimed: { steps: [{ note: "mix", minutes: 1 }], first: { note: "fry", minutes: 2 } } & #recipe
+shaped:  #recipe & { steps: [{ note: "mix", minutes: 1 }], first: { note: "fry", minutes: 2 } }
+split:   { steps: [{ note: "rest", minutes: 3 }] }

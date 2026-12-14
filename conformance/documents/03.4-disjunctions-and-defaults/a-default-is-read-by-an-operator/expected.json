@@ -1,0 +1,15 @@
+{
+  "value": {
+    "c": 2,
+    "on": true,
+    "next": 3,
+    "power": 4,
+    "equal": true,
+    "less": true,
+    "bounded": 5,
+    "and": true,
+    "not": false,
+    "negated": -2
+  },
+  "errors": []
+}

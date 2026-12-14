@@ -1,0 +1,3 @@
+// A function that calls itself by its declared name is an error (`recursion`) (SPEC §7.1).
+f(n): f(n)
+x: f(1)

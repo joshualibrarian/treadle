@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "pan.lid.weight"
+    },
+    {
+      "code": "out-of-range",
+      "path": "pot.lid.weight"
+    },
+    {
+      "code": "out-of-range",
+      "path": "rack.rows[0]"
+    },
+    {
+      "code": "out-of-range",
+      "path": "tray.slots.wide"
+    }
+  ]
+}

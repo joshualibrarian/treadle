@@ -1,0 +1,28 @@
+{
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.home.city"
+    },
+    {
+      "code": "missing-required",
+      "path": "x.name"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "x.nme"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.home.city"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.home.cty"
+    },
+    {
+      "code": "missing-required",
+      "path": "y.name"
+    }
+  ]
+}

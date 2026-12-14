@@ -1,0 +1,4 @@
+// Facets a document declares nest in the order they are declared, whichever way a fragment selects
+// each: `~env` before `~tier`, from a directory or from a selection at the root (SPEC §6.4).
+~env:  ["dev", "prod"]
+~tier: ["free", "paid"]

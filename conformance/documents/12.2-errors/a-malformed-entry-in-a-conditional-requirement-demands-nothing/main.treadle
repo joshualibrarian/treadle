@@ -1,0 +1,4 @@
+// The rule's malformed entry demands nothing, and the shape demands `wrapping` nowhere else, so
+// a gift without wrapping owes nothing (SPEC §4.3, §12.2).
+#order: { gift: #bool, wrapping?: #string, ?gift: { wrapping } }
+x:      #order & { gift: true }

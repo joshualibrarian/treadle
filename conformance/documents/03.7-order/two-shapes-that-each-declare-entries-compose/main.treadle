@@ -1,0 +1,8 @@
+// Two shapes that each declare entries no value fills compose: neither adds a key the other lacks,
+// and a claim then fills any of them, in its own order (SPEC §3.7).
+#prep:  [ mix?: #int, _: #int ]
+#cook:  [ fry?: #int, _: #int ]
+#both:  #prep & #cook
+#rests: #prep & [ rest?: #int ]
+a:      #both & [ fry: 1, mix: 2, rest: 3 ]  // [ fry: 1, mix: 2, rest: 3 ]
+b:      #rests & [ rest: 1, mix: 2 ]         // [ rest: 1, mix: 2 ]

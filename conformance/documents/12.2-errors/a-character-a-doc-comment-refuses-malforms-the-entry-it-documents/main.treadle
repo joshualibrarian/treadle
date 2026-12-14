@@ -1,0 +1,6 @@
+// A `///` doc comment is its entry's text, so a character it refuses, here U+2068, a bidirectional
+// control, malforms that entry, and the sum that reads it is ⊥ with no error of its own (SPEC §2.1,
+// §12.2).
+/// a⁨b
+serves: 2
+label: serves + " servings"

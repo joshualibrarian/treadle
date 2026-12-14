@@ -1,0 +1,7 @@
+// An exponent may be written in superscript, directly after its base (SPEC §5.3).
+x: 3
+a: x²
+b: 10⁻³
+c: (x + 1)³
+d: 2¹⁰
+e: -x²

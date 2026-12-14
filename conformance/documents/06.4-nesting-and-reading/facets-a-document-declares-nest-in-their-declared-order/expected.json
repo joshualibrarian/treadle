@@ -1,0 +1,13 @@
+{
+  "value": {
+    "limit": {
+      "dev": {
+        "free": 10
+      },
+      "prod": {
+        "paid": 100
+      }
+    }
+  },
+  "errors": []
+}

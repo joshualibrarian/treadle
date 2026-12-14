@@ -1,0 +1,13 @@
+{
+  "reflect": {
+    "definitions": [
+      "#same",
+      "#described",
+      "#numbers",
+      "#optional"
+    ],
+    "annotations": [
+      "#described"
+    ]
+  }
+}

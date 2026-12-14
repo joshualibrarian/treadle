@@ -1,0 +1,31 @@
+{
+  "value": {
+    "z": 1
+  },
+  "errors": [
+    {
+      "code": "reference-cycle",
+      "path": "crate.lid.seal"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "l[0].q"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "link.next"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "n.k[0].q"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "p[0]"
+    },
+    {
+      "code": "reference-cycle",
+      "path": "x.q"
+    }
+  ]
+}

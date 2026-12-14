@@ -1,0 +1,5 @@
+// Only a conflict an arm's own meet introduces refutes the arm: n's conflict is the claim's own,
+// and #d's twice reads it, a ⊥ with nothing of its own to report, so the arm is not refuted, and
+// the `conflict` is the one error (SPEC §3.4, §12.2).
+#d: { n: #int, twice: n * 2 }
+x:  (#d | #int) & { n: 1 & 2 }

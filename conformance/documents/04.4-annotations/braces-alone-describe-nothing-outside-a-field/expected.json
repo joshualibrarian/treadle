@@ -1,0 +1,27 @@
+{
+  "value": {
+    "mark": 1
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "@x"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "items[0]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "mark.@label"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "y"
+    }
+  ]
+}

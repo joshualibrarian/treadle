@@ -1,0 +1,4 @@
+// An operator at the end of a line in a list dangles, an error (`syntax`), and continues nothing
+// (SPEC §2.6).
+x: [n +
+  2]

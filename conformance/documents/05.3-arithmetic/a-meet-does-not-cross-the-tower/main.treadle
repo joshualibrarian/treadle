@@ -1,0 +1,7 @@
+// Two numbers meet only when both are exact or both are floats: equal values of two types are ⊥
+// (`conflict`), though `==` compares across the tower (SPEC §5.1, §5.3).
+eq: (1 == 1.0) & true  // holds
+a:  1 & 1.0
+b:  1.0 & 1
+c:  1/3 & 0.3333333333333333
+d:  0.3333333333333333 & 1/3

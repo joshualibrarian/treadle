@@ -1,0 +1,2 @@
+// Two ranges that share no value are ⊥ (`out-of-range`), with no value to meet them (SPEC §5.3).
+x: 0..5 & 10..20

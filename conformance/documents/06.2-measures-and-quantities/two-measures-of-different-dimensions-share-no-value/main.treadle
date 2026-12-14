@@ -1,0 +1,3 @@
+// Two measures of different dimensions share no quantity, and their meet is ⊥ (`unit-mismatch`)
+// (SPEC §6.2).
+x: ~duration & ~length

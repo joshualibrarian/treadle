@@ -1,0 +1,5 @@
+// Only a definition's own literals are closed: a value it names by reference keeps its openness
+// (SPEC §4.2).
+shared: { p: 1 }
+#d:     { s: shared }
+x:      #d & { s: { extra: 2 } }

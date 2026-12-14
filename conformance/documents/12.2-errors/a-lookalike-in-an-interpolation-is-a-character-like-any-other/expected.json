@@ -1,0 +1,11 @@
+{
+  "value": {
+    "name": "Ada"
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "greeting"
+    }
+  ]
+}

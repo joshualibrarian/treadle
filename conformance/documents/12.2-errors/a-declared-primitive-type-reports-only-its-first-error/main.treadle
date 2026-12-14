@@ -1,0 +1,5 @@
+// Declaring a primitive type makes its entry malformed, and a malformed entry reports its first
+// error alone: here a bidirectional control, U+2068, refused before it in the entry's own text
+// (SPEC §2.3, §12.2).
+⁨#int: #string
+x: 5 & #int

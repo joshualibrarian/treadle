@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {}
+      },
+      "value": {},
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.n"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        }
+      },
+      "value": {
+        "list": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

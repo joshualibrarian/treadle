@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "unknown-unit",
+      "path": "a"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "b"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "c"
+    },
+    {
+      "code": "unknown-unit",
+      "path": "d"
+    }
+  ]
+}

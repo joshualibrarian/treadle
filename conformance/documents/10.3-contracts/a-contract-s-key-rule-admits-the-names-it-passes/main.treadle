@@ -1,0 +1,4 @@
+// A contract with a key rule admits the names the rule passes, so any field of `env` may be read
+// (SPEC §10.3).
+$env: { _: _ }
+home: $env.home

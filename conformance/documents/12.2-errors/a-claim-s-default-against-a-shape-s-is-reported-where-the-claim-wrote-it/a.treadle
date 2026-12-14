@@ -1,0 +1,6 @@
+// A claim and a shape that mark two defaults leave the disjunction none (`ambiguous-default`), said
+// at the claim's disjunction, whichever fragment brings the shape, earlier or later (SPEC §3.4,
+// §12.2).
+#tray: { size: *"small" | "large" }
+bake:  { size: "small" | *"large" }
+fry:   #tray

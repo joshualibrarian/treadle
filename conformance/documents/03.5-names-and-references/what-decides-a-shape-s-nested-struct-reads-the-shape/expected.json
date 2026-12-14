@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#order.card"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#runs.plan"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#steps.plan"
+    }
+  ]
+}

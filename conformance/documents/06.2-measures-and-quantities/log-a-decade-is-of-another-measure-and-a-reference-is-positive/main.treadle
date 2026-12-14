@@ -1,0 +1,4 @@
+// A decade is a quantity of another measure, and a reference is positive: a decade of the unit's
+// own measure and a zero reference are each an error (`bad-axis`) (SPEC §6.2).
+~ra: { part: 1, badA: { ref: 1part, decade: 10part } }
+~rb: { piece: 1, badB: { ref: 0piece, decade: 10dB } }

@@ -1,0 +1,14 @@
+{
+  "value": {
+    "x": {
+      "url": "https://a"
+    },
+    "size": "m"
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "port"
+    }
+  ]
+}

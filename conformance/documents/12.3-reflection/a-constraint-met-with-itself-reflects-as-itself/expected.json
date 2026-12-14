@@ -1,0 +1,14 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#twice": {
+        "kind": "measure"
+      },
+      "#again": {
+        "kind": "scalar"
+      }
+    }
+  }
+}

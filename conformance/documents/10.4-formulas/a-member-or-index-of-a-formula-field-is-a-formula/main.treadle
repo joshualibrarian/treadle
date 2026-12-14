@@ -1,0 +1,9 @@
+// A member or an index that reads a formula field is a formula, a field made one by a call
+// included; one that reads a concrete sibling is known at load (SPEC §10.4).
+$meter:  { now: #int }
+next(n): n + 1
+d:       { live: $meter.now, soon: next($meter.now), fixed: 5 }
+reads:   d.live + 1
+indexes: d["live"] + 1
+called:  d.soon % 4
+keeps:   d.fixed + 1

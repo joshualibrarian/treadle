@@ -1,0 +1,3 @@
+// `srves` is declared by no fragment: an annotation alone does not declare a field, and the shape
+// reflects none (SPEC §4.4, §12.3).
+#recipe: { srves?: { @name: { full: "Serves" } } }

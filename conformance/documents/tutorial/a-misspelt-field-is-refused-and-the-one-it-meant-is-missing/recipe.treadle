@@ -1,0 +1,12 @@
+// kitchen/recipe.treadle
+/// What every recipe in the book says. Its fields are required unless marked `?`.
+#recipe: {
+  name:        #string
+  serves:      #int & 1..12
+  ingredients: [ _: #number ]
+  steps:       [ _: #step ]
+  prep:        #int
+  cook:        #int
+}
+
+#step: { text: #string, time?: #int }

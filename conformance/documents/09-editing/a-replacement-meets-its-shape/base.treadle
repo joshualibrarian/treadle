@@ -1,0 +1,9 @@
+// An edit replaces a value, and the replacement meets the shapes the value it replaces was written
+// against, whether the edit replaces a field, a whole struct, a struct inside a container or a
+// scalar at the root: each is ⊥ (`out-of-range`) where the edit writes it (SPEC §9).
+#recipe:  { serves: #int & 1..12 }
+#dozen:   #int & 1..12
+pancakes: #recipe & { serves: 4 }
+waffles:  #recipe & { serves: 4 }
+menu:     { crepes: #recipe & { serves: 4 } }
+eggs:     #dozen & 6

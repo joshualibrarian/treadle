@@ -1,0 +1,8 @@
+// A disjunction met as an arm brings its arms, an arm holding a ⊥ among them: `_` met with `either`
+// brings either's arms, and the one holding the ⊥ either's own meet reports makes `x` and `y` ⊥
+// where they are read, with no error of their own, so either's error (`type-mismatch`) is the one
+// reported (SPEC §3.4, §12.2).
+#stamped: { _: #instant }
+either:   (_ | (#stamped & { p: 1 }))
+x:        either & (*_ | 1)
+y:        (*_ | 1) & either

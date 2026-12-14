@@ -1,0 +1,3 @@
+// A closing delimiter on the opening's line is on no line of its own, so the text keeps its
+// spaces (SPEC §2.5).
+a: """   """

@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "bad-escape",
+      "fragment": "main"
+    }
+  ]
+}

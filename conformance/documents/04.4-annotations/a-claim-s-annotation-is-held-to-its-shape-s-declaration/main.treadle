@@ -1,0 +1,6 @@
+// A definition declares an annotation as it declares an optional field, and so judges the annotation
+// of every claim written against it, whatever else the claim's braces hold (SPEC §4.4).
+#badge:  { @title?: #string, size: 1 }
+heading: #badge & { @title: 5 }
+caption: #badge & { @title: 6, size: 1 }
+footer:  #badge & { @title: "Footer", size: 1 }

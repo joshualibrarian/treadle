@@ -1,0 +1,3 @@
+// A superscript zero is a power like any other: x⁰ is 1 (SPEC §5.3).
+x: 7
+a: x⁰

@@ -1,0 +1,4 @@
+// A generated sequence that another orders differently is ⊥ by that order, said once: what its
+// fields would meet is not judged beside it (SPEC §3.3, §3.7, §7.2, §12.2).
+s: [ for k, v in [ a: 1, b: 2 ] { (k): v } ]
+t: s & [ b: 2, a: 1.0 ]

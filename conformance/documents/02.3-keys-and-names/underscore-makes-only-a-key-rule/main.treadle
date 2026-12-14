@@ -1,0 +1,9 @@
+// `_` is a key only in a key rule, `_: T`: with a sigil, with `?:` or `=`, or as a function's name,
+// it is an error (`reserved-name`) (SPEC §2.3).
+#_: 5
+@_: 1
+$_: { a: #int }
+~_: ["a"]
+#d: { _?: #int }
+x: { _ = 1 }
+_(y): y

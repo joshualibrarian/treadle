@@ -1,0 +1,3 @@
+// A facet fragment's fields read the container its keys are stamped into as the bundle has it,
+// an edit included (SPEC §3.5, §6.3).
+dish: { name: "Pancakes", serves: 4, note: "serves ${serves}" }

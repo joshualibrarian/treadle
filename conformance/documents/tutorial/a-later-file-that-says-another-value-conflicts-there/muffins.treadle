@@ -1,0 +1,15 @@
+// kitchen/muffins.treadle
+muffins: #recipe & #baked & {
+  name:        "Blueberry muffins"
+  serves:      12
+  diet:        "vegetarian"
+  ingredients: [ flour: 2cup, sugar: 150g, bakingPowder: 2tsp, milk: 1cup, eggs: 2, oil: 5tbsp, blueberries: 150g ]
+  steps: [
+    mix:  { text: "Stir the wet ingredients into the dry, then fold in the blueberries." }
+    fill: { text: "Spoon the batter into a lined twelve-hole tin." }
+    bake: { text: "Bake at ${oven} until golden.", time: 22min }
+  ]
+  oven: 200°C
+  prep: 15min
+  cook: 22min
+}

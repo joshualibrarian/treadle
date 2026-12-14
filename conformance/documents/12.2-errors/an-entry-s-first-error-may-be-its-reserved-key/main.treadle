@@ -1,0 +1,3 @@
+// An entry's one error is the earliest place its text leaves the grammar: here the reserved key,
+// before the string that is not closed (SPEC §12.2).
+true"

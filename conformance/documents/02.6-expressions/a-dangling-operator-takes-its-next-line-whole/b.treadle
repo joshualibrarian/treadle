@@ -1,0 +1,5 @@
+// The line it takes is skipped as an entry's text is, so a bracket left open there takes the rest
+// of its container with it, after a ternary's `:` too (SPEC §2.6, §12.2).
+e: f <
+  [
+f: 1

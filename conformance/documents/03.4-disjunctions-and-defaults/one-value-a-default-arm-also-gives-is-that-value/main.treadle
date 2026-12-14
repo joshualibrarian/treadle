@@ -1,0 +1,3 @@
+// Two arms that both give 3, one of them the default, are one value: 3, not a choice (SPEC §3.4).
+#p: { n: #number | *#int }
+a:  #p & { n: 3 }

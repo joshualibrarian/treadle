@@ -1,0 +1,9 @@
+// A field a shape computes has no value until a claim gives the names it reads, so two arms that
+// compute it by different expressions are two arms, in either order, and the default is kept
+// (SPEC §3.4).
+#batch:  { eggs: #int, flour: eggs * 2 } | *{ eggs: #int, flour: eggs + 1 }
+#either: { eggs: #int, flour: _ } | { eggs: #int, flour: eggs * 2 }
+#other:  { eggs: #int, flour: eggs * 2 } | { eggs: #int, flour: _ }
+small:   #batch & { eggs: 3 }
+first:   #either & { eggs: 3 }
+second:  #other & { eggs: 3 }

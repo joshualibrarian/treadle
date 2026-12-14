@@ -1,0 +1,3 @@
+// What a nested edit replaces is judged where it is written, reading the replacement, as at the
+// root: `b` and the condition read the edit's `a`, which is a string (SPEC §9, §12.2).
+x: { s: { a: 1, b: a + 1, if a > 0 { c: 1 } } }

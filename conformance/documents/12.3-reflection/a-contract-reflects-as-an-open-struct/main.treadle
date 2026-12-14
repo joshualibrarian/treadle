@@ -1,0 +1,5 @@
+// The structs a contract writes are not closed, since a host may answer more fields than the
+// contract names, and a contract reflects as such (SPEC §10.3, §12.3).
+$site: { name: #string, port: #int & 1..65535, admins?: [...#string] }
+
+where: "${$site.name}:${$site.port}"

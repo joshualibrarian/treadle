@@ -1,0 +1,13 @@
+{
+  "value": {
+    "x": {
+      "kind": "round",
+      "radius": 1,
+      "label": "a"
+    },
+    "w": {
+      "label": "b"
+    }
+  },
+  "errors": []
+}

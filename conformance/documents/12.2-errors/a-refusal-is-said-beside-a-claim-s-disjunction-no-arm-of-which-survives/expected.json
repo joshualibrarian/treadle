@@ -1,0 +1,21 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "no-disjunct",
+      "path": "site"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "site.prot"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "x"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "x.t"
+    }
+  ]
+}

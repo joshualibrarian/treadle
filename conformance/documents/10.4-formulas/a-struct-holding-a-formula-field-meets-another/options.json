@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "meter": {
+          "now": 5
+        }
+      },
+      "value": {
+        "node": {
+          "live": 5,
+          "tag": "x"
+        },
+        "both": {
+          "live": 5,
+          "tag": "x",
+          "extra": 1
+        }
+      }
+    }
+  ]
+}

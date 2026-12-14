@@ -1,0 +1,7 @@
+// What a contract names of a field is what every key rule that claims it gives, whichever literal
+// is written first: `z` holds `a` by one literal's rule and `b` by the other's, so a document may
+// read `h.z.b` and `g.z.b` (SPEC §4.2, §10.3).
+$h: { _: { a: #int } } & { _: { b: #int } }
+$g: { _: { b: #int } } & { _: { a: #int } }
+v:  $h.z.b
+w:  $g.z.b

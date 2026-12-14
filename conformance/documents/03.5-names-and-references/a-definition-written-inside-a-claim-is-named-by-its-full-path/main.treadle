@@ -1,0 +1,4 @@
+// A definition written inside a claim is named by its path in the bundle, `menu.#pair`, and its own
+// cycle, read again through the claim, is said once, as the definition's (SPEC §3.5, §12.2).
+menu: { #pair: { first: second, second: first }, main: #pair }
+dish: menu.main.first

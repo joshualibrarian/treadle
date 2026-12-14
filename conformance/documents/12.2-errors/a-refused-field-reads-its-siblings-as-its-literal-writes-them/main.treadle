@@ -1,0 +1,5 @@
+// A field no shape admits is refused, and what is wrong inside it is said as inside any
+// operand: it reads its siblings as its literal writes them, so `a + 1` is the claim's own
+// `type-mismatch`, as without the shape (SPEC §4.2, §12.2).
+#S: { b?: 1 }
+z:  #S & { c: a + 1, a: { c: 1 } }

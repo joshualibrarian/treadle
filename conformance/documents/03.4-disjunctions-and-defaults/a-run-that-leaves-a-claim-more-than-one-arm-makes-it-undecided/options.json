@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 12
+        }
+      },
+      "value": {
+        "next": 1,
+        "pick": {
+          "k": 2
+        }
+      },
+      "errors": []
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        }
+      },
+      "value": {},
+      "errors": [
+        {
+          "code": "undecided",
+          "path": "next"
+        },
+        {
+          "code": "undecided",
+          "path": "pick.k"
+        }
+      ]
+    }
+  ]
+}

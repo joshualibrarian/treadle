@@ -1,0 +1,5 @@
+// An arm that is ⊥ makes its disjunction ⊥, and what is wrong in each other arm is still said
+// (SPEC §3.4, §12.2).
+#info: {}
+y:     nope * 2 | #info & { c: 1 }
+x:     { if gone { n: 1 } } | { a: {} }

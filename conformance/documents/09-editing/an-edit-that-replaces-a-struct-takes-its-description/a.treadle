@@ -1,0 +1,7 @@
+// Braces holding only annotations describe the struct they are met into, so an edit that replaces
+// the struct replaces its description too, at the root and in a container, whatever described the
+// value it replaces: the edit's name is kept, and does not meet the one it replaces (SPEC §4.4, §9).
+g:     #label & { @name: "x" }
+s:     { g: #label & { @name: "x" } }
+badge: { @name: "first" }
+shelf: { badge: { @name: "first" } }

@@ -1,0 +1,4 @@
+// A struct after a key needs its colon, as any value does: `name { … }` is a malformed entry
+// (`syntax`), the field it writes is ⊥, and what reads it says nothing more (SPEC §2.2, §12.2).
+name { a: 1 }
+b: name.a

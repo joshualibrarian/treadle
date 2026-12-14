@@ -1,0 +1,6 @@
+// A claim that leaves `k` unanswered reports `k` missing, and nothing of `v` beside it, though
+// another shape the claim meets constrains `v`: `v` has no value only because `k` has none
+// (SPEC §3.5).
+#d: { k: #int, v: k * 2 }
+#e: { v?: #int }
+x:  #d & #e & {}

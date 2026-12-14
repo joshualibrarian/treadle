@@ -1,0 +1,5 @@
+// A claim's type that refuses a value a shape gives is ⊥ (`type-mismatch`), said where the claim
+// wrote the type, whichever fragment brings the shape, earlier or later (SPEC §12.2).
+#tray: { label: "oven" }
+bake:  { label: #int }
+fry:   #tray

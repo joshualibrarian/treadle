@@ -1,0 +1,4 @@
+// A malformed entry is reported once: the parser resumes after the next separator at its depth
+// (SPEC §12.2).
+a: (1 2 3)
+b: 1

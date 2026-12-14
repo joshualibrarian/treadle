@@ -1,0 +1,4 @@
+// Two operands each at fault by itself are two faults, each its own conflict (`conflict`), while one
+// operand that writes the same four values reports its first conflict alone (SPEC §3.3, §12.2).
+x: 1 & 2
+y: 1 & 2 & 3 & 4

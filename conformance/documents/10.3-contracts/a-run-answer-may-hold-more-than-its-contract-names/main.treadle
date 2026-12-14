@@ -1,0 +1,3 @@
+// A contract does not close: a run's answer may hold fields it does not name (SPEC §10.3).
+$request: { id: #int }
+next:     $request.id + 1

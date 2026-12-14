@@ -1,0 +1,4 @@
+// A comprehension generates its entries in the order it iterates, and an entry its shape names
+// is where it is generated: `rest` comes before `fry`, in the claim's order (SPEC §3.7, §7.2).
+#steps: [ fry: #int, _: #int ]
+t:      #steps & [ for k in ["rest", "fry"] { (k): 1 } ]

@@ -1,0 +1,11 @@
+// A field its shape refuses is ⊥, reported once (`field-not-allowed`), and what is wrong inside it
+// is said as in any operand: what its value evaluates, a division by zero included, and its form,
+// an optional mark in a claim and a name each round of a comprehension writes again (SPEC §2.2,
+// §4.2, §12.2).
+#order: { count: #int }
+gift:   #order & { count: 1, note: "for " + 2 }
+box:    #order & { count: 2, lid: { colour: "red" & "blue" } }
+tag:    #order & { count: 3, lable: missing }
+cut:    #order & { count: 4, b: 1 % 0 }
+wrap:   #order & { count: 5, paper: { colour?: "red" } }
+crate:  #order & { count: 6, lids: [ for i in [1, 2] { size: i } ] }

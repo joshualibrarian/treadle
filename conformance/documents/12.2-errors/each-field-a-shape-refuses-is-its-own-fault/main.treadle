@@ -1,0 +1,9 @@
+// Each field is its own place: two fields a shape refuses alike are two faults, each reported once,
+// whether the claim writes their values, reads them from one name, or is a name itself (SPEC
+// §12.2).
+#labels: { title: #string, caption: #string }
+written: #labels & { title: false, caption: false }
+k:       5
+read:    #labels & { title: k, caption: k }
+q:       { title: true, caption: true }
+named:   #labels & q

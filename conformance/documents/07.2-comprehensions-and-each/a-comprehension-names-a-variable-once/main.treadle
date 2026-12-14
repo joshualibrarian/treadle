@@ -1,0 +1,2 @@
+// A comprehension that names one variable twice is an error (`duplicate-name`) (SPEC §7.2).
+y: { for k, k in [1] { a: 1 } }

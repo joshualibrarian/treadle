@@ -1,0 +1,4 @@
+// A `#reference` brings its shape, and what describes each field is part of it: a derived
+// definition that describes an inherited field differently conflicts with it (SPEC §4.4).
+#recipe:  { serves?: #int & { @name: { full: "Serves" } } }
+#dessert: #recipe & { serves?: { @name: { full: "Portions" } } }

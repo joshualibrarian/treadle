@@ -1,0 +1,19 @@
+{
+  "value": {
+    "a": {
+      "value": 90,
+      "unit": "km/h"
+    },
+    "b": {
+      "value": 5,
+      "unit": "kg"
+    },
+    "c": {
+      "value": 12,
+      "unit": "m²"
+    },
+    "d": 5,
+    "km": 3
+  },
+  "errors": []
+}

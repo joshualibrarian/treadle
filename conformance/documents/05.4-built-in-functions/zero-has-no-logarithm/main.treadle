@@ -1,0 +1,2 @@
+// The logarithm of a number that is not positive is ⊥ (`out-of-range`): zero has none (SPEC §5.4).
+a: math.ln(0)

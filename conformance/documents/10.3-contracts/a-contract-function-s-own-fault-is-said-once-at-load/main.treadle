@@ -1,0 +1,4 @@
+// A contract function whose answer shape is ⊥ is the contract's own fault: said once, at load, of
+// the field whose call reads it, and not again at each run (SPEC §10.3, §12.2).
+$fx: { f(x): ~duration & { k: 1 } }
+r1:  $fx.f(2)

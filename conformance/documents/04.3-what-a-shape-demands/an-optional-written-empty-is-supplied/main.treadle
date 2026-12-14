@@ -1,0 +1,6 @@
+// An optional field a shape writes empty is supplied, as one it fixes to a scalar is, and a field
+// that reads it from the claim reads that empty value (SPEC §4.3, §12.1).
+#d: { c?: {}, s?: "a" }
+x:  #d & {}  // { c: {}, s: "a" }
+#r: { a: y.k, k?: {} }
+y:  #r & {}  // { a: {}, k: {} }

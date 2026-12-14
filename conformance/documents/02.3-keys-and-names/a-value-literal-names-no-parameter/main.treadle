@@ -1,0 +1,3 @@
+// `true`, `false` and `null` name no parameter and no comprehension variable (SPEC §2.3).
+f(true): 1
+y: { for null in [1] { a: 1 } }

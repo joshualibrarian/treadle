@@ -1,0 +1,4 @@
+// Two patterns given as data for one field meet as values: different texts are ⊥ (`conflict`)
+// (SPEC §8.2).
+#s: { p: #pattern }
+x:  #s & { p: pattern`[a-z]+` }

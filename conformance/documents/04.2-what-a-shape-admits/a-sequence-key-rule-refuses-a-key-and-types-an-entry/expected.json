@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "a.steps.MIX"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "b.steps.mix.tmied"
+    }
+  ]
+}

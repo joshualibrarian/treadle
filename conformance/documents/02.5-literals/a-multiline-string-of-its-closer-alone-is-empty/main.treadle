@@ -1,0 +1,4 @@
+// A multiline string whose closing `"""` is alone on the line after its opener is empty: the
+// closer's indentation and the newline before it are dropped (SPEC §2.5).
+a: """
+  """

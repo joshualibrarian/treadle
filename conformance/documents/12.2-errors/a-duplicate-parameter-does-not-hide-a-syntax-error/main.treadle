@@ -1,0 +1,4 @@
+// A parameter named twice is an error that leaves its entry well formed, so the entry's syntax
+// error is reported beside it (SPEC §7.1, §12.2).
+f(a, a): a +
+b: 2

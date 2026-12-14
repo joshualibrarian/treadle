@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "eggs"
+    },
+    {
+      "code": "conflict",
+      "path": "farewell.full"
+    },
+    {
+      "code": "conflict",
+      "path": "flour"
+    },
+    {
+      "code": "conflict",
+      "path": "greeting"
+    }
+  ]
+}

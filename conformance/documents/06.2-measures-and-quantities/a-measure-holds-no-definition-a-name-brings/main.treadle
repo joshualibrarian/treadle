@@ -1,0 +1,4 @@
+// A measure holds only units: a definition a name brings into it is no unit, and is an error
+// (`bad-axis`) (SPEC §6.2).
+#units: { #x: 1, a: 1 }
+~m:     #units

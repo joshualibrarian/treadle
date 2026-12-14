@@ -1,0 +1,5 @@
+// A claim's type that shares no value with a shape's is ⊥ (`type-mismatch`), said where the claim
+// wrote it, whichever fragment brings the shape, earlier or later (SPEC §12.2).
+#tray: { label: #string }
+bake:  { label: #int }
+fry:   #tray

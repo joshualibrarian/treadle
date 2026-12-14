@@ -1,0 +1,7 @@
+// A contract that names a definition reflects as that name, the library's as the document's, and the
+// definition keeps its own closedness (SPEC §10.3, §12.3).
+#reading: { celsius: #float }
+$oven:    #reading
+$flag:    #bool
+
+hot: $oven.celsius > 200.0

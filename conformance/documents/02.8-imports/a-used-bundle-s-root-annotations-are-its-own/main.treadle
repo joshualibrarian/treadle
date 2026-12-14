@@ -1,0 +1,5 @@
+// A bundle's root annotations describe it, not a bundle that uses it (SPEC §2.8, §12.4): this one says it is
+// `a.b` and uses `b`, which says it is `c.d`, and the two do not meet. Read alone, `b` is still `c.d`.
+@schema: { id: "a.b", version: 1 }
+use b
+title: "Pancakes"

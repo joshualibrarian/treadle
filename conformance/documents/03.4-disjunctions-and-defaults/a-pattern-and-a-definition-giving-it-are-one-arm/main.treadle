@@ -1,0 +1,10 @@
+// A pattern is one with a pattern of the same text whoever wrote it, so a claim's pattern and an
+// arm a definition gives are one arm: `slug` holds the pattern, a constraint in a claim, and is left
+// out of the export, while `given` holds it as data, as `written` holds the definition's, and a
+// string met with it is that string (SPEC §3.2, §3.4, §8.2, §12.1).
+#word:   pattern`[a-z]+`
+slug:    pattern`[a-z]+` | #word
+#slug:   pattern`[a-z]+` | #word
+given:   slug & #pattern
+written: #slug & #pattern
+name:    slug & "pancakes"

@@ -1,0 +1,4 @@
+// `;` separates no entries: after a value it is part of a unit, and the entry after it is not
+// separated from it (SPEC §2.1, §2.2).
+a: 1; b: 2
+c: 3

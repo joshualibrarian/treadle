@@ -1,0 +1,23 @@
+{
+  "value": {
+    "size": 3
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "a.name"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "b.name"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "c.a.nme"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "card.owner.nme"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+both:  { k: 1 }
+since: [1]
+until: { k: 1 }
+lag:   [2]

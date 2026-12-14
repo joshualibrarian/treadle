@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "x.k"
+    }
+  ]
+}

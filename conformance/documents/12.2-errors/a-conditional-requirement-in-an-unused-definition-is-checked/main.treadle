@@ -1,0 +1,2 @@
+// A definition is checked though nothing uses it: `?gfit` names no field it declares (SPEC §12.2).
+#o: { gift?: #bool, message?: #string, ?gfit: { message: #string } }

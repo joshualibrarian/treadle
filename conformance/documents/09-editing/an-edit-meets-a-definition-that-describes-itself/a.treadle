@@ -1,0 +1,7 @@
+// An edit whose replacement meets a definition that describes itself loads: the definition is
+// composed as the value being built, at any depth (SPEC §3.2, §9).
+#cell: { v: #int, next?: #cell }
+#base: { name?: #string }
+#node: #base & { kid?: #node }
+list:  #cell & { v: 1, next: { v: 2 } }
+tree:  #node & { name: "root", kid: { name: "leaf" } }

@@ -1,0 +1,6 @@
+// A reference to a definition written in a claim's field is a claim of it: `m.s` takes what `#d`
+// gives, `{ n: 1 }`, and meets it closed, so `x`, which reads `m.s`, refuses `z`
+// (`field-not-allowed`) (SPEC §3.2).
+#d: { k?: #int, n: 1 }
+m:  { s: #d }
+x:  m.s & { k: 5, z: 1 }  // field-not-allowed

@@ -1,0 +1,4 @@
+// An arm drops where the other side conflicts with it, in a definition it holds as in a field: the
+// arm whose `#unit` is 2 meets the 1 the claim's literal defines, so the other arm is the value
+// (SPEC §3.4, §4.1).
+size: ({ #unit: 1 }) & ({ cups: 2 } | { #unit: 2 })

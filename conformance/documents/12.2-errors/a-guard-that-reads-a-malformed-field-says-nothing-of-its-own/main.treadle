@@ -1,0 +1,5 @@
+// What reads a field a malformed entry wrote is ⊥ with no error of its own, a guard included: the
+// entry's one error is said, and `picked`, whose guard reads `#limits.top`, is ⊥ (SPEC §7.2, §12.2).
+#limits: { top: 1 2 }
+picked:  [each n in [1, 2] if #limits.top > n: n]
+other:   3

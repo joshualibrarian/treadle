@@ -1,0 +1,4 @@
+// A unit's name is one a number can be followed by as one unit: `1` followed by it reads as one
+// quantity in that unit alone, as with `"#"`. Any other key, as `a·b`, `_v`, `e6`, `"m/s"` or
+// `"%3"`, a remainder, is an error (`bad-axis`) (SPEC §6.2).
+~tally: { u: 1, "#": 2, a·b: 3, _v: 4, e6: 5, "m/s": 6, "%3": 7 }

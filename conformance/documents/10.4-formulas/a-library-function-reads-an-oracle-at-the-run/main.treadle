@@ -1,0 +1,4 @@
+// A library function given an oracle's answer is a formula like any other: it waits for the run,
+// and computes there (SPEC §10.4, Appendix B).
+$party:   { guests: #int }
+portions: math.floorDiv($party.guests * 3 + 1, 4)

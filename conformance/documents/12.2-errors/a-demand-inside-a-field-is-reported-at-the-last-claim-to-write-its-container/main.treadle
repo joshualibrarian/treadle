@@ -1,0 +1,6 @@
+// A demand left unanswered is reported at the last fragment whose claim writes the container it is
+// missing from: the `height` that `#order` requires of `frame` once `framed` is present is missing
+// (`missing-required`) at q, the last to write `x.frame`, while r writes only `x`, meeting it with
+// `#order`, which brings the demand and is never its place (SPEC §4.3, §12.2).
+#rect:  { width: #int, height: #int }
+#order: { framed?: #bool, frame?: _, ?framed: { frame: #rect } }

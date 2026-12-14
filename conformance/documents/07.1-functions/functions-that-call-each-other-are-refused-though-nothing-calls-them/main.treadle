@@ -1,0 +1,5 @@
+// Functions that reach each other by name are an error (`recursion`), whether or not either is
+// called (SPEC §7.1).
+f(n): g(n)
+g(n): n == 0 ? 0 : f(n)
+x: 1

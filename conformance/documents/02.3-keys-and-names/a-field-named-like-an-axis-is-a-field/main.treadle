@@ -1,0 +1,3 @@
+// A root field named like an axis is an ordinary field: only `~` selects (SPEC §2.3, §6.3).
+locale: "a field"
+size:   1

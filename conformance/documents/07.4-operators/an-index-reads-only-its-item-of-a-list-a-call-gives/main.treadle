@@ -1,0 +1,4 @@
+// An index reads only the item it selects, whatever made the list: `f(0)` gives a list whose first
+// item divides by zero, and `x` reads only its second (SPEC §7.4).
+f(n): [1 / n, 2]
+x: f(0)[1]

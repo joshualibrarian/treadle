@@ -1,0 +1,4 @@
+// `true`, `false` and `null` are an error (`reserved-name`) as keys in every namespace (SPEC §2.3).
+#true: 1
+#d: { a?: #int, @null: "n" }
+~false: { fb: 1 }

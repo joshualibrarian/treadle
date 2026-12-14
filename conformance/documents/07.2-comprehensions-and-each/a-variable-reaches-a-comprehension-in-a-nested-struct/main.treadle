@@ -1,0 +1,5 @@
+// A comprehension's variable is in scope in its template, a comprehension inside a struct there
+// included (SPEC §7.2).
+outer: ["a", "b"]
+inner: ["1", "2"]
+grid:  { for o in outer { (o): { for i in inner { (i): o + i } } } }

@@ -1,0 +1,7 @@
+// A payload a shape interpolates from a field it leaves open has no value there and is no error,
+// as a string's is; a claim that fills the field reads it, and is judged by it (SPEC §3.5, §8.1).
+#d: { n: #string, p: pattern`a${n}` }
+x: #d & { n: "b", p: "ab" }
+y: #d & { n: "b", p: "ac" }
+#e: { n: #string, t: instant`${n}` }
+z: #e & { n: "2000-01-01T00:00:00Z" }

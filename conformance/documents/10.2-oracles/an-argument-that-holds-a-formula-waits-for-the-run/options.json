@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "home": "EUR"
+        },
+        "fx": {
+          "rate": [
+            {
+              "with": [
+                {
+                  "from": "EUR",
+                  "to": "USD"
+                }
+              ],
+              "answer": 1.08
+            }
+          ]
+        }
+      },
+      "value": {
+        "pair": {
+          "from": "EUR",
+          "to": "USD"
+        },
+        "rate": 1.08
+      }
+    }
+  ]
+}

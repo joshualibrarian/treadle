@@ -1,0 +1,3 @@
+@schema: { id: "example.pantry", version: 1 }
+flour: 2
+sugar: flour & "two"

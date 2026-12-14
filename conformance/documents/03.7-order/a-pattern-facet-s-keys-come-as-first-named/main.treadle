@@ -1,0 +1,4 @@
+// A facet given by a pattern lists no order, so its keys come as they were first named (SPEC §3.7).
+~region: pattern`[a-z]+`
+#lives:  { (~region): #int }
+x:       #lives & { south: 1, north: 2 }

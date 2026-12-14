@@ -1,0 +1,5 @@
+// An edit replaces what a claim's field holds, a container too, and the replacement meets every arm
+// of the shapes that field is written against, so it may take another arm (SPEC §9).
+#source:  ({ shop: #string } | { garden: #string, row: #int })
+#dish:    { name: #string, from?: #source }
+pancakes: #dish & { name: "pancakes", from: { shop: "corner" } }

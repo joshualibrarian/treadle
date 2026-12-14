@@ -1,0 +1,7 @@
+// `math.sum` adds the elements left to right, starting from the first, so a sum of quantities needs
+// no zero of their unit (SPEC §7.5).
+range:  math.sum(1..4)
+items:  math.sum([each n in 1..10: n²])
+values: math.sum({ a: 1, b: 2, c: 3 })
+time:   math.sum([5min, 30s])
+text:   math.sum(["a", "b"])

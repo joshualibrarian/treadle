@@ -1,0 +1,2 @@
+#e: #d & { @label: "Etiqueta" }
+#f: #d & { @label: { fr: "Étiquette" } }

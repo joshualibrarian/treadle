@@ -1,0 +1,29 @@
+{
+  "value": {
+    "fielded": {
+      "k": 1
+    },
+    "chained": {
+      "k": 1
+    },
+    "valued": 5
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "chained.@label"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "fielded.@label"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "plain.@label"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "valued.@label"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+// An offset runs to ±23:59: `+24:00` is no offset, and is ⊥ (`instant-syntax`) (SPEC §8.3).
+x: instant`2000-01-01T00:00:00+24:00`

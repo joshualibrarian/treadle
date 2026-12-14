@@ -1,0 +1,6 @@
+// Only a ~duration moves an #instant: a number added to one or taken from one, and a quantity of
+// another measure added to one, are ⊥ (`type-mismatch`) (SPEC §8.3).
+~bearing: { deg: 1 }
+a:        instant`2026-01-01T00:00:00Z` - 5
+b:        instant`2026-01-01T00:00:00Z` + 90deg
+c:        instant`2026-01-01T00:00:00Z` + 5

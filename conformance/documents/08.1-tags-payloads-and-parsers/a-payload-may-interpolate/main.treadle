@@ -1,0 +1,4 @@
+// A payload may interpolate: its text is evaluated first, and then handed to the parser
+// (SPEC §8.1).
+prefix: "ab"
+ok:     "ab12" & pattern`${prefix}[0-9]+`

@@ -1,0 +1,15 @@
+// A disjunction each of whose arms is a shape or names no field, as a scalar and `_` do, is among a
+// chain's shapes, wherever it is written: in `x`, `y` and `w` alike, the claims `s` and `e`
+// co-author first, and the default of `d` or `m` meets both of `s`'s arms, two defaults, ⊥
+// (`ambiguous-default`) where `x`, `y` and `w` are read. Read by name, `ed` is the value its chain
+// comes to, `{}`, which carries no mark, so `z`, as `s`, is ⊥ (`undecided`) (SPEC §3.3, §3.4).
+#d0: { r: 1 } | { q: 1 }
+d:   1 | *_
+m:   #string | 1 | *_
+s:   #d0 & {}
+e:   {}
+ed:  e & d
+x:   d & s & e
+y:   e & d & s
+w:   e & m & s
+z:   ed & s

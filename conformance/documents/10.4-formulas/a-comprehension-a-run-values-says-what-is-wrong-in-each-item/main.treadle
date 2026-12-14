@@ -1,0 +1,7 @@
+// A comprehension reads one element at a time, at a run as at load: each item that is ⊥ at the run
+// says its own error, whether the item reads the oracle or the source does, and a fault every item
+// gives alike is said once, at the first (SPEC §7.2, §10.4, §12.2).
+$site:  { scale: _, items: [...#int], name: #string }
+scaled: [each n in [1, 2]: n * $site.scale]
+named:  [each n in $site.items: n * "s"]
+alike:  [each n in [1, 2]: $site.name & 90s]

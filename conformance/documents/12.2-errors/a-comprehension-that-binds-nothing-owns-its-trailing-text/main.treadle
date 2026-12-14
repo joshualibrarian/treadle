@@ -1,0 +1,3 @@
+// A comprehension whose variable is named twice binds nothing, and the text after it is its
+// entry's: a mistake there is reported (SPEC §1.2, §12.2).
+y: { for k, k in [1] { a: 1 } junk }

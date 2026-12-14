@@ -1,0 +1,3 @@
+// `en-us` is not in BCP 47's canonical case, so its directory selects no key of `~locale`, an error
+// (`unknown-axis`), and never a second English (SPEC §6.3).
+title: "Color"

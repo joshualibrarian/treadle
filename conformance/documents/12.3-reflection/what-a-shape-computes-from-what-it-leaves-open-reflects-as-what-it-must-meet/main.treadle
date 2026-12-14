@@ -1,0 +1,9 @@
+// An operator over a constraint has no value inside a shape, so a definition that meets one with a
+// disjunction is that disjunction, and reflects as a union; one that meets it with nothing is any
+// value (SPEC §3.5, §12.3).
+#circle: { radius: #int }
+#square: { side: #int }
+#rect:   { width: #int }
+#shape:  (#circle | #square) * 2 & (#circle | #rect)
+#sized:  #int * 2 & (#circle | #rect)
+#twice:  #int * 2

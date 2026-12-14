@@ -1,0 +1,5 @@
+// `use`, an axis and a contract belong at a fragment's root, and are an error (`syntax`) anywhere
+// else (SPEC §2.2).
+a: { use foo }
+b: { ~locale: "es" }
+c: { $site: { port: #int } }

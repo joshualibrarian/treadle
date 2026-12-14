@@ -1,0 +1,9 @@
+// What decides a definition's nested struct is read where it is written, as at its top level: an
+// `if`'s condition, a guard and a comprehension's source each read the shape's own field, which no
+// claim has given, and the claim's field decides nothing (`type-mismatch`) (SPEC §3.5, §7.2, §7.3).
+#order: { gift: #bool, card: { to: #string, if gift { message: #string } } }
+#steps: { n: #int, plan: { first: 1, for i in [1, 2] if i <= n { ("step${i}"): i } } }
+#runs:  { n: #int, plan: { first: 1, for i in 1..n { ("step${i}"): i } } }
+o:      #order & { gift: true, card: { to: "Ada" } }
+x:      #steps & { n: 2 }
+y:      #runs & { n: 2 }

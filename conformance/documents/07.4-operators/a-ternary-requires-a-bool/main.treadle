@@ -1,0 +1,2 @@
+// The ternary's condition must be a `#bool`: a number there is ⊥ (`type-mismatch`) (SPEC §7.4).
+a: 3 ? 1 : 2

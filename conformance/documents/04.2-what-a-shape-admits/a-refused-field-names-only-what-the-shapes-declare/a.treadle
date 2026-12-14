@@ -1,0 +1,4 @@
+// A field no shape admits is refused with what the shapes declare and the key rules they give,
+// never the fields a claim wrote that a rule admits (SPEC §4.2, §12.2).
+#s:  { r: { pattern`[a-z]`: #int, keep?: #int } }
+web: #s & { r: { a: 1, b: 2 } }

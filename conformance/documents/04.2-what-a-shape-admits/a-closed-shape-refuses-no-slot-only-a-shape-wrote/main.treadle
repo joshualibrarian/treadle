@@ -1,0 +1,9 @@
+// A closed shape refuses what a claim states, never a slot only a shape wrote and nothing answered,
+// in a disjunction's arm as anywhere: `a` holds no q, so #empty admits it, whether `a` stands alone
+// or as an arm (SPEC §3.3, §3.4, §4.2, §4.3).
+#optional: { q?: #int }
+#empty:    {}
+a:         #optional & {}
+alone:     a & #empty
+armed:     (a | 5) & #empty
+inline:    (#optional & {} | 5) & #empty

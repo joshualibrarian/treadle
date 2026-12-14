@@ -1,0 +1,3 @@
+// An axis is declared once in a bundle: a second declaration, here in another fragment, is an error
+// (`duplicate-name`) at the later one (SPEC §6.1).
+~theme: ["light"]

@@ -1,0 +1,5 @@
+// A claim met with two shapes in one chain admits the fields either names: a field neither names is
+// refused (`field-not-allowed`), told every field the two admit together (SPEC §4.2).
+#info:    { name: #string }
+#contact: { email: #string }
+a:        { name: "Ada", emial: "ada@example.org" } & #info & #contact

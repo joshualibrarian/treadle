@@ -1,0 +1,3 @@
+// An edit to `_` leaves a field no data, so the export leaves it out (SPEC §9).
+a: 1
+b: 2

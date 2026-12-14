@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "device": {
+          "now": 1000000000000
+        }
+      },
+      "errors": [
+        {
+          "code": "field-not-allowed",
+          "path": "q.c"
+        },
+        {
+          "code": "conflict",
+          "path": "r.a"
+        }
+      ]
+    }
+  ]
+}

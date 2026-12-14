@@ -1,0 +1,4 @@
+// A fold's step is called as any function is, so one that re-enters itself through the fold is
+// ⊥ (`recursion`) (SPEC §7.1, §7.5).
+f(total, k): k == 0 ? total : math.fold(0..k - 1, total, f)
+x: f(0, 3)

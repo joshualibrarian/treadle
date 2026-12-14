@@ -1,0 +1,4 @@
+// A definition's field that reads its claim's field conflicts only where the definition lands, so
+// the conflict is named by the path where it lands, `bake.pan.rows` (SPEC §3.5, §12.2).
+#tray: { cups?: #int, rows: cups } & { rows: 2 }
+bake:  { pan: #tray & { cups: 3 } }

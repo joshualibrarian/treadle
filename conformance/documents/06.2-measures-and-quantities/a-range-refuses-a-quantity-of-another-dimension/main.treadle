@@ -1,0 +1,4 @@
+// A quantity against a range of another dimension, or of bare numbers, is ⊥ (`unit-mismatch`)
+// (SPEC §6.2).
+a: 30m & 0km/h..100km/h
+b: 5s & 0..10

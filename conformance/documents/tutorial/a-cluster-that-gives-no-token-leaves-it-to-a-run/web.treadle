@@ -1,0 +1,30 @@
+// service/web.treadle — the tutorial's step 9, its cluster answered at load with no token: what
+// reads the token waits for a run, and a run that does not answer it finds it missing
+// (SPEC §10.2, §10.3)
+~env: ["dev", "stage", "prod"]
+
+/// What the cluster tells each service it runs. The host answers it, so the token is in no file.
+$cluster: { host: #string, port: #int & 1..65535, token: #string }
+
+/// A service the cluster runs. Its replicas may differ in each environment.
+#service: {
+  name:     #string
+  image:    #string
+  port:     #int & 1..65535
+  replicas: #int & 1..20 | { (~env): #int & 1..20 }
+  memory:   ~data & 64MiB..16GiB
+  url:      "https://${$cluster.host}:${$cluster.port}/${name}"
+}
+
+web: #service & {
+  name:   "web"
+  image:  "registry.example.org/web:1.4"
+  port:   8080
+  memory: 512MiB
+}
+
+/// How the web service signs in to the cluster, and when its rollout must be done by.
+rollout: {
+  auth:     "Bearer ${$cluster.token}"
+  deadline: $device.now + 10min
+}

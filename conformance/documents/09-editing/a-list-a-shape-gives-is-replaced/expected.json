@@ -1,0 +1,69 @@
+{
+  "value": {
+    "cast": {
+      "name": "cast iron"
+    },
+    "steel": {
+      "name": "steel"
+    },
+    "pancakes": {
+      "tools": [
+        {
+          "name": "pan"
+        }
+      ],
+      "kit": {
+        "pans": [
+          {
+            "pan": {
+              "name": "cast iron"
+            }
+          }
+        ]
+      }
+    },
+    "crepes": {
+      "tools": [
+        {
+          "name": "whisk"
+        }
+      ],
+      "kit": {
+        "pans": [
+          {
+            "pan": {
+              "name": "steel"
+            }
+          }
+        ]
+      }
+    },
+    "jar": {
+      "seal": 4
+    },
+    "pot": {
+      "marks": {
+        "mark": 13
+      }
+    },
+    "two": [
+      1
+    ],
+    "tray": {},
+    "limit": 10
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "shelf.label"
+    },
+    {
+      "code": "missing-required",
+      "path": "shelf.slots"
+    },
+    {
+      "code": "missing-required",
+      "path": "tray.slots"
+    }
+  ]
+}

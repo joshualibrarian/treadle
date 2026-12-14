@@ -1,0 +1,2 @@
+// The date must exist: `2000-02-30` is ⊥ (`instant-syntax`), not rolled over (SPEC §8.3).
+a: instant`2000-02-30T00:00:00Z`

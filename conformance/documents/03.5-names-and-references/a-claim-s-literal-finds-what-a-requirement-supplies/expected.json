@@ -1,0 +1,13 @@
+{
+  "value": {
+    "x": {
+      "gift": true,
+      "wrapping": {
+        "colour": "red",
+        "finish": "matte",
+        "note": "matte"
+      }
+    }
+  },
+  "errors": []
+}

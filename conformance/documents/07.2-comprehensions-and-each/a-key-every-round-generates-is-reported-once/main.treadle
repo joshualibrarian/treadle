@@ -1,0 +1,4 @@
+// A key two rounds generate is an error (`duplicate-name`), reported once however many rounds
+// repeat it, in braces and in brackets alike (SPEC §7.2, §12.2).
+x: { for v in [1, 2, 3] { k: v } }
+y: [ for v in [1, 2, 3] { k: v } ]

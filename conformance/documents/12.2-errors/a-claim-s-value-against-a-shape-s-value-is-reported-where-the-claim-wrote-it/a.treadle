@@ -1,0 +1,5 @@
+// A claim's value that differs from a value a shape gives as data is ⊥ (`conflict`), said where the
+// claim wrote it, whichever fragment brings the shape, earlier or later (SPEC §12.2).
+#tray: { cups: 12 }
+bake:  { cups: 6 }
+fry:   #tray & {}

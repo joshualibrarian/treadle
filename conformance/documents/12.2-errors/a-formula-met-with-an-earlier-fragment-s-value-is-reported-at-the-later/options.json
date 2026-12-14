@@ -1,0 +1,27 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "mode": "fast"
+        }
+      },
+      "value": {
+        "mode": "fast"
+      }
+    },
+    {
+      "answers": {
+        "site": {
+          "mode": "slow"
+        }
+      },
+      "errors": [
+        {
+          "code": "conflict",
+          "path": "mode"
+        }
+      ]
+    }
+  ]
+}

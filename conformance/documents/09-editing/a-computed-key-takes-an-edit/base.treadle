@@ -1,0 +1,2 @@
+// A computed key takes `=` as any key does: `("a") = 2` is an edit (SPEC §9).
+x: { a: 1 }

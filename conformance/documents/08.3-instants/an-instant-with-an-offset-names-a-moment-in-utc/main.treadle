@@ -1,0 +1,3 @@
+// An instant written with an offset is the moment it names: `05:30:00+05:30` is `00:00:00Z`
+// (SPEC §8.3).
+a: instant`2000-01-01T05:30:00+05:30`

@@ -1,0 +1,5 @@
+// `{ value, unit }` is a quantity only where its contract admits a measure's quantities and no
+// struct: under `~duration | { value: #int, unit: #string }` it is the struct it writes (SPEC §13).
+$s: { d: ~duration, raw: ~duration | { value: #int, unit: #string } }
+a:  $s.d
+b:  $s.raw.unit

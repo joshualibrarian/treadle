@@ -1,0 +1,3 @@
+// A selection on an axis no fragment declares is an error (`unknown-axis`) (SPEC §6.3).
+~nowhere: "x"
+a:        1

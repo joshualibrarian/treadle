@@ -1,0 +1,6 @@
+// An operator after an entry's first error dangles nothing: reading resumes after the next
+// separator, the line after it read, in a container too (SPEC §12.2).
+x: a ? :
+y: 1
+z: { a: true ? :
+  b: 1 }

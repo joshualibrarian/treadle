@@ -1,0 +1,11 @@
+{
+  "value": {
+    "flour": 2
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "stock"
+    }
+  ]
+}

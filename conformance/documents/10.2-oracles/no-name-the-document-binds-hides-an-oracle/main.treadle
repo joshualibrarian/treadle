@@ -1,0 +1,7 @@
+// No field, parameter or variable hides an oracle: `$site` reads the host's answer wherever it is
+// written, beside a field, a parameter and a variable named `site` (SPEC §3.5, §10.2).
+site:    { port: 1 }
+inner:   { site: 2, p: $site.port }
+f(site): $site.port
+q:       f(0)
+ports:   [each site in [1]: $site.port]

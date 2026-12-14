@@ -1,0 +1,2 @@
+// A quantity's exponent is a number: a string is ⊥ (`type-mismatch`) (SPEC §6.2).
+a: 3m ^ "x"

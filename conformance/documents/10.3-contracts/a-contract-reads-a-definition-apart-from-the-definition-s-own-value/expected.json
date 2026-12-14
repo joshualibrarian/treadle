@@ -1,0 +1,29 @@
+{
+  "value": {
+    "limit": 10,
+    "x": {
+      "n": 3
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#log"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#scaled"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#window.n"
+    }
+  ],
+  "reflect": {
+    "contracts": {
+      "fx": {
+        "names": "#window"
+      }
+    }
+  }
+}

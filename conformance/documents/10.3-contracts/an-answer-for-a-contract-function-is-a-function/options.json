@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "fx": {
+          "rate": 5
+        }
+      },
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "$fx.rate"
+        }
+      ]
+    }
+  ]
+}

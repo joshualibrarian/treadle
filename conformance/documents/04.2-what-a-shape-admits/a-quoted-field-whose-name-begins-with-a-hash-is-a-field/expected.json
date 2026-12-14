@@ -1,0 +1,13 @@
+{
+  "value": {
+    "badge": {
+      "#id": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "badge.colour"
+    }
+  ]
+}

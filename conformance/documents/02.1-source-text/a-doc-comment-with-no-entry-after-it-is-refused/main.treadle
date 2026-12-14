@@ -1,0 +1,6 @@
+// A doc comment at the end of its container documents nothing, and is an error (`syntax`)
+// (SPEC §2.1).
+a: {
+  b: 1
+  /// dangling
+}

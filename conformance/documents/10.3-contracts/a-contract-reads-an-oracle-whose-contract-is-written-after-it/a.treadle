@@ -1,0 +1,8 @@
+// A contract may read an oracle whose contract is written after it, in one fragment or another:
+// references are order-free, and every contract names its oracle before any is read (SPEC §2.7,
+// §3.5, §10.3).
+$fx:    { n: 1..$site.max }
+$tool:  { n: 1..$gauge.max }
+$gauge: { max: #int }
+x:      $fx.n
+y:      $tool.n

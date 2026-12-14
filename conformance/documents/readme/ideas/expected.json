@@ -1,0 +1,26 @@
+{
+  "value": {
+    "kind": "bake",
+    "times": {
+      "bake-time": 20
+    },
+    "span": {
+      "value": 90,
+      "unit": "min"
+    },
+    "trip": {
+      "value": 180,
+      "unit": "km"
+    },
+    "boil": true,
+    "level": {
+      "value": 30,
+      "unit": "dBm"
+    },
+    "spelt": {
+      "value": 90,
+      "unit": "s"
+    }
+  },
+  "errors": []
+}

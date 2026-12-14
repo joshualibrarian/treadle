@@ -1,0 +1,11 @@
+// A nested edit in a sequence's entry replaces what earlier fragments wrote there, beside an entry
+// its own sequence adds after theirs: a field a shape's claim holds, as in `s`, a word of a
+// `#text`, as in `t`, and a whole struct, as in `u`; and so in one literal, as in `v` (SPEC §3.7,
+// §9).
+#p: { x?: #int }
+#q: { words?: #text }
+#r: { about?: { title?: #string } }
+s: [ a: #p & { x: 1 }, b: #p & { x: 2 } ]
+t: [ a: #q & { words: { en: "One" } }, b: #q & { words: { en: "Two" } } ]
+u: [ a: #r & { about: { title: "One" } }, b: #r & { about: { title: "Two" } } ]
+v: [ b: #p & { x: 2 } ] & [ b: { x = 3 }, c: { x: 4 } ]

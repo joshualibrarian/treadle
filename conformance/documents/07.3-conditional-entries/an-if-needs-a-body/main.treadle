@@ -1,0 +1,3 @@
+// A conditional entry is `if` with its condition and a `{ … }` body, and one without a body is an
+// error (`syntax`) (SPEC §7.3).
+x: { if true }

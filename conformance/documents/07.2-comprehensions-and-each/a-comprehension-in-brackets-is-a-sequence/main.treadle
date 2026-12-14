@@ -1,0 +1,6 @@
+// A comprehension written in `[ ]` generates a sequence, not a list, its entries in the order the
+// source gives them, and nested comprehensions in brackets make one sequence, in the order the loops
+// give them (SPEC §2.4, §7.2).
+names: ["mix", "rest", "fry"]
+steps: [ for i, n in names { (n): { index: i } } ]
+cells: [ for r in ["r1", "r2"] { for c in ["c1", "c2"] { (r + c): 1 } } ]

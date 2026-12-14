@@ -1,0 +1,3 @@
+// Zero watts lies no number of tenfolds above any reference, so a level meets by its linear value:
+// 0 dBm is 1 mW, and `0dBm & 0W` is ⊥ (`conflict`) (SPEC §6.2).
+a: 0dBm & 0W

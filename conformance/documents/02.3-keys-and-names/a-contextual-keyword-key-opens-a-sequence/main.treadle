@@ -1,0 +1,5 @@
+// A contextual keyword followed by `:` is a key, so it opens a sequence as any key does
+// (SPEC §2.3, §2.4).
+x: [ if: 1 ]
+y: [ for: 2 ]
+z: [ use: 3 ]

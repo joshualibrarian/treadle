@@ -1,0 +1,19 @@
+{
+  "budgets": {
+    "stringLength": 10
+  },
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "s": "abcdefgh"
+        }
+      },
+      "errors": [
+        {
+          "code": "budget-string-length"
+        }
+      ]
+    }
+  ]
+}

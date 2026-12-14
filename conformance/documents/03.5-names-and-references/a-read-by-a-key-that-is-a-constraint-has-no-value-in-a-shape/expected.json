@@ -1,0 +1,17 @@
+{
+  "value": {
+    "items": {
+      "sword": {
+        "damage": 7
+      },
+      "bow": {
+        "damage": 4
+      }
+    },
+    "knight": {
+      "weapon": "sword",
+      "damage": 7
+    }
+  },
+  "errors": []
+}

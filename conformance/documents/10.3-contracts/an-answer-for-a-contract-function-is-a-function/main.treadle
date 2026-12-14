@@ -1,0 +1,4 @@
+// Where a contract declares a function, an answer that is not one is ⊥ (`type-mismatch`)
+// (SPEC §10.3).
+$fx:   { rate(from, to): #number }
+total: $fx.rate("EUR", "USD")

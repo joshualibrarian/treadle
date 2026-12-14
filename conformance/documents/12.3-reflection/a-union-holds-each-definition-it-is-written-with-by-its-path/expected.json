@@ -1,0 +1,47 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#rest": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "measure"
+          },
+          {
+            "names": "#portion"
+          },
+          {
+            "names": "#stage"
+          }
+        ]
+      },
+      "#wider": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#rest"
+          },
+          {
+            "names": "#bool"
+          }
+        ]
+      },
+      "#spelt": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "literal"
+          },
+          {
+            "kind": "literal"
+          },
+          {
+            "kind": "scalar"
+          }
+        ]
+      }
+    }
+  }
+}

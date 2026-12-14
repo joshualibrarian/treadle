@@ -1,0 +1,11 @@
+// An annotation reflects as its declaration judges it, with what the declaration gives it. One the
+// declaration refuses is ⊥, by its type, by a field it does not admit or by one it holds that its
+// type refuses, and so is one that conflicts; each reflects as none, and where every one is, the
+// definition has none (SPEC §4.4, §12.3).
+#card:  { @title?: #string, @size?: #int, @label?: { full?: #string, size: *2 | 3 } }
+#given: #card & { @label: { full: "Tray" } }
+#plain: #card & { @title: 3 }               // type-mismatch: 3 is not a #string
+#sized: #card & { @title: 3, @size: 2 }     // type-mismatch: 3 is not a #string
+#named: #card & { @label: { fulll: "R" } }  // field-not-allowed: `fulll`
+#typed: #card & { @label: { full: 1 } }     // type-mismatch: 1 is not a #string
+#clash: #card & { @title: "a" & "b" }       // conflict: "b" and "a"

@@ -1,0 +1,6 @@
+// The host calls a function at a run with arguments it hands in as data, read as answers are, and
+// the call is what the same call written in the document would be (SPEC §10.4, §12.6).
+twice(x):  x * 2
+second(r): r.b
+total(xs): math.sum(xs)
+tools: { half(x): x / 2 }

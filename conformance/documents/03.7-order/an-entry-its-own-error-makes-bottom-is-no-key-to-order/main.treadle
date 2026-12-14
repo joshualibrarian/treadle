@@ -1,0 +1,8 @@
+// A sequence's keys are its entries that hold a value: an entry ⊥ by its own error, whatever it
+// is, a cycle included, is no key, so it asks no question of order of the entries beside it (SPEC
+// §3.7, §12.2).
+#plan:  { steps?: [ fry?: #int, serve?: #int, _: #int ] }
+#cook:  { steps?: [ mix?: #int, serve?: #int, _: #int ] }
+#fried: { steps?: [ fry: 2.0, _: #int ] }
+t:      { steps: [ mix: 1 ] } & #plan & #cook & #fried
+u:      { steps: [ mix: 1 ] } & #fried & #plan & #cook

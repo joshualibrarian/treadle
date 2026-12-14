@@ -1,0 +1,22 @@
+{
+  "value": {
+    "pancakes": {
+      "serves": 4,
+      "half": {
+        "serves": 2,
+        "portions": 2
+      }
+    },
+    "crepes": {
+      "serves": 6,
+      "parts": [
+        {
+          "serves": 3,
+          "parts": [],
+          "portions": 3
+        }
+      ]
+    }
+  },
+  "errors": []
+}

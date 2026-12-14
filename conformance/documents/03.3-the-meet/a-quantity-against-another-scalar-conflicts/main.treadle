@@ -1,0 +1,4 @@
+// A quantity against a string, `null` or an instant is ⊥ (`conflict`) (SPEC §3.3).
+a: "a" & 1s
+b: null & 1s
+c: 1s & instant`2026-01-01T00:00:00Z`

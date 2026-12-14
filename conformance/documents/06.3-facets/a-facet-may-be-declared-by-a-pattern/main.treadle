@@ -1,0 +1,3 @@
+// A facet may be declared by a pattern that its keys must match (SPEC §6.3).
+#region: pattern`[a-z]{2}`
+~region: #region

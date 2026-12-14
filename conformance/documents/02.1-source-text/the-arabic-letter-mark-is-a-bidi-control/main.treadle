@@ -1,0 +1,4 @@
+// U+061C ARABIC LETTER MARK is a bidirectional control, an error (`bidi-control`) in a comment as
+// elsewhere (SPEC §2.1).
+// a؜b
+x: 1

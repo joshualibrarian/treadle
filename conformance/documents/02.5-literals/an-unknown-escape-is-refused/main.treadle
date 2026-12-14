@@ -1,0 +1,2 @@
+// A string's escapes are a fixed set: `\q` is an error (`bad-escape`) (SPEC §2.5).
+a: "\q"

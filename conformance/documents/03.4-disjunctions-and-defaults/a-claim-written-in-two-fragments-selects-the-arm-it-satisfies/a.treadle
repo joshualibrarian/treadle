@@ -1,0 +1,5 @@
+// The fragments that write one field meet as one: a claim one fragment writes selects the arm of a
+// disjunction of shapes another meets it with, as one claim would — and so does a claim met with a
+// disjunction already narrowed to claims (SPEC §2.7, §3.3, §3.4).
+logo:  #shape & {}
+badge: #shape & {}

@@ -1,0 +1,3 @@
+$fx:   #window
+$site: { n: #scaled }
+$calc: { rate: #log }

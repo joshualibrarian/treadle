@@ -1,0 +1,4 @@
+// A definition's field may read the claim it is met into by its path: x.q reads x.k, which the
+// claim wrote — no value needs its own (SPEC §3.5).
+#d: { q: x.k, k?: #int }
+x:  #d & { k: 1 }

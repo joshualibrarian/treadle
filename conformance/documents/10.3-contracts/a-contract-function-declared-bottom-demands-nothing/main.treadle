@@ -1,0 +1,4 @@
+// A contract function whose answer shape is ⊥ whatever it is given demands nothing, so a run whose
+// answer lacks it says nothing more of it (SPEC §10.3, §12.2).
+$fx: { f(x): 1..limit }
+r2:  $fx.f(2)

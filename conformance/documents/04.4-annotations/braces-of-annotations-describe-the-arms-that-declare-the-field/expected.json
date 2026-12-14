@@ -1,0 +1,21 @@
+{
+  "value": {
+    "fan": {
+      "mode": "fan",
+      "speed": 3
+    },
+    "bake": {
+      "mode": "bake",
+      "heat": 180
+    },
+    "cool": {
+      "mode": "fan",
+      "speed": 1
+    },
+    "roast": {
+      "mode": "bake",
+      "heat": 200
+    }
+  },
+  "errors": []
+}

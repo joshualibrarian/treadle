@@ -1,0 +1,3 @@
+// Bounded quantifiers nested in each other multiply the program they compile to, and the whole
+// is held to `patternProgram` (SPEC §8.2, §11).
+#s: pattern`(((a{50}){50}){50})`

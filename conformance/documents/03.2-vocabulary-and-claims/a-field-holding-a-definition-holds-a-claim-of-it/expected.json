@@ -1,0 +1,19 @@
+{
+  "value": {
+    "m": {
+      "s": {
+        "n": 1
+      }
+    },
+    "x": {
+      "k": 5,
+      "n": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "x.z"
+    }
+  ]
+}

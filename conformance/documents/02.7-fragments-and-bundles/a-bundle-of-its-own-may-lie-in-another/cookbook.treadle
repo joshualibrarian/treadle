@@ -1,0 +1,4 @@
+// A bundle's own directory may lie inside another's: the cookbook's fragments are its own file
+// and `about/preface`, and its recipe is a bundle of its own (SPEC §2.7).
+@schema: { id: "example.cookbook", version: 1 }
+title: "Weeknights"

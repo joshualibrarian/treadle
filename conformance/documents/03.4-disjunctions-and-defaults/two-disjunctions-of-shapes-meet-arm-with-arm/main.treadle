@@ -1,0 +1,11 @@
+// Two disjunctions of shapes meet arm with arm: `#one` is the circle with a label, the circle with
+// a side, the square with a label, and the square, each pair composed, and a claim selects the one
+// arm that admits it and answers its demands (SPEC §3.4).
+#circle:   { radius: #int }
+#square:   { side: #int }
+#labelled: { label: #string }
+#one:      (#circle | #square) & (#labelled | #square)
+circle:    #one & { radius: 1, label: "x" }
+square:    #one & { side: 1 }
+tagged:    #one & { side: 1, label: "x" }
+both:      #one & { radius: 1, side: 1 }

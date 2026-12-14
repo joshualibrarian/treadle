@@ -1,0 +1,4 @@
+// A stamp on a value that is ⊥ stamps nothing: `y`'s operand in the selecting fragment reads a name
+// nothing binds (`unknown-name`), so it is ⊥, and no arm of `y`'s disjunction is refuted by a
+// struct of the fragment's keys (SPEC §6.3, §12.2).
+y: #S & { a: "m" } | *"s"

@@ -1,0 +1,4 @@
+bake: #tray
+fry:  #lined
+stew: { lined: null }
+pie:  null

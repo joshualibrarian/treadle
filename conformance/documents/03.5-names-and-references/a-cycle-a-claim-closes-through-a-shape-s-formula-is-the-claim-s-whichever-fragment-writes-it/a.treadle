@@ -1,0 +1,7 @@
+// A cycle that runs through a claim's field and a definition's formula is the claim's, and is ⊥
+// (`reference-cycle`): named by the claim's path, and said at its member first in the shape's
+// order, `cups`, whose operand is the shape's formula, whether the claim is written in an earlier
+// fragment than the definition or a later one, each claim's cycle its own (SPEC §3.5, §12.2).
+#tray: { cups: rows + 1, rows: _ }
+bake:  { rows: cups }
+fry:   #tray

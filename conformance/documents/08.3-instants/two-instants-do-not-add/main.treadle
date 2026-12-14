@@ -1,0 +1,3 @@
+// Instants are points, and points do not add: two instants added are ⊥ (`type-mismatch`)
+// (SPEC §8.3).
+a: instant`2000-01-01T00:00:00Z` + instant`2000-01-01T00:00:00Z`

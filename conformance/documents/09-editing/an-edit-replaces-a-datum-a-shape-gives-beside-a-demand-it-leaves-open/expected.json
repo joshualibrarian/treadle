@@ -1,0 +1,24 @@
+{
+  "value": {
+    "mine": {
+      "lid": {
+        "colour": "red"
+      }
+    },
+    "yours": {
+      "lid": {
+        "colour": "red"
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "mine.lid.size"
+    },
+    {
+      "code": "missing-required",
+      "path": "yours.lid.size"
+    }
+  ]
+}

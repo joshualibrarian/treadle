@@ -1,0 +1,4 @@
+// `math` meets a document's own `math` as any field does: a struct adds to it (SPEC §12.5).
+math: { sq(x): x * x }
+a:    math.sq(3)
+b:    math.abs(-4)

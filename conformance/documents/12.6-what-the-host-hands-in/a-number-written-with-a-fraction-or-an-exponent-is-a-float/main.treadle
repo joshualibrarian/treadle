@@ -1,0 +1,9 @@
+// A number the host hands in written with a fraction or an exponent is a float, whatever its value,
+// and any other is exact: so `2.0 / 4` is 0.5 and `2 / 4` is 1/2, in a constant, a quantity and a
+// call's argument alike (SPEC §12.6, §13).
+$s: { whole: #number, fraction: #number, exponent: #number, wait: ~duration }
+whole:     $s.whole / 4
+fraction:  $s.fraction / 4
+exponent:  $s.exponent / 4
+wait:      $s.wait / 4
+half(n):   n / 2

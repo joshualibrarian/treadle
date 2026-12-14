@@ -1,0 +1,6 @@
+// A quantity's number is exact when it is written exact, and converting through exact sizes keeps
+// it exact, in the left operand's unit; a float operand makes a float (SPEC §6.2).
+a: 30min + 1h
+b: 1h + 30min
+c: 90s * 2
+d: 2.5min + 15s

@@ -1,0 +1,6 @@
+// A locale's region is the first subtag past its language of two letters or three digits: `TW`,
+// past the script `Hant` (SPEC §10.5).
+first:   $device.region.firstDay
+weekend: $device.region.weekend
+hours:   $device.region.hours
+code:    $device.region.code

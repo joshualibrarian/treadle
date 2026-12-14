@@ -1,0 +1,4 @@
+// A struct a definition fixes is hidden behind an unanswered field only when that is all it lacks:
+// size is a hole of its own, so pan is missing beside serves (SPEC §3.5, §4.3).
+#batch:   { serves: #int, pan: { eggs: serves + 1, size: #int } }
+pancakes: #batch & {}

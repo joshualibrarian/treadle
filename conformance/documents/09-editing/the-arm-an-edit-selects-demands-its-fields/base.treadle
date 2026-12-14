@@ -1,0 +1,8 @@
+// An edit meets every arm of the shape the field wrote, whether a definition names the disjunction
+// or it is written inline, and the arm it selects demands its fields: a rectangle with no `height`
+// is missing it (`missing-required`) (SPEC §9, §4.3).
+#circle: { radius: #number }
+#rect:   { width: #number, height: #number }
+#shape:  #circle | #rect
+logo:    #shape & { radius: 3 }
+badge:   (#circle | #rect) & { radius: 3 }

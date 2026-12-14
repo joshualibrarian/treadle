@@ -1,0 +1,9 @@
+// Two levels compare and meet by the decades between them, the same in either order, and exactly
+// where their references differ by a power of ten (SPEC §6.2).
+~amount: { u: 1, dBx: { ref: 12u, decade: 10dB }, dBy: { ref: 120u, decade: 10dB } }
+a:       10dBx == 120u
+b:       0dBy == 120u
+c:       10dBx == 0dBy
+d:       0dBy == 10dBx
+e:       10dBx & 0dBy
+f:       11dBx > 0dBy

@@ -1,0 +1,2 @@
+bake: #tray
+fry:  { size: "small" | *"large" }

@@ -1,0 +1,8 @@
+// A datum a claim gives a field its shape computes from fields the claim leaves out stands, as the
+// computation has no value yet: `x` is `{ v: 10 }`. Once another fragment gives the input, the
+// two meet: `five` holds, and `four`'s 10 and 8 conflict (`conflict`) (SPEC §3.5).
+#dk:  { k?: #int, v?: k * 2 }
+x:    #dk & { v: 10 }
+y:    x.v + 1
+five: #dk & { v: 10 }
+four: #dk & { v: 10 }

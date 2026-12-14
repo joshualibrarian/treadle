@@ -1,0 +1,5 @@
+// A path through an annotation names it with its `@`, as it is written, at every depth, in a
+// definition or a claim: each conflict is ⊥ (`conflict`) (SPEC §4.4).
+#button: { @label: { full: "Save" & "Keep" } }
+#panel:  { @hint: 1 & 2 }
+heading: { @label: { full: "Open" & "Shut" }, size: 1 }

@@ -1,0 +1,5 @@
+// A measure may name no unit of size 1: its base is the size 1 that no unit names, reflected as
+// none, and its units convert by their sizes (SPEC §6.2, §12.3).
+~stride: { pace: 2, leap: 3 }
+both:    1pace + 1leap
+ratio:   1leap / 1pace

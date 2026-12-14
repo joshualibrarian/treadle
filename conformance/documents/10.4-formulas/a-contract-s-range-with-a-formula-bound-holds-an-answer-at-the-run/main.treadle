@@ -1,0 +1,5 @@
+// A contract's range with a formula for a bound holds an answer at the run, as any range does: `7`
+// is refused (`out-of-range`) where `$site.max` is 5, and holds where it is 9 (SPEC §10.3, §10.4).
+$site: { max: #int }
+$fx:   { n: 1..$site.max }
+x:     $fx.n

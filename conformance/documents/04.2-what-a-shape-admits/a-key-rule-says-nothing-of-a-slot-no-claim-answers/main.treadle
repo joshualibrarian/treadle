@@ -1,0 +1,8 @@
+// A key rule judges the value a claim holds in a field, never a slot no one fills: #recipe's
+// `serves` is a #int, and #labels' rule requires a #string, but nothing gives `serves` a value, so
+// the two say nothing, in whichever order the claims meet them (SPEC §4.2, §12.2).
+#recipe:  { serves?: #int }
+#labels:  { _: #string }
+pancakes: (#recipe & {}) & #labels & {}
+crepes:   #recipe & #labels & {}
+waffles:  {} & #labels & #recipe

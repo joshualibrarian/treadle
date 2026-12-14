@@ -1,0 +1,4 @@
+// A malformed entry reports its first error and no other: braces whose only entry is a malformed
+// annotation describe nothing, and leave no field holding only annotations (SPEC §4.4, §12.2).
+recipe: { @#name: "Pancakes" }      // syntax: an annotation is no definition
+dish:   { @name "Pancakes" }        // syntax: the key needs its colon

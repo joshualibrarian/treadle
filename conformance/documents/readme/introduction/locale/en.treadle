@@ -1,0 +1,2 @@
+// locale/en.treadle — the directory names the facet and the file its key: all it says is English
+pancakes: { name: "Pancakes" }

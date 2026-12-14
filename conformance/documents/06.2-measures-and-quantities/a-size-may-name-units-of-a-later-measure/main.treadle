@@ -1,0 +1,5 @@
+// A unit's size may name units of measures declared after its own (SPEC §6.2).
+~crowd:   { busy: 4seat·room⁻¹ }
+~seating: { room: 1 }
+~seats:   { seat: 1 }
+a:        1busy & 8seat/room / 2

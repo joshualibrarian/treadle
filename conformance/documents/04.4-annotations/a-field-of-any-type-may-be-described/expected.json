@@ -1,0 +1,15 @@
+{
+  "value": {
+    "salad": {
+      "source": {
+        "name": "Ana"
+      },
+      "prep": {
+        "value": 10,
+        "unit": "min"
+      },
+      "diet": "vegan"
+    }
+  },
+  "errors": []
+}

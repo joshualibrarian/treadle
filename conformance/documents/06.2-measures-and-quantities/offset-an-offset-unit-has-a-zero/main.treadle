@@ -1,0 +1,2 @@
+// An offset unit is a step and a zero: one with no zero is an error (`bad-axis`) (SPEC §6.2).
+~t: { Kx: 1, "°X": { step: 1 } }

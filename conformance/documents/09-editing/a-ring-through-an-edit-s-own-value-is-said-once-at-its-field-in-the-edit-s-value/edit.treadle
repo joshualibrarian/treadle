@@ -1,0 +1,6 @@
+x =    { q: y }
+link = #node & {}
+l =    [ { q: m } ]
+n =    { k: [ { q: o } ] }
+p =    [ s ]
+crate = #crate & {}

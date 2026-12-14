@@ -1,0 +1,9 @@
+// An arm of one disjunction of shapes and an arm of another survive together where each names every
+// field of the other that some arm of its own disjunction names: `#c1` names the `a` `#c2` names,
+// and no arm of the first names `#c2`'s `b`, so `#c1 & #c2` survives, as `#x` does (SPEC §3.4).
+#c1:   { a: #int }
+#c2:   { a: #int, b?: #int }
+#x:    { x: #int }
+#both: (#c1 | #x) & (#c2 | #x)
+a:     #both & { a: 1, b: 2 }
+x:     #both & { x: 3 }

@@ -1,0 +1,3 @@
+// A directory one of whose fragments writes `@schema` is a bundle of its own, wherever it lies,
+// so this bundle leaves out `pantry/` (SPEC §2.7).
+name: "kitchen"

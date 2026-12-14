@@ -1,0 +1,8 @@
+// Two fragments declare one definition, and their fields disagree (`type-mismatch`): the error is
+// said in the later fragment's declaration, as any disagreement between two shapes is, the values
+// two references bring to one claim included (`ambiguous-default`) (SPEC §3.3, §12.2).
+#recipe: { serves: 1.5 }
+#batch:  { serves: #int }
+#matte:  *"matte" | "gloss"
+#gloss:  "matte" | *"gloss"
+finish:  #matte

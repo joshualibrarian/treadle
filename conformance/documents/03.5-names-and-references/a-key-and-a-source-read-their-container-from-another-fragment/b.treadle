@@ -1,0 +1,2 @@
+method: "bake"
+times:  { steps: ["mix"] }

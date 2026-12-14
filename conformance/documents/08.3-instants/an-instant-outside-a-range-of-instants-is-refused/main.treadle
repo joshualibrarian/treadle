@@ -1,0 +1,2 @@
+// An instant outside a range of instants is ⊥ (`out-of-range`) (SPEC §8.3).
+a: instant`2028-01-01T00:00:00Z` & instant`2026-01-01T00:00:00Z`..instant`2027-01-01T00:00:00Z`

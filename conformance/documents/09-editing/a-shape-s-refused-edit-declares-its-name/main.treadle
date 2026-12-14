@@ -1,0 +1,6 @@
+// An edit in a shape is refused (`syntax`), and declares its name as any field does: what reads it
+// finds a ⊥ field, with no error of its own, and nothing else is said (SPEC §9, §12.2).
+#d:    { a = 1, b: a + 1 }
+#swap: { left: right, right = left }
+#u:    { b = 2 }
+w:     #u & { b: 5 }

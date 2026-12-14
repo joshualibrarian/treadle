@@ -1,0 +1,22 @@
+{
+  "value": {
+    "pancakes": {
+      "name": "Pancakes",
+      "serves": 4
+    }
+  },
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#recipe": {
+        "kind": "struct",
+        "fields": {
+          "name": "required",
+          "serves": "required",
+          "notes": "optional"
+        },
+        "closed": true
+      }
+    }
+  }
+}

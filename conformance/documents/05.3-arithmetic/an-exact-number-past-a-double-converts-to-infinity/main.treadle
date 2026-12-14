@@ -1,0 +1,5 @@
+// An exact number too large for a double converts to the infinity of its sign, as an operand
+// (SPEC §5.3).
+a: 10^400 > 1.0
+b: 1.0 / 10^400
+c: -(10^400) < -1.0

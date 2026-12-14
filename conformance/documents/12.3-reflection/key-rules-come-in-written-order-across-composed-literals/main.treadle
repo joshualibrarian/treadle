@@ -1,0 +1,6 @@
+// A composed shape's key rules are each literal's, in written order: `#a`'s, then the literal
+// beside it (SPEC §4.2, §12.3).
+#a: { pattern`x.*`: #string }
+#b: #a & { _: #int }
+#c: { _: _ }
+#d: #c & { _: _ }

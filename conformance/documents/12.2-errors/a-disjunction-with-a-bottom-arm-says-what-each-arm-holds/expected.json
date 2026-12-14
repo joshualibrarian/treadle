@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "x"
+    },
+    {
+      "code": "unknown-name",
+      "path": "y"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "y.c"
+    }
+  ]
+}

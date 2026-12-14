@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#B.@label"
+    },
+    {
+      "code": "conflict",
+      "path": "#C.@label"
+    },
+    {
+      "code": "conflict",
+      "path": "#D.a.@label"
+    }
+  ]
+}

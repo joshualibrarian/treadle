@@ -1,0 +1,3 @@
+// A malformed `@schema` entry still writes `@schema`, as ⊥, so `pantry/` is a bundle of its own
+// whose error is its own (SPEC §2.7, §12.2).
+name: "kitchen"

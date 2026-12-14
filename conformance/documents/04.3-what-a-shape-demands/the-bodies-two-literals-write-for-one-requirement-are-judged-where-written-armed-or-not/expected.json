@@ -1,0 +1,17 @@
+{
+  "value": {
+    "o": {
+      "gift": true
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#gift.m"
+    },
+    {
+      "code": "conflict",
+      "path": "#order.message"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "recursion",
+      "path": "f"
+    },
+    {
+      "code": "recursion",
+      "path": "g"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "k"
+    }
+  ]
+}

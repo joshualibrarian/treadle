@@ -1,0 +1,3 @@
+// A count past 32 bits is read as written, and the pattern's grammar is judged before its size:
+// the `(` left open is the error, not `patternProgram` (SPEC §8.2, §11).
+p: pattern`a{99999999999}(`

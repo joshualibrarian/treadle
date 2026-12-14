@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "max": 5
+        },
+        "fx": {
+          "n": 7
+        }
+      },
+      "errors": [
+        {
+          "code": "out-of-range",
+          "path": "$fx.n"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "max": 9
+        },
+        "fx": {
+          "n": 7
+        }
+      },
+      "value": {
+        "x": 7
+      }
+    }
+  ]
+}

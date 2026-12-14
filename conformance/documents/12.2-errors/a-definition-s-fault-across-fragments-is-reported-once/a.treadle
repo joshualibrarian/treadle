@@ -1,0 +1,3 @@
+// A definition two fragments write, at fault where they meet, is said once there, however many
+// claims meet it (SPEC §2.7, §12.2).
+#tray: { lined: #bool }

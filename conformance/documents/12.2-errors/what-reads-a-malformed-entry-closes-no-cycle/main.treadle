@@ -1,0 +1,6 @@
+// A field a malformed entry writes is ⊥, and whatever reads it is ⊥ with no error of its own: a
+// definition that would close a cycle through it closes none, and only why the entry is malformed
+// is said (`unexpected-character`) (SPEC §12.2).
+#base: { cups: rows, rows: _​ }
+#tray: #base & { rows: cups }
+bake:  #tray & { cups: 1 }

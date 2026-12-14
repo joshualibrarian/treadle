@@ -1,0 +1,10 @@
+{
+  "constants": {
+    "site": {
+      "port": 70000
+    },
+    "rack": {
+      "max": "x"
+    }
+  }
+}

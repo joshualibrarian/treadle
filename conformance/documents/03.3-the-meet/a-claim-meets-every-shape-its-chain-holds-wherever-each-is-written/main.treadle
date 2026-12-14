@@ -1,0 +1,7 @@
+// A claim is checked against every shape it meets, together: in each chain the claim meets
+// `#shape & #b`, whose first arm admits both `a` and `b`, wherever the claim is (SPEC §3.3).
+#shape: ({ a: #int } | { c: #int })
+#b:     { b: #int }
+first:  { a: 1, b: 2 } & #shape & #b
+middle: #shape & { a: 1, b: 2 } & #b
+last:   #shape & #b & { a: 1, b: 2 }

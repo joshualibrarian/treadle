@@ -1,0 +1,16 @@
+// What a contract's shape makes impossible fails at every run, so it is ⊥ at load: a call of a part
+// that is no function, a field of a scalar, an index of a part that is no list, an index that is no
+// integer, and a field of a scalar a list holds, by its tail or at its place; a read the shape admits
+// waits for the run (SPEC §10.3).
+$fx:    { rate: #number }
+$site:  { n: #int, xs: [...#int], s: { a: 1 } }
+$shelf: { ys: [#int, #string] }
+a: $fx.rate(1)
+b: $site.n.k
+c: $site.n[0]
+d: $site.xs[1.5]
+e: $site.xs["k"]
+f: $site.xs[0]
+g: $site.s["a"]
+h: $site.xs[0].k
+i: $shelf.ys[0].k

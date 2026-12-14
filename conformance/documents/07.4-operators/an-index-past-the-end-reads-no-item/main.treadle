@@ -1,0 +1,4 @@
+// A read evaluates only the item it selects: past the end of a written list, the read is
+// ⊥ (`out-of-range`), and the items are not evaluated (SPEC §7.4).
+c: [nope][1]
+d: [1 % 0, 2][1]

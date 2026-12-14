@@ -1,0 +1,4 @@
+// A superscript apart from its base leaves the grammar where it is, so it is its entry's one
+// error, not the character refused after it (SPEC §12.2).
+a: (x
+²;)

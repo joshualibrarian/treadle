@@ -1,0 +1,8 @@
+// The closed sequence shapes of one chain admit together what any of them names, so a key one of
+// them lacks still takes the order another gives it: a claim that orders it differently conflicts,
+// wherever in the chain the claim is (SPEC §3.3, §3.7).
+#A: [x: #int, z: #int]
+#B: [y?: #int]
+c:  #A & #B & [z: 1, x: 2]
+d:  [z: 1, x: 2] & #A & #B
+e:  #A & [z: 1, x: 2] & #B

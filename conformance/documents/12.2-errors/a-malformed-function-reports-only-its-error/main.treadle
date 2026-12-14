@@ -1,0 +1,3 @@
+// A malformed function is read no further than its error, so it calls nothing, itself included
+// (SPEC §12.2).
+f(:f(

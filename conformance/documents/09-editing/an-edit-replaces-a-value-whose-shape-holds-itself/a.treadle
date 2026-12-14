@@ -1,0 +1,5 @@
+// An edit replaces a value whose shape holds itself, and still meets that shape: the shape's field
+// the replacement leaves unanswered is missing (`missing-required`), said at the edit (SPEC §9,
+// §12.2).
+#node: { next: #node }
+chain: #node

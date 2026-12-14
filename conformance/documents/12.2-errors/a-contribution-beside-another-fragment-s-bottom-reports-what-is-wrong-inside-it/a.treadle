@@ -1,0 +1,13 @@
+// Each operand of a field reports what is wrong in it: where another fragment's value makes the
+// field ⊥, what is wrong inside this one is still said, judged against every shape of the field — a
+// name nothing binds, a field those shapes refuse, and a conditional requirement that names no
+// field of its shape. Every term of the field's fragments is one chain: where its shapes are ⊥
+// inside, a claim's value there is ⊥ with nothing more said, and two claims' lists of two lengths
+// conflict (`conflict`) (SPEC §3.3, §4.3, §12.2).
+#tray: { lid?: {} }
+oven:  { lid: { colour: nope } }
+#rack: []
+#pan:  { rows: #absent }
+pan:   #pan
+#loaf: { steps: [...#int] }
+loaf:  #loaf & { steps: [1.0] }

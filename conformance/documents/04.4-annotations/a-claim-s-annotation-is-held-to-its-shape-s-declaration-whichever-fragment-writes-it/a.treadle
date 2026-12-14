@@ -1,0 +1,15 @@
+// A claim's annotation is held to what each shape it meets declares, whichever fragment writes the
+// annotation, the shape or the claim, in any order and at any depth (SPEC §3.3, §4.4, §12.2).
+#badge: { @title?: #string, size?: _ }
+#plain: { @title?: #string }
+#card:  { badge?: #badge, badges?: [ _: #badge ] }
+#row:   [ @title?: #string, a?: _ ]
+a: #badge & { size: 1 }
+b: #badge
+c: { size: 1 }
+d: { @title: 4 }
+e: { size: 1 }
+f: #card & { badge: { size: 1 }, badges: [ x: { size: 1 } ] }
+g: #plain & { size: 1 }
+h: #badge & { size: 1 }
+r: #row & [ a: 1 ]

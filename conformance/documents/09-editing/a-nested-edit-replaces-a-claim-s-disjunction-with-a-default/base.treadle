@@ -1,0 +1,11 @@
+// A nested edit replaces what a claim held, a disjunction with a default too, the default and every
+// other arm: a claim's arms are its data, not a shape's choices, so the replacement meets none of
+// them, whether the default is a struct, as in `b`, or a scalar, as in `n` and `s`, and whether the
+// claim is written in place or met in by reference, as in `r`, whose `q` is unchanged. An edit
+// inside the default meets the disjunction, as in `d` (SPEC §9, §3.4).
+b: { v: *{ e: 1 } | _ }
+n: { v: *1 | 2 }
+s: { v: *1 | _ }
+q: { v: *{ e: 1 } | _ }
+r: q
+d: { v: *{ e: 1 } | _ }

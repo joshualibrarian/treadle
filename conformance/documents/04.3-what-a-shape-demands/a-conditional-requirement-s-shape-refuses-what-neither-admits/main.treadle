@@ -1,0 +1,12 @@
+// A field that neither a conditional requirement's shape nor the field's own shape admits is ⊥
+// (`field-not-allowed`), and so is one only the requirement admits, where the rule does not apply;
+// what the requirement constrains, it constrains together with the field's own shape
+// (SPEC §4.2, §4.3).
+#order: {
+  gift?:     #bool
+  wrapping?: { paper?: #string }
+  ?gift:     { wrapping: { ribbon?: #string } }
+}
+bow:    #order & { gift: true, wrapping: { paper: "gold", bow: "big" } }
+asleep: #order & { wrapping: { ribbon: "red" } }
+typed:  #order & { gift: true, wrapping: { ribbon: 5 } }

@@ -1,0 +1,3 @@
+// A field another fragment's malformed entry makes ⊥ has this fragment's operand judged, what its
+// conditions generate included (SPEC §12.2).
+x: { y z }

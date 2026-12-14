@@ -1,0 +1,5 @@
+// A computed key, a guard and a comprehension's source decide which fields a container has, and are
+// none of its fields' values: what is wrong in them names no field (SPEC §2.3, §7.2, §7.3).
+w: { (1 & 2): 3 }
+v: { if (1 & 2) == 1 { a: 1 } }
+u: { for x in [1 & 2] { a: x } }

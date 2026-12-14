@@ -1,0 +1,27 @@
+#job: {
+  runner:        #string
+  node:          #int
+  timeout:       ~duration & 1min..1h
+  allowedToFail: *false | #bool
+  shell?:        #string
+}
+
+systems:  ["linux", "macos", "windows"]
+versions: [20, 22, 24]
+newest:   24
+
+job(system, version): #job & {
+  runner:        "${system}-latest"
+  node:          version
+  timeout:       system == "windows" ? 30min : 15min
+  allowedToFail: version == newest
+  if system == "windows" { shell: "pwsh" }
+}
+
+jobs: {
+  for system in systems {
+    for version in versions if !(system == "macos" && version == 20) {
+      ("${system}-node${version}"): job(system, version)
+    }
+  }
+}

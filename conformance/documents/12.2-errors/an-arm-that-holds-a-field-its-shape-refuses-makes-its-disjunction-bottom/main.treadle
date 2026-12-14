@@ -1,0 +1,10 @@
+// An arm that holds a field its shape refuses holds a ⊥ already said, so its disjunction reads as
+// ⊥, default or not, and never as another arm's default: it is left out of what the load exports,
+// and the refusal is said once (SPEC §3.4, §12.1, §12.2).
+#info:  {}
+#named: { name: #string }
+a:      4 | *(#info & { name: 4 })
+b:      4 | #info & { name: 4 }
+c:      { a: #info & { nme: 1 } } | *2
+card:   { owner: #named & { nme: "Ada" } } | *2
+size:   3

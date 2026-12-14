@@ -1,0 +1,8 @@
+// A definition's value is a shape however it is written, so an operator there that reads a
+// constraint, or a disjunction with no default, has no value and is no error (SPEC §3.2, §3.5).
+#circle: { radius: #int }
+#square: { side: #int }
+#next:   #int + 1
+#small:  #int < 10
+#either: (1 | 2) + 1
+#shapes: (#circle | #square) && {}

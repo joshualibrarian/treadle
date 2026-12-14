@@ -1,0 +1,2 @@
+#order: { gift?: #bool, label?: #string, ?gift: { label: from } }
+first: #order & { gift: true, from: "Ada" }

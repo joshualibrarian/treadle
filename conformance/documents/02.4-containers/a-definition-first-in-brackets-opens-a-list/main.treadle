@@ -1,0 +1,4 @@
+// A definition is not a keyed entry, so a bracket it opens is a list, in which it and every later
+// field are malformed items, each an error (`syntax`) reported once, with nothing inside it read
+// (SPEC §2.4).
+s: [ #t: #int, a: nope ]

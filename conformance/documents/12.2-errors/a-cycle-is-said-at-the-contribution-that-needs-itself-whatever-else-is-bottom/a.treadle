@@ -1,0 +1,3 @@
+// A definition's field that reads itself is a cycle said as what is wrong in the operand that needs
+// itself, though a third operand is ⊥ by its own error (SPEC §3.5, §12.2).
+#A: { v: { a: 2 } }

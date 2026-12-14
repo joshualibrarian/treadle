@@ -1,0 +1,3 @@
+// Inside an interpolation too, an entry's one error is the earliest place its text leaves the
+// grammar: the `.` after the expression, not the character refused after that (SPEC §12.2).
+e: "${9.​81}"

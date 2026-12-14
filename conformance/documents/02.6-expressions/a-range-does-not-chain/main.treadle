@@ -1,0 +1,2 @@
+// `..` joins two operands and does not chain: `1..2..3` is an error (`syntax`) (SPEC §2.6).
+a: 1..2..3

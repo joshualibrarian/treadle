@@ -1,0 +1,17 @@
+{
+  "value": {
+    "u": {
+      "rest": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "s"
+    },
+    {
+      "code": "sequence-order",
+      "path": "t"
+    }
+  ]
+}

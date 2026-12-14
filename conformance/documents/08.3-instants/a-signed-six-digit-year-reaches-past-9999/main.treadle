@@ -1,0 +1,2 @@
+// A signed six-digit year reaches past 9999 (SPEC §8.3).
+a: instant`+010000-01-01T00:00:00Z`

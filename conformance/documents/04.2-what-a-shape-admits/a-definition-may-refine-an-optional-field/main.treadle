@@ -1,0 +1,6 @@
+// A definition may refine an optional field another offers: the offer is no field of the
+// definition's, and a claim answers the rest of it (SPEC §4.2).
+#tag: { full?: #string, short?: #string }
+#p:   { n?: #tag }
+#m:   #p & { n: { full: "x" } }
+m:    #m & { n: { short: "y" } }

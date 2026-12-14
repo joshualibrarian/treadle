@@ -1,0 +1,5 @@
+// A shape that holds itself, written again in a second fragment as a disjunction that holds it
+// too, composes once, and so does one each fragment writes as that disjunction: its compositions
+// spend no depth, and its arms, alike once composed, are one (SPEC §3.2, §3.4).
+#chain: { next?: #chain }
+#link:  { next?: #link } | { next?: #link | null }

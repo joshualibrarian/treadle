@@ -1,0 +1,5 @@
+// `each` is a keyword only where it begins a list's item, a variable and `in` after it; anywhere
+// else it is a name (SPEC §2.3, §7.2).
+each:  5
+list:  [each, 1]
+keyed: [ each: 1, b: 2 ]

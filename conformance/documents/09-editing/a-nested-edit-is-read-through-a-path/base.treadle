@@ -1,0 +1,2 @@
+// A path to an edited field reads the replacement (SPEC §9).
+p: { a: 1, b: p.a + 1 }

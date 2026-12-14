@@ -1,0 +1,37 @@
+{
+  "value": {
+    "rests": {
+      "mix": {
+        "value": 90,
+        "unit": "s"
+      }
+    },
+    "gaps": {
+      "lag": {
+        "value": -90,
+        "unit": "s"
+      }
+    },
+    "spans": {},
+    "pairs": {
+      "a": [
+        1,
+        2
+      ]
+    },
+    "lids": {
+      "a": {
+        "size": 1
+      }
+    },
+    "counts": {
+      "a": [
+        3
+      ]
+    },
+    "marks": {
+      "a": "t"
+    }
+  },
+  "errors": []
+}

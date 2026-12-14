@@ -1,0 +1,11 @@
+{
+  "value": {
+    "size": "m",
+    "bigger": "m",
+    "mine": {
+      "size": "m"
+    },
+    "count": 1
+  },
+  "errors": []
+}

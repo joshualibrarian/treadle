@@ -1,0 +1,33 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "a"
+    },
+    {
+      "code": "unknown-name",
+      "path": "b"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "e"
+    },
+    {
+      "code": "unknown-name",
+      "path": "h"
+    },
+    {
+      "code": "unknown-name",
+      "path": "i"
+    }
+  ]
+}

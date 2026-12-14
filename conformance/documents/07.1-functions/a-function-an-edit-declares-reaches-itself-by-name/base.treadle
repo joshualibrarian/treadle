@@ -1,0 +1,3 @@
+// A function an edit declares calls by name what the bundle has, the replacement among it: here
+// itself, an error (`recursion`) though nothing calls it (SPEC §7.1, §9).
+p: { f(x): x }

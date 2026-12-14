@@ -1,0 +1,3 @@
+// A `*` on a disjunction whose arms merge into one marks that one (SPEC §3.4).
+a: *(1 | 1) | 3
+b: *({ n: 1 } | { n: 1 }) | { n: 2 }

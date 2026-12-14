@@ -1,0 +1,6 @@
+// A demand left unanswered inside a field is ⊥ (`missing-required`), said at the claim's
+// operand of the container it is missing from, whichever fragment brings the shape that makes the
+// demand, earlier or later (SPEC §4.3, §12.2).
+#order: { box: { size: #int } }
+gift:   { box: {} }
+cake:   #order

@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "order": {
+          "guests": 5,
+          "wait": {
+            "value": 2,
+            "unit": "min"
+          }
+        }
+      },
+      "value": {
+        "x": {
+          "count": 6,
+          "time": {
+            "value": 25,
+            "unit": "min"
+          }
+        },
+        "y": {
+          "count": 1,
+          "time": {
+            "value": 2,
+            "unit": "min"
+          }
+        }
+      }
+    },
+    {
+      "answers": {
+        "order": {
+          "guests": 5,
+          "wait": 2
+        }
+      },
+      "errors": [
+        {
+          "code": "unit-mismatch",
+          "path": "y.time"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+// A list tail is `...` and an expression: `...` alone is one malformed item, reported once, in a
+// shape as in a claim (SPEC §12.2, Appendix A.2).
+#l: [1, ...]
+x:  [1, ...]

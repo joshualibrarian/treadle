@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "port": 80
+        }
+      },
+      "errors": [
+        {
+          "code": "missing-required",
+          "path": "$site.host"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "port": "80",
+          "host": "example"
+        }
+      },
+      "errors": [
+        {
+          "code": "type-mismatch",
+          "path": "$site.port"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+// A bundle declares an axis once: a second declaration is `duplicate-name`, and its value is never
+// read, so nothing it holds is judged; a first declaration written as units, keys or a pattern
+// names the axis, even where it declares nothing (SPEC §2.2, §6.1).
+~tone: ["warm"]
+~tone: []
+~mood: ["calm"]
+~mood: ["bright", "dim" + "mer"]
+~portion: { cup: 1 }
+~portion: { spoon: -1 }
+~shelf: {}
+~shelf: { box: 1 }

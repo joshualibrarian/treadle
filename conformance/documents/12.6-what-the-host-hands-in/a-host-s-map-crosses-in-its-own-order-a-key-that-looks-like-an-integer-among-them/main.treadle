@@ -1,0 +1,5 @@
+// A map is a struct, its fields in the map's own order: an object a host hands over as JSON crosses
+// in the order its members are written, a key that looks like an integer among them (SPEC §3.7,
+// §12.6).
+$sizes: _
+x: $sizes

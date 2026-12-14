@@ -1,0 +1,14 @@
+// A claim meets each arm of the disjunction a key rule gives its field. `_` drops no arm, and no arm
+// admits `open.prep` or `flat.prep`, so each is ⊥ (`no-disjunct`). `held`'s `{}` drops `#int` by
+// its kind, so `held.prep` is `#step`'s, and `read`, which reads it by name, meets `#step` alone:
+// the fault is said at its own field, and `read.prep.minutes` is ⊥ (`type-mismatch`) (SPEC §3.4,
+// §3.5).
+#step: {
+  minutes?:        #int
+  pattern`[a-z]+`: #step | #int
+}
+#open: #step & { prep: _ }
+held:  #step & { prep: {} }
+open:  #open & { prep: { minutes: "ten" } }
+read:  held & { prep: { minutes: "ten" } }
+flat:  #step & { prep: {} } & { prep: { minutes: "ten" } }

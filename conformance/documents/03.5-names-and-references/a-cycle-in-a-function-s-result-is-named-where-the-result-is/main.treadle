@@ -1,0 +1,8 @@
+// A cycle in what a function gives is named by where that value is in the bundle,
+// `tonight.buy.flour.amount`, not where the function is written (SPEC §3.5, §7.1).
+#recipe: {
+  ingredients: [ _: #number ]
+  shopping(people): [ for name, quantity in ingredients { (name): { amount: amount * people } } ]
+}
+muffins: #recipe & { ingredients: [ flour: 2 ] }
+tonight: { buy: muffins.shopping(3) }

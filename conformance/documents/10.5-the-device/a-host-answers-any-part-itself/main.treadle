@@ -1,0 +1,6 @@
+// A host answers any part of the device itself, and the implementation answers the rest from the
+// locale: here the week begins on Monday in the US, its region the locale's (SPEC §10.5).
+first:   $device.region.firstDay
+weekend: $device.region.weekend
+hours:   $device.region.hours
+code:    $device.region.code

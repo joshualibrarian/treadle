@@ -1,0 +1,5 @@
+// An integer past 2^53 is exact, in arithmetic and in comparison, where a double is not
+// (SPEC §5.1).
+a: 9007199254740993
+b: a + 2
+c: a == a + 1

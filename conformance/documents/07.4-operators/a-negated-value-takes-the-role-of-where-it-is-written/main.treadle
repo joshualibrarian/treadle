@@ -1,0 +1,6 @@
+// `-` gives a value in the role of where it is written, a quantity as a number: in a definition,
+// `-w` is the shape's own, so its conflict with the later operand is said at that operand, the
+// same for a number and a quantity (SPEC §3.3, §12.2).
+w:    5
+m:    5kg
+#cup: { a: -w & -6, b: -m & -6kg }

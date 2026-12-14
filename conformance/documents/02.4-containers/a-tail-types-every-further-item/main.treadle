@@ -1,0 +1,3 @@
+// Each position a tail stands for is met with the tail's shape (SPEC §2.4, §4.2).
+#l: [...#int]
+x:  #l & [1, "no"]

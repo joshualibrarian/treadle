@@ -1,0 +1,2 @@
+#S: { b: [], if k { a: 1 }, a: {  } }
+y: #R & { k: y.k, if k { n: 1 }, b: true | 2, n: {  } }

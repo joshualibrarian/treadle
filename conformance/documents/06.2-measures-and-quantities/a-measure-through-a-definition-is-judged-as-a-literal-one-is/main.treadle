@@ -1,0 +1,15 @@
+// A measure's struct is judged one way however it is written: each entry that is no unit is
+// `bad-axis` where it is written, and the rest are declared, through a definition as in a literal
+// (SPEC §6.2).
+#cups:   { cup: 1, ?cup: {} }
+#spoons: { spoon: 1, #tea: 2 }
+#jugs:   { jug: 1, pint?: 2 }
+#bowls:  { bowl: 1, _: 3 }
+~serving: #cups
+~small:  #spoons
+~large:  #jugs
+~deep:   #bowls
+a: 3cup
+b: 2spoon
+c: 1jug
+d: 2bowl

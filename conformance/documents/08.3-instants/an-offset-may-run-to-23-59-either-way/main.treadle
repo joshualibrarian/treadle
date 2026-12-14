@@ -1,0 +1,3 @@
+// An offset is `Z` or a sign, an hour 00–23 and a minute 00–59 (SPEC §8.3).
+x: instant`2026-01-01T00:00:00+23:59`
+y: instant`2026-01-01T00:00:00-23:59`

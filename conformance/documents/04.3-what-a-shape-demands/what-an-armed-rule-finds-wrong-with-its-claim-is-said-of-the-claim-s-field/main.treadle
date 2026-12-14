@@ -1,0 +1,11 @@
+// What an armed rule's body finds wrong with the claim it arms in is said of the claim's field, as
+// a shape's field read in the claim is: `from` is the order's own, and the wrapping's own `from` in
+// what the rule nests (SPEC §4.3, §12.2).
+#order: {
+  gift?:     #bool
+  from?:     _
+  label?:    _
+  wrapping?: { from?: _, tag?: _ }
+  ?gift:     { label: from + 1, wrapping: { tag: from + 1 } }
+}
+x: #order & { gift: true, from: "Ada", wrapping: { from: "Ada" } }

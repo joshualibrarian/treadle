@@ -1,0 +1,7 @@
+// A definition's fields are iterated as any struct's, and a scalar it gives is data: `#sizes`
+// gives `small` and `large`, so an `each` over it reads their names and values (SPEC §7.2, §12.1).
+#sizes:      { small: 8, large: 12 }
+inches(size): [each k, v in #sizes if k == size: v]
+pan:         inches("large")
+names:       [each k, v in #sizes: k]
+total:       math.sum(#sizes)

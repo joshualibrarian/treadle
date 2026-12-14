@@ -1,0 +1,3 @@
+// A budget a run exhausts belongs to the run as a whole (SPEC §11).
+$site: { s: #string }
+x:     $site.s + $site.s

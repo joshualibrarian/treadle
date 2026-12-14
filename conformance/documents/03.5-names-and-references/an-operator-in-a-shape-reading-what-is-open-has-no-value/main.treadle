@@ -1,0 +1,3 @@
+// Inside a shape, an operator that reads a constraint or a disjunction with no default has no
+// value, and is no error (SPEC §3.5).
+#shirt: { size: "s" | "m", label: "size ${size}", small: size == "s", count: #int, next: count + 1 }

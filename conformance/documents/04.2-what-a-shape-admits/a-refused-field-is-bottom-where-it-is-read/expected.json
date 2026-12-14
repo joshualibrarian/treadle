@@ -1,0 +1,20 @@
+{
+  "value": {
+    "a": {
+      "name": "Ada"
+    },
+    "c": {
+      "name": "Lin"
+    }
+  },
+  "errors": [
+    {
+      "code": "field-not-allowed",
+      "path": "a.nmae"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "c.nmae"
+    }
+  ]
+}

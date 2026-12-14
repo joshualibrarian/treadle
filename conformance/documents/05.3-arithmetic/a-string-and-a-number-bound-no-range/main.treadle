@@ -1,0 +1,3 @@
+// A range runs between two numbers, two quantities or two instants: a string and a number bound
+// none, and `"a"..3` is ⊥ (`type-mismatch`) where it is written (SPEC §5.3).
+a: "a"..3

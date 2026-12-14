@@ -1,0 +1,5 @@
+// A required entry a shape declares is a slot until a claim fills it, and a claim that adds keys of
+// its own beside it disagrees about no order: what it lacks is ⊥ (`missing-required`) (SPEC §3.7,
+// §4.3).
+#steps: [ fry: #int, _: #int ]
+t:      #steps & [ rest: 1 ]  // missing-required: fry

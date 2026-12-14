@@ -1,0 +1,5 @@
+// A declaration of a predeclared type is an error (`reserved-name`), at the root or in a struct,
+// and a reference reaches the language's own (SPEC §2.3).
+#int: #string
+x: 5 & #int
+s: { #int: #string, v: 3 & #int }

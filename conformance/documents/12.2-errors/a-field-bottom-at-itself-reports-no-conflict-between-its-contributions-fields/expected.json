@@ -1,0 +1,33 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#lid.@note"
+    },
+    {
+      "code": "conflict",
+      "path": "#tray"
+    },
+    {
+      "code": "conflict",
+      "path": "@schema"
+    },
+    {
+      "code": "unknown-name",
+      "path": "bake"
+    },
+    {
+      "code": "conflict",
+      "path": "oven"
+    },
+    {
+      "code": "conflict",
+      "path": "pan"
+    },
+    {
+      "code": "sequence-order",
+      "path": "steps"
+    }
+  ]
+}

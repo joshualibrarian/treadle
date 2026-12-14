@@ -1,0 +1,4 @@
+// A bundle of its own inside the cookbook's directory: its fragment `recipe` is no fragment of
+// the cookbook's (SPEC §2.7).
+@schema: { id: "example.recipe", version: 1 }
+title: "Pancakes"

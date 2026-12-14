@@ -1,0 +1,6 @@
+// A key rule that refuses the value another literal of its own definition gives a field refuses it
+// in each claim that takes the value, and every term of the fault is the definition's text, so it
+// is said at the definition's field alone (`type-mismatch`) (SPEC §4.2, §12.2).
+#kr: { pattern`n.*`: #int, _: #string }
+#X:  { zz?: "q" } & (#kr & { _: #int })
+x:   #X & {}

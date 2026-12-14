@@ -1,0 +1,29 @@
+{
+  "value": {
+    "left": {
+      "b": {
+        "default": false,
+        "x": 2
+      }
+    },
+    "right": {
+      "b": {
+        "default": false,
+        "x": 2
+      }
+    },
+    "pancakes": {
+      "mix": {
+        "note": "gently",
+        "time": 5
+      }
+    },
+    "crepes": {
+      "mix": {
+        "note": "gently",
+        "time": 5
+      }
+    }
+  },
+  "errors": []
+}

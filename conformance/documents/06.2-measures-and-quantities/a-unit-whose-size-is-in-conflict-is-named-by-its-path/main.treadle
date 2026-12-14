@@ -1,0 +1,5 @@
+// A unit whose size is in conflict is ⊥, and its conflict is named by the unit's path, a part of a
+// struct size's by the part's, and a cycle among sizes by the units' paths (SPEC §6.2, §12.2).
+~tally: { u: 1, v: 1 & 2 }
+~pile:  { p: 1, q: { step: 1 & 2, zero: 0 } }
+~heap:  { e: 1, i: j, j: i }

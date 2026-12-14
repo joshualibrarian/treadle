@@ -1,0 +1,4 @@
+// A selecting fragment's edit whose value reads an unknown definition says it, though a key rule
+// of the field's shape is ⊥ itself and judges the stamped value (SPEC §6.3, §12.2).
+#T: { _: #R }
+z:  #T

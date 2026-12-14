@@ -1,0 +1,41 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#clash.@title"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "#named.@label.fulll"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#plain.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#sized.@title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#typed.@label.full"
+    }
+  ],
+  "reflect": {
+    "annotations": {
+      "#given": {
+        "label": {
+          "full": "Tray",
+          "size": 2
+        }
+      },
+      "#plain": null,
+      "#sized": {
+        "size": 2
+      },
+      "#named": null,
+      "#typed": null,
+      "#clash": null
+    }
+  }
+}

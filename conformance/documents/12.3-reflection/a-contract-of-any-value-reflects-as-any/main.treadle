@@ -1,0 +1,2 @@
+// A contract that admits any value reflects as `any` (SPEC §10.3, §12.3).
+$a: _

@@ -1,0 +1,3 @@
+// A disjunction marks one default at most, so `*1 | *2` is an error (`ambiguous-default`) where it
+// is written (SPEC §3.4).
+a: *1 | *2

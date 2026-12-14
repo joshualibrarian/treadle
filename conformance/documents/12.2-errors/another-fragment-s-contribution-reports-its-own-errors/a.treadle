@@ -1,0 +1,3 @@
+// A field one fragment writes as a malformed entry is ⊥, but another fragment's operand of it
+// reports what is wrong inside it (SPEC §12.2).
+l

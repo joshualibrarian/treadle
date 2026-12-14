@@ -1,0 +1,4 @@
+// A range open at either end is not iterated: iterating one is ⊥ (`type-mismatch`) (SPEC §5.3,
+// §7.2).
+a: [each n in 1..: n]
+b: [each n in ..3: n]

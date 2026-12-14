@@ -1,0 +1,5 @@
+// A claim's range that shares no value with a shape's is ⊥ (`out-of-range`), said where the claim
+// wrote it, whichever fragment brings the shape, earlier or later (SPEC §12.2).
+#tray: { cups: 1..12 }
+bake:  { cups: 20..30 }
+fry:   #tray & {}

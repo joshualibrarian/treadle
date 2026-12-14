@@ -1,0 +1,6 @@
+// After a number, a `%` with no operand after it is a unit, `~ratio`'s, however it is spaced
+// (SPEC §2.5).
+a: 40%
+b: 40 %
+c: (40%)
+d: [40%, 5 %]

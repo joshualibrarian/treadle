@@ -1,0 +1,4 @@
+// A shape's list tail is checked like the rest of it, though no item exists yet and nothing writes
+// the field: each mismatch is reported, inside the item's struct or in its whole shape (SPEC
+// §12.2).
+#recipe: { steps?: [...{ minutes: #int & "ten" }], tags?: [...(#int & #string)] }

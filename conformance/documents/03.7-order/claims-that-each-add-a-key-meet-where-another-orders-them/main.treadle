@@ -1,0 +1,7 @@
+// Within one chain of `&`, two keys are ordered where any operand orders them: two claims that each
+// add a key meet where a third claim writes both, however the chain is ordered or grouped
+// (SPEC §3.7).
+a: [ mix: 1 ] & [ fry: 2 ] & [ mix: 1, fry: 2 ]                    // [ mix: 1, fry: 2 ]
+b: [ fry: 2 ] & ([ mix: 1 ] & [ mix: 1, fry: 2 ])                  // [ mix: 1, fry: 2 ]
+c: [ mix: 1, rest: 3 ] & [ rest: 3, fry: 2 ] & [ mix: 1, fry: 2 ]  // [ mix: 1, rest: 3, fry: 2 ]
+d: { steps: [ fry: 2 ] } & { steps: [ mix: 1 ] } & { steps: [ mix: 1, fry: 2 ] }

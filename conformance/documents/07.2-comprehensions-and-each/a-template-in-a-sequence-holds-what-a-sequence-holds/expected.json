@@ -1,0 +1,41 @@
+{
+  "value": {
+    "a": {
+      "x": 1
+    },
+    "b": {
+      "k": 1
+    },
+    "c": {
+      "x": 1
+    },
+    "d": 6,
+    "e": {
+      "k": 1
+    },
+    "h": {},
+    "i": {}
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

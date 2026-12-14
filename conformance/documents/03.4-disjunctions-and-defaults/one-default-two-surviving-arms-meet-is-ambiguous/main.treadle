@@ -1,0 +1,6 @@
+// One default that two surviving arms meet marks both, so two defaults survive, and the meet is ⊥
+// (`ambiguous-default`): `#d`'s default meets each of the claim's arms, whichever side of the `&`
+// it is written on (SPEC §3.4).
+#d: *#int | "s"
+x:  (1 | 2) & #d
+y:  #d & (1 | 2)

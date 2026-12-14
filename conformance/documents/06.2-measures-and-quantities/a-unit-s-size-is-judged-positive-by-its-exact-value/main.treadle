@@ -1,0 +1,5 @@
+// A size is positive by its exact value, however near zero: a pinch of 1/10^400 cups, and a dash of
+// a tenth of it, are units, and a sum of them is exact (SPEC §6.2).
+~portion: { cup: 1, pinch: 1/10^400, dash: 1pinch / 10 }
+cupful:   1pinch + 1cup
+tenth:    10dash == 1pinch

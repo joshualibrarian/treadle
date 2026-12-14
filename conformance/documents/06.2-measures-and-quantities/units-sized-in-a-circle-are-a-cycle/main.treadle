@@ -1,0 +1,2 @@
+// Units sized by each other, in a circle, are ⊥ (`reference-cycle`) (SPEC §6.2).
+~stack: { crate: 12box, box: 1crate / 12 }

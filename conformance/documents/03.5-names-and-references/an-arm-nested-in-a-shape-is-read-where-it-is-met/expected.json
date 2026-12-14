@@ -1,0 +1,29 @@
+{
+  "value": {
+    "framed": {
+      "label": "door",
+      "inner": {
+        "side": 3,
+        "area": 9
+      }
+    },
+    "board": {
+      "tiles": [
+        {
+          "side": 2,
+          "area": 4
+        },
+        {
+          "width": 2,
+          "height": 3,
+          "area": 6
+        }
+      ],
+      "spare1": {
+        "side": 5,
+        "area": 25
+      }
+    }
+  },
+  "errors": []
+}

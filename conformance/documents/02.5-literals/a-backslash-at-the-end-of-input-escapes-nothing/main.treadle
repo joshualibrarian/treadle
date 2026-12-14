@@ -1,0 +1,3 @@
+// A backslash that ends the input escapes nothing, and is no error of its own: the string it
+// is in is unclosed (`unterminated-string`), as at a line's end (SPEC §2.5).
+x: "C:\

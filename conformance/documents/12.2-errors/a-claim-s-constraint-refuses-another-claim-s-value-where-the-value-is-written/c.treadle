@@ -1,0 +1,2 @@
+size: ~length
+tag:  pattern`[a-z]+`

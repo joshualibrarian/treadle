@@ -1,0 +1,13 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "sequence-order",
+      "path": "steps"
+    },
+    {
+      "code": "unknown-name",
+      "path": "steps.rest"
+    }
+  ]
+}

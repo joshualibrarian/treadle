@@ -1,0 +1,4 @@
+// An edit replaces a value, and a replacement within the shape the claim was written against
+// is kept (SPEC §9).
+#recipe:  { serves: #int & 1..12 }
+pancakes: #recipe & { serves: 4 }

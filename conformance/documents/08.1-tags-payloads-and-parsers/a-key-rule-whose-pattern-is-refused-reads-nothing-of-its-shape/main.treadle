@@ -1,0 +1,5 @@
+// A key rule whose pattern is ⊥ makes no rule, and nothing of its shape is read: its pattern's
+// error is its one error, whether or not the pattern is negated (SPEC §8.1, §12.2).
+#s: { pattern`(`: #in }
+#t: { pattern`(`: 1 & 2 }
+#u: { !pattern`(`: #in }

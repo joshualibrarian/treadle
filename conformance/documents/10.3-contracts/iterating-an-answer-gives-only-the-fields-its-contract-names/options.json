@@ -1,0 +1,40 @@
+{
+  "constants": {
+    "site": {
+      "name": "kitchen",
+      "theme": "dark",
+      "admin": true
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "live": {
+          "hits": 3,
+          "misses": 4
+        }
+      },
+      "value": {
+        "keys": [
+          "name",
+          "theme"
+        ],
+        "values": [
+          "kitchen",
+          "dark"
+        ],
+        "copy": {
+          "name": "kitchen",
+          "theme": "dark"
+        },
+        "count": 2,
+        "joined": "kitchen;dark;",
+        "seen": [
+          "hits"
+        ],
+        "total": 3,
+        "folded": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+// A key rule's pattern, matched against a claim's keys, is charged to the load's `patternSteps`
+// (SPEC §11).
+#s: { pattern`a*`: #int }
+x:  #s & { aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa: 1 }

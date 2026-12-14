@@ -1,0 +1,5 @@
+// A definition written in a literal reads what the literal's fields read, the container as the
+// bundle has it: a sibling field, and a field a shape gives the literal (SPEC §3.5, §4.1).
+#q: { a: 1, b?: _ }
+p:  #q & { #b: a + 1, b: #b }
+s:  { a: 1, #b: a + 1, b: #b }

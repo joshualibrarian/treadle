@@ -1,0 +1,6 @@
+// A function meets itself: the same declaration read twice is one value, which can be called
+// (SPEC §3.3, §7.1).
+#d: { k: #int, f(x): x + k }
+p:  #d & { k: 2 }
+c:  p.f & p.f
+d:  c(1)

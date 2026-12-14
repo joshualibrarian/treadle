@@ -1,0 +1,30 @@
+{
+  "value": {
+    "x": {
+      "a": 7,
+      "k": 2
+    },
+    "y": {
+      "k": "a",
+      "v": 5
+    },
+    "den": {
+      "width": 3,
+      "plan": {}
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-name",
+      "path": "#box.seal"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#s.v"
+    },
+    {
+      "code": "missing-required",
+      "path": "den.plan.area"
+    }
+  ]
+}

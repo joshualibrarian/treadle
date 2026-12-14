@@ -1,0 +1,4 @@
+// `math.floorDiv` takes two quantities of one dimension, as `/` does, and rounds their ratio down
+// (SPEC §12.5, Appendix B).
+pans:   math.floorDiv(7m, 2m)
+loaves: math.floorDiv(1h, 25min)

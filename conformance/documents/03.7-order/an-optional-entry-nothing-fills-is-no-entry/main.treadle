@@ -1,0 +1,9 @@
+// An optional entry a shape declares and a claim does not fill is no entry of the value: it adds no
+// key, and has no place to disagree about, so a claim that holds the shape's other entries and keys
+// of its own keeps its own order (SPEC §3.7).
+#steps: [ mix?: #int, fry?: #int, _: #int ]
+a:      #steps & [ rest: 1 ]                       // [ rest: 1 ]
+b:      [ rest: 1 ] & #steps                       // [ rest: 1 ]
+c:      #steps & [ rest: 1, fry: 2 ]               // [ rest: 1, fry: 2 ]
+d:      [ for k in ["rest"] { (k): 1 } ] & #steps  // [ rest: 1 ]
+e:      #steps                                     // and `more` writes the claim

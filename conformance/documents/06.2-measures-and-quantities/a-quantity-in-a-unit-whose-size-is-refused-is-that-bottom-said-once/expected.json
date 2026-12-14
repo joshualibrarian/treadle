@@ -1,0 +1,9 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "bad-axis",
+      "path": "~tally.bad"
+    }
+  ]
+}

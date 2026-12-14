@@ -1,0 +1,4 @@
+// The structs a contract function's body writes are not closed: an answer may hold a field the body
+// does not name, and what the body names is read (SPEC §10.3).
+$pantry: { item(name): { qty: #int } }
+flour:   $pantry.item("flour").qty

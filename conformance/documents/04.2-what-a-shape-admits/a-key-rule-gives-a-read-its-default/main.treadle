@@ -1,0 +1,10 @@
+// A field a key rule admits is read with the rule's shape, a default it gives included, wherever
+// it is read — a member, a guard — not only in the export (SPEC §4.2, §3.4).
+#side:  { default?: *false | #bool, _: _ }
+#sides: { _: #side }
+sides: #sides & {
+  rice:  { default: true }
+  salad: {}
+}
+read:   sides.salad.default
+picked: { for k, v in sides if v.default { it: k } }.it

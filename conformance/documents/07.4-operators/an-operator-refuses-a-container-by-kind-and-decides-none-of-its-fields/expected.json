@@ -1,0 +1,51 @@
+{
+  "value": {
+    "guarded": {}
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#half"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "chain"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "guarded"
+    },
+    {
+      "code": "conflict",
+      "path": "left"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "left"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "less"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "listed"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "low"
+    },
+    {
+      "code": "conflict",
+      "path": "right"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "right"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "text"
+    }
+  ]
+}

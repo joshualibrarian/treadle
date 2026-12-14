@@ -1,0 +1,11 @@
+{
+  "value": {
+    "counted": ">12345",
+    "tally": {
+      "count": 3,
+      "total": 12
+    },
+    "none": "start"
+  },
+  "errors": []
+}

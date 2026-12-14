@@ -1,0 +1,5 @@
+// A selecting fragment's own text reads its function at its key, as any reader does: by its name
+// alone it reads the stamped map, which is no function (SPEC §6.3, §7.1).
+eggs(n): "${n} huevos"
+label:    eggs.es(2)
+unstated: eggs(2)

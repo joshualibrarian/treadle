@@ -1,0 +1,7 @@
+// A claim is checked against every shape it meets together: how a chain is ordered or grouped
+// does not change what the claim may say (SPEC §3.3).
+#titled: { title: #string }
+#signed: { author: #string }
+a:       { title: "Pancakes", author: "Ada" } & #titled & #signed
+b:       #titled & #signed & { title: "Pancakes", author: "Ada" }
+c:       { title: "Pancakes", author: "Ada" } & (#titled & #signed)

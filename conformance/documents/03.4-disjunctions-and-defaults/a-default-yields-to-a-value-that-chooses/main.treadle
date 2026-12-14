@@ -1,0 +1,3 @@
+// A default is taken only when nothing has chosen: met with `"dark"`, the disjunction is `"dark"`
+// (SPEC §3.4).
+mode: (*"light" | "dark") & "dark"

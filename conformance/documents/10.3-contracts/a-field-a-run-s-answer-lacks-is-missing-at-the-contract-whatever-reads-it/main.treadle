@@ -1,0 +1,4 @@
+// A required field a run's answer lacks is ⊥ (`missing-required`), said at the contract's path,
+// and a comprehension whose source reads it says nothing of its own (SPEC §7.2, §10.3, §12.2).
+$site: { n: #int }
+list:  [each i in 1..$site.n: i]

@@ -1,0 +1,4 @@
+// A comprehension reads its source one element at a time, in order: the guard refuses the first
+// element, 1, so the second, which meets "a" with 2, is never read, and only the guard's
+// `type-mismatch` is said (SPEC §7.2, §7.5).
+r: [each x in [1, "a" & 2, 3] if x: x]

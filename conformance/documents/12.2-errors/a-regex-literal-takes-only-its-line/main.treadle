@@ -1,0 +1,6 @@
+// A `/…/` literal is refused, and reading resumes as after any malformed entry: it takes no more
+// than its line, and no bracket it is inside, so `b` is a field of its own (SPEC §8.1, §12.2).
+a: f(/x
+, 2)
+b: 1 / 2
+c: b * 2

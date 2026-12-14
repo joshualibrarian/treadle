@@ -1,0 +1,5 @@
+// An oracle the host answers at load is a constant, and a contract that reads one reads it at load: a
+// range with its bound refuses an answer at load (SPEC §10.2, §10.3, §10.4).
+$site: { max: #int }
+$fx:   { n: 1..$site.max }
+x:     $fx.n

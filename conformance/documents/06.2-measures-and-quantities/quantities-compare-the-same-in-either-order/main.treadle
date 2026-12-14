@@ -1,0 +1,9 @@
+// Quantities compare by their values in the base, so the operands' order never matters: a level
+// is compared by its linear value, and 0 W, which has no level, lies below 30 dBm either way round
+// (SPEC §6.2).
+a: 30dBm > 0W
+b: 0W < 30dBm
+c: 30dBm != 0W
+d: 30dBm & 0W..2W
+e: 1.0668000000000002m == 3.500000000000001ft
+f: 3.500000000000001ft == 1.0668000000000002m

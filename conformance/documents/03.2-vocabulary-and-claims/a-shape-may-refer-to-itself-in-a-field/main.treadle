@@ -1,0 +1,3 @@
+// A shape may describe itself inside a container: a field of `#cell` is a `#cell` (SPEC §3.2).
+#cell: { v: #int, next?: #cell }
+list:  #cell & { v: 1, next: { v: 2 } }

@@ -1,0 +1,2 @@
+// The root is exported even when what the export leaves out empties it (SPEC §12.1).
+double(x): x * 2

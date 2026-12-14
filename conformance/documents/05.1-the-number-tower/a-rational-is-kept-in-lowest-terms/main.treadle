@@ -1,0 +1,5 @@
+// A rational is kept in lowest terms, with its sign on the numerator, and one that divides evenly
+// is an `#int` (SPEC §5.1, §5.3).
+a: 1/3 + 1/6
+b: 6/3
+c: -5/8

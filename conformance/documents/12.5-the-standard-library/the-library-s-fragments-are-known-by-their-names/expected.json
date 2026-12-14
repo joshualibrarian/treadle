@@ -1,0 +1,11 @@
+{
+  "value": {
+    "walk": {
+      "value": 3,
+      "unit": "km"
+    },
+    "eggs": 6,
+    "title": "Pancakes"
+  },
+  "errors": []
+}

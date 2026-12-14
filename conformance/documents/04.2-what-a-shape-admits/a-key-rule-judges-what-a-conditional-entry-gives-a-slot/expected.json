@@ -1,0 +1,17 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "crepes.title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "pancakes.title"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "waffles.title"
+    }
+  ]
+}

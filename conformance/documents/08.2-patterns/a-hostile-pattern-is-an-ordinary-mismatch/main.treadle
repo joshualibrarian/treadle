@@ -1,0 +1,4 @@
+// The matcher is linear, so `(a+)+b` against a long run of a's is answered as any pattern is:
+// ⊥ (`pattern-mismatch`), with no budget spent (SPEC §8.2, §11).
+#b: pattern`(a+)+b`
+x:  #b & "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac"

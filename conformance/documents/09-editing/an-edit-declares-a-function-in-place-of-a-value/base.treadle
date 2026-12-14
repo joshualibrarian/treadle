@@ -1,0 +1,4 @@
+// An edit may declare the function it replaces a value with, `f(a) = body`, which closes over its
+// container as `f(a):` does (SPEC §9, §7.1).
+pancakes: { serves: 4, label: "Pancakes" }
+named:    pancakes.label("brunch")

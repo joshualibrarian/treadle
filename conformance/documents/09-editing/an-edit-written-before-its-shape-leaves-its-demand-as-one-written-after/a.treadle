@@ -1,0 +1,5 @@
+// An edit is one step of its field's chain whichever side of `&` its shape is written on: written
+// before the shape or after it, `serves = _` replaces the earlier fragment's 4 and leaves the
+// shape's demand unanswered (SPEC §9).
+before: { serves: 4 }
+after:  { serves: 4 }

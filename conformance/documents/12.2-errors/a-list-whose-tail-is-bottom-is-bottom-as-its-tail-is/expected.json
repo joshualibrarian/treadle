@@ -1,0 +1,40 @@
+{
+  "value": {},
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "#arm[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#lone[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#mixed[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#ring[…]"
+    },
+    {
+      "code": "unknown-name",
+      "path": "#shelf.c[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#split[…]"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "#two[…]"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#ring": {
+        "kind": "unknown"
+      }
+    }
+  }
+}

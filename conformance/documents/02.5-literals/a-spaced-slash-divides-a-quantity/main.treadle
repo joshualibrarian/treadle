@@ -1,0 +1,4 @@
+// With spaces, or before a number, `/` divides a quantity (SPEC §2.5).
+n: 3
+a: 90s / n
+b: 30min/2
