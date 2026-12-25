@@ -1,0 +1,11 @@
+// A field one literal of a definition names is that literal's, and the key rule another literal
+// writes judges only the rest — across fragments, in one fragment, or composed by name — in vocabulary
+// and in each claim alike (SPEC §4.2).
+#d: { k: #string }
+#e: { k: #string } & { _: #int }
+#a: { _: #int }
+#b: { k: #string }
+#c: #a & #b
+x:  #d & { k: "s", n: 1 }
+y:  #e & { k: "s", n: 1 }
+z:  #c & { k: "s", n: 1 }

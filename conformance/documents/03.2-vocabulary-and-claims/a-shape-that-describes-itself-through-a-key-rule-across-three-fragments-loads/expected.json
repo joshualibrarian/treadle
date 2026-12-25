@@ -1,37 +1,16 @@
 {
-  "value": {
-    "y": {
-      "n": {}
-    }
-  },
   "errors": [
     {
       "code": "conflict",
       "path": "#R.a.b"
     },
     {
-      "code": "conflict",
-      "path": "#R.a.n"
-    },
-    {
-      "code": "conflict",
-      "path": "#R.f"
-    },
-    {
       "code": "unknown-name",
       "path": "#S"
     },
     {
-      "code": "missing-required",
-      "path": "y.a.a.a"
-    },
-    {
       "code": "conflict",
       "path": "y.b"
-    },
-    {
-      "code": "missing-required",
-      "path": "y.b.a.a.a"
     },
     {
       "code": "field-not-allowed",
@@ -40,10 +19,6 @@
     {
       "code": "reference-cycle",
       "path": "y.k"
-    },
-    {
-      "code": "missing-required",
-      "path": "y.n.a.a.a"
     }
   ]
 }

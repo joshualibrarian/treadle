@@ -1,0 +1,32 @@
+{
+  "value": {
+    "mix": {
+      "name": "mix",
+      "when": 3,
+      "steps": {
+        "name": "whisk"
+      },
+      "note": "gently"
+    },
+    "pancakes": {
+      "prep": {
+        "when": 6,
+        "minutes": 10,
+        "sift": "flour"
+      },
+      "cook": {
+        "minutes": 5
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "fry.when"
+    },
+    {
+      "code": "field-not-allowed",
+      "path": "pancakes.cook.stir"
+    }
+  ]
+}

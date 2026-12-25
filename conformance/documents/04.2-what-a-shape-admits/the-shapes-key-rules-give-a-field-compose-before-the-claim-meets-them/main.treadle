@@ -1,0 +1,14 @@
+// The shapes key rules give a field compose with each other, and the claim's value then meets the
+// composition once: `w.h`'s two rules share no value (`type-mismatch`), nor do `x.b`'s, nor `y.a`'s
+// (`unit-mismatch`), and no arm `z.b`'s two rules leave admits a struct (`conflict`) (SPEC §3.3,
+// §3.4, §4.2).
+#opts: { _: { on?: *false | #bool, _: _ } }
+#str:  { _: #string }
+#c:    { pattern`[a-c]`: 1 | 2 } & { _: #string }
+#k:    { _: 90_000ms } & { _: -3 }
+#e:    { _: *1 | 2 }
+#d:    #e & { _: 1..5 }
+w:     #opts & #str & { h: 1 }
+x:     #c & { b: 2 }
+y:     #k & { a: 1 }
+z:     #d & { b: { x: 1 } }

@@ -1,8 +1,0 @@
-// A key rule judges the value a claim gives a field another literal names, where the claim meets
-// the shape: composed into a definition no claim meets, the rule and the field say nothing, however
-// they disagree — across fragments, in one fragment, or composed by name (SPEC §4.2, §12.2).
-#d: { k: #string }
-#e: { k: #string } & { _: #int }
-#a: { _: #int }
-#b: { k: #string }
-#c: #a & #b

@@ -1,0 +1,5 @@
+// A field a shape names is that shape's, and no key rule's: each shape's key rule judges only the
+// fields no shape of the composition names (SPEC §4.2).
+#a: { _: #int }
+#b: { k: _ }
+x:  #b & #a & { k: "s", n: "s" }  // k is "s", #b's; n is ⊥ (type-mismatch): #a's rule judges it

@@ -1,0 +1,12 @@
+// A shape built on a base whose key rule makes every other field a part names fields of its own,
+// and the base's rule judges only the rest: `when` is #node's, so `mix`'s 3 is an #int and `fry`'s
+// "soon" is no #int (`type-mismatch`), while `steps` and `note` are parts. A layer that wants a field
+// it names to be a part too says so, as #recipe's `prep` does; its `cook` is a #timed alone, so the
+// `stir` written there is refused (`field-not-allowed`) (SPEC §3.3, §4.2).
+#group:   { name?: #string, _: #group | #string }
+#node:    #group & { when?: #int }
+mix:      #node & { name: "mix", when: 3, steps: { name: "whisk" }, note: "gently" }
+fry:      #node & { when: "soon" }
+#timed:   { minutes?: #int }
+#recipe:  #node & { prep?: #node & #timed, cook?: #timed }
+pancakes: #recipe & { prep: { minutes: 10, when: 6, sift: "flour" }, cook: { minutes: 5, stir: "often" } }

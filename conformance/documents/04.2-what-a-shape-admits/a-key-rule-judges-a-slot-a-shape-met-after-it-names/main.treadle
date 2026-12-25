@@ -1,7 +1,0 @@
-// A key rule judges what a claim gives a field in whichever order the shapes are met: #labels' rule
-// claims `title`, which #recipe, met after it, names, so the 5 each claim gives is no #string — in
-// the chain, and in z (SPEC §3.3, §4.2).
-#labels:  { _: #string }
-#recipe:  { title?: _ }
-pancakes: {} & #labels & #recipe & { title: 5 }
-crepes:   {} & #labels & #recipe

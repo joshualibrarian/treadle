@@ -1,5 +1,0 @@
-// Each shape's key rule applies to a field it does not name, even one another shape names
-// (SPEC §4.2).
-#a: { _: #int }
-#b: { k: _ }
-x:  #b & #a & { k: "s" }  // type-mismatch: #a's rule applies to k

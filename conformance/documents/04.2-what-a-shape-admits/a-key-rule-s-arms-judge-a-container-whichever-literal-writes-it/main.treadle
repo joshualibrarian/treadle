@@ -1,18 +1,12 @@
-// A key rule whose shape is a disjunction judges a container another shape's literal writes as it
-// judges one the claim writes: the container meets the rule's arms with every field in it,
-// whichever literal wrote each — composed into a definition, met beside it, or met in a field, and
-// a field a claim adds one level down too — and keeps the arm they all meet (SPEC §3.4, §4.2).
+// A key rule whose shape is a disjunction judges a container the claim's literals write as it
+// judges one written whole: the container meets the rule's arms with every field in it, whichever
+// literal wrote each — a shape's value the claim reads, or a field a literal adds one level down —
+// and keeps the arm they all meet (SPEC §3.4, §4.2).
 #course:   { _: (#course | #string) }
 #starters: { starters: { soup: "leek" } }
-#menu:     #course & #starters
-#lunch:    #course & { starters: { soup: {} } }
-dinner:    #menu & { starters: { salad: "green" } }
-lunch:     #starters & #course & { starters: { salad: "green" } }
 supper:    #course & { starters: #starters.starters } & { starters: { salad: "green" } }
-tea:       #lunch & { starters: { soup: { leek: "yes" } } }
+tea:       #course & { starters: { soup: {} } } & { starters: { soup: { leek: "yes" } } }
 
 #step:     { note?: #string, pattern`[a-z]+`: (#step | [ pattern`[a-z]+`: #step ]) }
-#recipe:   #step & { method?: { mix: { note: "gently" } } }
-#batter:   #step & { method?: { mix: {} } }
-pancakes:  #recipe & { method: { fry: { note: "in a hot pan" } } }
-waffles:   #batter & { method: { mix: { note: "gently" } } }
+pancakes:  #step & { method: { mix: { note: "gently" } } } & { method: { fry: { note: "in a hot pan" } } }
+waffles:   #step & { method: { mix: {} } } & { method: { mix: { note: "gently" } } }

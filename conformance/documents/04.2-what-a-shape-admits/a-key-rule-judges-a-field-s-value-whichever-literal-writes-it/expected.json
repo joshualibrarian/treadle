@@ -1,19 +1,5 @@
 {
-  "value": {
-    "pancakes": {},
-    "crepes": {},
-    "x": {
-      "a": 1
-    },
-    "lunch": {
-      "starters": {}
-    }
-  },
   "errors": [
-    {
-      "code": "conflict",
-      "path": "#crate.c"
-    },
     {
       "code": "type-mismatch",
       "path": "crepes.serves"
@@ -27,12 +13,12 @@
       "path": "dinner.starters.soup"
     },
     {
-      "code": "conflict",
-      "path": "lunch.starters.soup"
+      "code": "type-mismatch",
+      "path": "pancakes.serves"
     },
     {
       "code": "type-mismatch",
-      "path": "pancakes.serves"
+      "path": "waffles.serves"
     },
     {
       "code": "conflict",

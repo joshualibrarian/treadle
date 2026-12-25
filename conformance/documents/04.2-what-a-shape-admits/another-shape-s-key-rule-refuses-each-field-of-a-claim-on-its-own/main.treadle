@@ -1,7 +1,6 @@
-// A key rule's shape composes with the shapes that name a field a claim holds, another shape's
-// included: `#sized`'s rule gives `wait` and `size` a #string, which no arm of `#flags`'
-// `*false | #bool` meets, so each is ⊥ (`type-mismatch`) where the claim holds it, whatever the claim
-// writes there, and reported once (SPEC §3.3, §4.2, §12.2).
-#flags: { wait: *false | #bool, size: *false | #bool }
+// Another shape's key rule judges each field of a claim that no shape names, on its own: `#sized`'s
+// rule gives `size` and `depth` a #string, so each 1 the claim writes is ⊥ (`type-mismatch`), said
+// once, while `wait`, which `#flags` names, is `#flags`' alone (SPEC §3.3, §4.2, §12.2).
+#flags: { wait: *false | #bool }
 #sized: #flags & { !pattern`x.*`: #string }
-c:      #sized & { wait: false, size: false }
+c:      #sized & { wait: false, size: 1, depth: 1 }

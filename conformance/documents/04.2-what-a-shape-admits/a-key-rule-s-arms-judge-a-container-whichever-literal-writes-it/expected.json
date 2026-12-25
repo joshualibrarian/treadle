@@ -1,17 +1,5 @@
 {
   "value": {
-    "dinner": {
-      "starters": {
-        "soup": "leek",
-        "salad": "green"
-      }
-    },
-    "lunch": {
-      "starters": {
-        "soup": "leek",
-        "salad": "green"
-      }
-    },
     "supper": {
       "starters": {
         "soup": "leek",

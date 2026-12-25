@@ -1,8 +1,8 @@
-// A key rule judges the value a claim's conditional entry or comprehension gives a slot another
-// shape names, as it judges one the claim writes: each title is 5, which is no #string
+// A key rule judges the value a claim's conditional entry or comprehension gives a field no shape
+// names, as it judges one the claim writes: each title is 5, which is no #string
 // (SPEC §4.2, §7.2, §7.3).
 #labels:  { _: #string }
-#recipe:  { title?: _ }
+#recipe:  { serves?: #int }
 pancakes: (#recipe & {}) & #labels & { if true { title: 5 } }
 crepes:   { if true { title: 5 } } & (#recipe & {}) & #labels
 waffles:  (#recipe & {}) & #labels & { for t in [5] { title: t } }

@@ -1,6 +1,6 @@
-// A key rule's shape types a field another composed shape names, and is read in the claim, though
-// a later fragment gives that field: each ingredient's `measure` is the recipe's `unit`, so the
-// "cup" `z` writes is ⊥ (`conflict`) (SPEC §3.5, §4.2).
+// A key rule's shape, composed with another shape, is read in the claim, though a later fragment
+// gives the field it types: each ingredient's `measure` is the recipe's `unit`, so the "cup" `z`
+// writes is ⊥ (`conflict`) (SPEC §3.5, §4.2).
 #recipe:  { unit: #string, _: { amount?: #int, measure?: unit } }
-#batter:  { flour?: _ }
+#batter:  { eggs?: #int }
 pancakes: #batter & #recipe & { unit: "gram" }

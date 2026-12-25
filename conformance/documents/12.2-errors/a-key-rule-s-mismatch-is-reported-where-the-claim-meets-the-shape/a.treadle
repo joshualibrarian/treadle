@@ -1,3 +1,3 @@
-// The meet that refuses `k` is written in c, so the error names c, not the fragment that declared
-// `k` or the one whose key rule types it (SPEC §12.2).
-#d: { k: #string }
+// The meet that refuses `k` is written in c, so the error names c, not the fragment that declares
+// `#d` or the one whose key rule types `k` (SPEC §12.2).
+#d: { name?: #string }

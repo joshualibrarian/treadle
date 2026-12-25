@@ -1,0 +1,7 @@
+// A key rule judges the value a claim gives a field no shape names, in the fragment that gives it:
+// #method's rule makes each of the recipe's other fields a #step, so the batter z gives is one, and
+// its minutes are no #int (SPEC §4.2, §12.2).
+#step:    { minutes?: #int }
+#method:  { _: #step }
+#recipe:  { serves?: #int }
+pancakes: #recipe & #method & {}

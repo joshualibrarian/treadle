@@ -1,2 +1,3 @@
-#C: { c: "t" }
-z:  #C & {}
+#C:      { _: "t" }
+z:       #C & {}
+waffles: { serves: 4 }

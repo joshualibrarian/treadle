@@ -1,21 +1,11 @@
 {
   "value": {
-    "c": {},
-    "v": {},
-    "r": {}
+    "c": {}
   },
   "errors": [
     {
       "code": "type-mismatch",
       "path": "#d.x.n"
-    },
-    {
-      "code": "missing-required",
-      "path": "r.pan.rows"
-    },
-    {
-      "code": "type-mismatch",
-      "path": "v.jar.lid"
     }
   ]
 }

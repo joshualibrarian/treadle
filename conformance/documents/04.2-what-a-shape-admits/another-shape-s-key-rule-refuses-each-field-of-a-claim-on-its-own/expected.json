@@ -1,13 +1,17 @@
 {
-  "value": {},
+  "value": {
+    "c": {
+      "wait": false
+    }
+  },
   "errors": [
     {
       "code": "type-mismatch",
-      "path": "c.size"
+      "path": "c.depth"
     },
     {
       "code": "type-mismatch",
-      "path": "c.wait"
+      "path": "c.size"
     }
   ]
 }

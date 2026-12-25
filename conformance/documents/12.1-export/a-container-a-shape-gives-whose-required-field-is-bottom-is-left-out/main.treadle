@@ -1,12 +1,4 @@
-// A container a shape gives a claim is no datum where a field it requires is ⊥, whether the
-// definition holds the ⊥ or a key rule judging the data makes it, nor where a key rule's shape
-// demands a field the data leaves unanswered: it is left out, not exported beside the ⊥ (SPEC §4.2,
-// §12.1).
-#d:     { x: { n: #int & #string, k: 2 } }
-c:      #d & {}
-#jar:   { lid: 12 }
-#crate: { jar: #jar } & { _: { lid: #string } }
-v:      #crate & {}
-#pan:   { size: 1 }
-#rack:  { pan: #pan } & { _: { size: #int, rows: #int } }
-r:      #rack & {}
+// A container a shape gives a claim is no datum where a field it requires is ⊥: it is left out,
+// not exported beside the ⊥ (SPEC §4.2, §12.1).
+#d: { x: { n: #int & #string, k: 2 } }
+c:  #d & {}

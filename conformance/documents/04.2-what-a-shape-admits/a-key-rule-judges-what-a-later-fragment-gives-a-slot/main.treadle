@@ -1,7 +1,0 @@
-// A key rule judges the value a claim gives a slot another shape names, in the fragment that gives
-// it: #method's rule makes each of the recipe's fields a #step, so the batter z gives is one, and its
-// minutes are no #int (SPEC §4.2, §12.2).
-#step:    { minutes?: #int }
-#method:  { _: #step }
-#recipe:  { batter?: _ }
-pancakes: #recipe & #method & {}

@@ -1,10 +1,9 @@
 // A key rule may name the shape it belongs to — `_: T`, a pattern's rule, or `_: T` on a composed
-// definition, whose literal names what it composes — and types every depth it reaches
-// (SPEC §4.1, §4.2).
+// definition — and types every depth it reaches (SPEC §4.1, §4.2).
 #section: { id?: #string, _: #section }
 #tree:    { pattern`[a-z]+`: #tree }
 #named:   { name?: #string }
-#part:    #named & { name?: #string, id?: #string, _: #part }
+#part:    #named & { id?: #string, _: #part }
 s:        #section & { id: "a", intro: { id: "b", more: { id: "c" } } }
 t:        #tree & { left: { leaf: {} }, right: {} }
 p:        #part & { name: "Guide", intro: { id: "x", deeper: { name: "y" } } }

@@ -1,6 +1,6 @@
 # The treadle language
 
-This document specifies **treadle 0.10**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
+This document specifies **treadle 0.11**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
 
 ## 1. Overview
 
@@ -528,7 +528,7 @@ Evaluating a bundle meets everything it says into one value. In brief, as the se
 
 1. **Values form a lattice**, ordered by how much they admit, from top, `_`, which admits everything, down to bottom, ⊥, which admits nothing (§3.1).
 2. **Each value is vocabulary or a claim**, by where it is written: a shape, offered for things to satisfy, or something a document asserts (§3.2).
-3. **A field is the meet of everything that reaches it**: every fragment's literals for it, the values met into it by name, and the shapes its containers' shapes and key rules give it. They are one chain, however it is written, grouped, ordered or split across fragments (§3.3).
+3. **A field is the meet of everything that reaches it**: every fragment's literals for it, the values met into it by name, and the shapes its containers' shapes give it, by name, or by key rule where no shape names it. They are one chain, however it is written, grouped, ordered or split across fragments (§3.3).
 4. **The meet's rule is chosen by the roles it meets** (§3.3). Shapes compose: the result admits every field either admits, demands every field either demands, and meets their constraints. Claims co-author: equal data is one, and different data conflicts. A claim conforms to every shape it meets, together. So a field holds data, what its claims write and its shapes give, and the constraints written for it; its data is what is exported (§12.1).
 5. **A disjunction is one of its arms** (§3.4): a meet with it meets each arm, and an arm the meet makes ⊥ drops.
 6. **Demands are judged when the load is whole** (§4.3), against everything the field has met, and so are the arms a meet leaves (§3.4).
@@ -612,7 +612,7 @@ It is one operation with **three rules**, chosen by the roles of the operands:
 
 | operands | the rule | the question | a field only one side names |
 |---|---|---|---|
-| vocabulary & vocabulary | **compose** | what is the combined shape? | admitted: it is the other shape's contribution |
+| vocabulary & vocabulary | **compose** | what is the combined shape? | admitted: it is the other shape's contribution, and the other's key rules do not judge it |
 | claim & vocabulary | **conform** | does this claim satisfy the shape? | the claim's: ⊥ (`field-not-allowed`), unless the shape admits it (§4.2); the shape's: a demand, unless optional (§4.3) |
 | claim & claim | **co-author** | what do the two say together? | admitted: neither side is a shape |
 
@@ -838,7 +838,7 @@ x:  #p & { z: 3, b: 2, a: 1 }          // { a: 1, b: 2, z: 3 }
 y:  { z: 3, b: 2, a: 1 } & #p          // { a: 1, b: 2, z: 3 }
 ```
 
-A field a key rule admits is judged by the rule's shape, so with `#q: { _: { d?: *false | #bool, _: _ } }`, both `#q & { b: { x: 2 } }` and `{ b: { x: 2 } } & #q` give `b` the fields `d, x`. The rule's shape is part of the operand that wrote the rule, and orders the fields it composes first, as any shape does: with `#plain: { note?: #string, time?: #int }`, `#step: { _: #plain }` and `#recipe: #step & { mix: { time: 5 } }`, `#recipe & { mix: { note: "gently" } }` gives `mix` the fields `note, time`.
+A field a key rule admits is judged by the rule's shape, so with `#q: { _: { d?: *false | #bool, _: _ } }`, both `#q & { b: { x: 2 } }` and `{ b: { x: 2 } } & #q` give `b` the fields `d, x`. The rule's shape is part of the operand that wrote the rule, and orders the fields it composes first, as any shape does: with `#plain: { note?: #string, time?: #int }` and `#step: { _: #plain }`, `#step & { mix: { time: 5 } } & { mix: { note: "gently" } }` gives `mix` the fields `note, time`.
 
 A literal that holds only annotations, which describes a field (§4.4), fixes no place for it: a field so described takes its place from whatever else names it, so with `#recipe: { name: #string, prep?: ~duration }` in `recipe.treadle`, a `locale/en.treadle` that loads first and writes `#recipe: { prep?: { @name: { full: "Preparation" } } }` leaves a recipe's fields in the order `name`, `prep`.
 
@@ -920,7 +920,7 @@ A key rule's test is a pattern — written literally with the `pattern` tag, whi
 #menu:   { courses: [ (#slug): #recipe ] }   // a sequence of recipes, keyed by slugs
 ```
 
-**The first rule a name passes decides.** Each literal applies its key rules to every field it does not name itself: the first whose test the name passes, in written order, gives the shape the field must satisfy. A key rule may be written anywhere among its literal's entries; only its order among that literal's other key rules counts.
+**The first rule a name passes decides.** Each literal applies its key rules to every field no shape of its composition names (below): the first whose test the name passes, in written order, gives the shape the field must satisfy. A key rule may be written anywhere among its literal's entries; only its order among that literal's other key rules counts.
 
 ```treadle
 #counts: { pattern`n.*`: #int, _: #string }
@@ -928,21 +928,20 @@ c: #counts & { n1: 3, label: "x" }    // n1 passes the first rule, label only th
 d: #counts & { n1: "3" }              // n1 is ⊥ (type-mismatch): its rule is the first, #int
 ```
 
-**Where literals meet** — two shapes, or two literals composed into one definition, whether `#d: { … } & { … }` or `#d` written in two fragments — a field satisfies the rule each gives it, even where another names it (§3.3):
+**Where literals meet** — two shapes, or two literals composed into one definition, whether `#d: { … } & { … }` or `#d` written in two fragments — the container names every field any of them names (§3.3), and their key rules judge only the rest. A field one of them names takes the shapes that name it, and no rule's. A field none of them names satisfies the rule each literal gives it:
 
 ```treadle
 #a: { _: #int }
 #b: { k: _ }
-x:  #a & #b & { k: "s" }              // k is ⊥ (type-mismatch): #b names k, and #a's rule still holds
+x:  #a & #b & { k: "s", n: "s" }      // k is "s", #b's; n is ⊥ (type-mismatch): #a's rule judges it
+
+#group: { name?: #string, _: #group }
+#node:  #group & { when?: #int }      // when is #node's own: #group's rule does not judge it
 ```
 
-**A rule's shape is a shape like any.** Where a claim holds a field — writes it, or takes a value a shape gives it as data (§12.1) — the shape each key rule gives the field composes with the shapes that name it and with the other rules' shapes, and the claim's value is conformed to that composition once, as a claim is to all its shapes (§3.3). Where they share no value, the field is ⊥ whatever the claim holds there: with `#count: { n: #int }` and `#named: #count & { _: #string }`, `#named & { n: 1 }` is ⊥ at `n` (`type-mismatch`), as `#int & #string` is. In vocabulary alone a rule judges nothing, since no claim holds the field: `#d: { k: #string }` in one fragment and `#d: { _: #int }` in another say nothing while no claim meets `#d`, nor, with `#d: { k?: #int } & { _: #string }`, does a claim of `#d` that gives `k` no value. A value a definition's text gives that a key rule its text writes refuses is refused in each claim that takes it, and is the definition's fault, said once at its path (§12.2): with `#crate: { _: 1 | 2 } & { c: 3 }`, `#crate & {}` reports `#crate.c` (`conflict`).
+> *Why:* a shape extends another by naming fields, and it knows what it extends, while the shape it extends cannot know what will be built on it. So a field a shape names is that shape's, as closedness has it, and a key rule is the rule for the rest. A field meant to keep a rule's shape names that shape: in `#node & { part?: #group & { size?: #int } }`, `part` is a group still.
 
-```treadle
-#labels: { _: #string }
-#four:   { serves: 4 }
-x:       #labels & #four & {}         // serves is ⊥ (type-mismatch): x's serves is 4, which #four gives
-```
+**A rule's shape is a shape like any.** Where a claim holds a field no shape names, the shape each key rule gives the field composes with the other rules' shapes, and the claim's value is conformed to that composition once, as a claim is to all its shapes (§3.3). Where they share no value, the field is ⊥ whatever the claim holds there: with `#count: { _: #int }` and `#named: #count & { _: #string }`, `#named & { n: 1 }` is ⊥ at `n` (`type-mismatch`), as `#int & #string` is. In vocabulary alone a rule judges nothing, since no claim holds the field.
 
 A field a key rule admits holds the rule's shape met with what the claim holds wherever it is read — a member, a guard, the export alike — so a default the shape gives is there to read (§3.4):
 
@@ -2077,7 +2076,7 @@ A load reads the bundle whole: every field read and judged against its shapes, i
 **A fault is its code, its path and its terms.** Its terms are the values that disagree, each where it is written: a value's own text, not that of a reference that reads it. Its path is the field where its terms came together:
 
 - for a claim's field, where the claim is written, however many fields read it or meet it;
-- for a fault in what a shape gives as it is written, reading nothing of the claim it is given to, the definition's own path, whatever reads or composes it: one the definition has where it is written, and a value its text gives that a key rule its text writes refuses (§4.2);
+- for a fault in what a shape gives as it is written, reading nothing of the claim it is given to, the definition's own path, whatever reads or composes it;
 - for a comprehension's body, a fault that reads nothing of its round, its first round, and one that reads the round's element, each round;
 - for a list's tail, the tail;
 - for a cycle, the path §3.2 and §3.5 give it, and for a claim's disjunction left undecided, the first of its fields in field order (§3.4);

@@ -1,14 +1,12 @@
 // A field a key rule admits is judged by the rule's shape, so its fields come in that shape's
-// order, whichever side of the meet the shape is on; the rule's shape is part of the shape that
-// wrote the rule, so it orders first beside what that shape gives the field (SPEC §3.7).
+// order, whichever side of the meet the shape is on, and whichever literal of the claim writes each
+// of them (SPEC §3.7).
 #side:     { default?: *false | #bool, _: _ }
 #sides:    { _: #side }
 left:      #sides & { b: { x: 2 } }
 right:     { b: { x: 2 } } & #sides
 #plain:    { note?: #string, time?: #int }
 #step:     { _: #plain }
-#recipe:   #step & { mix: { time: 5 } }
-pancakes:  #recipe & { mix: { note: "gently" } }
+pancakes:  #step & { mix: { time: 5 } } & { mix: { note: "gently" } }
 #either:   { pattern`[a-z]+`: (#plain | #int) }
-#crepe:    #either & { mix: { time: 5 } }
-crepes:    #crepe & { mix: { note: "gently" } }
+crepes:    #either & { mix: { time: 5 } } & { mix: { note: "gently" } }

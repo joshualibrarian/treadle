@@ -1,23 +1,14 @@
-// A key rule judges the value of each field it claims, whichever literal writes it: what a shape
-// gives a field as data is the claim's value, so #four gives `serves` 4, and #labels' rule requires
-// a #string, so serves is ⊥ in each claim, whichever way the shapes reach it, and what the rule
-// refuses is said of the claim's field, whichever fragment gives the data; the rule's shape composes
-// with what a shape names for the field before the claim's value meets them, so no arm of `#C`'s
-// `1 | 2` meets its "t", whatever `z` writes (`conflict`); data another literal of the rule's own
-// shape gives is judged too, so no arm of `*1 | 2` admits the struct `#crate` gives `c`, a fault of
-// `#crate`'s own text, said at `#crate.c`; and at every depth, the `salad` the claim writes into the
-// `starters` another shape names is no #course, and is ⊥ (`conflict`), as is the `soup` that shape
-// gives, which is the claim's as well, in `lunch` as in `dinner` (SPEC §3.3, §4.2, §9, §12.2).
-#recipe:   { serves?: _ }
-#labels:   { _: #string }
-#four:     { serves: 4 }
-pancakes:  (#recipe & {}) & #labels & #four
-crepes:    #recipe & #labels & {} & #four
-#C:        { pattern`[a-c]`: 1 | 2 }
-z:         { c: 3 } & #C
-#crate:    { _: *1 | 2 } & { c: { k: 1, _: #bool } }
-x:         { a: 1 } & #crate
-#course:   { _: #course }
-#starters: { starters: { soup: "leek" } }
-dinner:    #starters & #course & { starters: { salad: "green" } }
-lunch:     #starters & #course & { starters: {} }
+// A key rule judges the value of each field it claims, whichever literal of the claim writes it, in
+// whichever fragment: #labels' rule requires a #string, so the 4 each claim gives `serves` is ⊥
+// (`type-mismatch`), said of the claim's field; the shapes two rules give a field compose before the
+// claim's value meets them, so no arm of `#C`'s `1 | 2` meets the "t" another of its literals gives,
+// whatever `z` writes (`conflict`); and at every depth, the `soup` and the `salad` the claim's literals
+// write are no #course (`conflict`) (SPEC §3.3, §4.2, §9, §12.2).
+#labels:  { _: #string }
+pancakes: #labels & { serves: 4 }
+crepes:   #labels & {} & { serves: 4 }
+waffles:  #labels & {}
+#C:       { pattern`[a-c]`: 1 | 2 }
+z:        { c: 3 } & #C
+#course:  { _: #course }
+dinner:   #course & { starters: { soup: "leek" } } & { starters: { salad: "green" } }

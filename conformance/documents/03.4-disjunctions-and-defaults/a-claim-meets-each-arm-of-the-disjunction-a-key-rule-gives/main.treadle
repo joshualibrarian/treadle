@@ -7,8 +7,7 @@
   minutes?:        #int
   pattern`[a-z]+`: #step | #int
 }
-#open: #step & { prep: _ }
 held:  #step & { prep: {} }
-open:  #open & { prep: { minutes: "ten" } }
+open:  #step & { prep: _ } & { prep: { minutes: "ten" } }
 read:  held & { prep: { minutes: "ten" } }
 flat:  #step & { prep: {} } & { prep: { minutes: "ten" } }
