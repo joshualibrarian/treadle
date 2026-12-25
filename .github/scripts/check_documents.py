@@ -16,7 +16,7 @@ OWN_LAYOUT = {
     "12.6-what-the-host-hands-in/a-number-written-with-a-fraction-or-an-exponent-is-a-float",
 }
 DOCUMENT_FOLDERS = {"readme", "tutorial"}
-OPTIONS = {"budgets", "self", "imports", "constants", "runs", "schema", "reflect"}
+OPTIONS = {"budgets", "self", "imports", "constants", "runs", "schema", "reflect", "tags"}
 RUN_KEYS = {"answers", "call", "with", "value", "errors"}
 # A code in backticks, or a hyphenated code written bare.
 CODE_NAMED = re.compile(r"`([a-z-]+)`|(?<![\w`-])([a-z]+(?:-[a-z]+)+)(?![\w`-])")
