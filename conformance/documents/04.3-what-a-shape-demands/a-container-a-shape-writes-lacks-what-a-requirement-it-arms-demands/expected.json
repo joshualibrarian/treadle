@@ -1,0 +1,31 @@
+{
+  "value": {
+    "party": {},
+    "own": {
+      "order": {
+        "gift": true
+      }
+    },
+    "menu": {},
+    "deep": {},
+    "maybe": {}
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "deep.a"
+    },
+    {
+      "code": "missing-required",
+      "path": "menu.orders"
+    },
+    {
+      "code": "missing-required",
+      "path": "own.order.message"
+    },
+    {
+      "code": "missing-required",
+      "path": "party.order"
+    }
+  ]
+}

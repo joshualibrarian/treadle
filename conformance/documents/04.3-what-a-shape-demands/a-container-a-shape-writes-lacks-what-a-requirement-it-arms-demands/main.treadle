@@ -1,0 +1,14 @@
+// A container a shape writes answers only when what its conditional requirements demand is there
+// too: `gift` arms `message`, so the order #party gives is missing, as is the list #menu gives and the
+// struct #deep gives that hold one. A claim that writes the order is missing its `message`, and an
+// optional order is not supplied (SPEC §4.3).
+#order: { gift?: #bool, message?: #string, ?gift: { message: _ } }
+#party: { order: #order & { gift: true } }
+party:  #party & {}
+own:    #party & { order: {} }
+#menu:  { orders: [#order & { gift: true }] }
+menu:   #menu & {}
+#deep:  { a: { order: #order & { gift: true } } }
+deep:   #deep & {}
+#maybe: { order?: #order & { gift: true } }
+maybe:  #maybe & {}
