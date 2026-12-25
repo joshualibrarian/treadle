@@ -1,0 +1,28 @@
+{
+  "value": {
+    "base": {
+      "a": 1,
+      "b": 1
+    },
+    "q": {
+      "b": 1
+    },
+    "r": {
+      "b": 1
+    },
+    "s": {
+      "a": 2,
+      "b": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "q.a"
+    },
+    {
+      "code": "conflict",
+      "path": "r.a"
+    }
+  ]
+}

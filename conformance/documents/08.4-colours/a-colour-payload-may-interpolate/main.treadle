@@ -1,0 +1,3 @@
+// A colour's payload may interpolate, and is parsed once its text is known (SPEC §8.1, §8.4).
+digits: "f80"
+a:      color`#${digits}`

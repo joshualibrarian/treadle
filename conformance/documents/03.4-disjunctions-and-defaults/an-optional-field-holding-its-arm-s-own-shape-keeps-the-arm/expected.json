@@ -1,0 +1,13 @@
+{
+  "value": {
+    "kept": {
+      "k": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "open"
+    }
+  ]
+}

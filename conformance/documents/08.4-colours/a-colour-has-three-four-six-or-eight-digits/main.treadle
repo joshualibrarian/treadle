@@ -1,0 +1,7 @@
+// A colour has three digits, four, six or eight; any other count is ⊥ (`color-syntax`) (SPEC §8.4).
+a: color`#`
+b: color`#f`
+c: color`#f8`
+d: color`#f2800`
+e: color`#f28c000`
+f: color`#f28c00801`

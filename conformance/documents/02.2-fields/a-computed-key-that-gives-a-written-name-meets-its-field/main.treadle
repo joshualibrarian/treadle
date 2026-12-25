@@ -1,0 +1,5 @@
+// A computed key that gives a name a field of its literal writes names that field, and its value
+// meets the field's, before the field or after it, as a generated key's does (SPEC §2.2, §7.2).
+k: "z"
+x: { (k): 3, z: 3 }
+y: { z: 1, (k): 3 }

@@ -1,0 +1,10 @@
+// A closed shape admits a function under a key rule whose shape admits `#function`, an arm of a
+// disjunction included, and refuses what the rule's shape does not admit (SPEC §4.2, §7.1).
+#tools: { _: #function }
+kit:    #tools & { twice(x): x * 2, n: 1 }
+four:   kit.twice(2)
+#node:  { name?: #string, _: #part }
+#part:  (*#node | #function)
+root:   #node & { name: "r", sun(a): a + 1, inner: { name: "i", moon(b): b * 10 } }
+three:  root.sun(2)
+twenty: root.inner.moon(2)

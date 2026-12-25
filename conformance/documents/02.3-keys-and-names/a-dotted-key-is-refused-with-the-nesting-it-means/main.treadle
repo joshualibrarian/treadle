@@ -1,9 +1,0 @@
-// A key is one name: a dotted path is no key, quoted names in it included, and the nesting it means
-// is written out with the `:`, `?:` or `=` it was written with; a dot no name follows means no
-// nesting (SPEC §2.3, §9).
-editor.display.scale: true
-#theme.accent?: #string
-window.size.width = 800
-"font".size: 12
-margin."top": 4
-padding.: 2

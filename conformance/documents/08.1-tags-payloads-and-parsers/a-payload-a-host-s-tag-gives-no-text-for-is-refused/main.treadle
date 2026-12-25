@@ -1,0 +1,2 @@
+// A payload the host's parser gives no text for is ⊥ (`tag-syntax`) (SPEC §8.1).
+a: sku`zz-99`

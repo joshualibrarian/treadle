@@ -1,0 +1,5 @@
+// Contracts for one name in one fragment compose, as those of several fragments do: the constant
+// meets both (SPEC §2.2, §10.3).
+$site: { port: #int }
+$site: { port: 1..1000 }
+url:   $site.port

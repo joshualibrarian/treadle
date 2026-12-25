@@ -1,0 +1,5 @@
+// A key several rounds generate names one field, and the values they give it meet: they conflict
+// where they differ, in braces and in brackets alike, and agree where they are one (SPEC §2.2, §7.2).
+x: { for v in [1, 2, 3] { k: v } }
+y: [ for v in [1, 2, 3] { k: v } ]
+z: { for v in [1, 2, 3] { k: 1 } }

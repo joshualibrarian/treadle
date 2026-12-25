@@ -1,0 +1,20 @@
+{
+  "value": {
+    "ink": {
+      "base": {
+        "darken": "teal",
+        "by": 3
+      },
+      "edge": {
+        "darken": "teal",
+        "by": 3
+      }
+    },
+    "copied": {
+      "darken": "teal",
+      "by": 3
+    },
+    "shade": "teal"
+  },
+  "errors": []
+}

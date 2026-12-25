@@ -1,4 +1,0 @@
-// A second declaration of a name in one literal binds nothing and is not evaluated, so nothing it
-// calls is a call: the second `pan` closes no cycle through the first (SPEC §2.2, §7.1).
-pan: { mix(n): stir(n) }
-pan: { stir(n): mix(n) }

@@ -36,16 +36,8 @@
       "path": "#menu"
     },
     {
-      "code": "duplicate-name",
-      "path": "bake"
-    },
-    {
       "code": "unknown-name",
       "path": "bake"
-    },
-    {
-      "code": "unknown-name",
-      "path": "bake.rows"
     },
     {
       "code": "reference-cycle",
@@ -78,10 +70,6 @@
     {
       "code": "reference-cycle",
       "path": "shelf.#pan.cups"
-    },
-    {
-      "code": "duplicate-name",
-      "path": "size"
     },
     {
       "code": "unknown-name",

@@ -1,0 +1,21 @@
+{
+  "value": {
+    "serves": 10,
+    "pancakes": {
+      "portions": 2,
+      "serves": 1
+    },
+    "waffles": {
+      "size": {
+        "across": 2,
+        "deep": 2,
+        "width": 1
+      }
+    },
+    "batch": {
+      "eggs": 2,
+      "cups": 1
+    }
+  },
+  "errors": []
+}

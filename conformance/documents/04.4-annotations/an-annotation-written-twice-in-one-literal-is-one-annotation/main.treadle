@@ -1,0 +1,8 @@
+// An annotation written twice in one literal is one annotation, its entries met: a declaration
+// beside a value of it checks the value, and two values that differ conflict, named with the
+// annotation's `@` (SPEC §2.2, §4.4).
+#caption: { text: #string }
+#t:       { @name?: #caption, @name: { text: "x" } }
+#u:       { @name?: #caption, @name: { text: 5 } }
+@note:    "a"
+@note:    "b"

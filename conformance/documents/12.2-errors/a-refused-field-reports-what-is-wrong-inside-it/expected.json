@@ -13,7 +13,7 @@
       "path": "crate.lids"
     },
     {
-      "code": "duplicate-name",
+      "code": "conflict",
       "path": "crate.lids.size"
     },
     {

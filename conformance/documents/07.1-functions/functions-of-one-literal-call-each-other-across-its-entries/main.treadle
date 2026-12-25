@@ -1,0 +1,5 @@
+// Functions written in two entries of one name in one literal are fields of one container, so
+// each calls the other, as they would across fragments: here, without end (SPEC §2.2, §7.1).
+pan: { mix(n): stir(n) }
+pan: { stir(n): mix(n) }
+r:   pan.mix(1)

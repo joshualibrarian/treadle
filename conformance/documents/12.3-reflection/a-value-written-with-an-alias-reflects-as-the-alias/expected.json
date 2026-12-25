@@ -1,0 +1,75 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "contracts": {
+      "menu": {
+        "names": "#course"
+      },
+      "plate": {
+        "names": "#recipe"
+      },
+      "table": {
+        "names": "#dish"
+      }
+    },
+    "definitions": {
+      "#space": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "all",
+            "parts": [
+              {
+                "kind": "scalar"
+              },
+              {
+                "kind": "range"
+              }
+            ]
+          },
+          {
+            "kind": "all",
+            "parts": [
+              {
+                "kind": "scalar"
+              },
+              {
+                "kind": "range"
+              }
+            ]
+          },
+          {
+            "kind": "all",
+            "parts": [
+              {
+                "kind": "scalar"
+              },
+              {
+                "kind": "range"
+              }
+            ]
+          }
+        ]
+      },
+      "#gap": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#space"
+          },
+          {
+            "kind": "literal"
+          }
+        ]
+      },
+      "#dish": {
+        "kind": "struct",
+        "fields": {
+          "name": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

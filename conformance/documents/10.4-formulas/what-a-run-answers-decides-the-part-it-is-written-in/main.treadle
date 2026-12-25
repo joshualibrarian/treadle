@@ -1,0 +1,7 @@
+// What a run answers decides a part whose arms hold it: a colour is no struct, so the part whose
+// one field reads `$colors` is a `#style` at the run, and the group's arm drops (SPEC §3.4, §10.4).
+$colors:  { solid: #color }
+#style:   { surface?: #color, corner?: #int }
+#group:   { kind?: "modal", _: #piece }
+#piece:   #style | #group
+backdrop: #group & { kind: "modal", solid: { surface: $colors.solid } }

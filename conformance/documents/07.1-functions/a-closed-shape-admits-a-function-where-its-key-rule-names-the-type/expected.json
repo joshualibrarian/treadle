@@ -1,0 +1,19 @@
+{
+  "value": {
+    "four": 4,
+    "root": {
+      "name": "r",
+      "inner": {
+        "name": "i"
+      }
+    },
+    "three": 3,
+    "twenty": 20
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "kit.n"
+    }
+  ]
+}

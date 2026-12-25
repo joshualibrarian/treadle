@@ -1,0 +1,13 @@
+// A path's keys after a dot are fields' names: a computed key begins none, `_` ends none, and no
+// path reaches into a list. An entry whose path is at fault writes, as ⊥, the field its keys before
+// the fault name, which reads as ⊥ quietly, and nothing where no name comes before it (SPEC §2.3,
+// §12.2).
+k: "size"
+(k).width: 1
+steps[0].time: 3
+a.: 1
+b."${k}": 1
+c._: 1
+d.e._: 1
+seen: [steps, a, b, c, d.e]
+w: width

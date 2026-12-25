@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "#dessert.serves.@shown"
+    },
+    {
+      "code": "conflict",
+      "path": "#dessert.source.@shown"
+    }
+  ]
+}

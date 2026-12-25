@@ -1,0 +1,9 @@
+// `#function` is the type of every function: a function meets it and keeps its calls, no other
+// value does, and every other type refuses a function, as it refuses any value of another kind
+// (SPEC §7.1).
+f(x):  x * 2
+typed: f & #function
+four:  typed(2)
+int:   f & #int
+five:  5 & #function
+types: #function & #string

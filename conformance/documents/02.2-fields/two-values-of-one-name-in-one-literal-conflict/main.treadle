@@ -1,0 +1,8 @@
+// Entries of one name in one literal meet as fragments' do, so two values that differ conflict,
+// whichever is written first, and a type and a value meet (SPEC §2.2, §3.3).
+a: 1
+a: 2
+b: #int
+b: 3
+c: { x: 1 }
+c: { x: 2 }

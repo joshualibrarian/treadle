@@ -1,0 +1,4 @@
+// A host's function takes a colour as export carries it, its canonical text, and an answer its
+// contract asks a colour of is the colour its text writes (SPEC §8.4, §12.6).
+$paint:  { lighter(c, by): #color }
+lighter: $paint.lighter(color`#369`, 10)

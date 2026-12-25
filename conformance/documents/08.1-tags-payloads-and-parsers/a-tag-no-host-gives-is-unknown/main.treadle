@@ -1,0 +1,3 @@
+// A tag no host gives is ⊥ (`unknown-tag`), and its type names nothing (`unknown-name`) (SPEC §8.1).
+a: sku`ab-12`
+b: #sku

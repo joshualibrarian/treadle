@@ -1,0 +1,3 @@
+// A host's tag's payload may interpolate, and is parsed once its text is known (SPEC §8.1).
+shelf: "ab"
+item:  sku`${shelf}-12`

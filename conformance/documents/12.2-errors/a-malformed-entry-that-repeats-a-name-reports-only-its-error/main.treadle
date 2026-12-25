@@ -3,7 +3,7 @@
 // is kept; a comprehension whose template writes only malformed entries leaves its container empty,
 // `e` (SPEC §2.2, §7.2, §12.2).
 a: { b: 0 }
-a.b = 1
+a { b: 1 }
 c: 1
 c
 d: 2

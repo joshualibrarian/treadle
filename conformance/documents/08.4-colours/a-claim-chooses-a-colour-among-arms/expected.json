@@ -1,0 +1,9 @@
+{
+  "value": {
+    "a": "#aabbcc",
+    "b": {
+      "role": "ink"
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "unknown-tag",
+      "fragment": "main"
+    },
+    {
+      "code": "unknown-name",
+      "path": "b"
+    }
+  ]
+}

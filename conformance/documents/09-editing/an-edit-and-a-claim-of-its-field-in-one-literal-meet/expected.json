@@ -1,0 +1,15 @@
+{
+  "value": {
+    "port": 8080,
+    "mars": {
+      "colour": "blue",
+      "size": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "host"
+    }
+  ]
+}

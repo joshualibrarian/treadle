@@ -1,0 +1,5 @@
+// Text that spells a colour is a string, not a colour: against `#color` it is ⊥ (`type-mismatch`),
+// and against a colour two different values (`conflict`) (SPEC §3.3, §8.4).
+a: "#3b6fe0" & #color
+b: color`#3b6fe0` & "#3b6fe0"
+c: color`#3b6fe0` & #string

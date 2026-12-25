@@ -1,0 +1,8 @@
+// A colour's payload is `#` and its hex digits, and nothing else: no colour's name, no CSS
+// function, no space (SPEC §8.4).
+a: color`f28c00`
+b: color`orange`
+c: color`rgb(242 140 0)`
+d: color`oklch(70% 0.15 60)`
+e: color` #f28c00`
+f: color`#f28c00 `

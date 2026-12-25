@@ -1,0 +1,8 @@
+// A union holds by its path a definition another fragment meets, as it holds one it is written with:
+// #least, named in the locale, and #span, narrowed in `more`, are arms of #target and #within by
+// their paths, as #best is (SPEC §12.3).
+#target: (#least | #best)
+#least:  ~duration & 0s..
+#best:   "best"
+#span:   ~duration
+#within: (#span | #best)

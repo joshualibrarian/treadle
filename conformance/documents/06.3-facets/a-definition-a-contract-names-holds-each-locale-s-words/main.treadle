@@ -1,0 +1,5 @@
+// A definition a contract names holds what each locale's fragment says in its annotations under that
+// locale, as one no contract names does, so two locales' words for one annotation meet without
+// conflict (SPEC §6.3, §10.3).
+#signal: { name?: { full?: #string } }
+$alerts: { signals?: { _: #signal } }

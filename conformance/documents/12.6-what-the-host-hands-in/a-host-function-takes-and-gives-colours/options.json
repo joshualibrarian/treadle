@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "paint": {
+          "lighter": [
+            {
+              "with": [
+                "#336699",
+                10
+              ],
+              "answer": "#4477AA"
+            }
+          ]
+        }
+      },
+      "value": {
+        "lighter": "#4477aa"
+      }
+    }
+  ]
+}

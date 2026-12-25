@@ -1,6 +1,6 @@
 # The treadle language
 
-This document specifies **treadle 0.9**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
+This document specifies **treadle 0.10**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
 
 ## 1. Overview
 
@@ -45,7 +45,7 @@ The rest of this document:
 | 5 Numbers | exact and inexact numbers, their arithmetic, and the functions built in |
 | 6 Axes: measures and facets | units that convert; variants, such as translations, that coexist |
 | 7 Computation | functions, comprehensions, conditional entries, operators, sums and folds |
-| 8 Tagged literals | patterns and instants |
+| 8 Tagged literals | patterns, instants and colours |
 | 9 Editing | how an edit replaces a value, with `=` |
 | 10 The host | oracles, their contracts, formulas, the device |
 | 11 Safety: totality and budgets | why every evaluation finishes, and what bounds it |
@@ -61,7 +61,7 @@ Every rule this document states is normative — what a text means, what is ⊥,
 Values are ordered by how much they admit (§3.1), from **top**, ⊤, which admits everything and is written `_`, down to **bottom**, `⊥`, which admits nothing, and is what a mistake in a value comes to. Every mistake in a source text is reported by an **error**, and every ⊥ traces to one, reported once, at the field where the ⊥ was introduced. An error is a **code** naming the kind of problem, from the list in Appendix C, the **path** of the field it is about, a message, and the place it points at (§12.2). Two phrases recur, each with an error's code in parentheses:
 
 - a value that **is ⊥** (`code`) admits nothing, and the error reported for it has that code;
-- text that **is an error** (`code`) is reported with that code, and then read as its rule says. It binds nothing unless the rule says what it binds: of `a: 1` and a later `a: 2` in one struct, the second is an error (`duplicate-name`), and the first is kept (§2.2).
+- text that **is an error** (`code`) is reported with that code, and then read as its rule says. It binds nothing unless the rule says what it binds: in a claim, `gift?: true` is an error (`vocabulary-in-claim`), and binds as `gift: true` (§4.3).
 
 In examples, a `//` comment shows a result or says what a line means. A value **holds** when it is not ⊥, and **crosses** when it is in the export the host receives (§12.1).
 
@@ -167,6 +167,7 @@ steps: [
 name:         value       a field (above)
 name?:        value       an optional field, in a shape (§4.3)
 name =        value       an edit (§9)
+a.b.c:        value       a path: the nesting a: { b: { c: value } } (§2.3)
 (key):        value       a field, or a key rule, by what the key yields (§2.3)
 #name:        value       a definition (§4.1)
 @name:        value       an annotation (§4.4)
@@ -199,21 +200,23 @@ Every field is written with its colon — or with `?:` (an optional field, §4.3
 
 Each is a malformed entry like any other: it writes the field its key names, as ⊥, and whatever reads that field says nothing more (§12.2). A quoted key names its field, so a refused quoted name, as in `#"a b": 1` or `"f g"(x): x` (§2.3, §7.1), writes that field ⊥ too. A reserved key (§2.3) and a computed key name nothing, since nothing of a malformed entry is evaluated: their entry writes nothing, and reading the name it would have written is ⊥ (`unknown-name`), as `x.a` is with `k: "a"` and `x: { (k) 5, b: 1 }`.
 
-**A name is declared once in each struct or sequence a fragment writes** (§2.4, §2.7), in each namespace (§2.3), by whichever entry declares it: `a: 1` beside `a = 2`, `a?: #int` or `a(x): x` declares `a` twice, as `#a: 1` beside `#a: 2` declares `#a` twice, and `$a: { n: #int }` beside `$a: { m: #int }` declares `$a` twice (§10.3). The second is an error (`duplicate-name`) that binds nothing.
+**A name written more than once in one literal is one field.** Each entry of it is a contribution, and the contributions meet as the values of several fragments do (§3.3), whatever entries write them and in whatever order: a field, an optional field, a function, a computed or a generated key (§2.3, §7.2), a definition, an annotation, a contract (§10.3) and a conditional requirement (§4.3) alike. So `mars: { colour: "red" }` beside `mars: { moons: 2 }` is one field `mars`, `{ colour: "red", moons: 2 }`, a read in one entry finds what another writes (§3.5), and two values that differ conflict (`conflict`), as they would in two fragments.
 
-- A computed key beside a written name is the duplicate, as a generated key is, beside a written name or a computed key, before or after it (§7.2): with `k: "z"`, `{ (k) = 3, z: 1 }` reports `(k)`, and `{ for v in ["z"] { (v): 1 }, (k): 2 }` reports the generated `z` and is `{ z: 2 }`.
-- A duplicate's value is not evaluated, and nothing inside it is reported, but its own form is judged, so in a claim `a?: 2` beside `a: 1` is also an error (`vocabulary-in-claim`, §4.3), and in a definition `a = 2` beside `a?: #int`, in either order, reports both `duplicate-name` and the edit's `syntax` (§9).
-- A conditional requirement declares nothing, so `?gift` beside `gift?:` is no duplicate (§4.3).
-- A malformed entry is never a duplicate and never makes one: beside a well-formed entry of its name, before or after it, it binds nothing, and the well-formed entry is kept.
+- Each entry is judged by its own form: in a claim, `a?: 2` beside `a: 1` is an error (`vocabulary-in-claim`, §4.3), and binds as `a: 2`, which meets `a: 1`.
+- An edit replaces what lies beneath it, and nothing its own literal writes (§9): a claim of its field in the same literal, before or after it, in its own block or in another of the same name, meets the replacement. So `a: 1` beside `a = 2` conflicts, and `a: 2` beside `a = 2` is `2`, whatever earlier fragments wrote of `a`.
+- Two edits of one field in one literal are an error (`duplicate-name`), whether one block writes both, two blocks of one name do or a path does (§2.3), said at the later and naming the earlier, and the field is ⊥: neither replaces the other, as order in a literal decides nothing. Edits of different fields, in blocks of one name, each replace their own.
+- A malformed entry is never a contribution: beside a well-formed entry of its name, before or after it, it binds nothing, and the well-formed entry is kept; alone, it writes its field ⊥ (§12.2).
 
-A name written more than once in other ways is not declared twice:
+A literal's contributions are unordered; other contributions are in order:
 
-- two literals met in one field declare their names apart: their fields meet (§3.3), and an edit in the later replaces what the earlier wrote (§9);
-- across fragments a name may recur, and the fragments' values meet (§3.3), contracts' included (§10.3). Only an axis is declared once in a whole bundle (§6.1).
+- two literals met in one field are two contributions: their fields meet (§3.3), and an edit in the later replaces what the earlier wrote (§9);
+- across fragments a name may recur, and the fragments' values meet (§3.3), contracts' included (§10.3), an edit in a later fragment replacing what an earlier wrote (§9). Only an axis is declared once in a whole bundle (§6.1).
 
 ```treadle
 port:   80
-port:   8080                                     // duplicate-name: it binds nothing, so port is 80
+port:   8080                                     // conflict: one field, written 80 and 8080
+mars:   { colour: "red" }
+mars:   { moons: 2 }                             // { colour: "red", moons: 2 }: one field
 window: { width: 800 } & { height: 600 }         // { width: 800, height: 600 }: the fields meet
 theme:  { font: "Georgia" } & { font = "Inter" } // { font: "Inter" }: the later literal edits
 ```
@@ -234,6 +237,8 @@ A computed key is evaluated at load (§3.6), and must yield a string or a patter
 
 - a string names one field, and takes `:`, `?:` or `=` as any key does: `(k) = v` is an edit (§9);
 - a pattern or an axis makes the entry a key rule (§4.2) for the other fields whose names it passes, and takes `:` only: written with `?:` or `=`, it is ⊥ (`type-mismatch`).
+
+**A key may be a path.** `mars.presentation.bar: true` is its nesting written out, `mars: { presentation: { bar: true } }`, in every way: it meets the other entries of `mars` in its literal (§2.2) and in other fragments (§3.3), a name read in it is looked up as in that nesting (§3.5), and `mars.presentation.bar = true` replaces `bar` alone (§9). The `:`, `?:` or `=` belongs to the last key, and so do a function's parameters, `tools.double(x): x * 2`; a doc comment documents the last key's field. A path's first key is a field's, a definition's or an annotation's, with its sigil — `#theme.accent?: #string` is `#theme: { accent?: #string }` — and each key after a dot is a field's name, an identifier or quoted as a name read after a dot is: `"meteor-showers".presentation.bar: true`, `times."bake-time": 20`. So a computed key begins no path, `_` is in none, and no path reaches into a list: `(k).size: 1` and `steps[0].time: 3` are errors (`syntax`), as are `a.: 1` and `a."${k}": 1`, and `a._: 1` is an error (`reserved-name`), as a field named `_` is. An entry whose path is at fault is malformed (§12.2) and writes, as ⊥, the field its keys before the fault name — `steps`, and `a` in the others — and nothing where no name comes before it, as with `(k)`.
 
 **Namespaces.** A name is looked up in the namespace its sigil names, so `int`, `#int`, `~int`, `@int` and `$int` are five different names:
 
@@ -256,17 +261,18 @@ The sigil is written where the name is declared and wherever it is used (`#autho
 | name | what |
 |---|---|
 | `#int` `#rational` `#float` `#string` | the primitive scalar types (§5, §2.5) |
-| `#pattern` `#instant` | the types of the two tagged literals (§8) |
+| `#pattern` `#instant` `#color` | the types of the three tagged literals (§8) |
+| `#function` | the type of every function (§7.1) |
 | `true` `false` `null` | the value literals |
 | `_` | top: the value that admits everything (§3.1) |
 
-None is a function or an oracle, and none can be rebound. The tags `pattern` and `instant` (§8.1) are not names: a tag is read only directly before a backtick, so `pattern: 1` is an ordinary field. Each of these is an error (`reserved-name`):
+None is a function or an oracle, and none can be rebound. The tags `pattern`, `instant` and `color`, and those a host gives (§8.1), are not names: a tag is read only directly before a backtick, so `pattern: 1` is an ordinary field. Each of these is an error (`reserved-name`):
 
 - a key `true`, `false` or `null`, in every namespace: `true:`, `#true:`, `@null:`, `~false:` and `$true:` alike;
 - `_` as any key but a key rule's, `_: T`: `#_:`, `@_:`, `~_:`, `$_:`, `_?:`, `_ =` and `_(x):`;
 - a declaration of a predeclared type, `#int: …` or `#pattern: …`; a reference to one always reaches the language's own.
 
-An entry whose key is reserved is malformed (§12.2), and writes nothing (§2.2): with `x: { true: 5, b: 2 }`, `x."true"` is ⊥ (`unknown-name`), and `true: 1` beside `true: 2` reports `reserved-name` twice, and no `duplicate-name`. A field of such a name is written quoted, `"true": …`, and read with `a.true`.
+An entry whose key is reserved is malformed (§12.2), and writes nothing (§2.2): with `x: { true: 5, b: 2 }`, `x."true"` is ⊥ (`unknown-name`), and `true: 1` beside `true: 2` reports `reserved-name` twice, and nothing more. A field of such a name is written quoted, `"true": …`, and read with `a.true`.
 
 A function's parameter, or a comprehension's or an `each`'s variable, named `true`, `false` or `null` is an error (`reserved-name`). One named `_` binds nothing, so `_` may be named more than once — `f(_, x): x` ignores its first argument, and `f(_, _)` and `for _, _ in xs` are allowed — and `_` in the body is still top.
 
@@ -331,7 +337,7 @@ Interpolation writes a value's **text**:
 | a boolean | `true` or `false` | |
 | an axis's key | its text (§6.1) | `mmHg`, `kPa` |
 
-A float's text is never in exponent form, and a whole float's has no `.0`; a quantity's number is written as a number is. Any other value has no text — a struct, a sequence, a list, `null`, an instant, a pattern, a type, a function — and interpolating it is ⊥ (`type-mismatch`).
+A float's text is never in exponent form, and a whole float's has no `.0`; a quantity's number is written as a number is. Any other value has no text — a struct, a sequence, a list, `null`, an instant, a colour, a pattern, a type, a function — and interpolating it is ⊥ (`type-mismatch`).
 
 A **multiline string** is written between `"""` delimiters, and is raw: it has no escapes and no interpolation. Its text is what lies between the delimiters, less a newline directly after the opening one. When the closing delimiter is on a line of its own, after nothing but spaces and tabs, those are its **indentation**: the newline before the delimiter and the indentation are dropped, and the indentation is removed from every line that begins with it. A line that does not begin with it is kept whole. Lines end as §2.1 says, so a lone `\r` is text within its line, and no indentation is removed after it.
 
@@ -388,7 +394,7 @@ A sign begins no operand of an arithmetic operator (§2.6), so `50% - 10%` is 40
 - a superscript directly after a unit name is its power: `90s²` is a quantity in `s²`, and `(90s)²` is `90s` squared (§6.2). A power in a unit is not zero: `5m⁰` is an error (`syntax`).
 - `·` joins a unit's names and begins none, so `5·m` is an error (`syntax`).
 
-A **tagged literal**, ``tag`payload` ``, is text in some other notation, read by the parser the tag names: `` pattern`[a-z]+` ``, `` instant`2026-01-01T00:00:00Z` ``. §8 specifies them.
+A **tagged literal**, ``tag`payload` ``, is text in some other notation, read by the parser the tag names: `` pattern`[a-z]+` ``, `` instant`2026-01-01T00:00:00Z` ``, `` color`#f28c00` ``. §8 specifies them.
 
 ### 2.6 Expressions
 
@@ -554,7 +560,7 @@ The kinds of value are:
 
 - **scalars** — strings, numbers (`#int`, `#rational`, `#float`; §5), booleans, `null`, and an axis's keys (`~pressure.mmHg`, §6.1);
 - **quantities** — a number with a unit (§6.2);
-- **instants** and **patterns**, written as tagged literals (§8);
+- **instants**, **colours** and **patterns**, written as tagged literals (§8);
 - **structs**, **sequences** and **lists** (§2.4);
 - **constraints** — top (`_`), the primitive types, ranges (`0..59`), a pattern constraining a string, a measure used as a type (`~duration`), and any key of an axis (`~pressure._`, §6.1);
 - **disjunctions** — alternatives, `a | b` (§3.4);
@@ -633,9 +639,9 @@ So neither the order nor the grouping of a chain changes what a claim is allowed
 
 | the two sides | for example | ⊥ |
 |---|---|---|
-| two different scalars, quantities of one dimension or instants, or patterns given as data with different texts | `4 & 5` | `conflict` |
+| two different scalars, quantities of one dimension, instants, colours or values of one host's tag, or patterns given as data with different texts | `4 & 5` | `conflict` |
 | a quantity against a string, a boolean, `null` or an instant | `90s & "90s"` | `conflict` |
-| a scalar, quantity or instant against a container, or containers of different kinds | `1 & [1]`, `90s & [1]`, `{ a: 1 } & [1]` | `conflict` |
+| a scalar, quantity, instant, colour or value of a host's tag against a container, or containers of different kinds | `1 & [1]`, `90s & [1]`, `{ a: 1 } & [1]` | `conflict` |
 | two lists of different lengths (§2.4), unless a tail covers the extra positions | `[1, 2] & [1]` | `conflict` |
 | a value against a type it is not an instance of, or a value that is no string against a pattern | `"4" & #int`, ``5 & pattern`[a-z]+` `` | `type-mismatch` |
 | a number, quantity or instant outside a range | `13 & 1..12` | `out-of-range` |
@@ -711,7 +717,7 @@ mode:  (*"light" | "dark") & "dark"   // "dark": the meet has chosen
 
 Where a value is needed and there is no default, the reading is ⊥: `(1 | 2) + 1` is ⊥ (`type-mismatch`), and so is a field read from it (`unknown-name`). But inside a shape, an operator that reads it, like one that reads a constraint, has no value and is no error (§3.5). A disjunction narrowed to arms that exclude its default has no default: `(*1 | 2 | 3) & (2 | 3)` is `2 | 3`, and adding 1 to it is ⊥ (`type-mismatch`).
 
-**A claim is decided.** A claim's disjunction — one with a claim among its arms — that still has more than one arm and no default when the load is whole is decided where its arms agree on its data: what each holds as data — what the claim writes, the definitions it holds, and what its shapes give it, but not the shapes it met — is one value, and the claim is that value, spelt as the first arm. Arms that hold different data are ⊥ (`undecided`), said once at its field: `port: 80 | 443` that nothing narrows is ⊥, and so is `c: #colour` with `#colour: "red" | "blue"`, while with `#link: #text | { url: #string }`, `x: #link & { url: "https://a" }` is `{ url: "https://a" }`. One disjunction handed on by name is undecided once, at the first of its fields in field order. Vocabulary is exempt, since a shape may leave its choices open (§4.3), and so, at load, is a disjunction with a formula's arm, which a run decides: a run that leaves it more than one arm makes it ⊥ (`undecided`) at that run (§10.4).
+**A claim is decided.** A claim's disjunction — one with a claim among its arms — that still has more than one arm and no default when the load is whole is decided where its arms agree on its data: what each holds as data — what the claim writes, the definitions it holds, and what its shapes give it, but not the shapes it met — is one value, and the claim is that value, spelt as the first arm. Arms that hold different data are ⊥ (`undecided`), said once at its field: `port: 80 | 443` that nothing narrows is ⊥, and so is `c: #colour` with `#colour: "red" | "blue"`, while with `#link: #text | { url: #string }`, `x: #link & { url: "https://a" }` is `{ url: "https://a" }`. One disjunction handed on by name is undecided once, at the first of its fields in field order. Vocabulary is exempt, since a shape may leave its choices open (§4.3), and so, at load, is a disjunction an arm of which holds a formula, which a run decides: it is a formula itself (§10.4), and at a run an arm drops where a formula it holds is ⊥, and the arms left are decided as above, so arms that hold different data at that run are ⊥ (`undecided`), and where no arm is left the field is ⊥ (`no-disjunct`). With `$site: { n: #int }`, `#low: { x?: 1..5 }` and `#high: { x?: 6..9 }`, `v: (#low | #high) & { x: $site.n }` is `{ x: 3 }` at a run that answers `3`, and `{ x: 7 }` at one that answers `7`.
 
 A definition's field with a default, optional or not, gives its default to a claim that leaves the field out:
 
@@ -982,7 +988,7 @@ pancakes: { name: "Pancakes" }        // answered here, so the bundle reports no
 
 **A value answers**, wherever it comes from. A shape that writes `kind: "circle"` has answered its own demand for `kind`; one that writes `count: #int` has not.
 
-- A scalar, a quantity, an instant, a function and a formula answer, and so does a disjunction with a default. A constraint does not, even one a claim writes or an edit leaves, as `name = _` does (§9); nor does a disjunction still undecided (§3.4), nor a definition a claim names that only describes (§3.2).
+- A scalar, a quantity, an instant, a colour, a value of a host's tag, a function and a formula answer, and so does a disjunction with a default. A constraint does not, even one a claim writes or an edit leaves, as `name = _` does (§9); nor does a disjunction still undecided (§3.4), nor a definition a claim names that only describes (§3.2).
 - A container a claim writes answers, even empty, whatever it holds: `[1, #int]` in a claim answers. One a shape writes answers when it holds a field or an item that answers, or when it is **written empty**, `{}` or `[]`, and only when every field or item it requires answers too.
 - A pattern given to a field typed `#pattern` is a value for that field, and answers it (§8.2).
 
@@ -1027,7 +1033,7 @@ b: #order & { gift: false }           // message and wrapping are missing (missi
 c: #order & {}                        // holds: with no gift, neither is required
 ```
 
-The field it names is one the shape declares — `?name` for any other is ⊥ (`unknown-name`) — and each field it requires is declared in the shape too, as an optional field, as `message?` and `wrapping?` are, since a required one needs no rule. The rule requires, and admits nothing, so a rule that requires a field its shape does not declare is ⊥ (`unknown-name`) where it is written, since no claim could ever satisfy it. A rule that is ⊥ arms nothing. A literal holds one such rule for a field: a second `?gift` beside the first is an error (`duplicate-name`), while those of two literals compose.
+The field it names is one the shape declares — `?name` for any other is ⊥ (`unknown-name`) — and each field it requires is declared in the shape too, as an optional field, as `message?` and `wrapping?` are, since a required one needs no rule. The rule requires, and admits nothing, so a rule that requires a field its shape does not declare is ⊥ (`unknown-name`) where it is written, since no claim could ever satisfy it. A rule that is ⊥ arms nothing. Rules for one field compose, in one literal as in several (§2.2).
 
 Its body is a shape, so it can constrain as well as require, and a value written there is supplied when the rule applies, as a value a shape fixes is (§12.1), and is the claim's to edit as that one is (§9): with `#order: { gift?: #bool, label?: #string, ?gift: { label: "Gift" } }`, `#order & { gift: true, label = "Grace" }` is `{ gift: true, label: "Grace" }`. It is armed by presence, not by truth: `gift: false` is present, so the rule applies, and so is a field a default fills (§3.4). The implication runs one way — an order with no `gift` needs neither field — which no plain shape can say. §7.3 contrasts presence with truth. The body reads the container it arms in, where it is armed, and is judged where it is written, armed or not, as any shape nothing uses is (§12.2): with `#large: { gift?: #bool, message?: #string, ?gift: { message: #nope } }`, `#nope` is ⊥ (`unknown-name`) though no claim arms the rule. The bodies two literals write for one field compose into one shape, judged so where the definition is written: with `#gift: { g?: #bool, m?: #string, ?g: { m: "hi" } }` in one fragment and `#gift: { ?g: { m: "yo" } }` in another, `#gift.m` is ⊥ (`conflict`), armed or not, and a claim that arms the rule says nothing more of it.
 
@@ -1048,7 +1054,7 @@ A shape's fields apply to everything that satisfies it, so what describes the sh
 
 An annotation's value is a claim, even in a definition (§3.2), so several fragments may each add or translate one, and they co-author it. Annotations are dropped when a shape meets a claim — a recipe is not called "Recipe" — and never exported: a host reads them by reflection (§12.3). An annotation is content for a reader, unlike a `///` comment, which documents the source for its author.
 
-**Annotation names are open**: an annotation no definition declares is not refused. A definition may declare what one holds, as it declares an optional field, `@name?: #label` — in any fragment, since a declaration is shape, and no locale stamps it (§6.3) — and every fragment's `@name` for that definition, and for every definition that composes it, is checked against it: in `@name: { fulll: "Recipe" }`, `fulll` is ⊥ (`field-not-allowed`), and so is the `#dessert` below's. So is the `@name` of every claim that meets one of them, as a claim's field is checked against an optional field's declaration: with `#d: { @label?: #string }`, the `@label` of `#d & { @label: 5 }` is ⊥ (`type-mismatch`). One literal declares `@name` once (§2.2), so the declaration and a value are written in different literals: `@name?: #label` beside `@name: { … }` is an error (`duplicate-name`). `@name?:` in a claim is an error (`vocabulary-in-claim`), and binds as `@name:`, as `gift?:` binds as `gift:` (§4.3).
+**Annotation names are open**: an annotation no definition declares is not refused. A definition may declare what one holds, as it declares an optional field, `@name?: #label` — in any fragment, since a declaration is shape, and no locale stamps it (§6.3) — and every fragment's `@name` for that definition, and for every definition that composes it, is checked against it: in `@name: { fulll: "Recipe" }`, `fulll` is ⊥ (`field-not-allowed`), and so is the `#dessert` below's. So is the `@name` of every claim that meets one of them, as a claim's field is checked against an optional field's declaration: with `#d: { @label?: #string }`, the `@label` of `#d & { @label: 5 }` is ⊥ (`type-mismatch`). In one literal, `@name?: #label` beside `@name: { … }` is one annotation's two entries, which meet as those of two literals do (§2.2): the value is checked against the declaration. `@name?:` in a claim is an error (`vocabulary-in-claim`), and binds as `@name:`, as `gift?:` binds as `gift:` (§4.3).
 
 ```treadle
 #recipe:  { @name?: #label, name: #text }             // declares what @name holds
@@ -1224,7 +1230,7 @@ wrong:     #settings & { temperature: ~pressure.kPa }   // ⊥ (type-mismatch)
 
 A unit no measure declares is ⊥ (`unknown-unit`), a unit of another dimension is ⊥ (`unit-mismatch`), as in `~pressure.km`, and a key a facet lacks is ⊥ (`unknown-axis`), as an axis no fragment declares is.
 
-An axis's name lives in its own namespace (§2.3), and an axis is declared once in a bundle: a second declaration, in the same fragment or another, is an error (`duplicate-name`), and its value is not evaluated, as a duplicate's is not (§2.2), so `~tone: []` after `~tone: ["a"]` reports `duplicate-name` alone. An axis is never optional: `~locale?: …` is an error (`syntax`).
+An axis's name lives in its own namespace (§2.3), and an axis is declared once in a bundle: a second declaration, in the same fragment or another, is an error (`duplicate-name`), and its value is not evaluated, so `~tone: []` after `~tone: ["a"]` reports `duplicate-name` alone. An axis is never optional: `~locale?: …` is an error (`syntax`).
 
 No axis is built into the language: the standard library declares nineteen measures, ten of them derived (§6.2), and the facets `~size` and `~locale` (Appendix B). The measures §6 shows by the library's names — `~length`, `~temperature` and the rest — are its own, or parts of them; a document declares axes and units of other names.
 
@@ -1489,7 +1495,7 @@ fact(n): n == 0 ? 1 : n * fact(n - 1)   // recursion, though nothing calls fact
 
 > *Why:* totality forbids recursion, not functions.
 
-**Functions are values, but not data.** A function may be passed as an argument, but it meets only `_` and itself — the same declaration closing over the same container, however it is reached, or the same function of the host's, however often the host hands it in — and anything else is ⊥ (`conflict`), even another function written alike, or one declaration read from two containers, as `a.batches & b.batches` is with two recipes `a` and `b` of the `#recipe` above. A function does not appear in the export (§12.1).
+**Functions are values, but not data.** A function may be passed as an argument. Its type is `#function`, which every function meets and no other value does, so a shape names it where it admits a function: with `#tools: { _: #function }`, `#tools & { twice(x): x * 2 }` holds `twice`, and in `#tools & { n: 1 }`, `n` is ⊥ (`type-mismatch`). Every other constraint judges a function as it judges any value of another kind: `f & #int` is ⊥ (`type-mismatch`). Otherwise a function meets only `_` and itself — the same declaration closing over the same container, however it is reached, or the same function of the host's, however often the host hands it in — and anything else is ⊥ (`conflict`), even another function written alike, or one declaration read from two containers, as `a.batches & b.batches` is with two recipes `a` and `b` of the `#recipe` above. A function does not appear in the export (§12.1).
 
 ### 7.2 Comprehensions and `each`
 
@@ -1511,7 +1517,7 @@ A template holds fields, functions, comprehensions and conditional entries (§7.
 
 A definition is iterated as the data it gives (§12.1): with `#sizes: { small: 8, large: 12 }`, `[each k, v in #sizes: k]` is `["small", "large"]`. A struct's definitions, and a struct's or a sequence's annotations and key rules, are not iterated, and neither is an entry a shape declares and nothing fills, which is no entry of the value (§3.7), nor a field a closed shape refuses, which is ⊥ (§4.2): each is skipped, with no error of its own. So with `#s: { a: #int, b?: #string }`, `[each k, v in #s & { a: 1 }: k]` is `["a"]`, and with `#info: { name: #string }`, `{ for k, v in #info & { name: "Ada", nmae: "Ada" } { (k): v } }` reports `nmae` (`field-not-allowed`), since a claim that no field holds is judged where it is read (§3.5), and is `{ name: "Ada" }`. `5..3` is empty and generates nothing, though as a constraint it is ⊥ (§5.3). Anything else iterated is ⊥ (`type-mismatch`), and so are a range open at either end, a range whose bounds are not exact integers, and a formula, which load cannot iterate — a range with a formula for a bound, `1..$site.n`, included (§10.4). A variable named `_` binds nothing (§2.3), and any other named twice is an error (`duplicate-name`).
 
-**Order and duplicates.** A comprehension generates in the order it iterates, a struct's being its field order (§3.7): with §3.7's `#p`, `#p & { z: 3, b: 2, a: 1 }` iterates `a`, `b`, `z`. A key generated twice, or one that the literal holding the comprehension also writes, is an error (`duplicate-name`, §2.2), reported once however many rounds generate it again. A generated field is otherwise a field like any other, which another fragment may meet or edit (§9).
+**Order and repeated keys.** A comprehension generates in the order it iterates, a struct's being its field order (§3.7): with §3.7's `#p`, `#p & { z: 3, b: 2, a: 1 }` iterates `a`, `b`, `z`. A key generated twice, or one that the literal holding the comprehension also writes, names one field, and its values meet (§2.2): `{ for v in [1, 2] { k: v } }` conflicts at `k`, and `{ for v in [1, 2] { k: 1 } }` is `{ k: 1 }`. A generated field is otherwise a field like any other, which another fragment may meet or edit (§9).
 
 A **guard**, `for x in xs if condition { … }`, generates only the elements for which the condition holds. The condition is a `#bool` known at load (§7.3), and may read anything known at load, including other elements. The source and the guard are read where the comprehension is written, as everything that decides a definition's fields is (§3.5).
 
@@ -1572,7 +1578,7 @@ A field that is absent is not in its container; `null` is a value a present fiel
 
 **The ternary**, `c ? a : b`, requires `c` to be a `#bool` (`type-mismatch`), and evaluates only the arm it chooses: `x == null ? 0 : x.y` is `0` when `x` is `null`. Unlike `if`, it chooses a value, not which fields exist, so it may wait for a run (§10.4).
 
-**Equality**, `==` and `!=`, compares two values of one kind: numbers, by value (§5.3); quantities of one dimension, by value (§6.2); strings, booleans and instants; and an axis's keys (§6.1). Any value may also be compared with `null`, which is how a field's nullity is tested. But a constraint, and a disjunction with no default, have no value to compare, even with `null` (§3.4, §3.5): in a claim, `#int == null` and `(1 | 2) == null` are ⊥ (`type-mismatch`). A quantity against a number, or against a quantity of another dimension, is ⊥ (`unit-mismatch`, §6.2); any other pair — values of different kinds, containers, patterns, types or functions — is ⊥ (`type-mismatch`).
+**Equality**, `==` and `!=`, compares two values of one kind: numbers, by value (§5.3); quantities of one dimension, by value (§6.2); strings, booleans, instants and colours; and an axis's keys (§6.1). Any value may also be compared with `null`, which is how a field's nullity is tested. But a constraint, and a disjunction with no default, have no value to compare, even with `null` (§3.4, §3.5): in a claim, `#int == null` and `(1 | 2) == null` are ⊥ (`type-mismatch`). A quantity against a number, or against a quantity of another dimension, is ⊥ (`unit-mismatch`, §6.2); any other pair — values of different kinds, containers, patterns, types or functions — is ⊥ (`type-mismatch`).
 
 **Order**, `<`, `>`, `<=` and `>=`, compares numbers, quantities of one dimension, instants, and strings. Strings are ordered by UTF-16 code unit, which is the one order the language has: what `<` answers, and what orders a bundle's fragments (§2.7). It is a total order, and every implementation computes it alike. It differs from code point order in one place: a character past the BMP sorts where the surrogates do, below `U+E000` rather than above `U+FFFF`. A quantity against a number, or against a quantity of another dimension, is ⊥ (`unit-mismatch`); anything else is ⊥ (`type-mismatch`).
 
@@ -1607,13 +1613,19 @@ A sum or a fold whose arguments read an oracle answered only at a run is a formu
 
 ### 8.1 Tags, payloads and parsers
 
-A tagged literal, ``tag`payload` `` (§2.5), is a tag directly followed by a payload between backticks, and is read by the **parser** its tag names. The language has two tags, and each names a type as well as a literal: `` pattern`[a-z]+` `` is a `#pattern` (§8.2), and `` instant`2026-03-01T09:30:00Z` `` an `#instant` (§8.3). Any other tag is ⊥ (`unknown-tag`), and a bare `` `…` `` with no tag is an error (`unexpected-character`). So `"…"` is always text, and `` `…` `` always a payload for a parser. A pattern is written only as a tagged literal: `x: /[a-z]+/` is an error (`syntax`).
+A tagged literal, ``tag`payload` `` (§2.5), is a tag directly followed by a payload between backticks, and is read by the **parser** its tag names. The language has three tags, and each names a type as well as a literal: `` pattern`[a-z]+` `` is a `#pattern` (§8.2), `` instant`2026-03-01T09:30:00Z` `` an `#instant` (§8.3), and `` color`#f28c00` `` a `#color` (§8.4); a host may give a load more (below). Any other tag is ⊥ (`unknown-tag`), and a bare `` `…` `` with no tag is an error (`unexpected-character`). So `"…"` is always text, and `` `…` `` always a payload for a parser. A pattern is written only as a tagged literal: `x: /[a-z]+/` is an error (`syntax`).
 
 **The payload is raw**: treadle applies no escapes to it, so `` pattern`\d+` `` reaches the pattern parser as `\d+`, and a payload may cross lines. Two sequences are the exception: `` \` `` writes a backtick, and `\${` writes `${`. So a payload cannot end in `\`: in `` pattern`a\\` `` the second `\` escapes the closing backtick, and the literal is unterminated (`unterminated-string`); `` pattern`a[\\]` `` says what was meant.
 
 A payload may interpolate, `${…}`, as a string does (§2.5). The interpolation is evaluated first, and the resulting text is handed to the parser: with `n: 3`, `` pattern`[a-z]{${n}}` `` is `` pattern`[a-z]{3}` ``. A parser is a pure, total function from text to a value or ⊥, so a payload is parsed as soon as its text is known: at load — a malformed `` pattern`(a` `` is ⊥ at load (`pattern-syntax`) — or at the run, when it interpolates a formula (§10.4). A payload in a shape that interpolates a field the shape leaves open has no value there, and is no error, as an operator that reads one has none (§3.5): with `` #d: { n: #string, p: pattern`a${n}` } ``, `#d & { n: "b", p: "ab" }` holds, and its `p` is parsed with `n` known.
 
-**Open:** whether a host may add tags of its own, each with its parser and its `#tag` type.
+**A host may give a load tags of its own**, each a name and a parser: a pure, total function from a payload's text to the **canonical text** of the value it writes, or to none, where the text is no payload of the tag. The name is one a definition may have (§2.3), in NFC, and no primitive type's; a host that gives any other is mistaken, and the implementation refuses its load. A host's tag is read as the language's are: its payload is raw, may interpolate, and is parsed once its text is known, at load or at the run, and a payload its parser gives no text for is ⊥ (`tag-syntax`). A parser that cannot answer, as one that throws, fails as a host's function does (`host-failure`, §10.2).
+
+**A host's tag writes values of its own type**, held by their canonical text, as a colour is (§8.4). With a host's tag `uuid`, two of its values with one text are one value, two with different texts are ⊥ (`conflict`), and one meets no value of another kind or tag. Such a value has no order, no arithmetic and no text to interpolate (§2.5); it exports as its canonical text (§12.1), and a host's function takes it so (§12.6). Its type is `#uuid`, which admits exactly the tag's values, and each load the host gives `uuid` binds it outside the bundle's root, where a definition a fragment writes of that name hides it (§3.5).
+
+**A tag no host gives is unknown**: where `uuid` is not given, `` uuid`…` `` is ⊥ (`unknown-tag`) as any other tag is, at load whatever its payload waits for, and `#uuid` names nothing (`unknown-name`). So every implementation parses a document alike whatever tags its host gives (§10.1): one that writes a host's tag means what it says where that host loads it, and where another host loads it, the tag is refused where it is written.
+
+> *Why:* a host's tag decides only which payloads are values and which text each is; how they meet, export and cross to the host is the language's, as every tag's is. So a host adds what an app's notation means without changing the lattice, and a value of its tag is as plain to every other part of treadle as a colour.
 
 ### 8.2 Patterns
 
@@ -1729,6 +1741,27 @@ A duration that is not a whole number of milliseconds cannot move an instant, an
 
 The language does not say what date or time of day an instant is in some zone: that is a program written in treadle above it, from instant arithmetic.
 
+### 8.4 Colours
+
+A **colour** is of type `#color`, and holds four channels, each a whole number from 0 to 255: red, green and blue in sRGB, and alpha, how opaque it is. It is written as a tagged literal, its payload a colour in CSS's hex notation:
+
+```treadle
+accent: color`#f28c00`
+veil:   color`#00000080`              // black, half opaque
+```
+
+Its payload is exactly what this grammar produces, whose `hex` is Appendix A's, and anything else is ⊥ (`color-syntax`):
+
+```
+color_payload = "#" ( hex hex hex | hex hex hex hex | hex hex hex hex hex hex | hex hex hex hex hex hex hex hex ) .
+```
+
+Six digits are red, green and blue, two each, and eight add alpha; three and four are the short forms, each digit standing for two of itself, so `#f80` is `#ff8800`. A colour written with no alpha is opaque, its alpha 255. A digit may be written in either case.
+
+> *Why:* a colour picker, a stylesheet and a design tool all hand a colour over in this notation, and it is exact: every implementation reads `#f28c00` as one colour. A notation such as `oklch()` names colours sRGB cannot hold, and reaching sRGB from it takes arithmetic two platforms may round apart.
+
+**Colours meet and compare by their channels**: `` color`#F80` `` and `` color`#ff8800ff` `` are one colour, and two different colours are ⊥ (`conflict`). A colour has no order and no arithmetic: `<`, `+` and a range of colours are each ⊥ (`type-mismatch`). Its **canonical text** is `#` and six lowercase hex digits, for red, green and blue, then two for alpha where it is not 255: `#ff8800`, `#00000080`. A colour exports as that text (§12.1).
+
 ## 9. Editing
 
 A bundle's fragments combine by the meet, which is order-free: two fragments that give one field different scalars conflict, and the conflict is reported (`conflict`, §3.3). A fragment that means to **change** what an earlier fragment said, rather than add to it, says so field by field, with `=`:
@@ -1748,6 +1781,8 @@ theme = "dark"                        // replaces "light", so accent is "white"
 - what a literal written before it in its own fragment wrote: `p: { a: 1 } & { a = 2 }` is `{ a: 2 }`;
 - a claim met in by reference before it: with `base: { a: 1 }`, `q: base & { a = 2 }` is `{ a: 2 }`, and `base` itself is unchanged.
 
+It replaces nothing its own literal writes (§2.2): a claim of its field in the same literal, before or after it, in its own block or in another of the same name, meets the replacement, and so does what another entry of its name in the literal writes, so with `base` as above, `q: { a: 1 }` beside `q: base & { a = 2 }` conflicts, in either order. Two edits of one field in one literal are an error (`duplicate-name`, §2.2), and the field is ⊥.
+
 It also replaces a value a shape gives the claim (below). Every edit, `= _` included, replaces everything the claims before it wrote, at any depth — their data, and any constraint they wrote — and the data the shapes before it give; what those shapes constrain stays, however it is written. So with `#s: { n: 1..10 & 4 }` and `x: #s & {}`, `x: { n = 11 }` replaces the 4 and keeps the `1..10`, and is ⊥ (`out-of-range`), as it is with `#s: { n: 1..10 } & { n: 4 }`. An edit of a container never replaces less than an edit of a field inside it.
 
 **What comes after an edit meets it.** Later fragments that write `name: value`, and literals and claims met in after it in its own fragment, meet the replacement as they would any value, and so do shapes met after it, with the data they give. So a third fragment writing `theme: "light"` conflicts with the edit rather than undoing it, as `p: { a = 2 } & { a: 1 }` and `q: { a = 2 } & base` do (`conflict`), and with `#mug: { colour: "white" }`, so does `{ colour = "blue" } & #mug`.
@@ -1762,7 +1797,7 @@ It also replaces a value a shape gives the claim (below). Every edit, `= _` incl
 
 > *Why:* a value bound to a name is its own (§3.7). Were an edit to travel with it, what a name means would depend on what it is met with, and a disjunction would depend on the order of its arms.
 
-**Edits reach any depth.** `display: { scale = true }` replaces exactly `display.scale`, and every other field of `display` survives; a field beside it that reads `scale` reads the replacement, as every reader does (§3.5). It replaces each claim's part of `display.scale`, each arm's of a claim's disjunction among them, and the arms are then decided as any are (§3.4): with `x: { a: 1 } & ({ a: 2 } | { b: 1 })` in one fragment, a later `x: { a = 5 }` leaves the arms `{ a: 5 }` and `{ a: 5, b: 1 }`, which hold different data, so `x` is ⊥ (`undecided`), while a later `x: { a = 5, b: 1 }` makes it `{ a: 5, b: 1 }`. A key is one name, and may be computed, `(k) = v` (§2.3): there is no dotted left-hand side, and a deep edit is written as nested structs, which is also the form facets stamp (§6.3).
+**Edits reach any depth.** `display: { scale = true }` replaces exactly `display.scale`, and every other field of `display` survives; a field beside it that reads `scale` reads the replacement, as every reader does (§3.5). It replaces each claim's part of `display.scale`, each arm's of a claim's disjunction among them, and the arms are then decided as any are (§3.4): with `x: { a: 1 } & ({ a: 2 } | { b: 1 })` in one fragment, a later `x: { a = 5 }` leaves the arms `{ a: 5 }` and `{ a: 5, b: 1 }`, which hold different data, so `x` is ⊥ (`undecided`), while a later `x: { a = 5, b: 1 }` makes it `{ a: 5, b: 1 }`. A path writes the same edit, `display.scale = true` (§2.3), and a computed key one by a key built from a value, `(k) = v`.
 
 **An edit still meets its shapes.** `=` replaces a value, not the shapes the value was written against. The replacement is checked against every shape the field meets, as the original was: the shapes its containers' shapes give it, and each shape the value it replaces is written against, as `#recipe` is in `#recipe & { serves: 4 }`, even where that value is ⊥, whatever made it so. What a shape computes from the fields beside it is data, which the edit replaces even where it is ⊥: with `#s: { k?: #number, v: k * 2 }`, the `v` of `x: #s & {}` is ⊥, as `k` is missing, and `x: #s & { v = 5 }` gives `v: 5`. A field the shape makes ⊥ by itself, reading no field, stays ⊥ beneath the edit, which says nothing more, at a fragment's root as one level down: with `z: #nope` in one fragment and `z = 4` in a later one, `z` is ⊥. What the replacement meets is judged in full, and so is what it replaces (§12.2): where a shape refuses both, both faults are said.
 
@@ -1827,13 +1862,13 @@ pancakes: { batches(guests) = math.ceil(guests / serves) }   // whole batches, o
 - an edit of a field written in a definition or a contract: `#recipe: { serves = #string }`, `$site: { port = #string }`;
 - such an edit in a template, reported once, before anything is generated, whatever its key: `#d: { a: 1, for i in 1..1 { a = 2 } }`, and `#d: { for i in 1..3 { ("k${i}") = 2 } }`.
 
-An edit of a field written in a definition or a contract declares its name as any field does, and writes that field ⊥, as a malformed entry does (§12.2): beside a field of that name, before or after it, the name is declared twice (§2.2), and, where it comes first, a claim that meets the shape holds the field ⊥, with no error of its own.
+Such an edit is a malformed entry (§12.2): beside an entry of its name, before or after it, it binds nothing (§2.2), and alone it writes its field ⊥, so a claim that meets the shape holds the field ⊥, with no error of its own.
 
 **An annotation is edited as a claim's field is**, since its value is a claim, even in a definition (§3.2): `#recipe: { @name = { full: "Dish" } }` replaces the name earlier fragments gave it.
 
 **An edit cannot delete.** `=` replaces a value, and nothing removes a field. `name = _` replaces the value with top: the field then holds no data and is left out of the export (§12.1), but it is still a field, and a shape's demand for it is unanswered (`missing-required`, §4.3): with the first `#recipe` and `pancakes` of this section, `pancakes: { serves = _ }` leaves `serves` missing, reported at the edit (§12.2); and with `#S: { a: #int }`, `x: #S & { a: 1 }` and a later `x = _`, the replacement meets `#S`, so `x.a` is missing, reported at the edit.
 
-**Open:** deleting a field by an edit; and a dotted path key, `a.b.c = v`, in place of nested structs.
+**Open:** deleting a field by an edit.
 
 ## 10. The host
 
@@ -1847,7 +1882,7 @@ Three parties take part in evaluating a document, and what each may reach is bou
 
 A host may be non-portable; the language may not. Patterns show why: a pattern primitive that called the platform's regular-expression engine would make one document mean different things on two implementations, in a place no document could know to look (§8.2).
 
-**A host supplies names, not syntax.** Syntax is what every implementation must implement identically, and what a document can neither shadow nor fail to have. An oracle is a name, read with `$`: visible, hidden by no name the document binds, and plainly not the language. Whether a host may add a tag of its own is open (§8.1).
+**A host supplies names, not syntax.** Syntax is what every implementation must implement identically, and what a document can neither shadow nor fail to have. An oracle is a name, read with `$`: visible, hidden by no name the document binds, and plainly not the language. A tag a host adds is no syntax either: every document parses alike whatever tags its host gives, and a host's tag says only which payloads are values of its own, never how values meet (§8.1).
 
 ### 10.2 Oracles
 
@@ -1900,7 +1935,7 @@ d6:    $dice.roll(6)                  // a host answering 7 makes this ⊥ (out-
 pair:  $dice.roll(6, 6)               // ⊥ at load (arity): roll takes one argument
 ```
 
-A contract only declares: the document writes it, the host fulfils it, and a host may generate one from the oracles it actually provides (§12.3). Several fragments' contracts for one name compose (§3.3); two in one fragment are an error (`duplicate-name`, §2.2). A contract is never optional: `$site?: …` is an error (`syntax`).
+A contract only declares: the document writes it, the host fulfils it, and a host may generate one from the oracles it actually provides (§12.3). Contracts for one name compose (§3.3), in one fragment as in several (§2.2). A contract is never optional: `$site?: …` is an error (`syntax`).
 
 **A contract reads no claim.** It reads definitions, the standard library's among them, axes and oracles, and a function it declares reads its own parameters; no name the document's claims bind is in its scope, nor in a definition's as the contract reads it, and the standard library's `math` is a claim like any other (§3.2, §12.5). So beside `limit: 10`, `$fx: { n: 1..limit }` is ⊥ (`unknown-name`), and so are `$fx: { n: 1..math.max(2, 3) }`, the body of `$fx: { pick(a): a..limit }` wherever `$fx.pick` is called, `$fx: #d` with `#d: { n: 1..limit }`, and `$fx: { rate: #ln }` with `#ln: math.ln`. Such a definition is ⊥ only as the contract reads it: everywhere else `#d` reads `limit`, so `x: #d & { n: 3 }` holds. The error is said at the name the definition reads, in the definition's fragment, wherever the contract is written (§12.2).
 
@@ -1914,7 +1949,7 @@ A contract only declares: the document writes it, the host fulfils it, and a hos
 
 ### 10.4 Formulas
 
-There is no syntax for a formula. A value is evaluated at load unless evaluating it reads a part of an oracle answered only at a run — directly, or through references and function calls. Then it is a **formula**: its expression and the scope it reads from, kept for the host. A value that reads a formula is a formula too.
+There is no syntax for a formula. A value is evaluated at load unless evaluating it reads a part of an oracle answered only at a run — directly, or through references and function calls. Then it is a **formula**: its expression and the scope it reads from, kept for the host. A value that reads a formula is a formula too, and so is a claim's disjunction an arm of which holds one, which a run decides (§3.4).
 
 ```treadle
 $site: { n: #int }
@@ -2026,6 +2061,7 @@ pancakes: #recipe & { name: "Pancakes", rest: 30min }
 
 - **A quantity** crosses through a function the host may supply, which also receives the powers of its units (`{ km: 1, h: -1 }`); by default, as its number and its unit, split in two: `90s` is `{ value: 90, unit: "s" }`, `90km/h` is `{ value: 90, unit: "km/h" }`, and `20°C` is `{ value: 20, unit: "°C" }`. The value crosses as any number does, and the unit is its text (§6.2) — for a computed quantity, in the units the computation kept, so `1h + 30min` is `{ value: "3/2", unit: "h" }`.
 - **An instant** crosses through a function the host may supply; by default, as its milliseconds since the epoch (§8.3).
+- **A colour** crosses as its canonical text: `` color`#F80` `` as `"#ff8800"` (§8.4).
 - **An axis's key** crosses as its text: `~pressure.mmHg` as `"mmHg"`, `~speed."km/h"` as `"km/h"` (§6.1).
 - **A pattern given as data** crosses as its payload text: `` pattern`[a-z]+` `` as `"[a-z]+"`. The host gets what the author wrote, never a compiled regular expression of its own, which would match differently (§8.2).
 - **A formula** crosses through a function the host may supply; by default, it is left out (§10.4).
@@ -2088,7 +2124,7 @@ And by these rules:
 - **Where an entry is malformed.** An entry, a list item or a list's tail is malformed where its text leaves the grammar (Appendix A) or holds text the lexer refuses: a character (§2.1); an escape, an unclosed string, a digit separator, an exponent or another base (§2.5). A doc comment is part of the text of the entry it attaches to, and a `//` comment part of no entry's, so a character refused in a `//` comment is reported and malforms nothing. A fragment's root entry is malformed where the text it holds nests past `depth` (§11).
 - **One error each.** A malformed entry reports its first error and no other, whatever its kind — a character or literal the lexer refuses, the grammar's, nesting past `depth`, or a reserved name (§2.3). The first is the earliest place the text leaves the grammar: a refused character at that character, the grammar's error at the token where it is found. Text after it is not read, so it does not count towards `depth`.
 - **Where reading resumes.** The lexer reads on past what it refuses. Where the text leaves the grammar, the parser resumes at the next entry or item: after the next separator at the same bracket depth, or at the bracket that closes that depth. A bracket the skipped text opens counts, so a stray `{` takes the rest of its container with it. A dangling operator (§2.6) takes the line after it with it.
-- **Nothing of it is evaluated.** Nothing read of a malformed entry is evaluated: the field or item it writes is ⊥, and whatever reads that is ⊥ with no error of its own, in any fragment. The text after its error writes nothing, so a name only that text holds is unknown, and an edit replaces what it writes as it replaces any value (§9), so a replacement that lacks its name has no field of that name. So `a: 1 + "x" 5` reports `syntax` and nothing more, `name value` beside `b: name + 1` reports `syntax` alone, and `use B (a)` reports `syntax` and resolves nothing. A malformed entry is never a duplicate, never makes one (§2.2), and fixes no place for a field of its name (§3.7): with `y: { a q, c: 1, for k in ["a"] { (k): 2 } }`, `y` is `{ c: 1, a: 2 }`. An entry whose value holds a malformed entry is not itself malformed, and is a duplicate as any entry is. A struct or a sequence whose every entry is malformed is ⊥ as such an entry's field is, so with `#s: { x?: #int }`, `#s & { x: { @#a: 1 } }` reports `syntax` alone; a comprehension is no malformed entry, whatever its template holds, so one whose template writes only malformed entries leaves its container empty, as one that iterates nothing does. A list with a malformed item is ⊥ as that item is, so indexing it reports nothing more; and a list whose tail is ⊥, malformed or not, is ⊥ as its tail is, so `#x: ([...#int] & [...#string]) & [mix: 1]` reports the tails' `type-mismatch` and nothing more, in one chain or across fragments.
+- **Nothing of it is evaluated.** Nothing read of a malformed entry is evaluated: the field or item it writes is ⊥, and whatever reads that is ⊥ with no error of its own, in any fragment. The text after its error writes nothing, so a name only that text holds is unknown, and an edit replaces what it writes as it replaces any value (§9), so a replacement that lacks its name has no field of that name. So `a: 1 + "x" 5` reports `syntax` and nothing more, `name value` beside `b: name + 1` reports `syntax` alone, and `use B (a)` reports `syntax` and resolves nothing. A malformed entry is never a contribution beside a well-formed entry of its name (§2.2), and fixes no place for a field of its name (§3.7): with `y: { a q, c: 1, for k in ["a"] { (k): 2 } }`, `y` is `{ c: 1, a: 2 }`. An entry whose value holds a malformed entry is not itself malformed, and meets the other entries of its name as any entry does. A struct or a sequence whose every entry is malformed is ⊥ as such an entry's field is, so with `#s: { x?: #int }`, `#s & { x: { @#a: 1 } }` reports `syntax` alone; a comprehension is no malformed entry, whatever its template holds, so one whose template writes only malformed entries leaves its container empty, as one that iterates nothing does. A list with a malformed item is ⊥ as that item is, so indexing it reports nothing more; and a list whose tail is ⊥, malformed or not, is ⊥ as its tail is, so `#x: ([...#int] & [...#string]) & [mix: 1]` reports the tails' `type-mismatch` and nothing more, in one chain or across fragments.
 - **No shape judges it.** A closed shape does not refuse the field a malformed entry writes, and no arm of a disjunction is refuted by it. It writes the field its key names, as ⊥, and a reserved or computed key names none, so its entry writes nothing (§2.2): with `#r: { name: #string, age?: #int }`, `#r & { name "Ada", age: 3 }` reports `syntax` alone, and `#r & { nme "Ada", age: 3 }` reports `syntax` and `name` missing. It is no operand of its field's meet: the field is ⊥, and its other operands meet without it. In a shape, a malformed entry demands nothing, and the claims the shape judges report nothing of it: an arm that holds a malformed entry, written in it or in a definition it names, is a malformed arm, and makes its disjunction ⊥ where it is read; and a malformed entry in a conditional requirement's body excuses its own demand and no other, so a demand the shape makes besides is reported, once.
 
 An error's code and its path — for an error in a source text, its fragment — are normative, and so is which faults a load reports, each once. Its place, the notes it carries and its message's wording are each implementation's own, but for the phrase a refused pattern's message contains (§13).
@@ -2102,7 +2138,7 @@ A host can read a document's vocabulary back as data:
 - each axis, with a measure's units, in the order it declares them, and their sizes, or a facet's keys, or the pattern they match;
 - the oracles' contracts.
 
-A value written against one definition alone (§4.5) reflects as that definition, by its path, where it admits what the definition admits, whatever annotations say of it, since they constrain nothing (§4.4); what they say that the definition's do not is beside it, as an open struct of the fields they describe, each optional. So `name?: #label & { abbrev?: { @prominence: "advanced" } }` is `#label`, and `#label & { full: #string }` is a struct of its own. A union holds by its path each definition it is written with, a union among them where the union holds all its arms, together, in their order and with their defaults, the longest first: with `#portion: #number & 0..1`, `(~duration | #portion)` has two arms, a measure and `#portion`, while `("s" | "m" | #int)` holds no `#size: "s" | "m"`, which it is not written with.
+A value written against one definition alone (§4.5) reflects as that definition, by its path, where it admits what the definition admits, whatever annotations say of it, since they constrain nothing (§4.4); what they say that the definition's do not is beside it, as an open struct of the fields they describe, each optional. So `name?: #label & { abbrev?: { @prominence: "advanced" } }` is `#label`, and `#label & { full: #string }` is a struct of its own. A union holds by its path each definition it is written with, a union among them where the union holds all its arms, together, in their order and with their defaults, the longest first: with `#portion: #number & 0..1`, `(~duration | #portion)` has two arms, a measure and `#portion`, while `("s" | "m" | #int)` holds no `#size: "s" | "m"`, which it is not written with. A definition that names another, `#space: #length`, is a definition of its own: what is written with it reflects as `#space`, a union's arm among them, and `#space` itself reflects as `#length` does.
 
 From the loaded value it reads what export leaves behind: the annotations a claim carries, and a struct's provenance (§4.5), which leads from a claim to the shapes it was written against. An annotation whose value is a shape, or ⊥, has no value to give, and reflects as none.
 
@@ -2145,9 +2181,10 @@ A host hands an implementation its fragments and its oracles' answers, read by t
 - **Fragments**, named, in load order (§2.7). An implementation provides the directory form as functions: a path's fragment name, a bundle's load order, and the bundles a tree of files holds, each with its fragments.
 - **Constants** at load, each run's **answers**, and the **arguments** of a call the host makes (§10.4), as plain host data — maps with string keys, lists, strings, numbers, booleans and null — each checked against the contract that names it, where one does (§10.2, §10.3). A map is a struct, its fields in the map's own order: a JVM `Map`, or a JavaScript `Map` or plain object. A list is a list, its items in the host's order, whose positions are its meaning (§2.4): a JVM `List` or array, or a JavaScript array. A host value with no treadle meaning — a number that is not finite, a string holding a lone surrogate, which no treadle text can write (§2.5), a set, which orders nothing — is ⊥ (`type-mismatch`), and so is an object that contains itself, where it returns to itself; each is reported at the contract that names it (§10.3), or, where none does, where the document reads it. A host object reached twice, as one that two fields share, is one value.
 - **Functions**, which the host answers (§10.2). Each takes its arguments as export carries them (§12.1) but for an instant, which it takes as the implementation's instant — a JVM `Instant`, a JavaScript `Date` — and gives its answer by these rules.
+- **Tags**, each a name and its parser, given to a load, whose runs read them too (§8.1).
 - **Values a load gave** — a field's value, a function — handed to another load or run as a constant or an answer. Each is read as it is, neither copied nor evaluated again: what in it reads an oracle reads the run that evaluates it, and an error that arises in it is said of the fragment of the load it came from, by its name (§12.2). So many loads can share one evaluation of a large table.
 - **Numbers** are read as they say: a JVM integer type, from `Byte` to `Long`, a `BigInteger`, or a JavaScript `bigint`, is an `#int`; a JVM `BigDecimal` is the exact number it writes, so `0.5` is `1/2`; and a JVM `Double` or `Float` is a `#float`. A number that cannot say whether it is exact — a JavaScript `number` — is a float when it has a fraction, or when its contract admits a `#float` and no exact number, as `#float | #string` does. Otherwise it is exact: with `$site: { port: #int }` or `{ port: #number }`, or with no contract, a JavaScript `81` makes `$site.port / 2` `81/2`. An exact number is held to `numberBits` (§11) as one a document writes is, so one past it stops the load, or the run, that reads it (`budget-number-bits`), as a literal past it does. A host makes an exact number no host number writes, such as `1/3`, with a function an implementation provides, from an integer numerator and denominator: it is the fraction in lowest terms, ⊥ for a zero denominator (`out-of-range`), and held to `numberBits` as any exact number is.
-- **Instants and quantities.** An instant's plain form is the platform's own — a JVM `Instant`, a JavaScript `Date` — or one an implementation's function makes from its milliseconds, and it counts whole milliseconds (§8.3). Made from a number that is not whole or not finite, it is ⊥ (`type-mismatch`), and from one past the instants' range, ⊥ (`out-of-range`), each reported at the contract that names it (§10.3), or, where none does, where the document reads it. A quantity has no plain form: a host makes one with a function an implementation provides, from a number and a unit a measure of the load declares (§6.2).
+- **Instants, tags' values and quantities.** An instant's plain form is the platform's own — a JVM `Instant`, a JavaScript `Date` — or one an implementation's function makes from its milliseconds, and it counts whole milliseconds (§8.3). Made from a number that is not whole or not finite, it is ⊥ (`type-mismatch`), and from one past the instants' range, ⊥ (`out-of-range`), each reported at the contract that names it (§10.3), or, where none does, where the document reads it. A colour, a value of a host's tag and a quantity have no plain form: a host makes a colour with a function an implementation provides, from text a colour's payload may be, ⊥ (`type-mismatch`) where it is none (§8.4); a value of its own tag with one from the tag and the canonical text its parser gives (§8.1); and a quantity with one from a number and a unit a measure of the load declares (§6.2).
 
 **A ⊥ the host made is said as plain data's is.** One a host value holds, or one an implementation's function made for the host, is reported at the contract that names it, or, where none does, where a load or a run reads it, led by its path from the constant or the answer, as in `$site.port: …`. Only a ⊥ another load or run gave is said already (above).
 
@@ -2164,11 +2201,14 @@ What conformance does not require is what no two implementations can be held to 
 
 A load with errors exports a value too: what §12.1 gives of the value §12.2 leaves, every field that is ⊥ left out. What a partial document is worth is the host's decision, but a case may state that value beside its errors, and is then held to both; one that states none is judged by its errors alone. A load or a run whose evaluation exhausts a budget is judged by that error alone, its value being ⊥ (§11).
 
-The suite gives a case's constants and answers as JSON, which cannot say whether a number is exact and has no instant or quantity, so its runners hand them over by three conventions:
+The suite gives a case's constants and answers as JSON, which cannot say whether a number is exact and has no instant, tag's value or quantity, so its runners hand them over by four conventions:
 
 - a number written with a fraction or an exponent is a float, the double nearest it, so `1e400` is infinity, which has no treadle meaning (§12.6); any other is read as §12.6 reads a JavaScript `number`, which cannot say whether it is exact either;
 - a number where its contract asks for `#instant`, admitting an instant and no number, is that instant's POSIX milliseconds;
+- a string where its contract asks for a tag's type, `#color` or a host's, admitting that tag's values and no string, is the value it writes, read as a payload of the tag is (§8.1, §8.4);
 - `{ "value": n, "unit": "u" }` where its contract asks for a measure, admitting its quantities and no struct, is the quantity `n` in the unit `u`, as a quantity exports (§12.1).
+
+A case gives a host's tag (§8.1) as a table of the payloads its parser reads, each beside the canonical text it gives, and a payload the table does not list has none.
 
 The suite's own README describes its format.
 
@@ -2182,17 +2222,15 @@ What this specification leaves undecided, each marked **Open** where it arises:
 4. **Parameterized shapes** (§6.3) — one form, `#faceted<#number>`, for "a map from locale to numbers" and every type like it.
 5. **Absent or unstated at a facet key** (§6.4) — "no abbreviation" and "not translated" look the same.
 6. **Functions on strings and lists** (§7.4) — whether the language gives a list's length, order or slice, and a string's length, case or split, and in what form: operators, or functions of the standard library, each costed against the budgets (§11). A list's sum and a fold are given (§7.5).
-7. **Tags a host adds** (§8.1) — whether a host may add tags beside `pattern` and `instant`, each with its parser and its type.
-8. **Deletion** (§9) — how an edit removes a field: `name = _` leaves one that holds no data.
-9. **Dotted path keys in edits** (§9) — `a.b.c = v`, in place of nested structs.
-10. **Formulas in a schema** (§10.4) — how a shape says that a field may, or must not, be a formula.
-11. **Budget accounting** (§11) — whether the specification fixes what counts as one step, one pattern step, one instruction of a compiled pattern and one field, the order a load first reads its definitions and fields in, and how many arguments a call may hand a host's function.
+7. **Deletion** (§9) — how an edit removes a field: `name = _` leaves one that holds no data.
+8. **Formulas in a schema** (§10.4) — how a shape says that a field may, or must not, be a formula.
+9. **Budget accounting** (§11) — whether the specification fixes what counts as one step, one pattern step, one instruction of a compiled pattern and one field, the order a load first reads its definitions and fields in, and how many arguments a call may hand a host's function.
 
 ---
 
 ## Appendix A. Grammar
 
-The syntax of a document, in the notation of §1.2. The pattern language (§8.2) and the instant payload (§8.3) are given where they are specified.
+The syntax of a document, in the notation of §1.2. The pattern language (§8.2), the instant payload (§8.3) and the colour payload (§8.4) are given where they are specified.
 
 ### A.1 Lexical grammar
 
@@ -2239,7 +2277,7 @@ interpolation  = "${" Expression "}" .             (* only "${" opens one, and a
 multistring    = `"""` { any_char } `"""` .        (* raw; §2.5 gives its text *)
 
 tagged_lit     = tag "`" { tag_char | interpolation | esc_backtick | esc_interp } "`" .
-tag            = identifier .                      (* glued to "`": "pattern" or "instant" *)
+tag            = identifier .                      (* glued to "`": "pattern", "instant", "color" or a host's *)
 tag_char       = any_char_but_backtick .           (* raw, and a payload may cross lines *)
 esc_backtick   = "\`" .                            (* a "\" before "`" always escapes it, so a
                                                       payload cannot end in "\" *)
@@ -2273,12 +2311,14 @@ TemplateEntry  = Docs ( Field | FuncField | Comprehension | IfEntry ) .
 Docs           = { doc_comment [ newline ] } .
 
 Field          = FieldName FieldValue .
-FieldName      = identifier | key_string | "(" Expression ")" .
+FieldName      = identifier | key_string | "(" Expression ")" | Path .
+Path           = PathPrefix ( identifier | key_string ) . (* its nesting written out (§2.3) *)
+PathPrefix     = [ "#" | "@" ] ( identifier | key_string ) "." { ( identifier | key_string ) "." } .
 FieldValue     = [ "?" ] ":" Expression                   (* "?": optional, in a shape *)
                | "=" Expression .                         (* an edit *)
 Annotation     = "@" identifier FieldValue .
 Definition     = "#" identifier ":" Expression .          (* never "?:" or "=" *)
-FuncField      = identifier "(" [ identifier { "," identifier } ] ")" ( ":" | "=" ) Expression .
+FuncField      = [ PathPrefix ] identifier "(" [ identifier { "," identifier } ] ")" ( ":" | "=" ) Expression .
                                                           (* "=": an edit *)
 KeyRule        = ( "_" | [ "!" ] pattern_lit ) ":" Expression .
                                                           (* in a shape *)
@@ -2511,24 +2551,24 @@ An error's code names the kind of problem, in one vocabulary every implementatio
 | `bad-escape` | an escape the language does not have; a malformed `\u`; a `\u{…}` past `10FFFF`, or naming a surrogate; a `\uXXXX` that leaves a lone surrogate | §2.5 |
 | `bidi-control` | a bidirectional control character outside a string or a payload, comments included | §2.1 |
 | `unexpected-character` | a character no name holds and the grammar does not use: a space that is not whitespace, a byte-order mark past the start, an invisible character that is no bidirectional control, a control character; a bare `` `…` `` with no tag | §2.1, §8.1 |
-| `syntax` | text the grammar does not produce (Appendix A) that no other code names, such as: a missing separator; a key without its colon (`name`, `name?`, `name value`, `name { … }`); a binary operator, or the ternary's `?` or `:`, that awaits its right operand at the end of a line, or a line that begins with the ternary's `?` or `:`; a sign right after `..` or an arithmetic operator (`x + -3`, `x ^ -2`, `0..-1`); a unit with a second `/`, a power of zero, or a `·` that joins no two names; a number with an exponent or in another base (`1e6`, `1e-6`, `0xFF`, `0x`, `0b101`, `0o17`), or with a `_` that is not between two digits; a doc comment where no entry begins, or with no entry after it; a multiline string as a key; a quoted key that interpolates; a `*` on anything but an arm; an entry its container does not hold — a definition, a function or a conditional requirement in `[ ]`, an entry a template does not hold, a root-only entry below the root; a definition, a contract or an axis written with `=` or `?:`, and an edit of a field written in a definition or a contract; a name after a sigil, or a function's name, that is not an identifier; `each` anywhere but among a list's items; a `/…/` literal; a reserved form | §2.1, §2.2, §2.3, §2.4, §2.5, §2.6, §2.8, §3.4, §4.1, §6.1, §7.1, §7.2, §8.1, §9, §10.3, §12.2 |
+| `syntax` | text the grammar does not produce (Appendix A) that no other code names, such as: a missing separator; a key without its colon (`name`, `name?`, `name value`, `name { … }`); a path that begins with a computed key, or has a dot with no name after it (`(k).a: 1`, `a.: 1`); a binary operator, or the ternary's `?` or `:`, that awaits its right operand at the end of a line, or a line that begins with the ternary's `?` or `:`; a sign right after `..` or an arithmetic operator (`x + -3`, `x ^ -2`, `0..-1`); a unit with a second `/`, a power of zero, or a `·` that joins no two names; a number with an exponent or in another base (`1e6`, `1e-6`, `0xFF`, `0x`, `0b101`, `0o17`), or with a `_` that is not between two digits; a doc comment where no entry begins, or with no entry after it; a multiline string as a key; a quoted key that interpolates; a `*` on anything but an arm; an entry its container does not hold — a definition, a function or a conditional requirement in `[ ]`, an entry a template does not hold, a root-only entry below the root; a definition, a contract or an axis written with `=` or `?:`, and an edit of a field written in a definition or a contract; a name after a sigil, or a function's name, that is not an identifier; `each` anywhere but among a list's items; a `/…/` literal; a reserved form | §2.1, §2.2, §2.3, §2.4, §2.5, §2.6, §2.8, §3.4, §4.1, §6.1, §7.1, §7.2, §8.1, §9, §10.3, §12.2 |
 | `reserved-name` | `true`, `false` or `null` as a key in any namespace, a parameter, or a comprehension's or an `each`'s variable; `_` as any key but a key rule's; a predeclared type declared | §2.3 |
 | `unknown-name` | a name nothing binds; a field a value does not have, a reserved key's included; a name a unit's size may not read, a claim's or a host's, and a claim's name a contract reads, the standard library's `math` included; a literal holding only annotations, for a field no fragment declares; a conditional requirement for a field its shape does not declare, or requiring one; a field a contract does not name; an oracle no contract declares and the host does not hand in, or one a run does not answer | §2.3, §3.4, §3.5, §4.3, §4.4, §6.2, §7.3, §7.4, §10.2, §10.3, §10.4 |
-| `duplicate-name` | one name twice in one struct or sequence as a fragment writes it, generated keys included; two conditional requirements for one field in one literal; one parameter twice in a function, or one variable twice in a comprehension or an `each`, but for `_`; an annotation declared beside a value of it in one literal; an axis declared twice in a bundle; two fragments of one name in one bundle | §2.2, §2.7, §4.3, §4.4, §6.1, §7.1, §7.2, §10.3 |
+| `duplicate-name` | two edits of one field in one literal; one parameter twice in a function, or one variable twice in a comprehension or an `each`, but for `_`; an axis declared twice in a bundle; two fragments of one name in one bundle | §2.2, §2.7, §6.1, §7.1, §7.2, §9 |
 | `recursion` | a function that can reach itself, through the functions it calls by name or by a call that re-enters it, a fold's step included | §7.1, §7.5 |
 | `arity` | a call with the wrong number of arguments, of a fold's step, a function a contract declares, or a call the host makes included | §7.1, §7.5, §10.3, §10.4 |
 | `reference-cycle` | a value that depends on itself; a claim that contains itself; units sized in a circle | §3.2, §3.5, §6.2, §9, §10.4 |
 | `unresolved-import` | a `use` the host cannot resolve | §2.8 |
 | `self-import` | a bundle's `use` of itself | §2.8 |
-| `conflict` | values that cannot meet: two different scalars, quantities, instants or patterns given as data, numbers of different types included (`1 & 1.0`, `2.5W & 2500mW`); two different keys of an axis (`~pressure.kPa & ~pressure.Pa`); a quantity against a string, a boolean, `null` or an instant; a scalar, a quantity or an instant against a container; containers of different kinds; lists of different lengths; a function against anything but `_` and itself | §3.3, §4.4, §5.3, §6.1, §6.2, §7.1, §8.2, §8.3, §9, §10.4 |
+| `conflict` | values that cannot meet: two different scalars, quantities, instants, colours, values of a host's tags or patterns given as data, numbers of different types included (`1 & 1.0`, `2.5W & 2500mW`); two different keys of an axis (`~pressure.kPa & ~pressure.Pa`); a quantity against a string, a boolean, `null` or an instant; a scalar, a quantity or an instant against a container; containers of different kinds; lists of different lengths; a function against anything but `_`, a constraint and itself | §3.3, §4.4, §5.3, §6.1, §6.2, §7.1, §8.2, §8.3, §9, §10.4 |
 | `field-not-allowed` | a field that no shape the claim meets admits, in a claim, in an annotation or in a host's answer | §3.3, §4.2, §4.4, §9, §10.3 |
 | `missing-required` | a required field nothing answered, as after `name = _`; a field an oracle's contract requires that neither the host's answer nor the contract gives, at a run | §3.5, §4.3, §9, §10.2, §10.3 |
-| `host-failure` | a host that cannot answer: a call of a function it hands in, or a field it computes when the field is read; an answer that calls into the run it answers | §10.2, §10.4 |
+| `host-failure` | a host that cannot answer: a call of a function it hands in, a field it computes when the field is read, or a payload its tag's parser reads; an answer that calls into the run it answers | §10.2, §10.4 |
 | `type-mismatch` | a value of the wrong kind for where it is used: against a type, in an operator, as a condition, a key, an index, a range's bound or an argument, or where it is called, iterated or interpolated; a literal holding only annotations anywhere but a field's or a definition's value; two types that share no value, or constraints on different kinds of value; a computed key that makes a key rule, written with `?:` or `=`, or in a template; an axis of the wrong kind — a facet used as a type, or in an expression but to read its keys; a formula where load must know the value — a comprehension's source, a condition, a computed key; an argument a host's function cannot take, an answer that is not the function its contract declares, and a host's call of what is no function; a host value with no treadle meaning | §2.3, §2.5, §3.3, §3.4, §3.5, §4.2, §4.4, §5.3, §5.4, §6.1, §6.2, §6.3, §7.1, §7.2, §7.3, §7.4, §8.3, §10.2, §10.3, §10.4, §10.5, §12.6 |
 | `out-of-range` | a number, a quantity or an instant outside its range, at load or at a run; a range that admits nothing, `5..3` or `1..2 & 3..4`; a position outside a list; division or remainder by zero, and an exact number a host makes with a zero denominator; a float result that is not finite; a logarithm of a number that is not positive; zero to a negative power; a power with no real value; an instant outside ±8,640,000,000,000,000 ms of the epoch | §3.3, §5.3, §5.4, §6.2, §7.4, §8.3, §9, §10.4, §12.6 |
 | `pattern-mismatch` | a string its pattern does not match | §3.3, §8.2 |
-| `no-disjunct` | a meet that no arm of a disjunction survives, where its choices of arms are not all refused by one code | §3.4 |
-| `undecided` | a claim's disjunction left with more than one arm and no default when the load is whole, or, for one with a formula's arm, at a run | §3.4, §10.4 |
+| `no-disjunct` | a meet that no arm of a disjunction survives, where its choices of arms are not all refused by one code; a claim's disjunction no arm of which answers every demand, or, at a run, holds what the run answers | §3.4, §10.4 |
+| `undecided` | a claim's disjunction left with more than one arm and no default when the load is whole, or, for one an arm of which holds a formula, at a run | §3.4, §10.4 |
 | `ambiguous-default` | more than one `*` in one disjunction; two different defaults that both survive a meet | §3.4 |
 | `sequence-order` | two sequences that order their shared keys differently, or that each add keys nothing orders | §2.4, §3.3, §3.7 |
 | `unknown-unit` | a unit no measure declares, in a quantity or read as a measure's key — `90s/n` reads `s/n` as one, `5−3` reads `−3` as one, and `40 + -3` reads `+` as one | §2.5, §6.1, §6.2 |
@@ -2539,7 +2579,9 @@ An error's code names the kind of problem, in one vocabulary every implementatio
 | `pattern-syntax` | a pattern that does not parse; an escape in a pattern that writes a lone surrogate | §8.1, §8.2 |
 | `pattern-refused` | a pattern construct §8.2's table refuses | §8.2 |
 | `instant-syntax` | an instant payload the grammar of §8.3 does not produce; a date that does not exist | §8.3 |
-| `unknown-tag` | a tag other than `pattern` and `instant` | §8.1 |
+| `color-syntax` | a colour payload the grammar of §8.4 does not produce | §8.4 |
+| `unknown-tag` | a tag neither the language nor the load's host gives | §8.1 |
+| `tag-syntax` | a payload a host's tag's parser gives no text for | §8.1 |
 | `vocabulary-in-claim` | what belongs to shapes, written in a claim: `?` on a field or an annotation; a conditional requirement; a key rule; a list tail | §4.2, §4.3, §4.4 |
 | `budget-steps` | the `steps` budget exhausted, by evaluation, by the size of what a load or a run exports, or by the size of an argument a call hands a host's function | §10.2, §11, §12.1 |
 | `budget-string-length` | the `stringLength` budget exhausted | §11 |

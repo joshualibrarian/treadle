@@ -1,0 +1,13 @@
+// A claim's disjunction whose arms hold a formula waits for a run, which decides it: an arm the
+// run's answers make ⊥ drops, arms left that agree on their data are the first of them, and arms
+// left with other data, or none left, are ⊥ at that run (SPEC §3.4, §10.4).
+$site:  { n: #int }
+#low:   { x?: 1..5 }
+#high:  { x?: 6..9 }
+#plain: { x?: #int }
+#wide:  { x?: #int, y?: #int }
+#odd:   { x?: #int, kind: "odd" }
+#even:  { x?: #int, kind: "even" }
+range:  (#low | #high) & { x: $site.n }
+agree:  (#plain | #wide) & { x: $site.n }
+differ: (#odd | #even) & { x: $site.n }

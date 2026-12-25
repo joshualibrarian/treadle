@@ -1,0 +1,12 @@
+// An alias is a definition of its own, as its target is: what is written with one reflects as it,
+// `#gap`'s first arm as `#space` and `$table` as `#dish`, `$menu` as `#course`, the alias of an
+// alias, and `$plate` as `#recipe`; an alias itself is stated as its target is (SPEC §12.3).
+#length: #number & 0..
+#space:  #length
+#gap:    (#space | 0)
+#recipe: { name: #string }
+#dish:   #recipe
+#course: #dish
+$menu:   #course
+$plate:  #recipe
+$table:  #dish

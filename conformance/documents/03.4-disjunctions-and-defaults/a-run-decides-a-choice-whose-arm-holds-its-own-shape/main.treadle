@@ -1,0 +1,8 @@
+// A run decides a claim's choice whose arms hold a formula, an arm that holds its own shape in an
+// optional field too: at a run, `#group`'s `ink` is a `#piece` that no number meets, so the arm drops,
+// and `part` is the `#style` arm's (SPEC §3.4, §10.4, §12.1).
+$site:  { n: #int }
+#style: { ink?: #int, on?: #style }
+#group: { _: #piece }
+#piece: (#style | #group)
+part:   #piece & { ink: $site.n }

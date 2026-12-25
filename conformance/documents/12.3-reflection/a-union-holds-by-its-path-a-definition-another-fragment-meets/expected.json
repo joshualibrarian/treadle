@@ -1,0 +1,30 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#target": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#least"
+          },
+          {
+            "names": "#best"
+          }
+        ]
+      },
+      "#within": {
+        "kind": "union",
+        "arms": [
+          {
+            "names": "#span"
+          },
+          {
+            "names": "#best"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+// `#function` reflects as a function, alone or as an arm (SPEC §7.1, §12.3).
+#tool:   #function
+#either: #function | #string

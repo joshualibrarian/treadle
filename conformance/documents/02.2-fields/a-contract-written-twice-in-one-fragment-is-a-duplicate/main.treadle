@@ -1,8 +1,0 @@
-// A contract written twice in one fragment is a name written twice in one literal
-// (`duplicate-name`): the second declares nothing and is not read, so `$site` holds the first,
-// which the constant meets, and `$fx` declares its function once (SPEC §2.2, §10.3).
-$site: { port: #int }
-$site: { port: #string }
-$fx:   { f(x): #int }
-$fx:   { f(x): #string }
-url:   $site.port

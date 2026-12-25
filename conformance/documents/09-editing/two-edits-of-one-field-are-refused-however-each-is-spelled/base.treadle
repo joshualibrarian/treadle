@@ -1,0 +1,4 @@
+// Two edits of one field in one literal are an error (`duplicate-name`) however each is spelled,
+// by a path or by nested blocks, and the field is ⊥ (SPEC §2.2, §2.3, §9).
+mars:  { colour: "red", size: 1 }
+venus: { colour: "yellow", size: 1 }

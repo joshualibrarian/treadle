@@ -1,0 +1,5 @@
+// A colour has no order and no arithmetic: `<`, `+` and a range of colours are each ⊥
+// (`type-mismatch`) (SPEC §8.4).
+a: color`#000` < color`#fff`
+b: color`#000` + color`#fff`
+c: color`#000`..color`#fff`

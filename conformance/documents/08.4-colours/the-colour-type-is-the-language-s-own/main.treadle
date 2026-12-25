@@ -1,0 +1,4 @@
+// `#color` is the language's own type: a declaration of it is an error (`reserved-name`), and a
+// reference reaches the language's (SPEC §2.3, §8.4).
+#color: #string
+x: color`#fff` & #color

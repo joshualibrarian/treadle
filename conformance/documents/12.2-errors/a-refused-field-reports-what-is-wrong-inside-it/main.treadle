@@ -1,7 +1,7 @@
 // A field its shape refuses is ⊥, reported once (`field-not-allowed`), and what is wrong inside it
-// is said as in any operand: what its value evaluates, a division by zero included, and its form,
-// an optional mark in a claim and a name each round of a comprehension writes again (SPEC §2.2,
-// §4.2, §12.2).
+// is said as in any operand: what its value evaluates, a division by zero included, its form, an
+// optional mark in a claim, and the values a comprehension's rounds give one name, which conflict
+// (SPEC §2.2, §4.2, §12.2).
 #order: { count: #int }
 gift:   #order & { count: 1, note: "for " + 2 }
 box:    #order & { count: 2, lid: { colour: "red" & "blue" } }

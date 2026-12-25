@@ -1,0 +1,3 @@
+port:  80
+mars:  { colour: "red", size: 1 }
+venus: { colour: "yellow", size: 1 }

@@ -1,0 +1,20 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "colors": {
+          "solid": "#123"
+        }
+      },
+      "value": {
+        "backdrop": {
+          "kind": "modal",
+          "solid": {
+            "surface": "#112233"
+          }
+        }
+      },
+      "errors": []
+    }
+  ]
+}

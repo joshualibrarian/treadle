@@ -1,0 +1,11 @@
+{
+  "value": {
+    "recipe": {
+      "bake-time": {
+        "value": 20,
+        "unit": "min"
+      }
+    }
+  },
+  "errors": []
+}

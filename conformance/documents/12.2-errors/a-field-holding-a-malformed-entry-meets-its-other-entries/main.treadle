@@ -1,0 +1,4 @@
+// A field whose value holds a malformed entry is not itself malformed, and meets the other entries
+// of its name as any field does (SPEC §2.2, §12.2).
+pan: { mix: 1 2, cups: 1 }
+pan: { stir: 2 }

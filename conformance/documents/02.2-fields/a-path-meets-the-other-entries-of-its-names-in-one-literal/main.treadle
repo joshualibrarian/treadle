@@ -1,0 +1,10 @@
+// A path is its nesting written out, so it meets the other entries of its names in its literal,
+// blocks and paths alike and in any order, and a name read in it is looked up as in that nesting
+// (SPEC §2.2, §2.3, §3.5).
+mars.presentation.bar: true
+mars: { colour: "red", presentation: { glyph: "♂" } }
+mars.moons: 2
+mars.size: moons + 1
+mars.presentation.bar: true
+venus.size: 1
+venus: { colour: "yellow", size: 2 }

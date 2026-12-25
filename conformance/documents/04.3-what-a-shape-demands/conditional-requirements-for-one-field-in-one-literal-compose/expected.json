@@ -1,0 +1,22 @@
+{
+  "value": {
+    "both": {
+      "gift": true,
+      "message": "for you",
+      "wrapping": "red"
+    },
+    "bare": {
+      "gift": true
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "bare.message"
+    },
+    {
+      "code": "missing-required",
+      "path": "bare.wrapping"
+    }
+  ]
+}

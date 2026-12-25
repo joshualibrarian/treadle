@@ -1,0 +1,5 @@
+// A definition written twice in one literal composes, as one written in two fragments does
+// (SPEC §2.2, §3.3).
+#a: { x: #int }
+#a: { y: 1 }
+v:  #a & { x: 2 }

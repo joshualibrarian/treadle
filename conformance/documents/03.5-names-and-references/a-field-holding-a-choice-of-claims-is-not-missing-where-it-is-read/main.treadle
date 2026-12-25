@@ -1,0 +1,11 @@
+// A field holding a choice among claims is not left missing: a read takes the choice as the load
+// settles it. `#ref` admits each of its fields optionally, so `#tint & { … }` met with `#ink` keeps
+// two arms, `#tint` and `#tint & #ref`, which agree on their data: `ink.base` is the first, and
+// `ink.edge`, `copied` and `shade`, which read it, read that arm (SPEC §3.4, §3.5).
+#ref:  { bundle?: #string, node?: #string }
+#tint: { darken: #string, by?: #number }
+#ink:  (#string | #tint | #ref)
+#pair: { base: #ink, edge: #ink }
+ink:    #pair & { base: #tint & { darken: "teal", by: 3 }, edge: base }
+copied: ink.base
+shade:  ink.base.darken

@@ -1,0 +1,38 @@
+{
+  "value": {
+    "k": "a",
+    "x": {
+      "a": 1
+    },
+    "p": {
+      "a": 2
+    },
+    "r": {
+      "a": 1
+    },
+    "s": {
+      "a": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "q.a"
+    },
+    {
+      "code": "conflict",
+      "path": "y.a"
+    }
+  ],
+  "reflect": {
+    "definitions": {
+      "#d": {
+        "kind": "struct",
+        "fields": {
+          "a": "required"
+        },
+        "closed": true
+      }
+    }
+  }
+}

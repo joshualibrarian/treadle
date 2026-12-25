@@ -1,0 +1,14 @@
+{
+  "value": {
+    "pan": {
+      "cups": 1,
+      "stir": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "syntax",
+      "fragment": "main"
+    }
+  ]
+}

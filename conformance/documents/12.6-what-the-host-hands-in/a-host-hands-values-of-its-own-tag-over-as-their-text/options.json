@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "sku": {
+      "ab-12": "AB-12",
+      "cd-34": "CD-34"
+    }
+  },
+  "runs": [
+    {
+      "answers": {
+        "stock": {
+          "count": [
+            {
+              "with": [
+                "AB-12"
+              ],
+              "answer": 4
+            }
+          ],
+          "best": "cd-34"
+        }
+      },
+      "value": {
+        "best": "CD-34",
+        "count": 4
+      }
+    }
+  ]
+}

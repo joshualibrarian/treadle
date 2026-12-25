@@ -1,0 +1,21 @@
+{
+  "value": {
+    "mars": {
+      "size": 2
+    },
+    "venus": {
+      "colour": "white",
+      "size": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "mars.colour"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "port"
+    }
+  ]
+}

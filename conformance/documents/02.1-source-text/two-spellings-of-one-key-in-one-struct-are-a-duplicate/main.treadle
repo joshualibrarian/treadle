@@ -1,4 +1,0 @@
-// A key is normalized to NFC, so "café" written precomposed and then decomposed in one struct is
-// one field named twice (SPEC §2.1, §2.2).
-"café": 1
-"café": 2

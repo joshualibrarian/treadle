@@ -1,0 +1,14 @@
+{
+  "value": {
+    "mars": {
+      "colour": "red",
+      "moons": 2,
+      "size": 3
+    },
+    "pan": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "errors": []
+}

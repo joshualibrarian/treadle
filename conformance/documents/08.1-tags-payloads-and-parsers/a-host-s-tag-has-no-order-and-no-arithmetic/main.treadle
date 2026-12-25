@@ -1,0 +1,5 @@
+// A value of a host's tag has no order and no arithmetic, and no text to interpolate (SPEC §2.5,
+// §8.1).
+a: sku`ab-12` < sku`cd-34`
+b: sku`ab-12` + sku`cd-34`
+c: "item ${sku`ab-12`}"

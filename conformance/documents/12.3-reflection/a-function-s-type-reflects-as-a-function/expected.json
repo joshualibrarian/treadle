@@ -1,0 +1,22 @@
+{
+  "value": {},
+  "errors": [],
+  "reflect": {
+    "definitions": {
+      "#tool": {
+        "kind": "function"
+      },
+      "#either": {
+        "kind": "union",
+        "arms": [
+          {
+            "kind": "function"
+          },
+          {
+            "kind": "scalar"
+          }
+        ]
+      }
+    }
+  }
+}

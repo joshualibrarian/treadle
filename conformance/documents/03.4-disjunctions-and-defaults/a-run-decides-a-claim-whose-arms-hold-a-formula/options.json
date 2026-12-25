@@ -1,0 +1,68 @@
+{
+  "runs": [
+    {
+      "answers": {
+        "site": {
+          "n": 3
+        }
+      },
+      "value": {
+        "range": {
+          "x": 3
+        },
+        "agree": {
+          "x": 3
+        }
+      },
+      "errors": [
+        {
+          "code": "undecided",
+          "path": "differ"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 7
+        }
+      },
+      "value": {
+        "range": {
+          "x": 7
+        },
+        "agree": {
+          "x": 7
+        }
+      },
+      "errors": [
+        {
+          "code": "undecided",
+          "path": "differ"
+        }
+      ]
+    },
+    {
+      "answers": {
+        "site": {
+          "n": 12
+        }
+      },
+      "value": {
+        "agree": {
+          "x": 12
+        }
+      },
+      "errors": [
+        {
+          "code": "undecided",
+          "path": "differ"
+        },
+        {
+          "code": "no-disjunct",
+          "path": "range"
+        }
+      ]
+    }
+  ]
+}

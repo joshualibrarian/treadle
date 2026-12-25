@@ -1,0 +1,5 @@
+// A host's tag's type is bound outside the bundle's root, so a definition a fragment writes of that
+// name hides it (SPEC §3.5, §8.1).
+#sku: #string
+a:    "AB-12" & #sku
+b:    sku`ab-12` & #sku

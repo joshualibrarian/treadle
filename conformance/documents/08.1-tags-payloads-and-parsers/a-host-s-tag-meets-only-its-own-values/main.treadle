@@ -1,0 +1,7 @@
+// Two values of a host's tag with different texts conflict, and one meets no value of another kind
+// or tag: not the string of its text, nor a value of another tag with that text (SPEC §8.1).
+a: sku`ab-12` & sku`cd-34`
+b: sku`ab-12` & "AB-12"
+c: "AB-12" & #sku
+d: color`#fff` & #sku
+e: sku`ab-12` & lot`ab-12`

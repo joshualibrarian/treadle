@@ -1,0 +1,5 @@
+// An edit at the end of a path replaces that field alone, as its nesting written out does, and a
+// claim its own literal writes of the field meets the replacement (SPEC §2.2, §2.3, §9).
+mars:  { presentation: { bar: false, glyph: "♂" }, colour: "red" }
+venus: { presentation: { bar: false, glyph: "♀" } }
+pluto: { presentation: { bar: false }, colour: "grey" }

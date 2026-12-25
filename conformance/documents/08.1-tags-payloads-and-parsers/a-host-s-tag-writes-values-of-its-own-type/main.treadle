@@ -1,0 +1,5 @@
+// A host's tag writes values of its own type, `#sku` for `sku`, each held by the canonical text its
+// parser gives, which is what it exports; two payloads with one text are one value (SPEC §8.1).
+#line: { item: #sku, count: #int }
+order:  #line & { item: sku`ab-12`, count: 2 }
+same:   sku`Ab-12` == sku`AB-12`

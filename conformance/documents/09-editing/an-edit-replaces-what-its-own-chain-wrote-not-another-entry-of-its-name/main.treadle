@@ -1,0 +1,9 @@
+// An edit replaces what its own entry's chain writes before it, and another entry of its name in
+// the literal meets the replacement, whichever is written first (SPEC §2.2, §9).
+base: { a: 1, b: 1 }
+q:    { a: 1 }
+q:    base & { a = 2 }
+r:    base & { a = 2 }
+r:    { a: 1 }
+s:    base & { a = 2 }
+s:    { b: 1 }

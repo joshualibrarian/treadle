@@ -1,0 +1,4 @@
+// `color` is a tag only directly before a backtick: elsewhere it is a name like any other (SPEC
+// §2.3, §8.1).
+color:  "orange"
+colors: { color: 1 }

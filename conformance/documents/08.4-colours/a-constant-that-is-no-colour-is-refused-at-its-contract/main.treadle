@@ -1,0 +1,4 @@
+// A constant whose text is no colour has no treadle meaning as one, ⊥ (`type-mismatch`), reported
+// at the contract that asks it of a colour (SPEC §8.4, §10.3, §12.6).
+$brand: { accent: #color }
+accent: $brand.accent

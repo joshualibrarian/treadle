@@ -1,0 +1,22 @@
+{
+  "value": {
+    "mars": {
+      "presentation": {
+        "bar": true,
+        "glyph": "♂"
+      },
+      "colour": "red",
+      "moons": 2,
+      "size": 3
+    },
+    "venus": {
+      "colour": "yellow"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "venus.size"
+    }
+  ]
+}

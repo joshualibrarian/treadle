@@ -1,0 +1,26 @@
+{
+  "value": {
+    "mars": {
+      "presentation": {
+        "bar": true,
+        "glyph": "♂"
+      },
+      "colour": "red"
+    },
+    "venus": {
+      "presentation": {
+        "bar": true,
+        "glyph": "♀"
+      }
+    },
+    "pluto": {
+      "colour": "grey"
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "pluto.presentation.bar"
+    }
+  ]
+}

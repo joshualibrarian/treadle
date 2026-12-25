@@ -1,0 +1,5 @@
+mars.colour = "blue"
+mars: { colour = "green" }
+venus.colour = "white"
+venus.colour = "white"
+mars.size = 2

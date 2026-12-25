@@ -1,0 +1,5 @@
+// A colour exports as its canonical text: six lowercase hex digits for red, green and blue, then
+// two for alpha where it is not 255 (SPEC §8.4, §12.1).
+accent: color`#F28C00`
+veil:   color`#00000080`
+opaque: color`#ff8800FF`

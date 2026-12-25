@@ -1,6 +1,0 @@
-// A duplicate binds nothing, and its own form is still judged: in a claim, `?` beside a field of
-// its name is also an error, an annotation's and a computed key's alike (SPEC §2.2, §4.3).
-k: "b"
-x: { a: 1, a?: 2 }
-y: { b: 1, (k)?: 3 }
-z: { n: 1, @label: "z", @label?: "w" }

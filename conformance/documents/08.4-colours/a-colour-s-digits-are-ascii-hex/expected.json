@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "code": "color-syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "color-syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "color-syntax",
+      "fragment": "main"
+    }
+  ]
+}

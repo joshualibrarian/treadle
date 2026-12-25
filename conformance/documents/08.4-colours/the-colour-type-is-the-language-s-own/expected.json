@@ -1,0 +1,11 @@
+{
+  "value": {
+    "x": "#ffffff"
+  },
+  "errors": [
+    {
+      "code": "reserved-name",
+      "fragment": "main"
+    }
+  ]
+}

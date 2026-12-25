@@ -1,0 +1,35 @@
+{
+  "value": {
+    "k": "size"
+  },
+  "errors": [
+    {
+      "code": "reserved-name",
+      "fragment": "main"
+    },
+    {
+      "code": "reserved-name",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "syntax",
+      "fragment": "main"
+    },
+    {
+      "code": "unknown-name",
+      "path": "w"
+    }
+  ]
+}

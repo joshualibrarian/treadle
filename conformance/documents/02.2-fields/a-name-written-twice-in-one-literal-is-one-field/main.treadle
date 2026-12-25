@@ -1,0 +1,7 @@
+// A name written more than once in one literal is one field, its entries met as fragments' are:
+// blocks of one name add up, and a read in one finds what another writes (SPEC §2.2, §3.3, §3.5).
+mars: { colour: "red" }
+mars: { moons: 2 }
+mars: { colour: "red", size: moons + 1 }
+pan:  { a: 1 }
+pan:  { a: 1, b: a + 1 }

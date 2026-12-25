@@ -1,0 +1,4 @@
+// Two different colours are ⊥ (`conflict`), and a colour's alpha is one of its channels (SPEC §3.3,
+// §8.4).
+a: color`#ff8800` & color`#ff8801`
+b: color`#ff8800` & color`#ff880080`

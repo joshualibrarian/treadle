@@ -1,0 +1,7 @@
+// A field written twice in one struct is one field, its two values met: `a` conflicts, and `b`,
+// which reads it, is ⊥ with nothing more said, while `c` agrees with itself (SPEC §2.2, §3.3).
+a: 1
+a: 2
+b: a & 1
+c: 3
+c: 3

@@ -1,11 +1,11 @@
 // Each operand of a field that is ⊥ is read by itself, and reports its own faults: `#item`, which
-// nothing binds, the second `size`, the cycle `count` closes, the cycle in `v`, and the `(` a
-// pattern in `#keys` never closes, the `cups` a name written twice does not bind, the cycle the
-// `if` beside `x` closes, the ring an edit's value closes, the condition `k` that is no #bool
-// beside a refused field, the field `k` an edit's value writes that its shape refuses, and the `x`
-// a stamped operand reads and nothing binds; every shape the field's fragments write judges its
-// fields, so `#plate` refuses `v` (`field-not-allowed`), and none binds a name in it (SPEC §2.2,
-// §3.3, §3.5, §12.2).
+// nothing binds, the two values of `size`, and the `cups` that one entry of `bake` reads and
+// another writes, each saying nothing, the cycle `count` closes, the cycle in `v`, and the `(` a
+// pattern in `#keys` never closes, the cycle the `if` beside `x` closes, the ring an edit's value
+// closes, the condition `k` that is no #bool beside a refused field, the field `k` an edit's value
+// writes that its shape refuses, and the `x` a stamped operand reads and nothing binds; every shape
+// the field's fragments write judges its fields, so `#plate` refuses `v` (`field-not-allowed`), and
+// none binds a name in it (SPEC §2.2, §3.3, §3.5, §12.2).
 #menu:  { _: #item }
 size:   .(1)
 count:  1 1

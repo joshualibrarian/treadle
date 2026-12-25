@@ -1,0 +1,10 @@
+// An edit replaces nothing its own literal writes: beside a claim of its field there, before or
+// after it, in its own block or in another of the same name, it meets that claim. What an earlier
+// literal of its chain writes it replaces (SPEC §2.2, §9).
+a: 1
+a = 2
+b = 3
+b: 3
+m: { c: 1 }
+m: { c = 2 }
+p: { x: 1 } & { x = 2 }

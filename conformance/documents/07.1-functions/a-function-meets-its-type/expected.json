@@ -1,0 +1,19 @@
+{
+  "value": {
+    "four": 4
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "five"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "int"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "types"
+    }
+  ]
+}

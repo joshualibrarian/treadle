@@ -1,0 +1,5 @@
+// A colour's digits are ASCII hex digits: a letter past `f` or a digit of another script is ⊥
+// (`color-syntax`) (SPEC §8.4, Appendix A).
+a: color`#ff88gg`
+b: color`#ff８８00`
+c: color`＃ff8800`

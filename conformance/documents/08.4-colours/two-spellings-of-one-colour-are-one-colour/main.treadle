@@ -1,0 +1,5 @@
+// Colours meet and compare by their channels, so two spellings of one colour are one colour
+// (SPEC §8.4).
+a:      color`#F80` & color`#ff8800ff`
+same:   color`#fff` == color`#FFFFFF`
+differ: color`#fff` != color`#fffffe`

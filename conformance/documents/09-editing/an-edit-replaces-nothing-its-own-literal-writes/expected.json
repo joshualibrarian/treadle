@@ -1,0 +1,18 @@
+{
+  "value": {
+    "b": 3,
+    "p": {
+      "x": 2
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a"
+    },
+    {
+      "code": "conflict",
+      "path": "m.c"
+    }
+  ]
+}

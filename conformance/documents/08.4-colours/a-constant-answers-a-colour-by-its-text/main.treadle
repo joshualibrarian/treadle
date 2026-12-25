@@ -1,0 +1,5 @@
+// A constant the contract asks a colour of is the colour its text writes, read as a payload is
+// (SPEC §8.4, §13).
+$brand: { accent: #color, veil: #color }
+accent: $brand.accent
+veil:   $brand.veil

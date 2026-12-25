@@ -1,0 +1,9 @@
+// An edit replaces what lies beneath it, never what its own literal writes: a claim of its field
+// in the same literal meets the replacement, before the edit or after it, in its own block or in
+// another of the same name (SPEC §2.2, §9).
+port: 8080
+port = 8080
+host = "b"
+host: "c"
+mars: { colour: "blue" }
+mars: { colour = "blue", size = 2 }

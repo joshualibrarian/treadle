@@ -1,0 +1,10 @@
+// A key may be a path, its nesting written out: the `:`, `?:` or `=` and a function's parameters
+// belong to its last key, its first may be a definition's, and its keys may be quoted as a name read
+// after a dot is (SPEC §2.3).
+editor.display.scale: true
+"font".size: 12
+margin."top": 4
+#theme.accent?: #string
+look: #theme & { accent: "teal" }
+editor.double(x): x * 2
+twice: editor.double(21)

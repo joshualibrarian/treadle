@@ -1,0 +1,4 @@
+// A key is normalized to NFC, so "café" written precomposed and then decomposed in one struct
+// names one field, whose entries meet (SPEC §2.1, §2.2).
+"café": { a: 1 }
+"café": { b: 2 }

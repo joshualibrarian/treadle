@@ -1,0 +1,14 @@
+{
+  "reflect": {
+    "contracts": [
+      "menu",
+      "plate",
+      "table"
+    ],
+    "definitions": [
+      "#space",
+      "#gap",
+      "#dish"
+    ]
+  }
+}

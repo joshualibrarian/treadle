@@ -1,0 +1,8 @@
+// An optional field demands nothing, so one that holds its arm's own shape never drops the arm:
+// `kept`'s other arm lacks `m`, so `kept` is the first arm's `{ k: 1 }`, and `open`'s arms hold
+// different data, so `open` is ⊥ (`undecided`) (SPEC §3.4, §4.3, §12.1).
+#tree:  { k: 1, next?: #tree }
+#leaf:  { k: 2, m: #int }
+#other: { k: 2 }
+kept:   (#tree | #leaf) & {}
+open:   (#tree | #other) & {}

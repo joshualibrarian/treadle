@@ -1,0 +1,11 @@
+{
+  "value": {
+    "a": "AB-12"
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "path": "b"
+    }
+  ]
+}

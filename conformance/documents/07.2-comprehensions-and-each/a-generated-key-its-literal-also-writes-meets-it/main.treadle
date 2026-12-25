@@ -1,0 +1,11 @@
+// A key a comprehension or a conditional entry generates that its literal also writes, by name or
+// computed, before or after it, names the written field, and their values meet — in a struct, a
+// sequence and a definition alike (SPEC §2.2, §7.2).
+k:  "a"
+x:  { a: 1, for v in [1] { a: 1 } }
+y:  { a: 1, for n in 1..2 { a: n } }
+p:  { for v in ["a"] { (v): 2 }, (k): 2 }
+q:  { if true { a: 1 }, (k): 2 }
+r:  [ for v in ["a"] { (v): 1 }, (k): 1 ]
+#d: { for v in ["a"] { (v): #int }, (k): 2 }
+s:  #d & {}

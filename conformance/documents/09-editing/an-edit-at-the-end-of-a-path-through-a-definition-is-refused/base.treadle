@@ -1,0 +1,3 @@
+// A path through a definition writes its nesting, so an edit at its end edits a field written in a
+// definition, which is refused (SPEC §2.3, §9).
+#theme: { accent: #string }

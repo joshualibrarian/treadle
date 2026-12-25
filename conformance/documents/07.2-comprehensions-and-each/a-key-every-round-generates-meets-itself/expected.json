@@ -1,0 +1,17 @@
+{
+  "value": {
+    "z": {
+      "k": 1
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "x.k"
+    },
+    {
+      "code": "conflict",
+      "path": "y.k"
+    }
+  ]
+}

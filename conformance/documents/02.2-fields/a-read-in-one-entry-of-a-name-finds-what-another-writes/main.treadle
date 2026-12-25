@@ -1,0 +1,9 @@
+// The entries of one name in one literal are one field, so a read in one finds what another
+// writes, ahead of an outer name, in a definition's literal as in a field's (SPEC §2.2, §3.5).
+serves:   10
+pancakes: { portions: serves + 1 }
+pancakes: { serves: 1 }
+waffles:  { size: { across: width * 2, deep: 2 }, size: { width: 1 } }
+#batch:   { eggs: cups + 1 }
+#batch:   { cups: 1 }
+batch:    #batch & {}

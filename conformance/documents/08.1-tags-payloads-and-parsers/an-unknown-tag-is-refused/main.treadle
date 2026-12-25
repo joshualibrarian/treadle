@@ -1,4 +1,5 @@
-// The language has two tags, `pattern` and `instant`: any other, a near miss of one included, is
-// ⊥ (`unknown-tag`) (SPEC §8.1).
+// The language has three tags, `pattern`, `instant` and `color`: any other, a near miss of one
+// included, is ⊥ (`unknown-tag`) (SPEC §8.1).
 a: uuid`x`
 b: patern`a`
+c: colour`#fff`

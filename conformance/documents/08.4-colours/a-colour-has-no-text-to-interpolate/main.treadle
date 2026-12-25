@@ -1,0 +1,2 @@
+// A colour has no text for a string to interpolate: it is ⊥ (`type-mismatch`) (SPEC §2.5).
+a: "fill: ${color`#fff`}"

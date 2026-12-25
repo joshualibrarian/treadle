@@ -1,0 +1,5 @@
+mars.presentation.bar = true
+venus.presentation.bar = true
+venus: { presentation: { bar: true } }
+pluto.presentation.bar = true
+pluto: { presentation: { bar: false } }

@@ -1,0 +1,5 @@
+// A host's function takes a value of a host's tag as its canonical text, and an answer its
+// contract asks a value of the tag of is the value its text writes (SPEC §8.1, §12.6, §13).
+$stock: { count(item): #int, best: #sku }
+best:   $stock.best
+count:  $stock.count(sku`ab-12`)

@@ -1,0 +1,4 @@
+// A colour is data, and a claim chooses the arm that holds it (SPEC §3.4, §8.4).
+#paint: #color | { role: #string }
+a:      #paint & color`#ABC`
+b:      #paint & { role: "ink" }

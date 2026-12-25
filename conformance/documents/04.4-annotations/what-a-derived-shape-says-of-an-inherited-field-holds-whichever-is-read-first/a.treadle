@@ -1,0 +1,8 @@
+// What a derived definition says of a field it inherits is part of it wherever it is met, whichever of
+// the two is read first: `#dessert` meets `#sweet`, which a later fragment writes, and what `#sweet` says
+// of `serves` and of `source` conflicts with what the last fragment says of them (SPEC §4.4).
+#recipe:  {
+  serves?: #int & { @shown: *"always" | "rarely" | "never" }
+  source?: { who?: #string } & { @shown: *"always" | "rarely" | "never" }
+}
+#dessert: #recipe

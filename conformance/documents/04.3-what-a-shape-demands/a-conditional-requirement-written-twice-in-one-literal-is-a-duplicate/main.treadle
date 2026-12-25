@@ -1,8 +1,0 @@
-// One literal holds one conditional requirement for a field: a second is an error
-// (`duplicate-name`), reported where it is written (SPEC §4.3).
-#order: {
-  gift?:    #bool
-  message?: #string
-  ?gift:    { message: _ }
-  ?gift:    { message: #string }  // duplicate-name
-}

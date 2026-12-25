@@ -1,0 +1,11 @@
+// Conditional requirements for one field in one literal compose, as those of two literals do: a
+// claim with the field present answers both (SPEC §2.2, §4.3).
+#order: {
+  gift?:     #bool
+  message?:  #string
+  wrapping?: #string
+  ?gift:     { message: _ }
+  ?gift:     { wrapping: _ }
+}
+both: #order & { gift: true, message: "for you", wrapping: "red" }
+bare: #order & { gift: true }

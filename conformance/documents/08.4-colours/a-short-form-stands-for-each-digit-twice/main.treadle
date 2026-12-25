@@ -1,0 +1,4 @@
+// Three digits and four are the short forms, each digit standing for two of itself (SPEC §8.4).
+orange: color`#f80`
+glass:  color`#f808`
+white:  color`#FFFF`

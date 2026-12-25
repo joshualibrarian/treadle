@@ -1,0 +1,20 @@
+{
+  "value": {
+    "editor": {
+      "display": {
+        "scale": true
+      }
+    },
+    "font": {
+      "size": 12
+    },
+    "margin": {
+      "top": 4
+    },
+    "look": {
+      "accent": "teal"
+    },
+    "twice": 42
+  },
+  "errors": []
+}

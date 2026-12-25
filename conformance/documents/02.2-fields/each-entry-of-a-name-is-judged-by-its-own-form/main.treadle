@@ -1,0 +1,7 @@
+// Each entry of a name is judged by its own form, so in a claim `?` beside a field of its name is
+// an error, as it is alone, an annotation's and a computed key's alike, and the entry binds as
+// its field (SPEC §2.2, §4.3).
+k: "b"
+x: { a: 1, a?: 1 }
+y: { b: 1, (k)?: 1 }
+z: { n: 1, @label: "z", @label?: "z" }

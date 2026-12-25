@@ -1,0 +1,8 @@
+// An edit in a definition is an error (`syntax`), and binds nothing beside an entry of its name,
+// as a malformed entry does, before it or after it, a computed key's edit as a name's
+// (SPEC §2.2, §9, §12.2).
+#s: { a?: #int, a = 2 }
+#t: { a = 2, a?: #int }
+#u: { ("a") = 2, a: 1 }
+#v: { a: 1, ("a") = 2 }
+v:  #v & {}

@@ -1,0 +1,9 @@
+// Two edits of one field in one literal are an error (`duplicate-name`), in one block or two of
+// one name, and the field is ⊥: neither replaces the other, as order in one literal decides nothing.
+// Edits of different fields, in blocks of one name, each replace their own (SPEC §2.2, §9).
+port = 8080
+port = 8080
+mars:  { colour = "blue" }
+mars:  { colour = "green", size = 2 }
+venus: { colour = "white" }
+venus: { size = 2 }

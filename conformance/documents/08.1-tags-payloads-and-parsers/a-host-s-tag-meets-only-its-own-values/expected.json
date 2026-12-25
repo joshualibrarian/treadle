@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "a"
+    },
+    {
+      "code": "conflict",
+      "path": "b"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "c"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "d"
+    },
+    {
+      "code": "conflict",
+      "path": "e"
+    }
+  ]
+}
