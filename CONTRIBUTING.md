@@ -21,7 +21,7 @@ Before it is tagged, a change can be tried on both: treadle-jvm builds against a
 
 ## Implementing treadle
 
-A new implementation needs nothing from this repository but a tag. It pins one as a git submodule (`spec/`, by convention), embeds `core/` in its own package, and runs `conformance/` in its tests — the way test262 or the JSON Schema test suite is consumed. The pin is its claim: "treadle-js 0.11 implements treadle 0.11". Its users never need this repository, because the standard library is inside the package they installed.
+A new implementation needs nothing from this repository but a tag. It pins one as a git submodule (`spec/`, by convention), embeds `core/` in its own package, and runs `conformance/` in its tests — the way test262 or the JSON Schema test suite is consumed. The pin is its claim: "treadle-js 0.12 implements treadle 0.12". Its users never need this repository, because the standard library is inside the package they installed.
 
 ## How an error is worded
 

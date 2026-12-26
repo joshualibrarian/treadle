@@ -1,7 +1,0 @@
-// A contract that declares one function twice, alike or not, conflicts where the second is
-// written, at load, in one literal or in two fragments' parts of it, whether or not a call reads it
-// (SPEC §2.7, §7.1, §10.3, §12.2).
-$fx:   { f(x): #int } & { f(x): #int }
-$shop: { f(x): #int } & { f(x): #string }
-$dice: { roll(sides): 1..sides }
-y:     $fx.f(1)

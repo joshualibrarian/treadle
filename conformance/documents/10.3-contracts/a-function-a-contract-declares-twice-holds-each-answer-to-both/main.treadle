@@ -1,0 +1,14 @@
+// A contract's function declared twice composes as the rest of the contract does, in one literal
+// or in two fragments, alike or not: each answer is held to both bodies, each read with its own
+// parameters bound to the call's arguments; bodies no answer meets are the contract's own fault,
+// said of the field whose call reads them. Two that take another number of parameters conflict,
+// at load, whether or not a call reads them (SPEC §7.1, §10.3, §12.2).
+$dice: { roll(sides): 1..sides }
+$oven: { heat(dial): #int } & { heat(level): 0..level * 50 }
+$shop: { price(item): #number } & { price(item, count): #number }
+$tag:  { label(n): #int } & { label(m): #string }
+d6:    $dice.roll(6)
+warm:  $oven.heat(2)
+hot:   $oven.heat(1)
+odd:   $oven.heat(3)
+badge: $tag.label(1)

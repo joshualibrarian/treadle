@@ -1,0 +1,24 @@
+{
+  "value": {
+    "d6": 4,
+    "warm": 90
+  },
+  "errors": [
+    {
+      "code": "out-of-range",
+      "path": "$oven.heat"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "$oven.heat"
+    },
+    {
+      "code": "conflict",
+      "path": "$shop.price"
+    },
+    {
+      "code": "type-mismatch",
+      "path": "badge"
+    }
+  ]
+}

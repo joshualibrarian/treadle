@@ -1,6 +1,6 @@
 # The treadle language
 
-This document specifies **treadle 0.11**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
+This document specifies **treadle 0.12**: its syntax, what a document means, and what an implementation must do with one. Treadle is named for the pedal of a loom that lifts the warp so the shuttle can pass.
 
 ## 1. Overview
 
@@ -1494,7 +1494,7 @@ fact(n): n == 0 ? 1 : n * fact(n - 1)   // recursion, though nothing calls fact
 
 > *Why:* totality forbids recursion, not functions.
 
-**Functions are values, but not data.** A function may be passed as an argument. Its type is `#function`, which every function meets and no other value does, so a shape names it where it admits a function: with `#tools: { _: #function }`, `#tools & { twice(x): x * 2 }` holds `twice`, and in `#tools & { n: 1 }`, `n` is ⊥ (`type-mismatch`). Every other constraint judges a function as it judges any value of another kind: `f & #int` is ⊥ (`type-mismatch`). Otherwise a function meets only `_` and itself — the same declaration closing over the same container, however it is reached, or the same function of the host's, however often the host hands it in — and anything else is ⊥ (`conflict`), even another function written alike, or one declaration read from two containers, as `a.batches & b.batches` is with two recipes `a` and `b` of the `#recipe` above. A function does not appear in the export (§12.1).
+**Functions are values, but not data.** A function may be passed as an argument. Its type is `#function`, which every function meets and no other value does, so a shape names it where it admits a function: with `#tools: { _: #function }`, `#tools & { twice(x): x * 2 }` holds `twice`, and in `#tools & { n: 1 }`, `n` is ⊥ (`type-mismatch`). Every other constraint judges a function as it judges any value of another kind: `f & #int` is ⊥ (`type-mismatch`). Otherwise a function meets only `_` and itself — the same declaration closing over the same container, however it is reached, or the same function of the host's, however often the host hands it in — and anything else is ⊥ (`conflict`), even another function written alike, or one declaration read from two containers, as `a.batches & b.batches` is with two recipes `a` and `b` of the `#recipe` above. A function a contract declares is the shape of the host's answers, and composes as the rest of the contract does (§10.3). A function does not appear in the export (§12.1).
 
 ### 7.2 Comprehensions and `each`
 
@@ -1933,6 +1933,8 @@ $dice: { roll(sides): 1..sides }      // each answer is held to 1..sides
 d6:    $dice.roll(6)                  // a host answering 7 makes this ⊥ (out-of-range)
 pair:  $dice.roll(6, 6)               // ⊥ at load (arity): roll takes one argument
 ```
+
+Declarations of one function compose as the rest of a contract does, in one literal or in several fragments: each answer is held to every declaration's body, each read with its own parameters bound to the call's arguments. So with `$oven: { heat(dial): #int } & { heat(level): 0..level * 50 }`, an answer to `$oven.heat(2)` is held to `#int & 0..100`. Two declarations that take another number of parameters conflict at load (`conflict`), whether or not a call reads them.
 
 A contract only declares: the document writes it, the host fulfils it, and a host may generate one from the oracles it actually provides (§12.3). Contracts for one name compose (§3.3), in one fragment as in several (§2.2). A contract is never optional: `$site?: …` is an error (`syntax`).
 
