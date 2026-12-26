@@ -1,0 +1,6 @@
+// An arm that is no container leaves no demand unanswered, so an arm beside it that lacks a field
+// drops, though no other arm lacks that field: `jar`'s default lacks its `cups`, so its scoop is 0
+// (SPEC §3.4).
+#cups: { cups: #int, unit: "cup" }
+#jar:  { scoop: *#cups | 0 }
+jar:   #jar & {}
