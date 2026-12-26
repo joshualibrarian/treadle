@@ -1,0 +1,16 @@
+{
+  "value": {
+    "kitchen": {},
+    "cottage": {}
+  },
+  "errors": [
+    {
+      "code": "undecided",
+      "path": "cottage.hob"
+    },
+    {
+      "code": "missing-required",
+      "path": "kitchen.hob"
+    }
+  ]
+}

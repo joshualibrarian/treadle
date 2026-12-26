@@ -1,0 +1,20 @@
+// A demand every arm leaves unanswered chooses no arm: an arm drops where it leaves a demand
+// unanswered that another arm does not, and what every arm lacks is the field's own, as a single
+// shape's is. `oven`, `grill` and `range` lack their `temp` whichever arm they are; `pick`'s arms
+// hold different data, so it is undecided; `loaf`'s arms each lack a field the other does not, so
+// no arm is left. `bake`'s tin is a step or an ask, and lacks its `size` either way (SPEC §3.4, §4.3).
+#gas:      { temp: #int, burners?: #int }
+#electric: { temp: #int, watts?: #int }
+#fan:      { temp: #int, speed: #int }
+#cake:     { flour: #int, eggs: #int }
+#bread:    { flour: #int, yeast: #bool }
+oven:      (#gas | #electric) & {}
+grill:     (*#gas | #electric) & {}
+range:     (#gas | #fan) & {}
+pick:      (#gas & { burners: 2 }) | (#electric & { watts: 900 })
+loaf:      (#cake | #bread) & {}
+#step:     { note?: #string, _: #part }
+#ask:      { note?: #string, value?: _ }
+#part:     (*#step | #ask)
+#tin:      { shape: "round", size: #int }
+bake:      #step & { tin: { value: #tin } }

@@ -238,7 +238,7 @@ Both pass the conformance suite: each loads the standard library without an erro
 
 ## Status
 
-**Version 0.12.** Before 1.0, a new minor version may change what a document means. From 1.0, a document that loads without errors under 1.0 will mean the same under every 1.x, and anything that would change that will wait for 2.0. From 1.0 too, treadle-js and treadle-jvm each keep their public API compatible within a major version.
+**Version 0.13.** Before 1.0, a new minor version may change what a document means. From 1.0, a document that loads without errors under 1.0 will mean the same under every 1.x, and anything that would change that will wait for 2.0. From 1.0 too, treadle-js and treadle-jvm each keep their public API compatible within a major version.
 
 ## Contributing
 

@@ -1,0 +1,5 @@
+// Where each arm lacks a field another arm does not, no arm is left: the field is ⊥ (`no-disjunct`),
+// and the error names what each arm lacks by its key, quoted where the key is no name (SPEC §2.3, §3.4).
+#circle: { "x: y": #int, kind: "circle" }
+#square: { "w h": #int, kind: "square" }
+v:       (#circle & {}) | (#square & {})

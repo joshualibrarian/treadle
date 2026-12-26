@@ -1,0 +1,40 @@
+{
+  "value": {
+    "oven": {},
+    "grill": {},
+    "range": {},
+    "bake": {
+      "tin": {
+        "value": {
+          "shape": "round"
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "path": "bake.tin.value.size"
+    },
+    {
+      "code": "missing-required",
+      "path": "grill.temp"
+    },
+    {
+      "code": "no-disjunct",
+      "path": "loaf"
+    },
+    {
+      "code": "missing-required",
+      "path": "oven.temp"
+    },
+    {
+      "code": "undecided",
+      "path": "pick"
+    },
+    {
+      "code": "missing-required",
+      "path": "range.temp"
+    }
+  ]
+}

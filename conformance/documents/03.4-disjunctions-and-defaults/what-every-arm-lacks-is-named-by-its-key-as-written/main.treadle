@@ -1,5 +1,0 @@
-// Where no arm keeps every field it requires, the field is ⊥ (`no-disjunct`), and the error names
-// what every arm lacks by its key, quoted where the key is no name (SPEC §2.3, §3.4).
-#circle: { "x: y": #int, kind: "circle" }
-#square: { "x: y": #int, kind: "square" }
-v:       (#circle & {}) | (#square & {})

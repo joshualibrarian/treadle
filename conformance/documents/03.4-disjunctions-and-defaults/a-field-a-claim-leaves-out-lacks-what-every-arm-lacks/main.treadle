@@ -1,0 +1,10 @@
+// A field a claim leaves out takes what its shapes give, and a demand every arm leaves unanswered
+// chooses no arm there too: `kitchen`'s hobs agree on their data, so its hob is missing as one
+// shape's would be, and `cottage`'s hobs hold different data, so it is undecided (SPEC §3.4, §4.3).
+#gasHob:  { fuel: "gas", temp: #int }
+#coalHob: { fuel: "coal", temp: #int }
+#bigHob:  { fuel: "gas", temp: #int, rings?: #int }
+#kitchen: { hob: #gasHob | #bigHob }
+#cottage: { hob: #gasHob | #coalHob }
+kitchen:  #kitchen & {}
+cottage:  #cottage & {}
