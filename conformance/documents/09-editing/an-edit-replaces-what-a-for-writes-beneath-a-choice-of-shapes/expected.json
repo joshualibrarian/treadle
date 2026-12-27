@@ -1,0 +1,13 @@
+{
+  "value": {
+    "pantry": {
+      "flour": {
+        "label": {
+          "colour": "brown",
+          "bold": true
+        }
+      }
+    }
+  },
+  "errors": []
+}

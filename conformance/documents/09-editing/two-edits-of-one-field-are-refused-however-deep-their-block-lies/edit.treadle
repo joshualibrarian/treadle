@@ -1,0 +1,2 @@
+mars:  { look: { colour = "blue", colour = "green" } }
+venus: { look: { colour = "white" }, look: { colour = "pink" } }

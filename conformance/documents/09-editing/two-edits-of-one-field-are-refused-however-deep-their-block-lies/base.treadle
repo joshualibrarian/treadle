@@ -1,0 +1,3 @@
+// Two edits of one field in one literal are an error (`duplicate-name`) however deep the block
+// that writes them lies, under fields a `for` makes too, and the field is ⊥ (SPEC §2.2, §9).
+for name, c in { mars: "red", venus: "yellow" } { (name): { look: { colour: c, size: 1 } } }

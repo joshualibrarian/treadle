@@ -1,0 +1,21 @@
+{
+  "value": {
+    "mars": {
+      "look": {
+        "colour": "blue",
+        "size": 1
+      }
+    },
+    "venus": {
+      "look": {
+        "size": 1
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "venus.look.colour"
+    }
+  ]
+}

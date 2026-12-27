@@ -1,0 +1,9 @@
+// An edit replaces the claim beneath it in a field a `for` makes and a key rule's choice of shapes
+// judges, and edits of different fields in one block each replace their own (SPEC §2.2, §9).
+#label: { colour?: #string, bold?: #bool }
+#jar:   { label?: #label, pattern`[a-z]+`: #item }
+#note:  { text: #string }
+#item:  (*#jar | #note)
+for shelf, jars in { pantry: { flour: "white" } } {
+  (shelf): #jar & { for id, c in jars { (id): #jar & { label: { colour: c } } } }
+}

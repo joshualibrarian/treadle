@@ -1,0 +1,24 @@
+{
+  "value": {
+    "mars": {
+      "look": {
+        "size": 1
+      }
+    },
+    "venus": {
+      "look": {
+        "size": 1
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "mars.look.colour"
+    },
+    {
+      "code": "duplicate-name",
+      "path": "venus.look.colour"
+    }
+  ]
+}

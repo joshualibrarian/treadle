@@ -1,0 +1,4 @@
+// An edit replaces nothing its own literal writes, however deep the block it is written in lies,
+// under fields a `for` makes too: a claim of its field in the same block meets the replacement
+// (SPEC §2.2, §9).
+for name, c in { mars: "red", venus: "yellow" } { (name): { look: { colour: c, size: 1 } } }
