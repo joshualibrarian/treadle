@@ -1,0 +1,6 @@
+pantry: {
+  flour: { label: { colour: "cream" } }
+  flour: { label: { colour = "cream", bold = true } }
+  rice:  { label: { colour: "white" } }
+  rice:  { label: { colour = "black" } }
+}

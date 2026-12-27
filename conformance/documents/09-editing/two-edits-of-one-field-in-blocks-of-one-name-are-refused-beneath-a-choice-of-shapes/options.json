@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "store": {
+      "shelves": {
+        "pantry": {
+          "flour": "white",
+          "rice": "brown"
+        }
+      }
+    }
+  }
+}

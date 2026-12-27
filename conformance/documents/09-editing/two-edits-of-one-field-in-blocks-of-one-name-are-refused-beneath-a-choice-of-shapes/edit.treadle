@@ -1,0 +1,4 @@
+pantry: {
+  flour: { label: { colour = "brown" } }
+  flour: { label: { colour = "red" } }
+}

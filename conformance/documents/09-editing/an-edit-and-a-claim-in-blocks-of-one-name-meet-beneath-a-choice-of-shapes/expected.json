@@ -1,0 +1,18 @@
+{
+  "value": {
+    "pantry": {
+      "flour": {
+        "label": {
+          "colour": "cream",
+          "bold": true
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "conflict",
+      "path": "pantry.rice.label.colour"
+    }
+  ]
+}

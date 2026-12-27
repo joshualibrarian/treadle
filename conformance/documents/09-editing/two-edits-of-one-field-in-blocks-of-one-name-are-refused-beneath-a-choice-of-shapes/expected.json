@@ -1,0 +1,17 @@
+{
+  "value": {
+    "pantry": {
+      "rice": {
+        "label": {
+          "colour": "brown"
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": "duplicate-name",
+      "path": "pantry.flour.label.colour"
+    }
+  ]
+}

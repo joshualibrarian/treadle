@@ -1,0 +1,10 @@
+// Blocks of one name in one literal are one literal beneath a key rule's choice of shapes, in a field a `for` makes
+// over what the host gives: an edit of one field in each is refused (SPEC §2.2, §9, §10.2).
+$store: { shelves: _ }
+#label: { colour?: #string, bold?: #bool }
+#jar:   { label?: #label, pattern`[a-z]+`: #item }
+#note:  { text: #string }
+#item:  (*#jar | #note)
+for shelf, jars in $store.shelves {
+  (shelf): #jar & { for id, c in jars { (id): #jar & { label: { colour: c } } } }
+}

@@ -1,0 +1,9 @@
+// Blocks of one name in one literal are one literal beneath a key rule's choice of shapes: a claim in one meets an edit
+// of its field in another, the edit replacing what lies beneath (SPEC §2.2, §9).
+#label: { colour?: #string, bold?: #bool }
+#jar:   { label?: #label, pattern`[a-z]+`: #item }
+#note:  { text: #string }
+#item:  (*#jar | #note)
+for shelf, jars in { pantry: { flour: "white", rice: "brown" } } {
+  (shelf): #jar & { for id, c in jars { (id): #jar & { label: { colour: c } } } }
+}
