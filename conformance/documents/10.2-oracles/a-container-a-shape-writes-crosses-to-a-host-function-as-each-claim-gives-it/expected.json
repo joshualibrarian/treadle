@@ -1,0 +1,18 @@
+{
+  "value": {
+    "small": {
+      "qty": 3,
+      "size": 2,
+      "both": [
+        3,
+        2
+      ],
+      "total": 30,
+      "again": 30,
+      "boxed": 32,
+      "fixed": 30,
+      "extra": 31
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,16 @@
+// A container a shape writes crosses to a host's function as its claim's own: where it holds what the
+// shape leaves open, the call has no value there and is no error, and each claim that fills it asks the
+// host (SPEC §4.3, §10.2, §12.1).
+$shop:  { price(sizes): #int }
+#order: {
+  qty:     #int
+  size:    #int
+  both:    [qty, size]
+  total:   $shop.price([qty, size])
+  again:   $shop.price(both)
+  boxed:   $shop.price({ q: [qty], s: size })
+  fixed:   $shop.price([3, 2])
+  cost(k): $shop.price([qty, size, k])
+  extra:   cost(1)
+}
+small: #order & { qty: 3, size: 2 }
